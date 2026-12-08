@@ -1,0 +1,33 @@
+# Agent 内功心法
+
+> Agent 工程开放学习课程，采用认知筑基、原理精研、融会贯通三遍学习法。包含概念图谱、卡片知识、费曼题库、公开学员复盘与工程心法。
+
+Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
+
+目前第一遍前三章已有知识短文、卡片内容契约及学习复盘。完整教学正文和正式图片仍有缺口；第二、三遍尚未建设。按需读取相关章节，区分知识正文与学员作答，答案索引不应在独立测试前主动展示。
+
+## Agent 入口
+- [学习与维护指南](agent.md): Agent 如何使用课程、评估回答及遵守知识边界。
+- [课程维护规范](AGENTS.md): Coding Agent 的协作契约。
+- [课程目录](catalog.json): 章节 ID、学习阶段与公开学习进度。
+- [概念图谱](graph.json): 概念节点、关系及关联章节。
+
+## 课程知识
+- [Agent 的本质](chapters/round-01/01-agent-fundamentals/wechat/post.md): 章节知识短文。
+- [上下文工程](chapters/round-01/02-context-engineering/wechat/post.md): 章节知识短文。
+- [记忆与知识工程](chapters/round-01/03-memory-knowledge/wechat/post.md): 章节知识短文。
+- [Agent 的本质 · 卡片语料](chapters/round-01/01-agent-fundamentals/wechat/cards.json): 八张卡片的图解契约与点睛。
+- [上下文工程 · 卡片语料](chapters/round-01/02-context-engineering/wechat/cards.json): 八张卡片的图解契约与点睛。
+- [记忆与知识工程 · 卡片语料](chapters/round-01/03-memory-knowledge/wechat/cards.json): 八张卡片的图解契约与点睛。
+
+## 费曼学习
+- [Agent 的本质 · 题库](chapters/round-01/01-agent-fundamentals/quiz.json): 含客观题答案，独立答题前不要读取答案。
+- [上下文工程 · 题库](chapters/round-01/02-context-engineering/quiz.json): 含客观题答案，独立答题前不要读取答案。
+- [记忆与知识工程 · 题库](chapters/round-01/03-memory-knowledge/quiz.json): 含客观题答案，独立答题前不要读取答案。
+
+## Optional
+- [Agent 的本质 · 公开复盘](chapters/round-01/01-agent-fundamentals/review.md): 作者授权公开的回答、认知纠偏与复测记录。
+- [上下文工程 · 公开复盘](chapters/round-01/02-context-engineering/review.md): 作者授权公开的回答、认知纠偏与复测记录。
+- [记忆与知识工程 · 公开复盘](chapters/round-01/03-memory-knowledge/review.md): 作者授权公开的回答、认知纠偏与复测记录。
+- [视觉规范](design-system/README.md): 统一卡片设计系统。
+- [源代码](https://github.com/fangfengxiang/agent-inner-cultivation): 构建与维护。

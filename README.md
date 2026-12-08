@@ -35,3 +35,9 @@ Node.js 22，无第三方 npm 依赖。执行 `npm test` 进行语法与数据�
 ## 当前状态
 
 前三章教学短文、24 张卡片内容契约、复盘及原题题库已接入。图片尚未正式归档，网页诚实展示文字图解语料；完整 lesson.md 可后续自动被构建脚本读取。第二、三遍及第四章待建设。部署是否上线以 Actions 结果为准。
+
+## AI 原生入口
+- [agent.md](agent.md)：学习 Agent 指南。
+- [AGENTS.md](AGENTS.md)：仓库维护规范。
+- [llms.txt](llms.txt)：LLM 友好的知识导航，另提供 [llm.txt](llm.txt) 兼容别名。
+- 构建同步发布课程 Markdown/JSON 与图谱，检查 LLM 索引本地链接，网站与 AI 共用课程资产。标准索引参考 https://llmstxt.org/ 。

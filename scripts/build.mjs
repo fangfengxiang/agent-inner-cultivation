@@ -17,3 +17,11 @@ const chapters=catalog.chapters.map(c=>{
 });
 const ids=new Set(graph.nodes.map(n=>n.id));graph.edges.forEach(([a,b])=>{assert.ok(ids.has(a)&&ids.has(b))});graph.nodes.forEach(n=>assert.ok(chapters.some(c=>c.id===n.chapter)));
 writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters}));writeFileSync(join(dist,'.nojekyll'),'');console.log('Validated '+chapters.length+' chapters, '+chapters.reduce((n,c)=>n+c.cards.cards.length,0)+' card contracts; built dist/');
+
+ // AI-readable publication: explicit allowlist; no local user state or secrets.
+ const publish=p=>{const target=join(dist,p);mkdirSync(resolve(target,'..'),{recursive:true});copyFileSync(p,target)};
+ for(const p of ['AGENTS.md','agent.md','llms.txt','llm.txt','design-system/README.md','design-system/tokens.json'])publish(p);
+ copyFileSync('site/catalog.json',join(dist,'catalog.json'));
+ for(const c of chapters){for(const name of ['wechat/post.md','wechat/cards.json','quiz.json','review.md','lesson.md','summary.md','references.md']){const p=join(c.path,name);if(existsSync(p))publish(p)}}
+ const llm=read('llms.txt');assert.equal(read('llm.txt'),llm,'llm alias drift');for(const match of llm.matchAll(/\]\(([^)]+)\)/g)){const p=match[1];if(!/^https?:\/\//.test(p))assert.ok(existsSync(join(dist,p)),'missing LLM resource: '+p)}
+ console.log('Validated AI-readable resource index');
