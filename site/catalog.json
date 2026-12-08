@@ -1,0 +1,70 @@
+{
+  "chapters": [
+    {
+      "id": "01-agent-fundamentals",
+      "title": "Agent 的本质",
+      "path": "chapters/round-01/01-agent-fundamentals",
+      "round": 1,
+      "authorScore": {
+        "correct": 5,
+        "total": 5
+      },
+      "authorChoices": [
+        "B",
+        "C",
+        "C",
+        "B",
+        "D"
+      ]
+    },
+    {
+      "id": "02-context-engineering",
+      "title": "上下文工程",
+      "path": "chapters/round-01/02-context-engineering",
+      "round": 1,
+      "authorScore": {
+        "correct": 7,
+        "total": 7
+      },
+      "authorChoices": [
+        "C",
+        "B",
+        "D",
+        "A",
+        "C",
+        "C",
+        "B"
+      ]
+    },
+    {
+      "id": "03-memory-knowledge",
+      "title": "记忆与知识工程",
+      "path": "chapters/round-01/03-memory-knowledge",
+      "round": 1,
+      "authorScore": {
+        "correct": 6,
+        "total": 7
+      },
+      "authorChoices": [
+        "C",
+        "A",
+        "D",
+        "B",
+        "B",
+        "A",
+        "C"
+      ]
+    }
+  ],
+  "planned": [
+    {
+      "title": "工具与能力工程",
+      "round": 1
+    }
+  ],
+  "rounds": [
+    "全局粗读",
+    "原理精读",
+    "系统性研习"
+  ]
+}

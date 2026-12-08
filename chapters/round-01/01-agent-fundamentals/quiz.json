@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "一个 Agent 使用了最强的大语言模型，但无法访问集团财务数据。它不能准确分析经营异常，最直接的原因是什么？",
+      "options": [
+        "模型参数量不够",
+        "缺少必要的观测能力和事实依据",
+        "没有使用 Multi-Agent",
+        "没有进行模型微调"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "模型决定调用一个退款 API，实际的权限检查和工具执行应该由谁负责？",
+      "options": [
+        "模型自行保证",
+        "Prompt 保证",
+        "Harness 与业务系统",
+        "Memory"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "下面哪一种任务更适合自主 Agent？",
+      "options": [
+        "根据固定公式计算毛利率",
+        "执行固定的预约扣减规则",
+        "根据测试失败反馈不断修复代码",
+        "根据预定义 SQL 每天生成报表"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "Agent 获得了一次错误反馈，并在当前会话中修正了行为，这属于什么？",
+      "options": [
+        "模型参数训练",
+        "上下文适应",
+        "强化学习训练",
+        "多 Agent 协作"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "系统向用户报告退款成功，但实际只收到了退款申请已提交的响应。核心缺失是什么？",
+      "options": [
+        "规划能力",
+        "更多的 Skill",
+        "更大的模型",
+        "对最终任务结果的验证"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "q6",
+      "type": "essay",
+      "question": "假设一位传统软件工程师问你：“Agent 不就是大模型加几个 API，再套一个循环吗？为什么还要研究这么多东西？” 请尝试用自己的语言回答他，最好结合 Context、Tools、Harness 和反馈闭环四个概念。"
+    }
+  ],
+  "source": "review.md"
+}

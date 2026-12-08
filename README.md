@@ -18,10 +18,20 @@
 
 [Design System V1](design-system/README.md) · [课程维护规范](AGENTS.md)
 
-## 公开网站规划
+## 在线学习站
 
-后续通过静态站点呈现章节教学正文、知识卡片、章节总结、参考资料、交互费曼题及复习功能。公开页面只消费适合公开的课程资产，不自动展示个人复盘、学员回答或未经授权的业务信息。个人学习档案的公开范围需单独审查；当前仓库已有 review.md，隐藏网页链接并不能使公开 Git 历史私有。公开前审查历史文件与授权；必要时另建公开课程仓库。自定义 OpenAI-compatible endpoint、模型与 API key 的答题功能仅在明确授权和安全设计后实现，密钥不入库。
+GitHub Pages 目标地址：https://fangfengxiang.github.io/agent-inner-cultivation/ （须启用 Pages 并成功部署后才可访问）。
 
-## 建设状态
+功能：三遍学习导航、前三章知识短文/卡片语料、交互式概念图谱、19 道客观题及 5 道主观题、离线客观题评分、浏览器本地答题与错题本、公开作者复盘、知识检索、自定义 OpenAI-compatible AI 导师。
 
-目前前三章学习复盘、公众号短文、24 张卡片内容契约及视觉文字规范已整理。正式图片原件、完整教学正文和静态网站仍未完成归档或部署。此仓库不宣称已上线学习网站。
+作者于 2026-12-08 明确授权自己的答题内容公开。网页可以展示现有公开复盘。其他读者的回答和 AI 点评保存在其浏览器，不自动上传 GitHub；主动调用 AI 导师时将当前主观题、回答与公开知识语料发送至自己配置的 API。
+
+端点和模型用 localStorage 保存，API Key 默认仅当前页面会话保留，可显式勾选本地记住。localStorage 明文存储，不具备密钥保险库的安全性。API 需要支持浏览器 CORS，本站无后端代理，不应在源码内写入 Key。
+
+## 构建与部署
+
+Node.js 22，无第三方 npm 依赖。执行 `npm test` 进行语法与数据校验并生成 dist；通过本地 HTTP 服务预览 dist。GitHub Settings → Pages → Build and deployment → Source 选择 GitHub Actions。推送 main 或手动运行 Learning site workflow。唯一 Pages artifact，PR 仅构建、不部署。
+
+## 当前状态
+
+前三章教学短文、24 张卡片内容契约、复盘及原题题库已接入。图片尚未正式归档，网页诚实展示文字图解语料；完整 lesson.md 可后续自动被构建脚本读取。第二、三遍及第四章待建设。部署是否上线以 Actions 结果为准。

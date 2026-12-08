@@ -1,0 +1,9 @@
+{
+  "name": "agent-inner-cultivation",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --check site/app.js && node scripts/build.mjs"
+  }
+}

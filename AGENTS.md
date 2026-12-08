@@ -41,3 +41,6 @@
 
 ## 公开课程资产维护
 每章微信资产必须同时维护 wechat/post.md、wechat/cards.json、wechat/README.md 与验收通过的独立图片。cards.json 保存主题、图解逻辑、说明、点睛语及真实图片状态；仅在图片原件上传并检查后填写 image 路径。公开课程页面不默认暴露个人复盘。公开推广前审查仓库与 Git 历史中的个人学习记录及业务信息，未经确认不扩大公开范围。网站计划与已部署状态必须区分。
+
+## 在线学习站实现
+作者已授权个人答题及学习复盘公开展示，后续读者本地练习不可自动公开。site/ 保存无第三方依赖的前端源代码与概念图谱；scripts/build.mjs 消费章节资产并构建 dist；GitHub Pages workflow 单一 artifact 自动部署。每章新增需更新 site/catalog.json、graph.json、quiz.json，并运行 npm test。端点/模型本地保存，API Key 显式选择记住时才写 localStorage，提示明文风险；未经读者确认不向 API 发送答题。图片未验收时不伪造。公开网站只发布构建产物。

@@ -1,0 +1,198 @@
+{
+  "nodes": [
+    {
+      "id": "agent",
+      "label": "Agent",
+      "level": 0,
+      "name": "Agent 的本质",
+      "description": "面向目标、与环境持续交互的智能系统。",
+      "chapter": "01-agent-fundamentals"
+    },
+    {
+      "id": "model",
+      "label": "Model",
+      "level": 1,
+      "name": "模型",
+      "description": "理解、推理、规划与行动选择。",
+      "chapter": "01-agent-fundamentals"
+    },
+    {
+      "id": "harness",
+      "label": "Harness",
+      "level": 1,
+      "name": "运行工程",
+      "description": "组织运行、约束、验证、纠错。",
+      "chapter": "01-agent-fundamentals"
+    },
+    {
+      "id": "react",
+      "label": "ReAct",
+      "level": 2,
+      "name": "反馈闭环",
+      "description": "推理、行动、观测、再决策。",
+      "chapter": "01-agent-fundamentals"
+    },
+    {
+      "id": "context",
+      "label": "Context",
+      "level": 2,
+      "name": "上下文",
+      "description": "当前模型可利用的信息。",
+      "chapter": "02-context-engineering"
+    },
+    {
+      "id": "tools",
+      "label": "Tools",
+      "level": 2,
+      "name": "工具",
+      "description": "扩展观测与行动能力。",
+      "chapter": "01-agent-fundamentals"
+    },
+    {
+      "id": "prompt",
+      "label": "Prompt",
+      "level": 3,
+      "name": "规则与指令",
+      "description": "基础行为指导，不替代授权。",
+      "chapter": "02-context-engineering"
+    },
+    {
+      "id": "skill",
+      "label": "Skill",
+      "level": 3,
+      "name": "专业方法",
+      "description": "渐进式披露可复用流程。",
+      "chapter": "02-context-engineering"
+    },
+    {
+      "id": "state",
+      "label": "State",
+      "level": 3,
+      "name": "运行状态",
+      "description": "由工程维护确定性状态。",
+      "chapter": "02-context-engineering"
+    },
+    {
+      "id": "memory",
+      "label": "Memory",
+      "level": 4,
+      "name": "记忆",
+      "description": "跨会话延续经历与偏好。",
+      "chapter": "03-memory-knowledge"
+    },
+    {
+      "id": "knowledge",
+      "label": "Knowledge",
+      "level": 4,
+      "name": "知识",
+      "description": "领域事实、规则与概念。",
+      "chapter": "03-memory-knowledge"
+    },
+    {
+      "id": "rag",
+      "label": "RAG",
+      "level": 5,
+      "name": "检索增强生成",
+      "description": "按需检索并注入上下文。",
+      "chapter": "03-memory-knowledge"
+    },
+    {
+      "id": "retrieval",
+      "label": "Retrieval",
+      "level": 6,
+      "name": "检索技术",
+      "description": "精确、关键词、向量、混合检索。",
+      "chapter": "03-memory-knowledge"
+    },
+    {
+      "id": "governance",
+      "label": "Governance",
+      "level": 6,
+      "name": "知识治理",
+      "description": "来源、版本、时态、权限。",
+      "chapter": "03-memory-knowledge"
+    }
+  ],
+  "edges": [
+    [
+      "agent",
+      "model",
+      "包含"
+    ],
+    [
+      "agent",
+      "harness",
+      "运行"
+    ],
+    [
+      "model",
+      "react",
+      "决策"
+    ],
+    [
+      "harness",
+      "react",
+      "组织"
+    ],
+    [
+      "harness",
+      "context",
+      "管理"
+    ],
+    [
+      "harness",
+      "tools",
+      "调度"
+    ],
+    [
+      "context",
+      "prompt",
+      "供给"
+    ],
+    [
+      "context",
+      "skill",
+      "加载"
+    ],
+    [
+      "context",
+      "state",
+      "注入"
+    ],
+    [
+      "context",
+      "memory",
+      "按需获取"
+    ],
+    [
+      "context",
+      "knowledge",
+      "按需获取"
+    ],
+    [
+      "memory",
+      "rag",
+      "可使用"
+    ],
+    [
+      "knowledge",
+      "rag",
+      "可使用"
+    ],
+    [
+      "rag",
+      "retrieval",
+      "检索"
+    ],
+    [
+      "knowledge",
+      "governance",
+      "治理"
+    ],
+    [
+      "memory",
+      "governance",
+      "治理"
+    ]
+  ]
+}
