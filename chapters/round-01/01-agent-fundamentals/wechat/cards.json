@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "chapter": "01",
+  "title": "何谓 Agent？",
+  "style": "design-system/v1",
+  "contentProvenance": "根据已确定的课程主题整理的绘图语料；非全部历史图片逐字转录。",
+  "imageStatus": "pending_original_image_upload",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "何谓 Agent？",
+      "subtitle": "从语言模型到行动智能",
+      "diagram": "Agent 居中，连接 LLM（决策）、Context（信息）、Tools（观测与行动）。",
+      "takeaway": "面向目标，与环境交互。",
+      "image": null,
+      "status": "pending_original_image_upload"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "从回答问题到完成任务",
+      "subtitle": "从一次生成走向反馈闭环",
+      "diagram": "LLM：输入→输出；Agent：目标→决策→行动→观察→再决策，直至停止条件。",
+      "takeaway": "执行不等于成功。",
+      "image": null,
+      "status": "pending_original_image_upload"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "Agent 的两个核心公式",
+      "subtitle": "能力视角与工程视角",
+      "diagram": "Agent = LLM + Context + Tools；Agent = Model + Harness。",
+      "takeaway": "模型不等于系统。",
+      "image": null,
+      "status": "pending_original_image_upload"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "ReAct：智能体的运行心跳",
+      "subtitle": "推理、行动与观测",
+      "diagram": "Reasoning → Action → Observation → 下一轮决策；以目标及停止条件约束循环。",
+      "takeaway": "反馈使决策能够校正。",
+      "image": null,
+      "status": "pending_original_image_upload"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "观测空间与动作空间",
+      "subtitle": "能看到什么，能做什么",
+      "diagram": "环境→观测→Agent→行动→环境；工具扩展观测及行动边界。",
+      "takeaway": "能力必须有边界。",
+      "image": null,
+      "status": "pending_original_image_upload"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "吴恩达的四大 Agent 设计模式",
+      "subtitle": "四种可组合的设计模式",
+      "diagram": "Reflection、Tool Use、Planning、Multi-Agent 四个独立并列图解，不表示固定执行顺序。",
+      "takeaway": "按问题选择模式。",
+      "image": null,
+      "status": "pending_original_image_upload"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "Harness：模型之外的工程能力",
+      "subtitle": "组织智能，约束运行",
+      "diagram": "Model 位于 Harness 运行边界中；上下文管理、工具接口、运行约束、结果验证、失败纠正。",
+      "takeaway": "不确定性交给智能，确定性交给工程。",
+      "image": null,
+      "status": "pending_original_image_upload"
+    },
+    {
+      "id": "08",
+      "template": "principles",
+      "title": "Agent 工程七大心法",
+      "subtitle": "基于第一章提炼的工程原则",
+      "diagram": "以用户确认的心法参考卡为准：目标为先；公式思维；闭环迭代；明确边界；模式复用；工程护航；迭代优化。",
+      "takeaway": "不确定性交给智能，确定性交给工程。",
+      "image": null,
+      "status": "pending_original_image_upload"
+    }
+  ]
+}

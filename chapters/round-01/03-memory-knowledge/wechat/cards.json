@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "chapter": "03",
+  "title": "记忆与知识工程",
+  "style": "design-system/v1",
+  "contentProvenance": "根据已确定的课程主题整理的绘图语料；非全部历史图片逐字转录。",
+  "imageStatus": "needs_regeneration",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "记忆与知识工程",
+      "subtitle": "让智能超越当下",
+      "diagram": "Memory（经历与偏好）与 Knowledge（事实与规则）经按需检索进入 Context，供 Model 决策。",
+      "takeaway": "记忆是认知的延续，不必然是智能的增长。",
+      "image": null,
+      "status": "needs_regeneration"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "Agent 的四类记忆",
+      "subtitle": "从认知科学借鉴工程设计",
+      "diagram": "四个并列卡片：工作记忆（当前做什么）、情景记忆（发生过什么）、语义记忆（知道什么）、程序记忆（如何做）。非严格层级。",
+      "takeaway": "经历、事实、方法，各有归属。",
+      "image": null,
+      "status": "needs_regeneration"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "记忆的生命周期",
+      "subtitle": "记忆不是静态仓库",
+      "diagram": "提取→判断→存储→检索→使用→更新；支持删除与失效；来源、权限、时间、范围贯穿全过程。",
+      "takeaway": "一次行为不等于长期偏好。",
+      "image": null,
+      "status": "needs_regeneration"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "何谓 RAG？",
+      "subtitle": "检索增强生成",
+      "diagram": "知识生产：文档→分块→索引；消费：问题→检索→上下文增强→生成。",
+      "takeaway": "RAG 不等于向量数据库。",
+      "image": null,
+      "status": "needs_regeneration"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "向量与混合检索",
+      "subtitle": "精确优先，语义辅助",
+      "diagram": "精确索引、关键词 BM25、Embedding 多路检索→融合→重排序→适用性检查→Context。",
+      "takeaway": "语义相似不等于事实相同。",
+      "image": null,
+      "status": "needs_regeneration"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "知识的组织与关联",
+      "subtitle": "结构服务于使用",
+      "diagram": "Flat RAG（片段）、Tree RAG（层次）、GraphRAG（关联检索）、Ontology（概念与约束）横向比较；非必经阶段。",
+      "takeaway": "复杂度服从实际价值。",
+      "image": null,
+      "status": "needs_regeneration"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "知识治理与记忆整理",
+      "subtitle": "知识即代码，经验可沉淀",
+      "diagram": "证据→提出变更→审核→版本化资产→可重建索引；Dreaming 整理历史轨迹、去重纠错并提炼经验。",
+      "takeaway": "知识资产独立于检索技术；Git 提交时间不等于业务生效时间。",
+      "image": null,
+      "status": "needs_regeneration"
+    },
+    {
+      "id": "08",
+      "template": "principles",
+      "title": "记忆与知识工程七大心法",
+      "subtitle": "七条核心工程思想",
+      "diagram": "记忆有择；事实有据；知识有界；检索有方；组织有序；新旧有辨；学以致用。",
+      "takeaway": "记而有择，取而有据。温故知新，学以致用。",
+      "image": null,
+      "status": "needs_regeneration"
+    }
+  ]
+}
