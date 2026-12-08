@@ -15,9 +15,9 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [Agent 的本质](chapters/round-01/01-agent-fundamentals/lesson.md): 教学正文及图解链接。
 - [上下文工程](chapters/round-01/02-context-engineering/lesson.md): 教学正文及图解链接。
 - [记忆与知识工程](chapters/round-01/03-memory-knowledge/lesson.md): 教学正文及图解链接。
-- [Agent 的本质 · 知识卡片](chapters/round-01/01-agent-fundamentals/wechat/cards.json): 八张卡片的图解契约与点睛。
-- [上下文工程 · 知识卡片](chapters/round-01/02-context-engineering/wechat/cards.json): 八张卡片的图解契约与点睛。
-- [记忆与知识工程 · 知识卡片](chapters/round-01/03-memory-knowledge/wechat/cards.json): 八张卡片的图解契约与点睛。
+- [Agent 的本质 · 知识卡片](chapters/round-01/01-agent-fundamentals/knowledge-cards/cards.json): 八张卡片的图解契约与点睛。
+- [上下文工程 · 知识卡片](chapters/round-01/02-context-engineering/knowledge-cards/cards.json): 八张卡片的图解契约与点睛。
+- [记忆与知识工程 · 知识卡片](chapters/round-01/03-memory-knowledge/knowledge-cards/cards.json): 八张卡片的图解契约与点睛。
 
 ## 费曼学习
 - [Agent 的本质 · 题库](chapters/round-01/01-agent-fundamentals/quiz.json): 含客观题答案，独立答题前不要读取答案。

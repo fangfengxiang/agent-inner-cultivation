@@ -7,15 +7,15 @@ const catalog=json('site/catalog.json'),graph=json('site/graph.json');
 const dist='dist';rmSync(dist,{recursive:true,force:true});mkdirSync(dist,{recursive:true});
 for(const file of ['index.html','style.css','app.js','graph.json'])copyFileSync(join('site',file),join(dist,file));
 const chapters=catalog.chapters.map(c=>{
- const root=c.path,cards=json(join(root,'wechat/cards.json')),quiz=json(join(root,'quiz.json'));
+ const root=c.path,cards=json(join(root,'knowledge-cards/cards.json')),quiz=json(join(root,'quiz.json'));
  assert.equal(cards.cards.length,8,'eight card contracts required');assert.equal(new Set(cards.cards.map(x=>x.id)).size,8);
  assert.equal(new Set(quiz.questions.map(q=>q.id)).size,quiz.questions.length);
  quiz.questions.forEach(q=>{assert.ok(q.question);if(q.type==='choice'){assert.equal(q.options.length,4);assert.match(q.answer,/^[ABCD]$/)}else assert.equal(q.type,'essay')});
  cards.cards=cards.cards.map(card=>{
   const candidate=card.imageCandidate; let relative=card.status==='approved'?card.image:null;
   if(candidate){
-   const file=resolve(root,'wechat',candidate.file);
-   assert.ok(file.startsWith(resolve(root,'wechat')+'/'),'unsafe candidate path');
+   const file=resolve(root,'knowledge-cards',candidate.file);
+   assert.ok(file.startsWith(resolve(root,'knowledge-cards')+'/'),'unsafe candidate path');
    if(existsSync(file)){
     const digest=createHash('sha256').update(readFileSync(file)).digest('hex');
     assert.equal(digest,candidate.sha256,'historical card checksum mismatch: '+candidate.file);
@@ -23,14 +23,14 @@ const chapters=catalog.chapters.map(c=>{
    }
   }
   if(!relative)return {...card,image:null};
-  const path=resolve(root,'wechat',relative);
-  assert.ok(path.startsWith(resolve(root,'wechat')+'/'),'unsafe image path');
+  const path=resolve(root,'knowledge-cards',relative);
+  assert.ok(path.startsWith(resolve(root,'knowledge-cards')+'/'),'unsafe image path');
   assert.ok(existsSync(path),'approved image missing');
   const dst=join('images',c.id,card.id+'-'+basename(path));
   mkdirSync(join(dist,'images',c.id),{recursive:true});copyFileSync(path,join(dist,dst));
   return {...card,status:'approved',image:dst};
  });
- const post=read(join(root,'wechat/post.md')),review=read(join(root,'review.md')),lesson=read(join(root,'lesson.md'));
+ const post=read(join(root,'knowledge-cards/post.md')),review=read(join(root,'review.md')),lesson=read(join(root,'lesson.md'));
  assert.ok(lesson.trim(),'lesson.md is mandatory');
  const lessonDiagrams=[...new Set([...lesson.matchAll(/!\[[^\]]*\]\((diagrams\/[A-Za-z0-9._-]+\.svg)\)/g)].map(m=>m[1]))];
  assert.ok(lessonDiagrams.length,'lesson requires diagrams');
@@ -45,7 +45,7 @@ writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters}));writ
  const publish=p=>{const target=join(dist,p);mkdirSync(resolve(target,'..'),{recursive:true});copyFileSync(p,target)};
  for(const p of ['AGENTS.md','llms.txt','design-system/README.md','design-system/tokens.json'])publish(p);
  copyFileSync('site/catalog.json',join(dist,'catalog.json'));
- for(const c of chapters){for(const name of ['wechat/post.md','wechat/cards.json','quiz.json','review.md','lesson.md','summary.md','references.md']){const p=join(c.path,name);if(existsSync(p))publish(p)}}
+ for(const c of chapters){for(const name of ['knowledge-cards/post.md','knowledge-cards/cards.json','quiz.json','review.md','lesson.md','summary.md','references.md']){const p=join(c.path,name);if(existsSync(p))publish(p)}}
  const llm=read('llms.txt');for(const match of llm.matchAll(/\]\(([^)]+)\)/g)){const p=match[1];if(!/^https?:\/\//.test(p))assert.ok(existsSync(join(dist,p)),'missing LLM resource: '+p)}
  console.log('Validated AI-readable resource index');
 

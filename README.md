@@ -10,9 +10,9 @@
 
 | 章节 | 教学正文 | 卡片绘图语料 | 正式图片 |
 |---|---|---|---|
-| 1. 何谓 Agent？ | [阅读](chapters/round-01/01-agent-fundamentals/lesson.md) | [语料](chapters/round-01/01-agent-fundamentals/wechat/cards.json) | 原图待上传 |
-| 2. 上下文工程 | [阅读](chapters/round-01/02-context-engineering/lesson.md) | [语料](chapters/round-01/02-context-engineering/wechat/cards.json) | 原图待上传 |
-| 3. 记忆与知识工程 | [阅读](chapters/round-01/03-memory-knowledge/lesson.md) | [语料](chapters/round-01/03-memory-knowledge/wechat/cards.json) | 待重制 |
+| 1. 何谓 Agent？ | [阅读](chapters/round-01/01-agent-fundamentals/lesson.md) | [语料](chapters/round-01/01-agent-fundamentals/knowledge-cards/cards.json) | 原图待上传 |
+| 2. 上下文工程 | [阅读](chapters/round-01/02-context-engineering/lesson.md) | [语料](chapters/round-01/02-context-engineering/knowledge-cards/cards.json) | 原图待上传 |
+| 3. 记忆与知识工程 | [阅读](chapters/round-01/03-memory-knowledge/lesson.md) | [语料](chapters/round-01/03-memory-knowledge/knowledge-cards/cards.json) | 待重制 |
 
 ## 视觉规范
 
@@ -41,12 +41,12 @@ Node.js 22，无第三方 npm 依赖。执行 `npm test` 进行语法与数据�
 - [llms.txt](llms.txt)：LLM 友好的知识导航。
 - 构建同步发布课程 Markdown/JSON 与图谱，检查 LLM 索引本地链接，网站与 AI 共用课程资产。标准索引参考 https://llmstxt.org/ 。
 
-## 微信知识图集
+## 知识卡片图集
 
-网站支持高清原图画廊、移动端双列、全屏弹窗、左右切换、打开原图。前两章各八张历史原图已经整理为待上传资产，按章节 wechat/cards/01.png–08.png 放置；构建自动检查 SHA-256 并发布，无须重新改前端。原件缺失时显示待归档，不冒充已上传。第三章仍待重制。
+网站支持高清原图画廊、移动端双列、全屏弹窗、左右切换、打开原图。前两章各八张历史原图已经整理为待上传资产，按章节 knowledge-cards/cards/01.png–08.png 放置；构建自动检查 SHA-256 并发布，无须重新改前端。原件缺失时显示待归档，不冒充已上传。第三章仍待重制。
 
-正式教程以 lesson.md 为唯一正文，图解在 diagrams/。公众号短文与正式教材分离，网站不再以短文替代课程正文。
+正式教程以 lesson.md 为唯一正文，图解在 diagrams/。章节精要与正式教材分离，网站不再以短文替代课程正文。
 
-微信卡片模块采用「八张卡片 → 完整微信发布文案 → 费曼学习／公开复盘」阅读顺序。文案直接取自章节 wechat/post.md，可复制或查看原文；正式教程独立读取 lesson.md。
+知识卡片模块采用「八张卡片 → 章节精要 → 费曼学习／公开复盘」阅读顺序。文案直接取自章节 knowledge-cards/post.md，可复制或查看原文；正式教程独立读取 lesson.md。
 
-网站公开模块统一命名为「知识卡片」，八张卡片后的正文命名为「章节精要」；wechat/ 仅为内部发布资产路径。
+网站公开模块统一命名为「知识卡片」，八张卡片后的正文命名为「章节精要」；knowledge-cards/ 是与传播渠道无关的统一知识资产目录。
