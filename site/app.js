@@ -13,9 +13,11 @@ function panel(title){return append(el('section',null,'panel'),el('h2',title))}
 function bar(...c){return append(el('div',null,'bar'),...c)}
 function hero(title,sub){return append(el('section',null,'hero'),el('div','AGENT ENGINEERING / 开放学习站','eyebrow'),el('h1',title),el('p',sub))}
 function notice(t){return el('p',t,'notice')}
-function markdown(src){
+function markdown(src,chapter=null){
  const out=el('div',null,'md'),lines=src.split('\n');let i=0;
  while(i<lines.length){const s=lines[i++];if(!s.trim())continue;
+ const fig=s.match(/^!\[([^\]]*)\]\((diagrams\/[A-Za-z0-9._-]+\.svg)\)$/);
+ if(fig&&chapter&&chapter.lessonDiagrams?.includes(fig[2])){const url=chapter.path+'/'+fig[2],img=el('img',null,'lesson-diagram');img.src=url;img.alt=fig[1];img.loading='lazy';const b=button('',()=>openGallery([{image:url,title:fig[1]}],0),'lesson-figure-trigger');b.setAttribute('aria-label','放大图解：'+fig[1]);b.append(img);out.append(append(el('figure',null,'lesson-figure'),b,el('figcaption',fig[1]+' · 点击放大')));continue}
  if(s.startsWith('|')){const rows=[s];while(i<lines.length&&lines[i].startsWith('|'))rows.push(lines[i++]);const t=el('table');rows.filter(x=>!/^\|[\s:|-]+\|$/.test(x)).forEach((r,j)=>{const tr=el('tr');r.split('|').slice(1,-1).forEach(c=>tr.append(el(j===0?'th':'td',c.trim())));t.append(tr)});out.append(append(el('div',null,'table-wrap'),t));continue}
  if(s.startsWith('>')){const a=[s.replace(/^>\s?/,'')];while(i<lines.length&&lines[i].startsWith('>'))a.push(lines[i++].replace(/^>\s?/,''));out.append(el('blockquote',a.join('\n')));continue}
  const h=s.match(/^(#{1,6}) (.*)$/);if(h){out.append(el('h'+Math.min(6,h[1].length+1),h[2]));continue}
@@ -50,9 +52,9 @@ function openGallery(images,index){
  document.body.append(dialog);show(index);dialog.showModal();document.body.classList.add('gallery-open');close.focus()
 }
 function cardsView(c,full=false){
- root.append(hero(c.title,full?'章节阅读 · 知识摘要与公开复盘':'微信知识卡片 · 高清图集'));
+ root.append(hero(c.title,full?'章节教程 · 正文与课堂图解':'微信知识卡片 · 高清图集'));
  root.append(chapterSelect(c,full?'chapter':'cards'));
- if(full){const p=panel(c.lesson?'课程正文':'章节知识短文');p.append(markdown(c.lesson||c.post));if(!c.lesson)p.append(notice('完整教学正文尚未归档；此处展示已归档知识短文。'));root.append(p)}
+ if(full){const p=panel('章节教程');if(c.lesson){const article=markdown(c.lesson,c),toc=el('div',null,'lesson-toc');toc.append(el('h3','本章目录'));article.querySelectorAll('h3').forEach(h=>toc.append(button(h.textContent,()=>h.scrollIntoView({behavior:'smooth',block:'start'}),'secondary')));p.append(toc,article,bar(link('阅读 Markdown 原文',c.path+'/lesson.md'),link('GitHub 源文件','https://github.com/fangfengxiang/agent-inner-cultivation/blob/main/'+c.path+'/lesson.md')))}else p.append(notice('正式教程尚未归档，不能用公众号短文代替。'));root.append(p,bar(link('微信知识卡片','#cards/'+c.id),link('开始费曼学习','#quiz/'+c.id,'btn'),link('公开学习复盘','#review/'+c.id)));return}
  const images=c.cards.cards.filter(x=>x.image&&x.status==='approved');
  root.append(el('p',images.length+' / '+c.cards.cards.length+' 张正式图片已归档'+(images.length?' · 点击图片查看大图，左右滑动切换':' · 原图未上传，不以文字冒充图片'),'meta gallery-status'));
  const g=el('div',null,'card-gallery');

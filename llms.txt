@@ -4,18 +4,17 @@
 
 Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 
-目前第一遍前三章已有知识短文、卡片内容契约及学习复盘。完整教学正文和正式图片仍有缺口；第二、三遍尚未建设。按需读取相关章节，区分知识正文与学员作答，答案索引不应在独立测试前主动展示。
+目前第一遍前三章已有知识短文、卡片内容契约及学习复盘。第一章恢复旧教学整理稿，第二、三章为待核对的教学恢复稿，正式微信图片仍有缺口；第二、三遍尚未建设。按需读取相关章节，区分知识正文与学员作答，答案索引不应在独立测试前主动展示。
 
 ## Agent 入口
-- [学习与维护指南](agent.md): Agent 如何使用课程、评估回答及遵守知识边界。
 - [课程维护规范](AGENTS.md): Coding Agent 的协作契约。
 - [课程目录](catalog.json): 章节 ID、学习阶段与公开学习进度。
 - [概念图谱](graph.json): 概念节点、关系及关联章节。
 
 ## 课程知识
-- [Agent 的本质](chapters/round-01/01-agent-fundamentals/wechat/post.md): 章节知识短文。
-- [上下文工程](chapters/round-01/02-context-engineering/wechat/post.md): 章节知识短文。
-- [记忆与知识工程](chapters/round-01/03-memory-knowledge/wechat/post.md): 章节知识短文。
+- [Agent 的本质](chapters/round-01/01-agent-fundamentals/lesson.md): 教学正文及图解链接。
+- [上下文工程](chapters/round-01/02-context-engineering/lesson.md): 教学正文及图解链接。
+- [记忆与知识工程](chapters/round-01/03-memory-knowledge/lesson.md): 教学正文及图解链接。
 - [Agent 的本质 · 卡片语料](chapters/round-01/01-agent-fundamentals/wechat/cards.json): 八张卡片的图解契约与点睛。
 - [上下文工程 · 卡片语料](chapters/round-01/02-context-engineering/wechat/cards.json): 八张卡片的图解契约与点睛。
 - [记忆与知识工程 · 卡片语料](chapters/round-01/03-memory-knowledge/wechat/cards.json): 八张卡片的图解契约与点睛。

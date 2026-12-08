@@ -30,16 +30,20 @@ const chapters=catalog.chapters.map(c=>{
   mkdirSync(join(dist,'images',c.id),{recursive:true});copyFileSync(path,join(dist,dst));
   return {...card,status:'approved',image:dst};
  });
- const post=read(join(root,'wechat/post.md')),review=read(join(root,'review.md')),lesson=existsSync(join(root,'lesson.md'))?read(join(root,'lesson.md')):null;
+ const post=read(join(root,'wechat/post.md')),review=read(join(root,'review.md')),lesson=read(join(root,'lesson.md'));
+ assert.ok(lesson.trim(),'lesson.md is mandatory');
+ const lessonDiagrams=[...new Set([...lesson.matchAll(/!\[[^\]]*\]\((diagrams\/[A-Za-z0-9._-]+\.svg)\)/g)].map(m=>m[1]))];
+ assert.ok(lessonDiagrams.length,'lesson requires diagrams');
+ for(const d of lessonDiagrams){const src=join(root,d),dst=join(dist,root,d);assert.ok(existsSync(src),'missing lesson diagram '+src);mkdirSync(resolve(dst,'..'),{recursive:true});copyFileSync(src,dst)}
  const keys=quiz.questions.filter(q=>q.type==='choice').map(q=>q.answer);assert.equal(keys.length,c.authorScore.total);assert.equal(c.authorChoices.filter((a,i)=>a===keys[i]).length,c.authorScore.correct);
- return {...c,cards,quiz,post,review,lesson};
+ return {...c,cards,quiz,post,review,lesson,lessonDiagrams};
 });
 const ids=new Set(graph.nodes.map(n=>n.id));graph.edges.forEach(([a,b])=>{assert.ok(ids.has(a)&&ids.has(b))});graph.nodes.forEach(n=>assert.ok(chapters.some(c=>c.id===n.chapter)));
 writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters}));writeFileSync(join(dist,'.nojekyll'),'');console.log('Validated '+chapters.length+' chapters, '+chapters.reduce((n,c)=>n+c.cards.cards.length,0)+' card contracts; built dist/');
 
  // AI-readable publication: explicit allowlist; no local user state or secrets.
  const publish=p=>{const target=join(dist,p);mkdirSync(resolve(target,'..'),{recursive:true});copyFileSync(p,target)};
- for(const p of ['AGENTS.md','agent.md','llms.txt','design-system/README.md','design-system/tokens.json'])publish(p);
+ for(const p of ['AGENTS.md','llms.txt','design-system/README.md','design-system/tokens.json'])publish(p);
  copyFileSync('site/catalog.json',join(dist,'catalog.json'));
  for(const c of chapters){for(const name of ['wechat/post.md','wechat/cards.json','quiz.json','review.md','lesson.md','summary.md','references.md']){const p=join(c.path,name);if(existsSync(p))publish(p)}}
  const llm=read('llms.txt');for(const match of llm.matchAll(/\]\(([^)]+)\)/g)){const p=match[1];if(!/^https?:\/\//.test(p))assert.ok(existsSync(join(dist,p)),'missing LLM resource: '+p)}

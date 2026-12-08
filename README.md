@@ -8,11 +8,11 @@
 
 ## 第一遍 · 已整理章节
 
-| 章节 | 知识短文 | 卡片绘图语料 | 正式图片 |
+| 章节 | 教学正文 | 卡片绘图语料 | 正式图片 |
 |---|---|---|---|
-| 1. 何谓 Agent？ | [阅读](chapters/round-01/01-agent-fundamentals/wechat/post.md) | [语料](chapters/round-01/01-agent-fundamentals/wechat/cards.json) | 原图待上传 |
-| 2. 上下文工程 | [阅读](chapters/round-01/02-context-engineering/wechat/post.md) | [语料](chapters/round-01/02-context-engineering/wechat/cards.json) | 原图待上传 |
-| 3. 记忆与知识工程 | [阅读](chapters/round-01/03-memory-knowledge/wechat/post.md) | [语料](chapters/round-01/03-memory-knowledge/wechat/cards.json) | 待重制 |
+| 1. 何谓 Agent？ | [阅读](chapters/round-01/01-agent-fundamentals/lesson.md) | [语料](chapters/round-01/01-agent-fundamentals/wechat/cards.json) | 原图待上传 |
+| 2. 上下文工程 | [阅读](chapters/round-01/02-context-engineering/lesson.md) | [语料](chapters/round-01/02-context-engineering/wechat/cards.json) | 原图待上传 |
+| 3. 记忆与知识工程 | [阅读](chapters/round-01/03-memory-knowledge/lesson.md) | [语料](chapters/round-01/03-memory-knowledge/wechat/cards.json) | 待重制 |
 
 ## 视觉规范
 
@@ -34,10 +34,9 @@ Node.js 22，无第三方 npm 依赖。执行 `npm test` 进行语法与数据�
 
 ## 当前状态
 
-前三章教学短文、24 张卡片内容契约、复盘及原题题库已接入。图片尚未正式归档，网页诚实展示文字图解语料；完整 lesson.md 可后续自动被构建脚本读取。第二、三遍及第四章待建设。部署是否上线以 Actions 结果为准。
+前三章教学短文、24 张卡片内容契约、复盘及原题题库已接入。图片尚未正式归档，网页诚实展示文字图解语料；第一章恢复历史教学整理稿；第二、三章为待原文核对的恢复稿，含新绘课堂 SVG。第二、三遍及第四章待建设。部署是否上线以 Actions 结果为准。
 
 ## AI 原生入口
-- [agent.md](agent.md)：学习 Agent 指南。
 - [AGENTS.md](AGENTS.md)：仓库维护规范。
 - [llms.txt](llms.txt)：LLM 友好的知识导航。
 - 构建同步发布课程 Markdown/JSON 与图谱，检查 LLM 索引本地链接，网站与 AI 共用课程资产。标准索引参考 https://llmstxt.org/ 。
@@ -45,3 +44,5 @@ Node.js 22，无第三方 npm 依赖。执行 `npm test` 进行语法与数据�
 ## 微信知识图集
 
 网站支持高清原图画廊、移动端双列、全屏弹窗、左右切换、打开原图。前两章各八张历史原图已经整理为待上传资产，按章节 wechat/cards/01.png–08.png 放置；构建自动检查 SHA-256 并发布，无须重新改前端。原件缺失时显示待归档，不冒充已上传。第三章仍待重制。
+
+正式教程以 lesson.md 为唯一正文，图解在 diagrams/。公众号短文与正式教材分离，网站不再以短文替代课程正文。
