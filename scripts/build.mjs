@@ -49,4 +49,3 @@ writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters}));writ
  const llm=read('llms.txt');for(const match of llm.matchAll(/\]\(([^)]+)\)/g)){const p=match[1];if(!/^https?:\/\//.test(p))assert.ok(existsSync(join(dist,p)),'missing LLM resource: '+p)}
  console.log('Validated AI-readable resource index');
 
- mkdirSync(join(dist,'assets'),{recursive:true});copyFileSync('site/assets/wuyi-meizhan.svg',join(dist,'assets/wuyi-meizhan.svg'));

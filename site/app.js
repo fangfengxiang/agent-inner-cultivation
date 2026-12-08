@@ -125,11 +125,3 @@ function knowledge(){
 }
 function render(){const [view='home',id]=location.hash.slice(1).split('/');root.replaceChildren();document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')==='#'+view?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));const c=chapter(id);if(view==='graph')graphView();else if(view==='cards')cardsView(c);else if(view==='chapter')cardsView(c,true);else if(view==='quiz')quizView(c);else if(view==='review')reviewView(c);else if(view==='mistakes')mistakes();else if(view==='knowledge')knowledge();else if(view==='settings')settingsView();else home();window.scrollTo(0,0)}
 try{const [d,g]=await Promise.all([fetch('./data.json').then(r=>{if(!r.ok)throw Error('课程资产加载失败');return r.json()}),fetch('./graph.json').then(r=>{if(!r.ok)throw Error('知识图谱加载失败');return r.json()})]);data=d;graph=g;window.addEventListener('hashchange',render);render()}catch(e){root.replaceChildren(notice(e.message+'。请从 HTTP/HTTPS 站点打开，或检查部署构建结果。'))}
-
-// Public author entry: use the same accessible modal on desktop and mobile.
-const authorDialog=document.getElementById('author-dialog');
-let authorOpener=null;
-for(const id of ['author-entry','author-footer']){const b=document.getElementById(id);b?.addEventListener('click',()=>{authorOpener=b;if(!authorDialog.open)authorDialog.showModal()})}
-authorDialog?.querySelector('.author-close')?.addEventListener('click',()=>authorDialog.close());
-authorDialog?.addEventListener('click',e=>{if(e.target===authorDialog){const r=authorDialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)authorDialog.close()}});
-authorDialog?.addEventListener('close',()=>authorOpener?.focus());
