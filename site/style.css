@@ -18,3 +18,5 @@ body.gallery-open{overflow:hidden}.lightbox{box-sizing:border-box;width:min(100v
 .lesson-figure{margin:24px auto;text-align:center;max-width:720px}.lesson-figure-trigger{display:block;width:100%;padding:0;border:1px solid var(--line);background:var(--paper);cursor:zoom-in}.lesson-diagram{display:block;width:100%;height:auto}.lesson-figure figcaption{color:var(--muted);font-size:13px}.lesson-toc{display:flex;flex-direction:column;gap:5px;background:var(--paper);padding:14px;margin:12px 0 28px}.lesson-toc button{text-align:left;white-space:normal}.md h3{scroll-margin-top:90px}
 
 .wechat-post{scroll-margin-top:110px;margin-top:28px}.wechat-post .md{line-height:1.95}.wechat-post .md h2{font-size:clamp(21px,4.5vw,28px);margin-top:12px}.wechat-post .md p{margin:1em 0}.wechat-post .bar{border-top:1px solid var(--line);padding-top:16px}@media(max-width:640px){.wechat-post{scroll-margin-top:12px}}
+
+@media(max-width:640px){header nav{column-gap:12px;row-gap:6px}}
