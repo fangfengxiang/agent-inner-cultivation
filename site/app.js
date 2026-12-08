@@ -55,6 +55,14 @@ function cardsView(c,full=false){
  root.append(hero(c.title,full?'章节教程 · 正文与课堂图解':'微信知识卡片 · 高清图集'));
  root.append(chapterSelect(c,full?'chapter':'cards'));
  if(full){const p=panel('章节教程');if(c.lesson){const article=markdown(c.lesson,c),toc=el('div',null,'lesson-toc');toc.append(el('h3','本章目录'));article.querySelectorAll('h3').forEach(h=>toc.append(button(h.textContent,()=>h.scrollIntoView({behavior:'smooth',block:'start'}),'secondary')));p.append(toc,article,bar(link('阅读 Markdown 原文',c.path+'/lesson.md'),link('GitHub 源文件','https://github.com/fangfengxiang/agent-inner-cultivation/blob/main/'+c.path+'/lesson.md')))}else p.append(notice('正式教程尚未归档，不能用公众号短文代替。'));root.append(p,bar(link('微信知识卡片','#cards/'+c.id),link('开始费曼学习','#quiz/'+c.id,'btn'),link('公开学习复盘','#review/'+c.id)));return}
+ const postPanel=panel('微信发布文案');postPanel.classList.add('wechat-post');
+ if(c.post&&c.post.trim()){
+  postPanel.append(markdown(c.post));
+  const status=el('span','','meta');status.setAttribute('role','status');
+  const copy=button('复制完整文案',async()=>{try{await navigator.clipboard.writeText(c.post.replace(/^# /gm,'').replace(/\*\*/g,''));status.textContent='已复制'}catch(e){status.textContent='无法自动复制，请长按选择文案或打开原文。'}});
+  postPanel.append(bar(copy,link('查看 Markdown 原文',c.path+'/wechat/post.md'),status));
+ }else postPanel.append(notice('本章微信发布文案尚未归档。'));
+ root.append(bar(button('直达微信短文 ↓',()=>postPanel.scrollIntoView({behavior:'smooth',block:'start'}),'secondary')));
  const images=c.cards.cards.filter(x=>x.image&&x.status==='approved');
  root.append(el('p',images.length+' / '+c.cards.cards.length+' 张正式图片已归档'+(images.length?' · 点击图片查看大图，左右滑动切换':' · 原图未上传，不以文字冒充图片'),'meta gallery-status'));
  const g=el('div',null,'card-gallery');
@@ -64,7 +72,7 @@ function cardsView(c,full=false){
   else{a.append(append(el('div',null,'gallery-missing'),el('span','CARD '+x.id,'number'),el('h3',x.title),el('p',x.status==='needs_regeneration'?'待重制 · 暂无正式图':'原图待上传')))}
   a.append(append(el('div',null,'gallery-label'),el('small','CARD '+x.id),el('h3',x.title)));
   const d=el('details',null,'gallery-details');d.append(el('summary','知识点与图解语料'),el('p',x.subtitle),el('div',x.diagram,'diagram'),el('p',x.takeaway,'takeaway'));a.append(d);g.append(a)
- });root.append(g);
+ });root.append(g,postPanel);
  root.append(bar(link('开始费曼学习','#quiz/'+c.id,'btn'),link('作者公开学习复盘','#review/'+c.id),link('知识库','#knowledge')));
 }
 function graphView(){

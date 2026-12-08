@@ -55,3 +55,6 @@ AGENTS.md 是唯一的 Agent 学习与维护指南；llms.txt 是唯一 LLM 知�
 
 ## 正式教程契约
 教程唯一正文来源为章节 lesson.md，引用 diagrams/ 下的真实课堂图解。wechat/post.md 仅用于传播，绝不作为课程正文的兜底。无法取得原始课堂文本时标记恢复稿、记录证据与待核对内容；不得伪称原文。构建校验每个已发布章节的 lesson.md 与其图解文件，发布相同 Markdown 与 SVG，网站直接渲染并支持放大。每章更新 llms.txt 指向 lesson.md。根目录只保留 AGENTS.md 与 llms.txt，不再新增 agent.md 或 llm.txt。
+
+## 微信卡片页阅读顺序
+卡片模块先展示本章八张正式微信卡片，再直接渲染同章 wechat/post.md 的完整标题、副标题与正文，支持顶部快捷跳转及复制文案；不得将传播短文混入 lesson.md 或用它替代正式教程。公开网站直接消费已归档资产，不重复维护另一份文案。
