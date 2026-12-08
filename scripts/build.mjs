@@ -1,6 +1,7 @@
 import {readFileSync,writeFileSync,existsSync,mkdirSync,copyFileSync,rmSync} from 'node:fs';
 import {join,resolve,basename} from 'node:path';
 import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
 const json=p=>JSON.parse(readFileSync(p,'utf8')),read=p=>readFileSync(p,'utf8');
 const catalog=json('site/catalog.json'),graph=json('site/graph.json');
 const dist='dist';rmSync(dist,{recursive:true,force:true});mkdirSync(dist,{recursive:true});
@@ -10,7 +11,25 @@ const chapters=catalog.chapters.map(c=>{
  assert.equal(cards.cards.length,8,'eight card contracts required');assert.equal(new Set(cards.cards.map(x=>x.id)).size,8);
  assert.equal(new Set(quiz.questions.map(q=>q.id)).size,quiz.questions.length);
  quiz.questions.forEach(q=>{assert.ok(q.question);if(q.type==='choice'){assert.equal(q.options.length,4);assert.match(q.answer,/^[ABCD]$/)}else assert.equal(q.type,'essay')});
- cards.cards=cards.cards.map(card=>{if(card.image&&card.status==='approved'){const path=resolve(root,'wechat',card.image);assert.ok(path.startsWith(resolve(root,'wechat')+'/'),'unsafe image path');assert.ok(existsSync(path),'approved image missing');const dst=join('images',c.id,card.id+'-'+basename(path));mkdirSync(join(dist,'images',c.id),{recursive:true});copyFileSync(path,join(dist,dst));return {...card,image:dst}}return {...card,image:null}});
+ cards.cards=cards.cards.map(card=>{
+  const candidate=card.imageCandidate; let relative=card.status==='approved'?card.image:null;
+  if(candidate){
+   const file=resolve(root,'wechat',candidate.file);
+   assert.ok(file.startsWith(resolve(root,'wechat')+'/'),'unsafe candidate path');
+   if(existsSync(file)){
+    const digest=createHash('sha256').update(readFileSync(file)).digest('hex');
+    assert.equal(digest,candidate.sha256,'historical card checksum mismatch: '+candidate.file);
+    relative=candidate.file;
+   }
+  }
+  if(!relative)return {...card,image:null};
+  const path=resolve(root,'wechat',relative);
+  assert.ok(path.startsWith(resolve(root,'wechat')+'/'),'unsafe image path');
+  assert.ok(existsSync(path),'approved image missing');
+  const dst=join('images',c.id,card.id+'-'+basename(path));
+  mkdirSync(join(dist,'images',c.id),{recursive:true});copyFileSync(path,join(dist,dst));
+  return {...card,status:'approved',image:dst};
+ });
  const post=read(join(root,'wechat/post.md')),review=read(join(root,'review.md')),lesson=existsSync(join(root,'lesson.md'))?read(join(root,'lesson.md')):null;
  const keys=quiz.questions.filter(q=>q.type==='choice').map(q=>q.answer);assert.equal(keys.length,c.authorScore.total);assert.equal(c.authorChoices.filter((a,i)=>a===keys[i]).length,c.authorScore.correct);
  return {...c,cards,quiz,post,review,lesson};
@@ -20,8 +39,8 @@ writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters}));writ
 
  // AI-readable publication: explicit allowlist; no local user state or secrets.
  const publish=p=>{const target=join(dist,p);mkdirSync(resolve(target,'..'),{recursive:true});copyFileSync(p,target)};
- for(const p of ['AGENTS.md','agent.md','llms.txt','llm.txt','design-system/README.md','design-system/tokens.json'])publish(p);
+ for(const p of ['AGENTS.md','agent.md','llms.txt','design-system/README.md','design-system/tokens.json'])publish(p);
  copyFileSync('site/catalog.json',join(dist,'catalog.json'));
  for(const c of chapters){for(const name of ['wechat/post.md','wechat/cards.json','quiz.json','review.md','lesson.md','summary.md','references.md']){const p=join(c.path,name);if(existsSync(p))publish(p)}}
- const llm=read('llms.txt');assert.equal(read('llm.txt'),llm,'llm alias drift');for(const match of llm.matchAll(/\]\(([^)]+)\)/g)){const p=match[1];if(!/^https?:\/\//.test(p))assert.ok(existsSync(join(dist,p)),'missing LLM resource: '+p)}
+ const llm=read('llms.txt');for(const match of llm.matchAll(/\]\(([^)]+)\)/g)){const p=match[1];if(!/^https?:\/\//.test(p))assert.ok(existsSync(join(dist,p)),'missing LLM resource: '+p)}
  console.log('Validated AI-readable resource index');

@@ -34,11 +34,35 @@ function home(){
  const g=el('div',null,'grid');data.chapters.forEach((c,i)=>{const s=read('score:'+c.id,null);g.append(append(el('article',null,'card'),el('div','第 0'+(i+1)+' 章 · 第一遍','number'),el('h3',c.title),el('p',c.cards.cards[0].subtitle),el('p','作者客观题：'+c.authorScore.correct+'/'+c.authorScore.total+' · '+(s?'你的成绩：'+s.correct+'/'+s.total:'尚未提交本地答题'),'meta'),bar(link('章节学习','#chapter/'+c.id,'btn'),link('费曼检验','#quiz/'+c.id))))});
  data.planned.forEach(c=>g.append(append(el('article',null,'card'),el('h3',c.title),el('p','待建设 · 尚未归档'))));root.append(g);
 }
+function openGallery(images,index){
+ const dialog=el('dialog',null,'lightbox');dialog.setAttribute('aria-label','知识卡片大图浏览');
+ const toolbar=el('div',null,'lightbox-toolbar'),caption=el('span','','lightbox-caption'),close=button('关闭 ×',()=>dialog.close(),'secondary');
+ const img=el('img',null,'lightbox-image'),stage=append(el('div',null,'lightbox-stage'),img);
+ const previous=button('‹ 上一张',()=>show(index-1),'secondary'),next=button('下一张 ›',()=>show(index+1),'secondary'),original=link('打开原图','#','btn secondary');
+ toolbar.append(caption,close);dialog.append(toolbar,stage,append(el('div',null,'lightbox-nav'),previous,original,next));
+ function show(i){index=Math.max(0,Math.min(images.length-1,i));const x=images[index];img.src=x.image;img.alt=x.title;caption.textContent=(index+1)+' / '+images.length+' · '+x.title;original.href=x.image;original.target='_blank';original.rel='noopener';previous.disabled=index===0;next.disabled=index===images.length-1}
+ let touchX=0,touchY=0;
+ stage.addEventListener('touchstart',e=>{if(e.touches.length===1){touchX=e.touches[0].clientX;touchY=e.touches[0].clientY}},{passive:true});
+ stage.addEventListener('touchend',e=>{if(e.changedTouches.length!==1)return;const dx=e.changedTouches[0].clientX-touchX,dy=e.changedTouches[0].clientY-touchY;if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5)show(index+(dx<0?1:-1))},{passive:true});
+ dialog.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(index-1);if(e.key==='ArrowRight')show(index+1)});
+ dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
+ dialog.addEventListener('close',()=>{document.body.classList.remove('gallery-open');dialog.remove()});
+ document.body.append(dialog);show(index);dialog.showModal();document.body.classList.add('gallery-open');close.focus()
+}
 function cardsView(c,full=false){
- root.append(hero(c.title,full?'章节阅读 · 知识摘要与公开复盘':'八张知识卡片 · 图解语料'));
+ root.append(hero(c.title,full?'章节阅读 · 知识摘要与公开复盘':'微信知识卡片 · 高清图集'));
  root.append(chapterSelect(c,full?'chapter':'cards'));
  if(full){const p=panel(c.lesson?'课程正文':'章节知识短文');p.append(markdown(c.lesson||c.post));if(!c.lesson)p.append(notice('完整教学正文尚未归档；此处展示已归档知识短文。'));root.append(p)}
- const g=el('div',null,'grid');c.cards.cards.forEach(x=>{const a=append(el('article',null,'card'),el('div','CARD '+x.id,'number'),el('h3',x.title),el('p',x.subtitle));if(x.image&&x.status==='approved'){const img=el('img',null,'card-image');img.src=x.image;img.alt=x.title;img.loading='lazy';a.append(img)}else a.append(el('small','正式原图待归档 · 以下为知识图解语料'),el('div',x.diagram,'diagram'));a.append(el('p',x.takeaway,'takeaway'));g.append(a)});root.append(g);
+ const images=c.cards.cards.filter(x=>x.image&&x.status==='approved');
+ root.append(el('p',images.length+' / '+c.cards.cards.length+' 张正式图片已归档'+(images.length?' · 点击图片查看大图，左右滑动切换':' · 原图未上传，不以文字冒充图片'),'meta gallery-status'));
+ const g=el('div',null,'card-gallery');
+ c.cards.cards.forEach(x=>{
+  const a=el('article',null,'gallery-card'),index=images.indexOf(x);
+  if(index>=0){const img=el('img',null,'gallery-thumbnail');img.src=x.image;img.alt=x.title;img.loading='lazy';img.decoding='async';const b=button('',()=>openGallery(images,index),'gallery-trigger');b.setAttribute('aria-label','查看大图：'+x.title);b.append(img,el('span','查看大图 ↗','gallery-hint'));a.append(b)}
+  else{a.append(append(el('div',null,'gallery-missing'),el('span','CARD '+x.id,'number'),el('h3',x.title),el('p',x.status==='needs_regeneration'?'待重制 · 暂无正式图':'原图待上传')))}
+  a.append(append(el('div',null,'gallery-label'),el('small','CARD '+x.id),el('h3',x.title)));
+  const d=el('details',null,'gallery-details');d.append(el('summary','知识点与图解语料'),el('p',x.subtitle),el('div',x.diagram,'diagram'),el('p',x.takeaway,'takeaway'));a.append(d);g.append(a)
+ });root.append(g);
  root.append(bar(link('开始费曼学习','#quiz/'+c.id,'btn'),link('作者公开学习复盘','#review/'+c.id),link('知识库','#knowledge')));
 }
 function graphView(){

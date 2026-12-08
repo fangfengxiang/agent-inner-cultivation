@@ -14,7 +14,11 @@
       "diagram": "多种信息来源→选择、组织、更新→Context→Model。",
       "takeaway": "让模型在正确的时刻获得正确的信息。",
       "image": null,
-      "status": "pending_original_image_upload"
+      "status": "pending_original_image_upload",
+      "imageCandidate": {
+        "file": "cards/01.png",
+        "sha256": "784246ed0ce71dbc9f16719c72711916222d061988c673fe32815762ecd7250d"
+      }
     },
     {
       "id": "02",
@@ -24,7 +28,11 @@
       "diagram": "按确认参考图的观测空间、知识库、Context、Context Engineering 关系展示；观测范围与已加载信息区分。",
       "takeaway": "能看到什么，与此刻看到了什么，是两件不同的事。",
       "image": null,
-      "status": "pending_original_image_upload"
+      "status": "pending_original_image_upload",
+      "imageCandidate": {
+        "file": "cards/02.png",
+        "sha256": "73c9d6095188e59bb622bea7e501ce0ec147902914f861be7d07af7e00d037b1"
+      }
     },
     {
       "id": "03",
@@ -34,7 +42,11 @@
       "diagram": "Prompt Engineering：设计指令；Context Engineering：组织指令、知识、记忆、状态及工具反馈。",
       "takeaway": "提示词工程是上下文工程的一部分。",
       "image": null,
-      "status": "pending_original_image_upload"
+      "status": "pending_original_image_upload",
+      "imageCandidate": {
+        "file": "cards/03.png",
+        "sha256": "00e1b53799396914dd55be1085ee39d2db8b0c56b8e45a9870f02d5addaf3079"
+      }
     },
     {
       "id": "04",
@@ -44,7 +56,11 @@
       "diagram": "Token 预算分区；稳定前缀与动态追加对比；KV Cache 是计算优化机制。",
       "takeaway": "窗口大小不等于有效利用能力。",
       "image": null,
-      "status": "pending_original_image_upload"
+      "status": "pending_original_image_upload",
+      "imageCandidate": {
+        "file": "cards/04.png",
+        "sha256": "33d7213cc76a8ffe883270ec8c486184698eaf4bd993096925e9f3c7bdb92e2b"
+      }
     },
     {
       "id": "05",
@@ -54,7 +70,11 @@
       "diagram": "L1 名称与描述→L2 SKILL.md→L3 参考文档、脚本和资源。",
       "takeaway": "按需加载，少而充分。",
       "image": null,
-      "status": "pending_original_image_upload"
+      "status": "pending_original_image_upload",
+      "imageCandidate": {
+        "file": "cards/05.png",
+        "sha256": "bc8a62cb072f73e409e9a3dcc4112b780537f057f94e9dd42e2adca3bf6da89d"
+      }
     },
     {
       "id": "06",
@@ -64,7 +84,11 @@
       "diagram": "Event Log→State View→Context→Model；工程维护已确认的任务进度和约束。",
       "takeaway": "确定性状态交给工程。",
       "image": null,
-      "status": "pending_original_image_upload"
+      "status": "pending_original_image_upload",
+      "imageCandidate": {
+        "file": "cards/06.png",
+        "sha256": "c628171033171fa8b75028489780c55681f332715eb9552e64dd74de28f33791"
+      }
     },
     {
       "id": "07",
@@ -74,7 +98,11 @@
       "diagram": "压缩保留目标、约束、事实、证据和状态；子 Agent 独立上下文，返回结论及证据。",
       "takeaway": "减量不减必要价值。",
       "image": null,
-      "status": "pending_original_image_upload"
+      "status": "pending_original_image_upload",
+      "imageCandidate": {
+        "file": "cards/07.png",
+        "sha256": "fd1a29cdeadd5af0bb0fdd620df35fd7851d73586d03c79875c1e5bf1dbc7cca"
+      }
     },
     {
       "id": "08",
@@ -84,7 +112,11 @@
       "diagram": "上下文为用；少而充分；各司其职；按需披露；以态驭繁；减量保真；信息有界。",
       "takeaway": "上下文之道，不在多，而在宜。",
       "image": null,
-      "status": "pending_original_image_upload"
+      "status": "pending_original_image_upload",
+      "imageCandidate": {
+        "file": "cards/08.png",
+        "sha256": "1e50c31a2f54b1ddb40e7d32dcee1466b7455b4fef0bfc95360dcde53be50010"
+      }
     }
   ]
 }

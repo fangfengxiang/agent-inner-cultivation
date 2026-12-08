@@ -39,5 +39,9 @@ Node.js 22，无第三方 npm 依赖。执行 `npm test` 进行语法与数据�
 ## AI 原生入口
 - [agent.md](agent.md)：学习 Agent 指南。
 - [AGENTS.md](AGENTS.md)：仓库维护规范。
-- [llms.txt](llms.txt)：LLM 友好的知识导航，另提供 [llm.txt](llm.txt) 兼容别名。
+- [llms.txt](llms.txt)：LLM 友好的知识导航。
 - 构建同步发布课程 Markdown/JSON 与图谱，检查 LLM 索引本地链接，网站与 AI 共用课程资产。标准索引参考 https://llmstxt.org/ 。
+
+## 微信知识图集
+
+网站支持高清原图画廊、移动端双列、全屏弹窗、左右切换、打开原图。前两章各八张历史原图已经整理为待上传资产，按章节 wechat/cards/01.png–08.png 放置；构建自动检查 SHA-256 并发布，无须重新改前端。原件缺失时显示待归档，不冒充已上传。第三章仍待重制。

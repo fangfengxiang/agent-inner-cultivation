@@ -14,7 +14,11 @@
       "diagram": "Agent 居中，连接 LLM（决策）、Context（信息）、Tools（观测与行动）。",
       "takeaway": "面向目标，与环境交互。",
       "image": null,
-      "status": "pending_original_image_upload"
+      "status": "pending_original_image_upload",
+      "imageCandidate": {
+        "file": "cards/01.png",
+        "sha256": "1deb15f4f72371687d98610f72c33b54b217651c933bef8f7c4d4f1fa2812486"
+      }
     },
     {
       "id": "02",
@@ -24,7 +28,11 @@
       "diagram": "LLM：输入→输出；Agent：目标→决策→行动→观察→再决策，直至停止条件。",
       "takeaway": "执行不等于成功。",
       "image": null,
-      "status": "pending_original_image_upload"
+      "status": "pending_original_image_upload",
+      "imageCandidate": {
+        "file": "cards/02.png",
+        "sha256": "89f1a35a6d2319de2e5faa95e4bd39be38782d370271e5a8f15b195294bad240"
+      }
     },
     {
       "id": "03",
@@ -34,7 +42,11 @@
       "diagram": "Agent = LLM + Context + Tools；Agent = Model + Harness。",
       "takeaway": "模型不等于系统。",
       "image": null,
-      "status": "pending_original_image_upload"
+      "status": "pending_original_image_upload",
+      "imageCandidate": {
+        "file": "cards/03.png",
+        "sha256": "78e86f832b8587b8ff9bc4b6bb7d5e94861a33f1aca88a984f65d08e2cbb68b1"
+      }
     },
     {
       "id": "04",
@@ -44,7 +56,11 @@
       "diagram": "Reasoning → Action → Observation → 下一轮决策；以目标及停止条件约束循环。",
       "takeaway": "反馈使决策能够校正。",
       "image": null,
-      "status": "pending_original_image_upload"
+      "status": "pending_original_image_upload",
+      "imageCandidate": {
+        "file": "cards/04.png",
+        "sha256": "cd651e56b2dcd32a1b62433c9280dc156340b42b0bac3a08ab01eb36cc1d7089"
+      }
     },
     {
       "id": "05",
@@ -54,7 +70,11 @@
       "diagram": "环境→观测→Agent→行动→环境；工具扩展观测及行动边界。",
       "takeaway": "能力必须有边界。",
       "image": null,
-      "status": "pending_original_image_upload"
+      "status": "pending_original_image_upload",
+      "imageCandidate": {
+        "file": "cards/05.png",
+        "sha256": "fa98af3806e019791ab33f69eab975602514734b225b1f084941d9a3bbd81731"
+      }
     },
     {
       "id": "06",
@@ -64,7 +84,11 @@
       "diagram": "Reflection、Tool Use、Planning、Multi-Agent 四个独立并列图解，不表示固定执行顺序。",
       "takeaway": "按问题选择模式。",
       "image": null,
-      "status": "pending_original_image_upload"
+      "status": "pending_original_image_upload",
+      "imageCandidate": {
+        "file": "cards/06.png",
+        "sha256": "cbf95f312e4e57bc4ef5463032777a371118adbe0f49af2b324db343a2163ead"
+      }
     },
     {
       "id": "07",
@@ -74,7 +98,11 @@
       "diagram": "Model 位于 Harness 运行边界中；上下文管理、工具接口、运行约束、结果验证、失败纠正。",
       "takeaway": "不确定性交给智能，确定性交给工程。",
       "image": null,
-      "status": "pending_original_image_upload"
+      "status": "pending_original_image_upload",
+      "imageCandidate": {
+        "file": "cards/07.png",
+        "sha256": "554b283d9bd0409004bd35d931f9659f069a272130c4cb1102d6f7d29a0bfd0b"
+      }
     },
     {
       "id": "08",
@@ -84,7 +112,11 @@
       "diagram": "以用户确认的心法参考卡为准：目标为先；公式思维；闭环迭代；明确边界；模式复用；工程护航；迭代优化。",
       "takeaway": "不确定性交给智能，确定性交给工程。",
       "image": null,
-      "status": "pending_original_image_upload"
+      "status": "pending_original_image_upload",
+      "imageCandidate": {
+        "file": "cards/08.png",
+        "sha256": "4718ee8313bdac666e9766a7f7f8a5320a0fcd9d4083186a407d229376151be1"
+      }
     }
   ]
 }
