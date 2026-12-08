@@ -29,7 +29,7 @@ const draft=c=>read('draft:'+c.id,{});
 function chapterSelect(c,view){const s=el('select');s.setAttribute('aria-label','选择章节');data.chapters.forEach(x=>{const o=el('option',x.title);o.value=x.id;s.append(o)});s.value=c.id;s.onchange=()=>location.hash=view+'/'+s.value;return s}
 function home(){
  root.append(hero('Agent 内功心法','从概念到原理，从原理到系统性工程。'));
- const p=panel('三遍读书法');p.append(bar(el('span','第一遍 · 全局粗读','tag'),el('span','第二遍 · 原理精读（待建设）','tag'),el('span','第三遍 · 系统性研习（待建设）','tag')),el('p','选择章节开始学习，完成知识图解后进入费曼检验。个人答题与进度保存在本浏览器。'));
+ const p=panel('三遍读书法');p.append(bar(...data.rounds.map((name,i)=>el('span',['第一遍','第二遍','第三遍'][i]+' · '+name+(i?'（待建设）':''),'tag'))),el('p','选择章节开始学习，完成知识图解后进入费曼检验。个人答题与进度保存在本浏览器。'));
  root.append(p);
  const g=el('div',null,'grid');data.chapters.forEach((c,i)=>{const s=read('score:'+c.id,null);g.append(append(el('article',null,'card'),el('div','第 0'+(i+1)+' 章 · 第一遍','number'),el('h3',c.title),el('p',c.cards.cards[0].subtitle),el('p','作者客观题：'+c.authorScore.correct+'/'+c.authorScore.total+' · '+(s?'你的成绩：'+s.correct+'/'+s.total:'尚未提交本地答题'),'meta'),bar(link('章节学习','#chapter/'+c.id,'btn'),link('费曼检验','#quiz/'+c.id))))});
  data.planned.forEach(c=>g.append(append(el('article',null,'card'),el('h3',c.title),el('p','待建设 · 尚未归档'))));root.append(g);
