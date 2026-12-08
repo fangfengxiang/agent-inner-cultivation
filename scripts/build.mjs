@@ -48,3 +48,5 @@ writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters}));writ
  for(const c of chapters){for(const name of ['wechat/post.md','wechat/cards.json','quiz.json','review.md','lesson.md','summary.md','references.md']){const p=join(c.path,name);if(existsSync(p))publish(p)}}
  const llm=read('llms.txt');for(const match of llm.matchAll(/\]\(([^)]+)\)/g)){const p=match[1];if(!/^https?:\/\//.test(p))assert.ok(existsSync(join(dist,p)),'missing LLM resource: '+p)}
  console.log('Validated AI-readable resource index');
+
+ mkdirSync(join(dist,'assets'),{recursive:true});copyFileSync('site/assets/wuyi-meizhan.svg',join(dist,'assets/wuyi-meizhan.svg'));
