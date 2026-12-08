@@ -19,7 +19,13 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [上下文工程 · 知识卡片](chapters/round-01/02-context-engineering/knowledge-cards/cards.json): 八张卡片的图解契约与点睛。
 - [记忆与知识工程 · 知识卡片](chapters/round-01/03-memory-knowledge/knowledge-cards/cards.json): 八张卡片的图解契约与点睛。
 
-## 费曼学习
+## 心法
+- [工程心法](principles/engineering.md): 跨章节工程原则与实践。
+- [经典名言](principles/classics.md): 引文出处与课程解读。
+- [课程点睛](principles/insights.md): 课程凝练表达。
+- [结构化心法数据](principles.json): 由 Markdown 构建的机器可读内容。
+
+## 题目
 - [Agent 的本质 · 题库](chapters/round-01/01-agent-fundamentals/quiz.json): 含客观题答案，独立答题前不要读取答案。
 - [上下文工程 · 题库](chapters/round-01/02-context-engineering/quiz.json): 含客观题答案，独立答题前不要读取答案。
 - [记忆与知识工程 · 题库](chapters/round-01/03-memory-knowledge/quiz.json): 含客观题答案，独立答题前不要读取答案。

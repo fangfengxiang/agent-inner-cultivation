@@ -2,6 +2,7 @@ import {readFileSync,writeFileSync,existsSync,mkdirSync,copyFileSync,rmSync} fro
 import {join,resolve,basename} from 'node:path';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
+import {loadPrinciples} from './principles.mjs';
 const json=p=>JSON.parse(readFileSync(p,'utf8')),read=p=>readFileSync(p,'utf8');
 const catalog=json('site/catalog.json'),graph=json('site/graph.json');
 const dist='dist';rmSync(dist,{recursive:true,force:true});mkdirSync(dist,{recursive:true});
@@ -39,11 +40,13 @@ const chapters=catalog.chapters.map(c=>{
  return {...c,cards,quiz,post,review,lesson,lessonDiagrams};
 });
 const ids=new Set(graph.nodes.map(n=>n.id));graph.edges.forEach(([a,b])=>{assert.ok(ids.has(a)&&ids.has(b))});graph.nodes.forEach(n=>assert.ok(chapters.some(c=>c.id===n.chapter)));
-writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters}));writeFileSync(join(dist,'.nojekyll'),'');console.log('Validated '+chapters.length+' chapters, '+chapters.reduce((n,c)=>n+c.cards.cards.length,0)+' card contracts; built dist/');
+const principles=loadPrinciples(chapters);
+writeFileSync(join(dist,'principles.json'),JSON.stringify(principles,null,2));
+writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters,principles}));writeFileSync(join(dist,'.nojekyll'),'');console.log('Validated '+chapters.length+' chapters, '+chapters.reduce((n,c)=>n+c.cards.cards.length,0)+' card contracts; built dist/');
 
  // AI-readable publication: explicit allowlist; no local user state or secrets.
  const publish=p=>{const target=join(dist,p);mkdirSync(resolve(target,'..'),{recursive:true});copyFileSync(p,target)};
- for(const p of ['AGENTS.md','llms.txt','design-system/README.md','design-system/tokens.json'])publish(p);
+ for(const p of ['AGENTS.md','llms.txt','design-system/README.md','design-system/tokens.json','principles/README.md','principles/engineering.md','principles/classics.md','principles/insights.md'])publish(p);
  copyFileSync('site/catalog.json',join(dist,'catalog.json'));
  for(const c of chapters){for(const name of ['knowledge-cards/post.md','knowledge-cards/cards.json','quiz.json','review.md','lesson.md','summary.md','references.md']){const p=join(c.path,name);if(existsSync(p))publish(p)}}
  const llm=read('llms.txt');for(const match of llm.matchAll(/\]\(([^)]+)\)/g)){const p=match[1];if(!/^https?:\/\//.test(p))assert.ok(existsSync(join(dist,p)),'missing LLM resource: '+p)}

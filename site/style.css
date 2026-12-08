@@ -22,3 +22,5 @@ body.gallery-open{overflow:hidden}.lightbox{box-sizing:border-box;width:min(100v
 @media(max-width:640px){header nav{column-gap:12px;row-gap:6px}}
 
 @media(max-width:640px){header nav{display:flex;flex-wrap:wrap;gap:6px 14px}header nav a{white-space:nowrap}}
+
+.principles-list{margin-top:20px}.principle-entry,.quote-entry{padding:18px 0;border-top:1px solid var(--line)}.principle-entry h3{margin:6px 0;font-size:24px}.principle-practice{background:var(--sage);padding:10px 14px;border-radius:3px}.quote-entry blockquote{font-size:clamp(20px,3vw,27px);font-weight:600;color:var(--ink);margin:5px 0 10px}.quote-entry .meta{margin:8px 0}.principles-list .bar{gap:6px}.principles-list .btn{font-size:12px;padding:6px 10px}
