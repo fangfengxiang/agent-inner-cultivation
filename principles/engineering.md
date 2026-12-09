@@ -78,3 +78,11 @@
 - 原则：计划由智能提出，任务状态、权限、预算、停止条件由工程系统维护；宏观有序，微观自主。
 - 实践：确定性工作流组织交付阶段，动态编排阶段内部任务，局部 Agent Loop 解决不确定性。
 - 关联章节：[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)
+
+## 资产与视图
+
+- 分类：认知工程
+- 原则：知识与记忆是认知资产，上下文是认知视图。资产独立治理，视图按需构建。
+- 实践：企业指标口径独立版本治理，Agent 按任务和有效期加载所需口径，而非把全部知识直接注入模型。
+- 关联章节：[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[记忆与知识工程](../chapters/round-01/03-memory-knowledge/lesson.md)
+- 讨论来源：[问道001](../inquiries/001-context-memory-knowledge/discussion.md)

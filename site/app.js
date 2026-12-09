@@ -118,16 +118,21 @@ function mistakes(){
  const p=panel('我的错题');const wrong=Object.values(read('wrong',{}));if(!wrong.length)p.append(el('p','尚无本地错题，完成客观题后自动记录。'));wrong.forEach(w=>p.append(append(el('article',null,'card'),el('h3',w.question),el('p','你的选择 '+w.chosen+' · 正确 '+w.answer+' · '+(w.resolved?'已复测正确':'待复测')),link('回到本章练习','#quiz/'+w.chapter))));root.append(p);
  const a=panel('作者公开错题与认知盲区');data.chapters.forEach(c=>{const s=c.review.match(/^## [^\n]*(?:错题本与认知纠偏)[^\n]*\n[\s\S]*?(?=\n## |$)/m);a.append(el('h3',c.title+' · '+c.authorScore.correct+'/'+c.authorScore.total),s?markdown(s[0]):el('p','详见本章复盘。'),link('完整复盘与复测题','#review/'+c.id))});root.append(a)
 }
-function principlesView(){
+function principlesView(initial='all'){
  root.append(hero('心法','由术入道 · 工程思想与名言'));
  const filters=el('div',null,'bar'),search=el('input'),list=el('div',null,'principles-list');
- search.type='search';search.placeholder='搜索心法、名言、工程思想…';search.setAttribute('aria-label','搜索心法');
- const sections=[['all','全部'],['engineering','工程心法'],['classics','经典名言'],['insights','课程点睛']];let current='all';
- const buttons=sections.map(([id,label])=>button(label,()=>{current=id;update()},id==='all'?'':'secondary'));filters.append(...buttons);root.append(filters,search,list);
+ search.type='search';search.placeholder='搜索心法、名言、工程思想、问题…';search.setAttribute('aria-label','搜索心法');
+ const sections=[['all','全部'],['inquiries','问道'],['engineering','工程心法'],['classics','经典名言'],['insights','课程点睛']];let current=sections.some(s=>s[0]===initial)?initial:'all';
+ const buttons=sections.map(([id,label])=>button(label,()=>{current=id;update()},id===current?'':'secondary'));filters.append(...buttons);root.append(filters,search,list);
  function update(){
   list.replaceChildren();buttons.forEach((b,i)=>{b.classList.toggle('secondary',sections[i][0]!==current);b.setAttribute('aria-pressed',String(sections[i][0]===current))});
   const q=search.value.trim().toLowerCase(),match=x=>JSON.stringify(x).toLowerCase().includes(q);let count=0;
   for(const [kind,title] of sections.slice(1)){if(current!=='all'&&current!==kind)continue;
+   if(kind==='inquiries'){
+    const p=panel('问道 · 高价值追问');p.append(el('p','保留问题、讨论与图解，供后续重新审视。','meta'));
+    let found=0;for(const x of (data.inquiries||[]).filter(match)){found++;count++;p.append(append(el('article',null,'principle-entry'),el('small',x.date+' · '+x.stage),el('h3',x.title),el('p',x.summary),el('p',x.status+' · '+x.revisit,'meta'),bar(link('阅读完整讨论','#inquiry/'+x.id,'btn'),...x.chapters.map(id=>link(chapter(id).title,'#chapter/'+id)))));}
+    if(found)list.append(p);continue;
+   }
    const p=panel(title);data.principles[kind].filter(match).forEach(x=>{count++;
     const a=el('article',null,kind==='engineering'?'principle-entry':'quote-entry');
     if(kind==='engineering')a.append(el('small',x.theme),el('h3',x.title),el('p',x.principle),el('p','工程实践：'+x.practice,'principle-practice'));
@@ -135,9 +140,13 @@ function principlesView(){
     a.append(bar(...x.chapters.map(id=>link(chapter(id).title,'#chapter/'+id)),...(x.source?[link('课程归档',x.source)]:[])));p.append(a)
    });if(p.children.length>1){p.append(link('阅读 Markdown 原文','principles/'+kind+'.md'));list.append(p)}
   }
-  if(!count)list.append(el('p','没有匹配的心法或名言。'));
+  if(!count)list.append(el('p','没有匹配的心法、名言或问题。'));
  }
  search.oninput=update;update();
 }
-function render(){const [view='home',id]=location.hash.slice(1).split('/');root.replaceChildren();document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')==='#'+(view==='settings'?'quiz':view==='chapter'?'home':view==='knowledge'?'principles':view)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));const c=chapter(id);if(view==='graph')graphView();else if(view==='cards')cardsView(c);else if(view==='chapter')cardsView(c,true);else if(view==='quiz')quizView(c);else if(view==='review')reviewView(c);else if(view==='mistakes')mistakes();else if(view==='principles'||view==='knowledge')principlesView();else if(view==='settings')settingsView(c);else home();window.scrollTo(0,0)}
+function inquiryView(id){
+ const item=(data.inquiries||[]).find(x=>x.id===id);if(!item){root.append(notice('问题档案不存在。'),link('返回问道','#principles/inquiries','btn'));return}
+ root.append(hero(item.title,item.date+' · '+item.stage),bar(link('返回问道','#principles/inquiries'),link('阅读 Markdown 原文',item.path+'/discussion.md'),...item.chapters.map(id=>link(chapter(id).title,'#chapter/'+id))),append(panel('问题与完整讨论'),markdown(item.body,item)));
+}
+function render(){const [view='home',id]=location.hash.slice(1).split('/');root.replaceChildren();document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')==='#'+(view==='settings'?'quiz':view==='chapter'?'home':(view==='knowledge'||view==='inquiry')?'principles':view)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));const c=chapter(id);if(view==='graph')graphView();else if(view==='cards')cardsView(c);else if(view==='chapter')cardsView(c,true);else if(view==='quiz')quizView(c);else if(view==='review')reviewView(c);else if(view==='mistakes')mistakes();else if(view==='principles'||view==='knowledge')principlesView(id);else if(view==='inquiry')inquiryView(id);else if(view==='settings')settingsView(c);else home();window.scrollTo(0,0)}
 try{const [d,g]=await Promise.all([fetch('./data.json').then(r=>{if(!r.ok)throw Error('课程资产加载失败');return r.json()}),fetch('./graph.json').then(r=>{if(!r.ok)throw Error('图谱加载失败');return r.json()})]);data=d;graph=g;window.addEventListener('hashchange',render);render()}catch(e){root.replaceChildren(notice(e.message+'。请从 HTTP/HTTPS 站点打开，或检查部署构建结果。'))}

@@ -191,6 +191,15 @@
       "name": "任务状态",
       "description": "运行系统显式维护状态与恢复条件。",
       "chapter": "05-planning-orchestration"
+    },
+    {
+      "id": "cognition-engineering",
+      "label": "Cognition",
+      "level": 1,
+      "name": "认知工程（课程讨论）",
+      "description": "课程提出的上位归纳：上下文、记忆、知识与检索工程共同服务认知供给；并非业界统一分类。参见心法·问道001。",
+      "chapter": "02-context-engineering",
+      "inquiry": "001-context-memory-knowledge"
     }
   ],
   "edges": [
@@ -333,6 +342,26 @@
       "evaluation",
       "planning",
       "反馈"
+    ],
+    [
+      "agent",
+      "cognition-engineering",
+      "认知"
+    ],
+    [
+      "cognition-engineering",
+      "context",
+      "视图"
+    ],
+    [
+      "cognition-engineering",
+      "memory",
+      "资产"
+    ],
+    [
+      "cognition-engineering",
+      "knowledge",
+      "资产"
     ]
   ]
 }
