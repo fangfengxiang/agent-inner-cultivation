@@ -15,7 +15,10 @@
         "C",
         "B",
         "D"
-      ]
+      ],
+      "authorEssayStatus": "answered",
+      "authorEssayTotal": 1,
+      "authorEssayAnswered": 1
     },
     {
       "id": "02-context-engineering",
@@ -34,7 +37,10 @@
         "C",
         "C",
         "B"
-      ]
+      ],
+      "authorEssayStatus": "answered",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 2
     },
     {
       "id": "03-memory-knowledge",
@@ -53,7 +59,10 @@
         "B",
         "A",
         "C"
-      ]
+      ],
+      "authorEssayStatus": "answered",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 2
     },
     {
       "id": "04-tools-capabilities",
@@ -73,7 +82,9 @@
         "C",
         "D"
       ],
-      "authorEssayStatus": "deferred"
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 0
     },
     {
       "id": "05-planning-orchestration",
@@ -93,7 +104,9 @@
         "D",
         "A"
       ],
-      "authorEssayStatus": "not_issued"
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 0
     }
   ],
   "planned": [

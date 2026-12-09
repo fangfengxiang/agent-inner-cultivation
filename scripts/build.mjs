@@ -36,6 +36,7 @@ const chapters=catalog.chapters.map(c=>{
  const lessonDiagrams=[...new Set([...lesson.matchAll(/!\[[^\]]*\]\((diagrams\/[A-Za-z0-9._-]+\.svg)\)/g)].map(m=>m[1]))];
  assert.ok(lessonDiagrams.length,'lesson requires diagrams');
  for(const d of lessonDiagrams){const src=join(root,d),dst=join(dist,root,d);assert.ok(existsSync(src),'missing lesson diagram '+src);mkdirSync(resolve(dst,'..'),{recursive:true});copyFileSync(src,dst)}
+ const essayCount=quiz.questions.filter(q=>q.type==='essay').length;assert.ok(essayCount>0,'chapter must include subjective questions: '+c.id);if(c.authorEssayTotal!==undefined){assert.equal(c.authorEssayTotal,essayCount);assert.ok(Number.isInteger(c.authorEssayAnswered)&&c.authorEssayAnswered>=0&&c.authorEssayAnswered<=essayCount);assert.equal(c.authorEssayStatus==='answered',c.authorEssayAnswered===essayCount);}
  const keys=quiz.questions.filter(q=>q.type==='choice').map(q=>q.answer);assert.equal(keys.length,c.authorScore.total);assert.equal(c.authorChoices.filter((a,i)=>a===keys[i]).length,c.authorScore.correct);
  return {...c,cards,quiz,post,review,lesson,lessonDiagrams};
 });

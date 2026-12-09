@@ -33,7 +33,7 @@ function home(){
  root.append(hero('Agent 内功心法','从概念到原理，从原理到系统性工程。'));
  const p=panel('三遍读书法');p.append(bar(...data.rounds.map((name,i)=>el('span',['第一遍','第二遍','第三遍'][i]+' · '+name+(i?'（待建设）':''),'tag'))),el('p','选择章节开始学习，完成知识图解后进入题目。个人答题与进度保存在本浏览器。'));
  root.append(p);
- const g=el('div',null,'grid');data.chapters.forEach((c,i)=>{const s=read('score:'+c.id,null);g.append(append(el('article',null,'card'),el('div','第 0'+(i+1)+' 章 · 第一遍','number'),el('h3',c.title),el('p',c.cards.cards[0].subtitle),el('p','作者客观题：'+c.authorScore.correct+'/'+c.authorScore.total+' · '+(s?'你的成绩：'+s.correct+'/'+s.total:'尚未提交本地答题'),'meta'),bar(link('章节学习','#chapter/'+c.id,'btn'),link('题目','#quiz/'+c.id),link('学习复盘','#review/'+c.id))))});
+ const g=el('div',null,'grid');data.chapters.forEach((c,i)=>{const s=read('score:'+c.id,null);g.append(append(el('article',null,'card'),el('div','第 0'+(i+1)+' 章 · 第一遍','number'),el('h3',c.title),el('p',c.cards.cards[0].subtitle),el('p','作者客观题：'+c.authorScore.correct+'/'+c.authorScore.total+(c.authorEssayTotal?' · 作者主观题：'+c.authorEssayAnswered+'/'+c.authorEssayTotal+(c.authorEssayStatus==='deferred'?'（待补答）':''):'')+' · '+(s?'你的成绩：'+s.correct+'/'+s.total:'尚未提交本地答题'),'meta'),bar(link('章节学习','#chapter/'+c.id,'btn'),link('题目','#quiz/'+c.id),link('学习复盘','#review/'+c.id))))});
  data.planned.forEach(c=>g.append(append(el('article',null,'card'),el('h3',c.title),el('p','待建设 · 尚未归档'))));root.append(g);
 }
 function openGallery(images,index){
@@ -86,7 +86,7 @@ function graphView(){
  w.append(svg);p.append(w,el('small','图谱为课程概念关系整理，不代表严格本体模型。'));root.append(p,detail);render(graph.nodes[0])
 }
 function quizView(c){
- root.append(hero('题目 · '+c.title,'先独立回答，再查看评价。客观题无需 AI 即可评分。'));root.append(chapterSelect(c,'quiz'));if(c.authorEssayStatus==='deferred')root.append(notice('作者主观题暂缓，原题保留；不计入客观题成绩。'));if(c.authorEssayStatus==='not_issued')root.append(notice('本章主观题暂缓出题，先完成客观题。'));
+ root.append(hero('题目 · '+c.title,'先独立回答，再查看评价。客观题无需 AI 即可评分。'));root.append(chapterSelect(c,'quiz'));if(c.authorEssayStatus==='deferred')root.append(notice('作者主观题待补答，题目完整保留；不计入客观题成绩。'));
  const answers=draft(c),form=el('form'),result=panel('本次评价');result.hidden=true;
  c.quiz.questions.forEach((q,i)=>{const p=append(el('section',null,'question'),el('h3',(i+1)+'. '+q.question));
  if(q.type==='choice')q.options.forEach((o,j)=>{const label=el('label',null,'option'),r=el('input');r.type='radio';r.name=q.id;r.value='ABCD'[j];r.checked=answers[q.id]===r.value;r.onchange=()=>{answers[q.id]=r.value;save('draft:'+c.id,answers)};label.append(r,document.createTextNode(r.value+'. '+o));p.append(label)});
