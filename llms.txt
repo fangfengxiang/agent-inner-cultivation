@@ -4,7 +4,7 @@
 
 Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 
-目前第一遍前五章已有教程、课堂图解、题目、卡片内容契约及学习复盘。第四、五章源自已实际授课内容；客观题各 7/7，主观题各两道待补答，正式卡片原图待生成。第一章恢复旧教学整理稿，第二、三章为待核对的教学恢复稿，正式知识卡片图片仍有缺口；第二、三遍尚未建设。按需读取相关章节，区分知识正文与学员作答，答案索引不应在独立测试前主动展示。
+目前第一遍前六章已有教程、课堂图解、题目、卡片内容契约及学习复盘。第四至六章源自已实际授课内容；客观题各 7/7，主观题各两道待补答，正式卡片原图待生成。第一章恢复旧教学整理稿，第二、三章为待核对的教学恢复稿，正式知识卡片图片仍有缺口；第二、三遍尚未建设。按需读取相关章节，区分知识正文与学员作答，答案索引不应在独立测试前主动展示。
 
 ## Agent 入口
 - [课程维护规范](AGENTS.md): Coding Agent 的协作契约。
@@ -23,6 +23,9 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [工具与能力工程 · 知识卡片](chapters/round-01/04-tools-capabilities/knowledge-cards/cards.json): 八张卡片内容契约，原图待生成。
 - [规划与任务编排](chapters/round-01/05-planning-orchestration/lesson.md): 实际课堂教程及图解。
 - [规划与任务编排 · 知识卡片](chapters/round-01/05-planning-orchestration/knowledge-cards/cards.json): 八张卡片内容契约，原图待生成。
+
+- [反思与自我纠正](chapters/round-01/06-reflection-correction/lesson.md): 实际课堂教程及图解。
+- [反思与自我纠正 · 知识卡片](chapters/round-01/06-reflection-correction/knowledge-cards/cards.json): 八张卡片内容契约，原图待生成。
 
 ## 心法
 - [工程心法](principles/engineering.md): 跨章节工程原则与实践。
@@ -43,11 +46,14 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [工具与能力工程 · 题库](chapters/round-01/04-tools-capabilities/quiz.json): 客观题与主观题均已归档，待补答状态明确标记。
 - [规划与任务编排 · 题库](chapters/round-01/05-planning-orchestration/quiz.json): 客观题与主观题均已归档，待补答状态明确标记。
 
+- [反思与自我纠正 · 题库](chapters/round-01/06-reflection-correction/quiz.json): 原始客观题和主观题，待补答状态明确标记。
+
 ## Optional
 - [Agent 的本质 · 公开复盘](chapters/round-01/01-agent-fundamentals/review.md): 作者授权公开的回答、认知纠偏与复测记录。
 - [上下文工程 · 公开复盘](chapters/round-01/02-context-engineering/review.md): 作者授权公开的回答、认知纠偏与复测记录。
 - [记忆与知识工程 · 公开复盘](chapters/round-01/03-memory-knowledge/review.md): 作者授权公开的回答、认知纠偏与复测记录。
 - [工具与能力工程 · 公开复盘](chapters/round-01/04-tools-capabilities/review.md): 作者实际答案、逐题评价与待补答状态。
 - [规划与任务编排 · 公开复盘](chapters/round-01/05-planning-orchestration/review.md): 作者实际答案、逐题评价与待补答状态。
+- [反思与自我纠正 · 公开复盘](chapters/round-01/06-reflection-correction/review.md): 实际答题与逐题评价。
 - [视觉规范](design-system/README.md): 统一卡片设计系统。
 - [源代码](https://github.com/fangfengxiang/agent-inner-cultivation): 构建与维护。

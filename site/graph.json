@@ -200,6 +200,46 @@
       "description": "课程提出的上位归纳：上下文、记忆、知识与检索工程共同服务认知供给；并非业界统一分类。参见心法·问道001。",
       "chapter": "02-context-engineering",
       "inquiry": "001-context-memory-knowledge"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "level": 3,
+      "name": "反思",
+      "description": "将自身认知、决策、行动及结果重新作为认知对象审视。",
+      "chapter": "06-reflection-correction"
+    },
+    {
+      "id": "feedback",
+      "label": "Feedback",
+      "level": 4,
+      "name": "反馈",
+      "description": "观测执行结果与实际状态，供比较偏差。",
+      "chapter": "06-reflection-correction"
+    },
+    {
+      "id": "verification",
+      "label": "Verifier",
+      "level": 5,
+      "name": "验证",
+      "description": "测试、计算、业务规则、专家审核等提供真实证据。",
+      "chapter": "06-reflection-correction"
+    },
+    {
+      "id": "correction",
+      "label": "Correction",
+      "level": 4,
+      "name": "纠正",
+      "description": "针对根因实施可验证的行动修正。",
+      "chapter": "06-reflection-correction"
+    },
+    {
+      "id": "reflexion",
+      "label": "Reflexion",
+      "level": 5,
+      "name": "经验反思",
+      "description": "将语言形式的反思经验用于后续尝试，不直接更新模型权重。",
+      "chapter": "06-reflection-correction"
     }
   ],
   "edges": [
@@ -362,6 +402,51 @@
       "cognition-engineering",
       "knowledge",
       "资产"
+    ],
+    [
+      "react",
+      "feedback",
+      "观测"
+    ],
+    [
+      "feedback",
+      "reflection",
+      "依据"
+    ],
+    [
+      "evaluation",
+      "verification",
+      "校验"
+    ],
+    [
+      "reflection",
+      "correction",
+      "修正"
+    ],
+    [
+      "correction",
+      "verification",
+      "复验"
+    ],
+    [
+      "verification",
+      "reflection",
+      "反馈"
+    ],
+    [
+      "reflection",
+      "reflexion",
+      "提炼"
+    ],
+    [
+      "reflexion",
+      "memory",
+      "经验"
+    ],
+    [
+      "harness",
+      "reflection",
+      "控制"
     ]
   ]
 }

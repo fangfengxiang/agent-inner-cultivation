@@ -107,11 +107,33 @@
       "authorEssayStatus": "deferred",
       "authorEssayTotal": 2,
       "authorEssayAnswered": 0
+    },
+    {
+      "id": "06-reflection-correction",
+      "title": "反思与自我纠正",
+      "path": "chapters/round-01/06-reflection-correction",
+      "round": 1,
+      "authorScore": {
+        "correct": 7,
+        "total": 7
+      },
+      "authorChoices": [
+        "B",
+        "D",
+        "A",
+        "C",
+        "B",
+        "D",
+        "A"
+      ],
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 0
     }
   ],
   "planned": [
     {
-      "title": "反思与自我纠正",
+      "title": "Harness 工程",
       "round": 1
     }
   ],

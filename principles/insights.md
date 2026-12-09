@@ -125,3 +125,39 @@
 - 解读：计划可以调整，目标与授权边界不擅自变更。
 - 关联章节：[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)
 - 课程归档：[章节精要](../chapters/round-01/05-planning-orchestration/knowledge-cards/post.md)
+
+## 反思之道
+
+> 反思的价值不在于再次思考，而在于有依据地修正认知与行动。
+
+- 出处：第六章 · 课程点睛
+- 解读：反思应以证据和目标为参照。
+- 关联章节：[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/06-reflection-correction/knowledge-cards/post.md)
+
+## 认知与事实
+
+> 认知能力的提升，不能替代事实获取能力。
+
+- 出处：第六章 · 课程点睛
+- 解读：缺失事实时应先获取信息。
+- 关联章节：[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/06-reflection-correction/knowledge-cards/post.md)
+
+## 经验与进化
+
+> 经验沉淀不等于能力增长，经过验证的经验复用才有工程价值。
+
+- 出处：第六章 · 课程点睛
+- 解读：通过后续任务验证系统改善。
+- 关联章节：[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/06-reflection-correction/knowledge-cards/post.md)
+
+## 改必有证
+
+> 知过而改，改必有证。
+
+- 出处：第六章 · 课程点睛
+- 解读：修正后必须重新验证。
+- 关联章节：[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/06-reflection-correction/knowledge-cards/post.md)

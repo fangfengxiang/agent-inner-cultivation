@@ -44,3 +44,30 @@
 - 解读：规划根据真实反馈动态适应，而非僵化执行。
 - 关联章节：[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)
 - 课程归档：[章节精要](../chapters/round-01/05-planning-orchestration/knowledge-cards/post.md)
+
+## 内自省
+
+> 见贤思齐焉，见不贤而内自省也。
+
+- 出处：《论语·里仁》
+- 解读：审视自身认知与行为。
+- 关联章节：[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/06-reflection-correction/knowledge-cards/post.md)
+
+## 过而能改
+
+> 过而不改，是谓过矣。
+
+- 出处：《论语·卫灵公》
+- 解读：反思必须落实为纠正。
+- 关联章节：[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/06-reflection-correction/knowledge-cards/post.md)
+
+## 躬行验证
+
+> 纸上得来终觉浅，绝知此事要躬行。
+
+- 出处：陆游《冬夜读书示子聿》
+- 解读：通过真实任务与证据检验判断。
+- 关联章节：[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/06-reflection-correction/knowledge-cards/post.md)

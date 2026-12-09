@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "chapter": "06",
+  "title": "反思与自我纠正",
+  "style": "design-system/v1",
+  "contentProvenance": "从实际课堂十一节内容提炼的八张卡片内容契约，正式图片待制作及验收。",
+  "imageStatus": "pending_generation",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "反思与自我纠正",
+      "subtitle": "知其不足，察其所以，改而有据",
+      "diagram": "一阶认知与二阶认知；目标、证据与反馈驱动纠正。",
+      "takeaway": "反思的价值在于有依据地修正认知与行动。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "反馈、反思、纠正与学习",
+      "subtitle": "从反馈到改善",
+      "diagram": "Feedback→Reflection→Correction→Evaluation；经验证经验供未来 Learning。",
+      "takeaway": "收到反馈不等于完成纠正。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "三种反思模式",
+      "subtitle": "从自评到经验复用",
+      "diagram": "Self-Refine、Evaluator–Optimizer、Reflexion 并列对照。",
+      "takeaway": "模式可以组合，不必互斥。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "自我反思的边界",
+      "subtitle": "再次思考不一定更正确",
+      "diagram": "相似信息下再次推理可能成功纠正、重复错误或改对为错；引入外部证据。",
+      "takeaway": "认知能力不能替代事实获取能力。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "反思与反馈控制",
+      "subtitle": "以证为据",
+      "diagram": "目标、观测、评价偏差、控制策略、纠正；确定性验证优先。",
+      "takeaway": "模型自信不是正确性的证明。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "反思的四个层次",
+      "subtitle": "由表及里",
+      "diagram": "结果、过程、认知、系统四层排查。",
+      "takeaway": "在问题真正所在的层次解决问题。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "从纠错到系统进化",
+      "subtitle": "过而能学，反思有度",
+      "diagram": "候选经验→验证→资产→复用→效果评估；预算、停止条件、最佳已验证版本。",
+      "takeaway": "经验沉淀不等于能力增长。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "08",
+      "template": "principles",
+      "title": "反思与自我纠正七大心法",
+      "subtitle": "七条核心工程思想",
+      "diagram": "以终为镜；以证为据；由表及里；知行相验；独立求真；过而能学；反思有度。",
+      "takeaway": "知过而改，改必有证。",
+      "image": null,
+      "status": "pending_generation"
+    }
+  ]
+}
