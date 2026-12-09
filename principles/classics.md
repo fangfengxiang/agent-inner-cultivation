@@ -71,3 +71,39 @@
 - 解读：通过真实任务与证据检验判断。
 - 关联章节：[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)
 - 课程归档：[章节精要](../chapters/round-01/06-reflection-correction/knowledge-cards/post.md)
+
+## 规矩方圆
+
+> 不以规矩，不能成方圆。
+
+- 出处：《孟子·离娄上》
+- 解读：以确定性边界保障智能发挥。
+- 关联章节：[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/07-harness-engineering/knowledge-cards/post.md)
+
+## 为道日损
+
+> 为学日益，为道日损。
+
+- 出处：《道德经》第四十八章
+- 解读：通过测评去除不再必要的复杂度。
+- 关联章节：[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/07-harness-engineering/knowledge-cards/post.md)
+
+## 善假于物
+
+> 君子生非异也，善假于物也。
+
+- 出处：《荀子·劝学》
+- 解读：借助外部工具与计算资源拓展能力。
+- 关联章节：[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/08-coding-general-agents/knowledge-cards/post.md)
+
+## 大道泛兮
+
+> 大道泛兮，其可左右。
+
+- 出处：《道德经》第三十四章
+- 解读：课程借用：通用原理服务不同领域。
+- 关联章节：[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/08-coding-general-agents/knowledge-cards/post.md)

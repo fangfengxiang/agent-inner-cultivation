@@ -161,3 +161,57 @@
 - 解读：修正后必须重新验证。
 - 关联章节：[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)
 - 课程归档：[章节精要](../chapters/round-01/06-reflection-correction/knowledge-cards/post.md)
+
+## 智能与载体
+
+> 模型提供智能，Harness 组织智能。
+
+- 出处：第七章 · 课程点睛
+- 解读：区分模型能力与系统运行能力。
+- 关联章节：[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/07-harness-engineering/knowledge-cards/post.md)
+
+## 职责完备
+
+> 完备的是职责，而不是组件数量。
+
+- 出处：第七章 · 课程点睛
+- 解读：逻辑职责分离不等于物理组件膨胀。
+- 关联章节：[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/07-harness-engineering/knowledge-cards/post.md)
+
+## 状态连续
+
+> 上下文可以重建，任务不能丢失。
+
+- 出处：第七章 · 课程点睛
+- 解读：必要运行状态独立持久化。
+- 关联章节：[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/07-harness-engineering/knowledge-cards/post.md)
+
+## 可靠边界
+
+> Harness 的价值，不在于束缚智能，而在于让智能在可靠的边界内充分发挥。
+
+- 出处：第七章 · 课程点睛
+- 解读：约束为可靠执行创造条件。
+- 关联章节：[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/07-harness-engineering/knowledge-cards/post.md)
+
+## 稳定与变化
+
+> 将稳定逻辑固化为能力，将变化逻辑交给智能。
+
+- 出处：第八章 · 课程点睛
+- 解读：领域工具与受控通用执行互补。
+- 关联章节：[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/08-coding-general-agents/knowledge-cards/post.md)
+
+## 以码为器
+
+> 工具赋予智能行动的能力，代码赋予智能创造能力的能力，工程赋予这种能力可靠的边界。
+
+- 出处：第八章 · 课程点睛
+- 解读：代码可动态组合能力，但不自动获得授权。
+- 关联章节：[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/08-coding-general-agents/knowledge-cards/post.md)

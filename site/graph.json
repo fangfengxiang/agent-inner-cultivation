@@ -240,6 +240,94 @@
       "name": "经验反思",
       "description": "将语言形式的反思经验用于后续尝试，不直接更新模型权重。",
       "chapter": "06-reflection-correction"
+    },
+    {
+      "id": "agent-loop",
+      "label": "Agent Loop",
+      "level": 2,
+      "name": "运行循环",
+      "description": "构建上下文、模型决策、受控行动、记录结果与结束判断。",
+      "chapter": "07-harness-engineering"
+    },
+    {
+      "id": "session",
+      "label": "Session",
+      "level": 3,
+      "name": "运行会话",
+      "description": "可持久化的会话与运行事件历史，与当前上下文区分。",
+      "chapter": "07-harness-engineering"
+    },
+    {
+      "id": "control-plane",
+      "label": "Control Plane",
+      "level": 3,
+      "name": "控制面",
+      "description": "运行调度、授权、预算和任务状态。",
+      "chapter": "07-harness-engineering"
+    },
+    {
+      "id": "execution-plane",
+      "label": "Execution Plane",
+      "level": 4,
+      "name": "执行面",
+      "description": "沙盒、工具和业务接口落实行动并反馈。",
+      "chapter": "07-harness-engineering"
+    },
+    {
+      "id": "observability",
+      "label": "Observability",
+      "level": 5,
+      "name": "运行观测",
+      "description": "Trace、日志、成本、耗时及证据。",
+      "chapter": "07-harness-engineering"
+    },
+    {
+      "id": "environment-harness",
+      "label": "Environment",
+      "level": 4,
+      "name": "环境侧 Harness",
+      "description": "工程文档、Skill、测试及约束使工作环境易于理解和验证。",
+      "chapter": "07-harness-engineering"
+    },
+    {
+      "id": "coding-agent",
+      "label": "Coding Agent",
+      "level": 2,
+      "name": "编程智能体",
+      "description": "与工程环境形成执行、观测及反馈闭环。",
+      "chapter": "08-coding-general-agents"
+    },
+    {
+      "id": "code-execution",
+      "label": "Code Execution",
+      "level": 4,
+      "name": "代码执行",
+      "description": "生成、组合并执行新的任务逻辑。",
+      "chapter": "08-coding-general-agents"
+    },
+    {
+      "id": "workspace",
+      "label": "Workspace",
+      "level": 4,
+      "name": "工作空间",
+      "description": "外部材料、过程资产、产物与验证证据。",
+      "chapter": "08-coding-general-agents"
+    },
+    {
+      "id": "computer-use",
+      "label": "Computer Use",
+      "level": 4,
+      "name": "计算机操作",
+      "description": "通过界面观测和操作软件。",
+      "chapter": "08-coding-general-agents"
+    },
+    {
+      "id": "domain-capability",
+      "label": "Domain Capability",
+      "level": 5,
+      "name": "领域能力",
+      "description": "专业知识、业务口径、受控工具与授权契约。",
+      "chapter": "08-coding-general-agents"
     }
   ],
   "edges": [
@@ -447,6 +535,86 @@
       "harness",
       "reflection",
       "控制"
+    ],
+    [
+      "harness",
+      "agent-loop",
+      "驱动"
+    ],
+    [
+      "agent-loop",
+      "session",
+      "记录"
+    ],
+    [
+      "session",
+      "context",
+      "重建"
+    ],
+    [
+      "harness",
+      "control-plane",
+      "调度"
+    ],
+    [
+      "control-plane",
+      "execution-plane",
+      "授权"
+    ],
+    [
+      "execution-plane",
+      "sandbox",
+      "隔离"
+    ],
+    [
+      "harness",
+      "observability",
+      "观测"
+    ],
+    [
+      "environment-harness",
+      "skill",
+      "组织"
+    ],
+    [
+      "coding-agent",
+      "agent-loop",
+      "复用"
+    ],
+    [
+      "coding-agent",
+      "workspace",
+      "操作"
+    ],
+    [
+      "coding-agent",
+      "code-execution",
+      "执行"
+    ],
+    [
+      "code-execution",
+      "sandbox",
+      "限制"
+    ],
+    [
+      "tools",
+      "computer-use",
+      "操作"
+    ],
+    [
+      "workspace",
+      "context",
+      "按需读取"
+    ],
+    [
+      "code-execution",
+      "domain-capability",
+      "受控组合"
+    ],
+    [
+      "domain-capability",
+      "knowledge",
+      "契约"
     ]
   ]
 }

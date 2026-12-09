@@ -18,6 +18,10 @@
 | 5. 规划与任务编排 | [阅读](chapters/round-01/05-planning-orchestration/lesson.md) | [语料](chapters/round-01/05-planning-orchestration/knowledge-cards/cards.json) | 待生成 |
 | 6. 反思与自我纠正 | [阅读](chapters/round-01/06-reflection-correction/lesson.md) | [语料](chapters/round-01/06-reflection-correction/knowledge-cards/cards.json) | 待生成 |
 
+| 7. Harness 工程 | [阅读](chapters/round-01/07-harness-engineering/lesson.md) | [语料](chapters/round-01/07-harness-engineering/knowledge-cards/cards.json) | 待生成 |
+
+| 8. Coding Agent 与通用 Agent | [阅读](chapters/round-01/08-coding-general-agents/lesson.md) | [语料](chapters/round-01/08-coding-general-agents/knowledge-cards/cards.json) | 待生成 |
+
 ## 视觉规范
 
 [Design System V1](design-system/README.md) · [课程维护规范](AGENTS.md)
@@ -26,7 +30,7 @@
 
 GitHub Pages 目标地址：https://fangfengxiang.github.io/agent-inner-cultivation/ （须启用 Pages 并成功部署后才可访问）。
 
-功能：三遍学习导航、前六章教程/卡片语料、交互式概念图谱、40 道客观题及 11 道主观题、离线客观题评分、浏览器本地答题与错题本、公开作者复盘、知识检索、自定义 OpenAI-compatible AI 导师。
+功能：三遍学习导航、前八章教程/卡片语料、交互式概念图谱、54 道客观题及 15 道主观题、离线客观题评分、浏览器本地答题与错题本、公开作者复盘、知识检索、自定义 OpenAI-compatible AI 导师。
 
 作者于 2026-12-08 明确授权自己的答题内容公开。网页可以展示现有公开复盘。其他读者的回答和 AI 点评保存在其浏览器，不自动上传 GitHub；主动调用 AI 导师时将当前主观题、回答与公开知识语料发送至自己配置的 API。
 
@@ -38,7 +42,7 @@ Node.js 22，无第三方 npm 依赖。执行 `npm test` 进行语法与数据�
 
 ## 当前状态
 
-前六章教学正文、48 张卡片内容契约、复盘及原题题库已接入。图片尚未正式归档，网页诚实展示文字图解语料；第一章恢复历史教学整理稿；第二、三章为待原文核对的恢复稿，含新绘课堂 SVG。第四、五章已实际授课并完成客观题，各 7/7；主观题暂缓，卡片原图待生成。第二、三遍及第七章待建设。部署是否上线以 Actions 结果为准。
+前八章教学正文、64 张卡片内容契约、复盘及原题题库已接入。图片尚未正式归档，网页诚实展示文字图解语料；第一章恢复历史教学整理稿；第二、三章为待原文核对的恢复稿，含新绘课堂 SVG。第四至八章已实际授课并完成客观题，各 7/7；主观题暂缓，卡片原图待生成。第二、三遍及第九至十四章待建设。部署是否上线以 Actions 结果为准。
 
 ## AI 原生入口
 - [AGENTS.md](AGENTS.md)：仓库维护规范。
@@ -63,12 +67,14 @@ Node.js 22，无第三方 npm 依赖。执行 `npm test` 进行语法与数据�
 
 ## 学习进度
 
-前六章累计客观题 39/40（97.5%）。第四至六章各两道主观题待补答。两章各十张课堂图解为原课堂内容重绘，原互动模拟器以静态公式归档。新增十六张卡片内容契约不等于正式图片已完成。
+前八章累计客观题 53/54（98.15%）。第四至八章各两道主观题待补答。两章各十张课堂图解为原课堂内容重绘，原互动模拟器以静态公式归档。新增十六张卡片内容契约不等于正式图片已完成。
 
-主观题采用独立进度：前六章共 11 道，前三章 5 道已作答，第四至六章 6 道待补答；客观题成绩不变。后续每章即使暂缓主观题作答，也先完整归档题目。
+主观题采用独立进度：前八章共 15 道，前三章 5 道已作答，第四至八章 10 道待补答；客观题成绩不变。后续每章即使暂缓主观题作答，也先完整归档题目。
 
 ## 问道
 
 [高价值问题档案](inquiries/README.md)：保存忠实整理后的学习者追问、完整讨论和图解，跨章节关联，供原理精研与融会贯通阶段回顾。网站入口为「心法 → 问道」，Markdown 为唯一内容源，不把问题混入题库或错题本。
 
 第六章十一节正文及十一张重绘 SVG 已归档；原课堂交互演示以静态图与公式保留，八张正式知识卡片图片待制作。
+
+第七、八章各十二节教程、十二张重绘 SVG 与九道课堂原题已归档；交互图解保留为静态图与公式，知识卡片原图待生成。

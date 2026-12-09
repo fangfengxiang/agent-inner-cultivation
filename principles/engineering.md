@@ -1,6 +1,6 @@
 # 工程心法
 
-前六章跨章归纳。此处沉淀可复用的思想和工程判断，不重复陈列卡片。
+前八章跨章归纳。此处沉淀可复用的思想和工程判断，不重复陈列卡片。
 
 ## 求其本质
 
@@ -14,21 +14,21 @@
 - 分类：系统性思维
 - 原则：区分模型、运行机制、知识资产、工具与业务执行层的职责，理解它们如何协同。
 - 实践：模型不能替代整个系统，权限也不能只写进提示词。
-- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)
+- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)
 
 ## 大道至简
 
 - 分类：极简工程
 - 原则：从最简单可验证的方案起步，以真实任务收益证明新增复杂度。
 - 实践：先验证精确检索是否足够，再考虑混合检索和图检索。
-- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[记忆与知识工程](../chapters/round-01/03-memory-knowledge/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)
+- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[记忆与知识工程](../chapters/round-01/03-memory-knowledge/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)
 
 ## 智工相济
 
 - 分类：智能与确定性
 - 原则：模型负责处理不确定性，工程负责落实可确定的状态、预算、权限与校验。
 - 实践：调用次数、授权与业务计算交由确定性机制控制。
-- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)、[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)
+- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)、[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)
 
 ## 少而充分
 
@@ -42,7 +42,7 @@
 - 分类：反馈控制
 - 原则：行动后观察结果、检查证据、调整下一步，并依据验收条件停止。
 - 实践：代码修改后的测试结果应驱动下一步，而不是把执行成功等同于任务成功。
-- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)、[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)
+- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)、[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)
 
 ## 事实有据
 
@@ -56,7 +56,7 @@
 - 分类：能力工程
 - 原则：以任务决定工具粒度，明确输入、输出、错误与权限；发现、加载和授权分别处理。
 - 实践：高风险业务操作使用受控领域工具，探索性任务采用合适的通用执行器。
-- 关联章节：[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)
+- 关联章节：[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)
 
 ## 以终为始
 
@@ -77,14 +77,14 @@
 - 分类：运行控制
 - 原则：计划由智能提出，任务状态、权限、预算、停止条件由工程系统维护；宏观有序，微观自主。
 - 实践：确定性工作流组织交付阶段，动态编排阶段内部任务，局部 Agent Loop 解决不确定性。
-- 关联章节：[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)、[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)
+- 关联章节：[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)、[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)
 
 ## 资产与视图
 
 - 分类：认知工程
 - 原则：知识与记忆是认知资产，上下文是认知视图。资产独立治理，视图按需构建。
 - 实践：企业指标口径独立版本治理，Agent 按任务和有效期加载所需口径，而非把全部知识直接注入模型。
-- 关联章节：[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[记忆与知识工程](../chapters/round-01/03-memory-knowledge/lesson.md)
+- 关联章节：[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[记忆与知识工程](../chapters/round-01/03-memory-knowledge/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)
 - 讨论来源：[问道001](../inquiries/001-context-memory-knowledge/discussion.md)
 
 ## 由表及里
@@ -100,3 +100,24 @@
 - 原则：反思形成的经验先作为候选，经审核、复测和后续复用效果评估后再纳入长期资产；反思受预算与停止条件约束。
 - 实践：Coding Agent 的失败经验形成 Skill 变更，必须通过回归测试及后续任务评估，避免固化未经验证的规则。
 - 关联章节：[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)
+
+## 环境可读
+
+- 分类：智能运行环境
+- 原则：让工程知识、工作资产与约束易于 Agent 理解、操作和验证；运行机制与环境共同决定表现。
+- 实践：AGENTS.md、领域文档、Workspace、测试和 CI 作为可读可验证工程资产。
+- 关联章节：[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)
+
+## 随智而简
+
+- 分类：动态极简工程
+- 原则：区分长期业务约束和阶段性模型补偿；以重新测评证明可删除机制，保留必要授权及验收边界。
+- 实践：模型升级后评测任务拆分、反思与压缩策略，不盲目保留或删除。
+- 关联章节：[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)
+
+## 通专相成
+
+- 分类：能力组合
+- 原则：通用运行机制承载灵活组合，领域能力保证稳定业务契约。确定性逻辑固化，探索性逻辑受控动态执行。
+- 实践：财务 Agent 用领域工具保障正式指标计算，用受控代码完成临时分析和报告，不为架构形式额外拆分 Agent。
+- 关联章节：[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)

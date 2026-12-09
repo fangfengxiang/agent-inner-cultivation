@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "chapter": "07",
+  "title": "Harness 工程",
+  "style": "design-system/v1",
+  "contentProvenance": "从本次实际课堂十二节提炼的八张卡片内容契约，待正式图面制作及验收。",
+  "imageStatus": "pending_generation",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "Harness 工程",
+      "subtitle": "以工程承载智能",
+      "diagram": "Agent ≈ Model + Harness；认知、能力、状态、约束与验证。",
+      "takeaway": "模型提供智能，Harness 组织智能。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "Agent Loop",
+      "subtitle": "持续决策与行动",
+      "diagram": "构建上下文→模型→解析→校验→执行→记录→结束判断。",
+      "takeaway": "任务完成须经相应验收。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "七大核心职责",
+      "subtitle": "系统运行的职责地图",
+      "diagram": "认知、能力、运行、状态、边界、验证、观测。",
+      "takeaway": "完备的是职责，而不是组件数量。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "Session 与 Context",
+      "subtitle": "运行连续性",
+      "diagram": "Session、Context、State、Memory 的关系。",
+      "takeaway": "上下文可以重建，任务不能丢失。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "控制面与执行面",
+      "subtitle": "决策与执行解耦",
+      "diagram": "控制面→受控调用→Sandbox、API 与业务执行→反馈。",
+      "takeaway": "调用能力不等于底层凭证。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "运行时与环境侧 Harness",
+      "subtitle": "让智能更容易工作",
+      "diagram": "Runtime 与 AGENTS.md、Skill、测试、CI/CD。",
+      "takeaway": "运行机制和环境共同影响表现。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "企业级 Harness 与演进",
+      "subtitle": "复用、适配与精简",
+      "diagram": "领域层→运行接口→可替换 Harness；长期约束与阶段性补偿。",
+      "takeaway": "随智而简。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "08",
+      "template": "principles",
+      "title": "Harness 工程七大心法",
+      "subtitle": "七条核心工程思想",
+      "diagram": "智工相济、各司其职、以态驭繁、能力有界、环境可读、闭环有证、随智而简。",
+      "takeaway": "智有所依，行有所界，变有所守。",
+      "image": null,
+      "status": "pending_generation"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "chapter": "08",
+  "title": "Coding Agent 与通用 Agent",
+  "style": "design-system/v1",
+  "contentProvenance": "从本次实际课堂十二节提炼的八张卡片内容契约，待正式图面制作及验收。",
+  "imageStatus": "pending_generation",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "Coding Agent 与通用 Agent",
+      "subtitle": "以代码拓展行动",
+      "diagram": "生成→执行→观测→反馈闭环。",
+      "takeaway": "从生成代码到利用代码解决问题。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "代码作为元能力",
+      "subtitle": "从使用到创造",
+      "diagram": "已有工具→Code Execution→新工具、新约束、新产物。",
+      "takeaway": "代码可组合能力，不能凭空创造授权。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "代码也是思考工具",
+      "subtitle": "智算相济",
+      "diagram": "理解问题→确定公式→程序计算→证据分析。",
+      "takeaway": "程序正确执行不等于业务逻辑正确。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "文件系统与 Workspace",
+      "subtitle": "以境载知",
+      "diagram": "input、work、output、evidence 四类资产。",
+      "takeaway": "工作空间不等于上下文窗口。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "工具与行动接口",
+      "subtitle": "少器多用",
+      "diagram": "Read、Search、Edit、Shell；API、Code、Computer Use。",
+      "takeaway": "能力覆盖与使用效率是两个维度。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "Sandbox 与执行边界",
+      "subtitle": "自由有界",
+      "diagram": "文件、网络、资源、身份、凭证与审计。",
+      "takeaway": "隔离不等于业务授权。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "通用核心与领域能力",
+      "subtitle": "通专相成",
+      "diagram": "通用运行核心 + 专业知识、Skill、领域工具 + 受控执行。",
+      "takeaway": "稳定逻辑固化为能力，变化逻辑交给智能。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "08",
+      "template": "principles",
+      "title": "Coding Agent 与通用 Agent 七大心法",
+      "subtitle": "七条工程思想",
+      "diagram": "以码为器、智算相济、以境载知、少器多用、自由有界、行必有证、通专相成。",
+      "takeaway": "器简而用广，行远而有界。",
+      "image": null,
+      "status": "pending_generation"
+    }
+  ]
+}

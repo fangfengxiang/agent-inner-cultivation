@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Harness 的本质是什么？",
+      "options": [
+        "一种更长的系统提示词",
+        "组织、承载和控制模型智能的运行工程系统",
+        "专门用于存储向量的数据库",
+        "一种新的模型训练算法"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "关于 Agent Loop 和 Harness 的关系，以下哪项正确？",
+      "options": [
+        "两者完全等同",
+        "Agent Loop 必须独立部署为微服务",
+        "Agent Loop 是 Harness 的运行核心之一，但不是全部",
+        "Harness 不需要运行循环"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "长任务执行过程中，上下文被压缩，怎样保障任务能够继续？",
+      "options": [
+        "独立保存任务状态和必要运行历史，按需重建上下文",
+        "要求模型记住所有历史信息",
+        "每次压缩后重新开始整个任务",
+        "无限增加系统提示词长度"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "关于业务权限与工具执行，哪种设计最合理？",
+      "options": [
+        "让模型自行决定用户是否有权限",
+        "将所有生产凭证直接注入上下文",
+        "只要工具描述足够详细，就不需要校验",
+        "由确定性授权机制控制调用，隔离敏感凭证与执行环境"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "关于运行时 Harness 与环境侧 Harness，哪项理解正确？",
+      "options": [
+        "建设了 Agent Loop 就不需要工程文档与测试",
+        "两者分别改善运行机制及工作环境，共同影响 Agent 表现",
+        "AGENTS.md 可以代替运行时 Harness",
+        "工程环境只影响人类工程师"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q6",
+      "type": "choice",
+      "question": "企业建设业务 Agent 平台，初期最合理的路线是什么？",
+      "options": [
+        "先自研所有运行时与底层基础设施",
+        "先建立覆盖所有场景的万能 Agent",
+        "复用成熟 Harness，验证业务闭环，再依据真实需求演进",
+        "将所有业务确定性规则交给模型"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q7",
+      "type": "choice",
+      "question": "模型升级后，应该如何处理原有 Harness 中的补偿机制？",
+      "options": [
+        "保留必要业务约束，重新测评并去除不再必要的补偿机制",
+        "永久保留所有历史机制",
+        "删除全部权限及验证机制",
+        "每次升级都重写整个 Harness"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q8",
+      "type": "essay",
+      "question": "假设你使用 Go 从零实现一个最小的 Agent Harness。它需要支持模型推理、工具调用、上下文管理、任务状态、权限、结果验证与停止机制。请从第一性原理出发，说明哪些机制是不可缺少的，哪些可以后续演进。结合 Agent ≈ Model + Harness 解释 Harness 的本质及其职责边界。"
+    },
+    {
+      "id": "q9",
+      "type": "essay",
+      "question": "假设你要建设一个同时服务业务 Agent、Coding Agent 和长期工作流的企业级平台，并且可以复用现有开源 Harness。你将如何设计平台层、运行接口层、领域适配层、Session、Sandbox 与内网工具之间的关系？哪些能力应该由企业自己掌握，哪些应该复用？如何避免过度抽象和重复建设？"
+    }
+  ],
+  "source": "本次实际课堂原题",
+  "authorEssayStatus": "deferred"
+}

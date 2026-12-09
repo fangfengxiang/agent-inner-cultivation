@@ -129,11 +129,75 @@
       "authorEssayStatus": "deferred",
       "authorEssayTotal": 2,
       "authorEssayAnswered": 0
+    },
+    {
+      "id": "07-harness-engineering",
+      "title": "Harness 工程",
+      "path": "chapters/round-01/07-harness-engineering",
+      "round": 1,
+      "authorScore": {
+        "correct": 7,
+        "total": 7
+      },
+      "authorChoices": [
+        "B",
+        "C",
+        "A",
+        "D",
+        "B",
+        "C",
+        "A"
+      ],
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 0
+    },
+    {
+      "id": "08-coding-general-agents",
+      "title": "Coding Agent 与通用 Agent",
+      "path": "chapters/round-01/08-coding-general-agents",
+      "round": 1,
+      "authorScore": {
+        "correct": 7,
+        "total": 7
+      },
+      "authorChoices": [
+        "C",
+        "A",
+        "D",
+        "B",
+        "C",
+        "A",
+        "D"
+      ],
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 0
     }
   ],
   "planned": [
     {
-      "title": "Harness 工程",
+      "title": "交互与长时任务",
+      "round": 1
+    },
+    {
+      "title": "Agent 评估工程",
+      "round": 1
+    },
+    {
+      "title": "模型训练与能力边界",
+      "round": 1
+    },
+    {
+      "title": "Agent 持续进化",
+      "round": 1
+    },
+    {
+      "title": "多 Agent 协作",
+      "round": 1
+    },
+    {
+      "title": "Agent 系统工程",
       "round": 1
     }
   ],
