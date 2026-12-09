@@ -31,8 +31,8 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [结构化心法数据](principles.json): 由 Markdown 构建的机器可读内容。
 
 ## 问道
-- [高价值问题索引](inquiries/README.md): 原始提问、完整讨论、图解与后续复盘。
-- [知识工程与记忆工程，是不是也是上下文工程的一种？](inquiries/001-context-memory-knowledge/discussion.md): 广义和狭义上下文工程、信息生命周期及认知工程的抽象层级；三张 SVG 图解。
+- [高价值问题索引](inquiries/README.md): 忠实整理后的学习者提问、完整讨论、图解与后续复盘。
+- [知识工程与记忆工程是否都属于上下文工程？](inquiries/001-context-memory-knowledge/discussion.md): 广义和狭义上下文工程、信息生命周期及认知工程的抽象层级；三张 SVG 图解。
 - [结构化问题档案](inquiries.json): 从 Markdown 自动构建，供检索及 Agent 消费。
 
 ## 题目
