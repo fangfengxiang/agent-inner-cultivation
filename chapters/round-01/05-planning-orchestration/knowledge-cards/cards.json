@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "chapter": "05",
+  "title": "规划与任务编排",
+  "style": "design-system/v1",
+  "contentProvenance": "从实际课堂十节正文提炼的八张卡片内容契约，待作者审核图面与正式原图。",
+  "imageStatus": "pending_generation",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "规划与任务编排",
+      "subtitle": "从目标走向结果",
+      "diagram": "Goal→Planning→Orchestration→Execution→Evaluation。",
+      "takeaway": "谋定而后动，因势而变，行有所终。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "规划、编排与执行",
+      "subtitle": "职责分离",
+      "diagram": "Planner 形成计划，Orchestrator 组织执行，Executor 落实任务，Evaluator 验证结果。",
+      "takeaway": "职责分离，不等于物理分离。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "三种规划模式",
+      "subtitle": "全局规划，局部适应",
+      "diagram": "ReAct、Plan-and-Execute、Adaptive Planning 对照；动态反馈触发必要调整。",
+      "takeaway": "目标相对稳定，路径动态适应。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "任务分解与依赖",
+      "subtitle": "从树到图",
+      "diagram": "任务树表达组成；DAG 表达依赖：口径→收入、成本、费用并行→计算→结论。",
+      "takeaway": "依赖为序，并行有度。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "五种编排模式",
+      "subtitle": "可组合的工作流",
+      "diagram": "顺序链、路由、并行、调度者—执行者、评估—优化。",
+      "takeaway": "从简单工作流起步。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "关键路径与并行",
+      "subtitle": "依赖决定执行秩序",
+      "diagram": "串行 15 秒、理想并行 9 秒（课堂假设）；并行路径最长项决定等待时间。",
+      "takeaway": "优化非关键路径未必缩短总耗时。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "任务状态与动态调整",
+      "subtitle": "以态驭行",
+      "diagram": "显式状态、依赖、预算与停止条件；目标层稳定，计划层可调，执行层灵活。",
+      "takeaway": "宏观有序，微观自主。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "08",
+      "template": "principles",
+      "title": "规划与任务编排七大心法",
+      "subtitle": "七条核心工程思想",
+      "diagram": "以终为始；化繁为简；依赖为序；并行有度；以态驭行；因势而变；有始有终。",
+      "takeaway": "谋有全局，行有章法，变不离宗。",
+      "image": null,
+      "status": "pending_generation"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "chapter": "04",
+  "title": "工具与能力工程",
+  "style": "design-system/v1",
+  "contentProvenance": "从实际课堂十节正文提炼的八张卡片内容契约，待作者审核图面与正式原图。",
+  "imageStatus": "pending_generation",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "工具与能力工程",
+      "subtitle": "从认知到行动",
+      "diagram": "Model → Harness → Tool ↔ Environment；区分观测空间与行动空间。",
+      "takeaway": "模型决定行动，工具使行动成为可能。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "工具的五种类型",
+      "subtitle": "能力作用于世界",
+      "diagram": "感知、执行、协作、沟通、触发五类并列。",
+      "takeaway": "工具拓展观测与行动边界。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "Tool Calling",
+      "subtitle": "从请求到真实执行",
+      "diagram": "Model → Tool Call → Harness → Tool Runtime → Tool Result → Context。",
+      "takeaway": "模型提出请求，工程负责执行。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "ACI 与工具契约",
+      "subtitle": "面向 Agent 的接口设计",
+      "diagram": "Name、Description、Input Schema、Output Contract、Errors、Permissions；比较领域工具与通用工具。",
+      "takeaway": "接口粒度与任务领域匹配。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "Tool、Skill 与 MCP",
+      "subtitle": "方法、执行、连接",
+      "diagram": "三种概念并列：Skill 组织方法，Tool 落实行动，MCP 标准化连接。",
+      "takeaway": "知行相济，各司其职。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "能力发现与渐进式披露",
+      "subtitle": "能力有序",
+      "diagram": "目录→领域筛选→任务匹配→按需加载→受控执行；注册、发现、加载、授权分离。",
+      "takeaway": "看见能力不等于拥有权限。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "感知与执行的可靠性",
+      "subtitle": "行动有界，反馈有证",
+      "diagram": "感知区分空结果、权限拒绝、超时；执行前校验、幂等、结果验证、审核与人工确认。",
+      "takeaway": "调用成功不等于任务成功。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "08",
+      "template": "principles",
+      "title": "工具与能力工程七大心法",
+      "subtitle": "七条核心工程思想",
+      "diagram": "以事择器；接口有契；能力有序；知行相济；行动有界；反馈有证；由简入繁。",
+      "takeaway": "器以载道，行必有界。",
+      "image": null,
+      "status": "pending_generation"
+    }
+  ]
+}

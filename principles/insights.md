@@ -62,3 +62,66 @@
 - 解读：检索相关性不能取代事实验证。
 - 关联章节：[记忆与知识工程](../chapters/round-01/03-memory-knowledge/lesson.md)
 - 课程归档：[章节精要](../chapters/round-01/03-memory-knowledge/knowledge-cards/post.md)
+
+## 器以载道
+
+> 器以载道，行必有界。
+
+- 出处：第四章 · 课程点睛
+- 解读：工具连接真实世界，权限与业务约束不可逾越。
+- 关联章节：[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/04-tools-capabilities/knowledge-cards/post.md)
+
+## 能力与价值
+
+> 工具拓展能力，工程约束能力，价值检验能力。
+
+- 出处：第四章 · 课程点睛
+- 解读：能力必须经受真实任务检验。
+- 关联章节：[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/04-tools-capabilities/knowledge-cards/post.md)
+
+## 事实与观测
+
+> 没有获取到事实，不代表事实不存在。
+
+- 出处：第四章 · 课程点睛
+- 解读：区分空结果、超时、权限拒绝和部分结果。
+- 关联章节：[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/04-tools-capabilities/knowledge-cards/post.md)
+
+## 职责与部署
+
+> 职责分离，不等于物理分离。
+
+- 出处：第五章 · 课程点睛
+- 解读：逻辑角色不必拆成微服务或独立 Agent。
+- 关联章节：[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/05-planning-orchestration/knowledge-cards/post.md)
+
+## 宏观与微观
+
+> 宏观有序，微观自主。
+
+- 出处：第五章 · 课程点睛
+- 解读：稳定工作流和动态 Agent Loop 协同。
+- 关联章节：[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/05-planning-orchestration/knowledge-cards/post.md)
+
+## 谋行与反馈
+
+> 规划是智能的全局认知，编排是工程的秩序表达，反馈是两者之间的桥梁。
+
+- 出处：第五章 · 课程点睛
+- 解读：将目标、计划、实际执行及验证组织成控制闭环。
+- 关联章节：[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/05-planning-orchestration/knowledge-cards/post.md)
+
+## 变不离宗
+
+> 谋有全局，行有章法，变不离宗。
+
+- 出处：第五章 · 课程点睛
+- 解读：计划可以调整，目标与授权边界不擅自变更。
+- 关联章节：[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/05-planning-orchestration/knowledge-cards/post.md)

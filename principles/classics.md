@@ -17,3 +17,30 @@
 - 解读：有限注意力要求信息选择与组织。
 - 关联章节：[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)
 - 课程归档：[章节精要](../chapters/round-01/02-context-engineering/knowledge-cards/post.md)
+
+## 利其器
+
+> 工欲善其事，必先利其器。
+
+- 出处：《论语·卫灵公》
+- 解读：工具不仅要强大，还应易于理解、正确使用与可靠执行。
+- 关联章节：[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/04-tools-capabilities/knowledge-cards/post.md)
+
+## 谋定而动
+
+> 凡事豫则立，不豫则废。
+
+- 出处：《礼记·中庸》
+- 解读：先明确目标、约束与行动路径。
+- 关联章节：[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/05-planning-orchestration/knowledge-cards/post.md)
+
+## 因势而变
+
+> 兵无常势，水无常形。
+
+- 出处：《孙子兵法·虚实篇》
+- 解读：规划根据真实反馈动态适应，而非僵化执行。
+- 关联章节：[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/05-planning-orchestration/knowledge-cards/post.md)

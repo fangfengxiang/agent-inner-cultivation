@@ -54,11 +54,51 @@
         "A",
         "C"
       ]
+    },
+    {
+      "id": "04-tools-capabilities",
+      "title": "工具与能力工程",
+      "path": "chapters/round-01/04-tools-capabilities",
+      "round": 1,
+      "authorScore": {
+        "correct": 7,
+        "total": 7
+      },
+      "authorChoices": [
+        "B",
+        "C",
+        "D",
+        "B",
+        "A",
+        "C",
+        "D"
+      ],
+      "authorEssayStatus": "deferred"
+    },
+    {
+      "id": "05-planning-orchestration",
+      "title": "规划与任务编排",
+      "path": "chapters/round-01/05-planning-orchestration",
+      "round": 1,
+      "authorScore": {
+        "correct": 7,
+        "total": 7
+      },
+      "authorChoices": [
+        "B",
+        "D",
+        "A",
+        "C",
+        "B",
+        "D",
+        "A"
+      ],
+      "authorEssayStatus": "not_issued"
     }
   ],
   "planned": [
     {
-      "title": "工具与能力工程",
+      "title": "反思与自我纠正",
       "round": 1
     }
   ],

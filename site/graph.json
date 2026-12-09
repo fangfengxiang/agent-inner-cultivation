@@ -111,6 +111,86 @@
       "name": "知识治理",
       "description": "来源、版本、时态、权限。",
       "chapter": "03-memory-knowledge"
+    },
+    {
+      "id": "tool-calling",
+      "label": "Tool Calling",
+      "level": 3,
+      "name": "工具调用",
+      "description": "模型提出结构化请求，运行系统校验、授权并执行。",
+      "chapter": "04-tools-capabilities"
+    },
+    {
+      "id": "aci",
+      "label": "ACI",
+      "level": 3,
+      "name": "Agent 接口设计",
+      "description": "匹配任务领域的工具契约与参数、结果语义。",
+      "chapter": "04-tools-capabilities"
+    },
+    {
+      "id": "mcp",
+      "label": "MCP",
+      "level": 4,
+      "name": "能力连接",
+      "description": "标准化能力发现与连接，不替代授权。",
+      "chapter": "04-tools-capabilities"
+    },
+    {
+      "id": "sandbox",
+      "label": "Sandbox",
+      "level": 4,
+      "name": "执行隔离",
+      "description": "限制工具运行环境与资源、权限。",
+      "chapter": "04-tools-capabilities"
+    },
+    {
+      "id": "discovery",
+      "label": "Discovery",
+      "level": 4,
+      "name": "能力发现",
+      "description": "按任务匹配并加载必要能力。",
+      "chapter": "04-tools-capabilities"
+    },
+    {
+      "id": "planning",
+      "label": "Planner",
+      "level": 2,
+      "name": "规划",
+      "description": "从目标、状态与约束形成行动路径。",
+      "chapter": "05-planning-orchestration"
+    },
+    {
+      "id": "orchestration",
+      "label": "Orchestration",
+      "level": 3,
+      "name": "任务编排",
+      "description": "按依赖调度、并发与处理失败。",
+      "chapter": "05-planning-orchestration"
+    },
+    {
+      "id": "dag",
+      "label": "DAG",
+      "level": 4,
+      "name": "任务依赖图",
+      "description": "以有向无环依赖表达任务执行秩序。",
+      "chapter": "05-planning-orchestration"
+    },
+    {
+      "id": "evaluation",
+      "label": "Evaluator",
+      "level": 5,
+      "name": "结果验证",
+      "description": "用验收条件与真实证据判断是否达成目标。",
+      "chapter": "05-planning-orchestration"
+    },
+    {
+      "id": "task-state",
+      "label": "Task State",
+      "level": 5,
+      "name": "任务状态",
+      "description": "运行系统显式维护状态与恢复条件。",
+      "chapter": "05-planning-orchestration"
     }
   ],
   "edges": [
@@ -193,6 +273,66 @@
       "memory",
       "governance",
       "治理"
+    ],
+    [
+      "tools",
+      "tool-calling",
+      "请求"
+    ],
+    [
+      "tools",
+      "aci",
+      "契约"
+    ],
+    [
+      "tools",
+      "mcp",
+      "连接"
+    ],
+    [
+      "harness",
+      "sandbox",
+      "隔离"
+    ],
+    [
+      "aci",
+      "discovery",
+      "供给"
+    ],
+    [
+      "model",
+      "planning",
+      "决策"
+    ],
+    [
+      "planning",
+      "orchestration",
+      "计划"
+    ],
+    [
+      "orchestration",
+      "dag",
+      "依赖"
+    ],
+    [
+      "orchestration",
+      "task-state",
+      "维护"
+    ],
+    [
+      "harness",
+      "orchestration",
+      "调度"
+    ],
+    [
+      "orchestration",
+      "evaluation",
+      "验收"
+    ],
+    [
+      "evaluation",
+      "planning",
+      "反馈"
     ]
   ]
 }

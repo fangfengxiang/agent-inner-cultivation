@@ -1,52 +1,80 @@
 # 工程心法
 
-前三章跨章归纳。此处沉淀可复用的思想和工程判断，不重复陈列卡片。
+前五章跨章归纳。此处沉淀可复用的思想和工程判断，不重复陈列卡片。
 
 ## 求其本质
 
 - 分类：第一性原理
 - 原则：从目标与必要事实出发，先问为什么需要智能体，再决定技术方案。
 - 实践：能用确定性程序解决的问题，不必引入 Agent。
-- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)
+- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)
 
 ## 观其全局
 
 - 分类：系统性思维
 - 原则：区分模型、运行机制、知识资产、工具与业务执行层的职责，理解它们如何协同。
 - 实践：模型不能替代整个系统，权限也不能只写进提示词。
-- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)
+- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)
 
 ## 大道至简
 
 - 分类：极简工程
 - 原则：从最简单可验证的方案起步，以真实任务收益证明新增复杂度。
 - 实践：先验证精确检索是否足够，再考虑混合检索和图检索。
-- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[记忆与知识工程](../chapters/round-01/03-memory-knowledge/lesson.md)
+- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[记忆与知识工程](../chapters/round-01/03-memory-knowledge/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)
 
 ## 智工相济
 
 - 分类：智能与确定性
 - 原则：模型负责处理不确定性，工程负责落实可确定的状态、预算、权限与校验。
 - 实践：调用次数、授权与业务计算交由确定性机制控制。
-- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)
+- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)
 
 ## 少而充分
 
 - 分类：认知资源
 - 原则：信息供给应围绕当前任务，按相关性、时机、权限与预算进行选择。
 - 实践：分析单一指标时，不必加载完整指标字典。
-- 关联章节：[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[记忆与知识工程](../chapters/round-01/03-memory-knowledge/lesson.md)
+- 关联章节：[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[记忆与知识工程](../chapters/round-01/03-memory-knowledge/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)
 
 ## 闭环迭代
 
 - 分类：反馈控制
 - 原则：行动后观察结果、检查证据、调整下一步，并依据验收条件停止。
 - 实践：代码修改后的测试结果应驱动下一步，而不是把执行成功等同于任务成功。
-- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)
+- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)
 
 ## 事实有据
 
 - 分类：知识治理
 - 原则：记忆有择，知识有界；记录来源、适用范围、版本和业务有效期，以真实任务验证价值。
 - 实践：历史报表使用相应有效期的指标口径，不混用新旧规则。
-- 关联章节：[记忆与知识工程](../chapters/round-01/03-memory-knowledge/lesson.md)
+- 关联章节：[记忆与知识工程](../chapters/round-01/03-memory-knowledge/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)
+
+## 接口有契
+
+- 分类：能力工程
+- 原则：以任务决定工具粒度，明确输入、输出、错误与权限；发现、加载和授权分别处理。
+- 实践：高风险业务操作使用受控领域工具，探索性任务采用合适的通用执行器。
+- 关联章节：[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)
+
+## 以终为始
+
+- 分类：目标控制
+- 原则：先确定目标与验收条件，允许依据证据改变路径，不擅自变更目标或授权。
+- 实践：Coding Agent 发现真正问题在其他文件时调整计划，超出授权范围重新确认。
+- 关联章节：[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)
+
+## 依赖为序
+
+- 分类：任务编排
+- 原则：任务分解之后识别真实依赖及资源冲突，独立任务可并行，关注关键路径。
+- 实践：确定统计口径后并行获取收入、成本和费用，再计算贡献。
+- 关联章节：[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)
+
+## 以态驭行
+
+- 分类：运行控制
+- 原则：计划由智能提出，任务状态、权限、预算、停止条件由工程系统维护；宏观有序，微观自主。
+- 实践：确定性工作流组织交付阶段，动态编排阶段内部任务，局部 Agent Loop 解决不确定性。
+- 关联章节：[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)

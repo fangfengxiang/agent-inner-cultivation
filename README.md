@@ -14,6 +14,9 @@
 | 2. 上下文工程 | [阅读](chapters/round-01/02-context-engineering/lesson.md) | [语料](chapters/round-01/02-context-engineering/knowledge-cards/cards.json) | 原图待上传 |
 | 3. 记忆与知识工程 | [阅读](chapters/round-01/03-memory-knowledge/lesson.md) | [语料](chapters/round-01/03-memory-knowledge/knowledge-cards/cards.json) | 待重制 |
 
+| 4. 工具与能力工程 | [阅读](chapters/round-01/04-tools-capabilities/lesson.md) | [语料](chapters/round-01/04-tools-capabilities/knowledge-cards/cards.json) | 待生成 |
+| 5. 规划与任务编排 | [阅读](chapters/round-01/05-planning-orchestration/lesson.md) | [语料](chapters/round-01/05-planning-orchestration/knowledge-cards/cards.json) | 待生成 |
+
 ## 视觉规范
 
 [Design System V1](design-system/README.md) · [课程维护规范](AGENTS.md)
@@ -22,7 +25,7 @@
 
 GitHub Pages 目标地址：https://fangfengxiang.github.io/agent-inner-cultivation/ （须启用 Pages 并成功部署后才可访问）。
 
-功能：三遍学习导航、前三章知识短文/卡片语料、交互式概念图谱、19 道客观题及 5 道主观题、离线客观题评分、浏览器本地答题与错题本、公开作者复盘、知识检索、自定义 OpenAI-compatible AI 导师。
+功能：三遍学习导航、前五章教程/卡片语料、交互式概念图谱、33 道客观题及 7 道主观题、离线客观题评分、浏览器本地答题与错题本、公开作者复盘、知识检索、自定义 OpenAI-compatible AI 导师。
 
 作者于 2026-12-08 明确授权自己的答题内容公开。网页可以展示现有公开复盘。其他读者的回答和 AI 点评保存在其浏览器，不自动上传 GitHub；主动调用 AI 导师时将当前主观题、回答与公开知识语料发送至自己配置的 API。
 
@@ -34,7 +37,7 @@ Node.js 22，无第三方 npm 依赖。执行 `npm test` 进行语法与数据�
 
 ## 当前状态
 
-前三章教学短文、24 张卡片内容契约、复盘及原题题库已接入。图片尚未正式归档，网页诚实展示文字图解语料；第一章恢复历史教学整理稿；第二、三章为待原文核对的恢复稿，含新绘课堂 SVG。第二、三遍及第四章待建设。部署是否上线以 Actions 结果为准。
+前五章教学正文、40 张卡片内容契约、复盘及原题题库已接入。图片尚未正式归档，网页诚实展示文字图解语料；第一章恢复历史教学整理稿；第二、三章为待原文核对的恢复稿，含新绘课堂 SVG。第四、五章已实际授课并完成客观题，各 7/7；主观题暂缓，卡片原图待生成。第二、三遍及第六章待建设。部署是否上线以 Actions 结果为准。
 
 ## AI 原生入口
 - [AGENTS.md](AGENTS.md)：仓库维护规范。
@@ -56,3 +59,7 @@ Node.js 22，无第三方 npm 依赖。执行 `npm test` 进行语法与数据�
 ## 心法
 
 [工程心法](principles/engineering.md) · [经典名言](principles/classics.md) · [课程点睛](principles/insights.md)。Markdown 为唯一内容源，构建生成机器可读 JSON，网站不重复硬编码知识内容。
+
+## 学习进度
+
+前五章累计客观题 32/33（96.97%）。第四章两道主观题待补答；第五章暂缓出主观题。两章各十张课堂图解为原课堂内容重绘，原互动模拟器以静态公式归档。新增十六张卡片内容契约不等于正式图片已完成。

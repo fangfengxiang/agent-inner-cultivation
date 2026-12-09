@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Agent 规划的首要出发点是什么？",
+      "options": [
+        "选择最强大的模型",
+        "明确目标、当前状态及约束",
+        "生成尽可能详细的任务列表",
+        "建立多 Agent 系统"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "以下哪项最准确地描述 Planner 与 Orchestrator 的区别？",
+      "options": [
+        "两者完全相同",
+        "Planner 负责执行所有工具",
+        "Orchestrator 负责模型训练",
+        "Planner 形成行动计划，Orchestrator 组织任务执行"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "question": "一个任务具有较高探索性，下一步高度依赖工具反馈，哪种方式更合适？",
+      "options": [
+        "ReAct",
+        "固定且不可修改的 DAG",
+        "全部任务一次性并行",
+        "预先生成所有最终结果"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "question": "任务 A 完成后，B 和 C 可以独立执行，而 D 必须等待 B 和 C。合理的执行顺序是什么？",
+      "options": [
+        "A、B、C、D 全部串行",
+        "A、B、C、D 全部并行",
+        "A → B 与 C 并行 → D",
+        "先执行 D，再执行其他任务"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "question": "复杂 Agent 系统中的任务执行状态，应该如何管理？",
+      "options": [
+        "由模型每次重新阅读历史推断",
+        "由运行系统显式维护，必要时持久化",
+        "全部存放在系统提示词中",
+        "只记录最终回答"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "q6",
+      "type": "choice",
+      "question": "Coding Agent 在执行中发现原计划有误，最合理的做法是什么？",
+      "options": [
+        "继续执行原计划，不允许调整",
+        "自动扩大任务目标，重构整个项目",
+        "直接放弃整个任务",
+        "在原有目标和授权边界内，根据证据重新规划"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "q7",
+      "type": "choice",
+      "question": "建设企业级 Agent 编排系统，最合理的演进方式是什么？",
+      "options": [
+        "从简单工作流开始，依据实际收益逐步增加动态规划",
+        "首先建设完整的多 Agent 自主协作网络",
+        "将所有业务状态和规则交给模型",
+        "所有任务一律使用动态 DAG"
+      ],
+      "answer": "A"
+    }
+  ],
+  "source": "本次实际课堂题目",
+  "authorEssayStatus": "not_issued"
+}
