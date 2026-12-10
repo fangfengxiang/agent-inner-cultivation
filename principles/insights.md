@@ -287,3 +287,21 @@
 - 解读：以验证的成长代替资产和复杂度的单向增长。
 - 关联章节：[Agent 持续进化](../chapters/round-01/12-agent-evolution/lesson.md)
 - 课程归档：[章节精要](../chapters/round-01/12-agent-evolution/knowledge-cards/post.md)
+
+## 群智之道
+
+> 群智之妙，不在众，而在合；协作之道，不在繁，而在序。
+
+- 出处：第十三章 · 课程点睛
+- 解读：主体数量不能替代合理关系与全局秩序。
+- 关联章节：[多 Agent 协作](../chapters/round-01/13-multi-agent-collaboration/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/13-multi-agent-collaboration/knowledge-cards/post.md)
+
+## 能力组合与主体拆分
+
+> 能以能力组合解决的问题，不急于通过主体拆分解决。
+
+- 出处：第十三章 · 学习复盘
+- 解读：以净收益和独立任务需求证明架构复杂度。
+- 关联章节：[多 Agent 协作](../chapters/round-01/13-multi-agent-collaboration/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/13-multi-agent-collaboration/knowledge-cards/post.md)

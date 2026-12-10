@@ -14,21 +14,21 @@
 - 分类：系统性思维
 - 原则：区分模型、运行机制、知识资产、工具与业务执行层的职责，理解它们如何协同。
 - 实践：模型不能替代整个系统，权限也不能只写进提示词。
-- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)
+- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)、[多 Agent 协作](../chapters/round-01/13-multi-agent-collaboration/lesson.md)
 
 ## 大道至简
 
 - 分类：极简工程
 - 原则：从最简单可验证的方案起步，以真实任务收益证明新增复杂度。
 - 实践：先验证精确检索是否足够，再考虑混合检索和图检索。
-- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[记忆与知识工程](../chapters/round-01/03-memory-knowledge/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)
+- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[记忆与知识工程](../chapters/round-01/03-memory-knowledge/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)、[多 Agent 协作](../chapters/round-01/13-multi-agent-collaboration/lesson.md)
 
 ## 智工相济
 
 - 分类：智能与确定性
 - 原则：模型负责处理不确定性，工程负责落实可确定的状态、预算、权限与校验。
 - 实践：调用次数、授权与业务计算交由确定性机制控制。
-- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)、[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)、[模型训练与能力边界](../chapters/round-01/11-model-training-boundaries/lesson.md)
+- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)、[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)、[模型训练与能力边界](../chapters/round-01/11-model-training-boundaries/lesson.md)、[多 Agent 协作](../chapters/round-01/13-multi-agent-collaboration/lesson.md)
 
 ## 少而充分
 
@@ -49,14 +49,14 @@
 - 分类：知识治理
 - 原则：记忆有择，知识有界；记录来源、适用范围、版本和业务有效期，以真实任务验证价值。
 - 实践：历史报表使用相应有效期的指标口径，不混用新旧规则。
-- 关联章节：[记忆与知识工程](../chapters/round-01/03-memory-knowledge/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)、[Agent 评估工程](../chapters/round-01/10-evaluation-engineering/lesson.md)、[Agent 持续进化](../chapters/round-01/12-agent-evolution/lesson.md)
+- 关联章节：[记忆与知识工程](../chapters/round-01/03-memory-knowledge/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)、[Agent 评估工程](../chapters/round-01/10-evaluation-engineering/lesson.md)、[Agent 持续进化](../chapters/round-01/12-agent-evolution/lesson.md)、[多 Agent 协作](../chapters/round-01/13-multi-agent-collaboration/lesson.md)
 
 ## 接口有契
 
 - 分类：能力工程
 - 原则：以任务决定工具粒度，明确输入、输出、错误与权限；发现、加载和授权分别处理。
 - 实践：高风险业务操作使用受控领域工具，探索性任务采用合适的通用执行器。
-- 关联章节：[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)
+- 关联章节：[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)、[多 Agent 协作](../chapters/round-01/13-multi-agent-collaboration/lesson.md)
 
 ## 以终为始
 
@@ -84,7 +84,7 @@
 - 分类：认知工程
 - 原则：知识与记忆是认知资产，上下文是认知视图。资产独立治理，视图按需构建。
 - 实践：企业指标口径独立版本治理，Agent 按任务和有效期加载所需口径，而非把全部知识直接注入模型。
-- 关联章节：[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[记忆与知识工程](../chapters/round-01/03-memory-knowledge/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)
+- 关联章节：[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[记忆与知识工程](../chapters/round-01/03-memory-knowledge/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)、[多 Agent 协作](../chapters/round-01/13-multi-agent-collaboration/lesson.md)
 - 讨论来源：[问道001](../inquiries/001-context-memory-knowledge/discussion.md)
 
 ## 由表及里
@@ -120,7 +120,7 @@
 - 分类：能力组合
 - 原则：通用运行机制承载灵活组合，领域能力保证稳定业务契约。确定性逻辑固化，探索性逻辑受控动态执行。
 - 实践：财务 Agent 用领域工具保障正式指标计算，用受控代码完成临时分析和报告，不为架构形式额外拆分 Agent。
-- 关联章节：[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)
+- 关联章节：[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)、[多 Agent 协作](../chapters/round-01/13-multi-agent-collaboration/lesson.md)
 
 ## 宪章与制度
 
@@ -143,3 +143,10 @@
 - 原则：先定义真实价值与验收标准，再选择度量方式；必要业务及安全边界不可被高分补偿，度量不可代替价值。
 - 实践：预约测评核对真实订单状态；设置权限门禁后比较质量、效率及成本，留出测试防止过拟合指标。
 - 关联章节：[Agent 评估工程](../chapters/round-01/10-evaluation-engineering/lesson.md)
+
+## 分合有度
+
+- 分类：组织与系统复杂度
+- 原则：以共同目标决定分工，分以降低局部复杂，合以创造整体价值；协作增益须超过协调损耗，逻辑分离不等于物理拆分。
+- 实践：从单 Agent 与能力组合起步，需要独立认知、任务或跨系统互操作才增加主体；以任务契约、独立证据及端到端测评检验整体收益。
+- 关联章节：[多 Agent 协作](../chapters/round-01/13-multi-agent-collaboration/lesson.md)

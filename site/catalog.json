@@ -243,13 +243,32 @@
       "authorEssayStatus": "deferred",
       "authorEssayTotal": 2,
       "authorEssayAnswered": 0
+    },
+    {
+      "id": "13-multi-agent-collaboration",
+      "title": "多 Agent 协作",
+      "path": "chapters/round-01/13-multi-agent-collaboration",
+      "round": 1,
+      "authorScore": {
+        "correct": 7,
+        "total": 7
+      },
+      "authorObjectiveStatus": "graded",
+      "authorChoices": [
+        "B",
+        "D",
+        "A",
+        "C",
+        "B",
+        "A",
+        "D"
+      ],
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 0
     }
   ],
   "planned": [
-    {
-      "title": "多 Agent 协作",
-      "round": 1
-    },
     {
       "title": "Agent 系统工程",
       "round": 1

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "chapter": "13",
+  "title": "多 Agent 协作",
+  "style": "design-system/v1",
+  "contentProvenance": "完整章节独立提炼；首图封面尾图心法，数量由内容决定。正式原图待生成验收。",
+  "imageStatus": "pending_generation",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "多 Agent 协作",
+      "subtitle": "各尽其智，合而成事",
+      "diagram": "共同目标、合理分工、有序协作与独立验证。",
+      "takeaway": "群体智能不是简单叠加。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "多 Agent 的必要性",
+      "subtitle": "协作增益与代价",
+      "diagram": "认知隔离、专业分工、并行探索、交叉验证；Skill/Tool/Subagent/Remote Agent 选型。",
+      "takeaway": "专业化不等于多 Agent 化。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "协作拓扑",
+      "subtitle": "组织结构与任务结构",
+      "diagram": "顺序、中心、层级、对等、评审；委派与 Handoff 区别。",
+      "takeaway": "分合有度。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "任务契约与协议",
+      "subtitle": "委派而非无限授权",
+      "diagram": "Goal、Context、Scope、Budget、Output、State；MCP/A2A 对照。",
+      "takeaway": "协议不替代业务治理。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "共享事实与独立认知",
+      "subtitle": "资产治理与证据",
+      "diagram": "共享知识、私有上下文、范围记忆、任务状态；回到独立证据。",
+      "takeaway": "共识不等于事实。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "协作成本与可靠性",
+      "subtitle": "整体优于局部",
+      "diagram": "星型与全连接、串行可靠性、独立验收。",
+      "takeaway": "拆分需要净收益。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "企业协作与最小架构",
+      "subtitle": "确定性秩序与专业智能",
+      "diagram": "Workflow、Coding、Testing、Review、Adapter、证据与门禁；按需引入 A2A。",
+      "takeaway": "能以能力组合解决的问题，不急于拆主体。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "08",
+      "template": "principles",
+      "title": "多 Agent 协作 · 心法",
+      "subtitle": "独立提炼全章",
+      "diagram": "同道异职：共守其目标，各尽其所能。以问题决定分工，不为分工而创造主体。；分合有度：分以降低局部复杂，合以创造整体价值。分工之益，须大于协调之耗。；和而不同：共享事实与契约，保留独立判断。协作不以意见一致为真，而以证据相验为实。；众智归一：个体各司其职，整体有序收敛。不以局部之成代替全局之成，不以群智之名掩盖责任之缺。",
+      "takeaway": "各尽其智，合而成事。",
+      "image": null,
+      "status": "pending_generation"
+    }
+  ]
+}

@@ -170,3 +170,30 @@
 - 解读：以经过验证的改进推动持续成长。
 - 关联章节：[Agent 持续进化](../chapters/round-01/12-agent-evolution/lesson.md)
 - 课程归档：[章节精要](../chapters/round-01/12-agent-evolution/knowledge-cards/post.md)
+
+## 和而不同
+
+> 君子和而不同，小人同而不和。
+
+- 出处：《论语·子路》
+- 解读：共享目标与事实，保留独立判断。
+- 关联章节：[多 Agent 协作](../chapters/round-01/13-multi-agent-collaboration/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/13-multi-agent-collaboration/knowledge-cards/post.md)
+
+## 众力众智
+
+> 能用众力，则无敌于天下矣；能用众智，则无畏于圣人矣。
+
+- 出处：《三国志·吴书·吴主传》裴松之注引《吴录》
+- 解读：组织能力来自有效分工与协调。
+- 关联章节：[多 Agent 协作](../chapters/round-01/13-multi-agent-collaboration/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/13-multi-agent-collaboration/knowledge-cards/post.md)
+
+## 上下同欲
+
+> 上下同欲者胜。
+
+- 出处：《孙子兵法·谋攻篇》
+- 解读：共同目标与验收使协作收敛。
+- 关联章节：[多 Agent 协作](../chapters/round-01/13-multi-agent-collaboration/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/13-multi-agent-collaboration/knowledge-cards/post.md)

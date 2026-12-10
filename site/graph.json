@@ -481,6 +481,62 @@
       "description": "候选、独立验证、审核、发布、回滚。",
       "chapter": "12-agent-evolution",
       "level": 5
+    },
+    {
+      "id": "multi-agent",
+      "label": "Multi-Agent",
+      "name": "多 Agent 协作",
+      "description": "合理分工与协调形成组织能力。",
+      "level": 2,
+      "chapter": "13-multi-agent-collaboration"
+    },
+    {
+      "id": "subagent",
+      "label": "Subagent",
+      "name": "子智能体",
+      "description": "独立认知与子任务执行。",
+      "level": 3,
+      "chapter": "13-multi-agent-collaboration"
+    },
+    {
+      "id": "task-contract",
+      "label": "Task Contract",
+      "name": "任务契约",
+      "description": "目标、范围、输入、预算、成果和验收。",
+      "level": 4,
+      "chapter": "13-multi-agent-collaboration"
+    },
+    {
+      "id": "a2a",
+      "label": "A2A",
+      "name": "Agent2Agent",
+      "description": "独立 Agent 跨系统互操作。",
+      "level": 4,
+      "chapter": "13-multi-agent-collaboration"
+    },
+    {
+      "id": "collaboration-topology",
+      "label": "Topology",
+      "name": "协作拓扑",
+      "description": "顺序、中心、层级、对等、评审等组织方式。",
+      "level": 3,
+      "chapter": "13-multi-agent-collaboration"
+    },
+    {
+      "id": "handoff",
+      "label": "Handoff",
+      "name": "控制权移交",
+      "description": "将后续交互控制权交给另一主体。",
+      "level": 4,
+      "chapter": "13-multi-agent-collaboration"
+    },
+    {
+      "id": "coordination-cost",
+      "label": "Coordination Cost",
+      "name": "协调成本",
+      "description": "通信、同步、验证与治理损耗。",
+      "level": 5,
+      "chapter": "13-multi-agent-collaboration"
     }
   ],
   "edges": [
@@ -898,6 +954,56 @@
       "regression",
       "stability-plasticity",
       "保护"
+    ],
+    [
+      "agent",
+      "multi-agent",
+      "组织"
+    ],
+    [
+      "multi-agent",
+      "subagent",
+      "委派"
+    ],
+    [
+      "multi-agent",
+      "collaboration-topology",
+      "组织方式"
+    ],
+    [
+      "subagent",
+      "task-contract",
+      "约束"
+    ],
+    [
+      "multi-agent",
+      "a2a",
+      "互操作"
+    ],
+    [
+      "mcp",
+      "a2a",
+      "互补"
+    ],
+    [
+      "multi-agent",
+      "handoff",
+      "控制权"
+    ],
+    [
+      "collaboration-topology",
+      "coordination-cost",
+      "代价"
+    ],
+    [
+      "verification",
+      "task-contract",
+      "验收"
+    ],
+    [
+      "context",
+      "subagent",
+      "认知隔离"
     ]
   ]
 }

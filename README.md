@@ -20,9 +20,9 @@
 | 8. Coding Agent 与通用 Agent | [阅读](chapters/round-01/08-coding-general-agents/lesson.md) | [语料](chapters/round-01/08-coding-general-agents/knowledge-cards/cards.json) | 待生成 |
 | 9. 交互与长时任务 | [阅读](chapters/round-01/09-interaction-long-running/lesson.md) | [语料](chapters/round-01/09-interaction-long-running/knowledge-cards/cards.json) | 待生成 |
 | 10. Agent 评估工程 | [阅读](chapters/round-01/10-evaluation-engineering/lesson.md) | [语料](chapters/round-01/10-evaluation-engineering/knowledge-cards/cards.json) | 待生成 |
-
 | 11. 模型训练与能力边界 | [阅读](chapters/round-01/11-model-training-boundaries/lesson.md) | [语料](chapters/round-01/11-model-training-boundaries/knowledge-cards/cards.json) | 待生成 |
 | 12. Agent 持续进化 | [阅读](chapters/round-01/12-agent-evolution/lesson.md) | [语料](chapters/round-01/12-agent-evolution/knowledge-cards/cards.json) | 待生成 |
+| 13. 多 Agent 协作 | [阅读](chapters/round-01/13-multi-agent-collaboration/lesson.md) | [语料](chapters/round-01/13-multi-agent-collaboration/knowledge-cards/cards.json) | 待生成 |
 
 ## 视觉规范
 
@@ -32,7 +32,7 @@
 
 GitHub Pages 目标地址：https://fangfengxiang.github.io/agent-inner-cultivation/ （须启用 Pages 并成功部署后才可访问）。
 
-功能：三遍学习导航、前十二章教程/卡片语料、交互式概念图谱、82 道客观题及 23 道主观题、离线客观题评分、浏览器本地答题与错题本、公开作者复盘、知识检索、自定义 OpenAI-compatible AI 导师。
+功能：三遍学习导航、前十三章教程/卡片语料、交互式概念图谱、89 道客观题及 25 道主观题、离线客观题评分、浏览器本地答题与错题本、公开作者复盘、知识检索、自定义 OpenAI-compatible AI 导师。
 
 作者于 2026-12-08 明确授权自己的答题内容公开。网页可以展示现有公开复盘。其他读者的回答和 AI 点评保存在其浏览器，不自动上传 GitHub；主动调用 AI 导师时将当前主观题、回答与公开知识语料发送至自己配置的 API。
 
@@ -44,7 +44,7 @@ Node.js 22，无第三方 npm 依赖。执行 `npm test` 进行语法与数据�
 
 ## 当前状态
 
-前十二章教学正文、95 张卡片内容契约、复盘及原题题库已接入。图片尚未正式归档，网页诚实展示文字图解语料；第一章恢复历史教学整理稿；第二、三章为待原文核对的恢复稿，含新绘课堂 SVG。第四至八章已实际授课并完成客观题，各 7/7；主观题暂缓，卡片原图待生成。第九章已授课、答题待确认；第十章已完成客观题。第十一章已授课待答；第十二章客观题7/7。第二、三遍及第十三、十四章待建设。部署是否上线以 Actions 结果为准。
+前十三章教学正文、103 张卡片内容契约、复盘及原题题库已接入。图片尚未正式归档，网页诚实展示文字图解语料；第一章恢复历史教学整理稿；第二、三章为待原文核对的恢复稿，含新绘课堂 SVG。第四至八章已实际授课并完成客观题，各 7/7；主观题暂缓，卡片原图待生成。第九章已授课、答题待确认；第十章已完成客观题。第十一章已授课待答；第十二章客观题7/7。第十三章客观题7/7。第二、三遍及第十四章待建设。部署是否上线以 Actions 结果为准。
 
 ## AI 原生入口
 - [AGENTS.md](AGENTS.md)：仓库维护规范。
@@ -69,9 +69,9 @@ Node.js 22，无第三方 npm 依赖。执行 `npm test` 进行语法与数据�
 
 ## 学习进度
 
-已评定客观题累计 67/68（98.53%）；第九、十一章待答，不纳入成绩。第十二章7/7。正式卡片原图仍待上传验收。
+已评定客观题累计 74/75（98.67%）；第九、十一章待答，不纳入成绩。第十三章7/7。正式卡片原图仍待上传验收。
 
-主观题采用独立进度：前十二章共23道，5道已作答，18道待答或待补答；未答不计错题。
+主观题采用独立进度：前十三章共25道，5道已作答，20道待答或待补答；未答不计错题。
 
 ## 问道
 
@@ -86,3 +86,5 @@ Node.js 22，无第三方 npm 依赖。执行 `npm test` 进行语法与数据�
 第九、十章正文、原题、课堂 SVG 重绘与复盘已归档。新版卡片规则固定首图封面、尾图心法，数量自由；标题、正文与图片分开输出，心法独立研读整章提炼，不以中间图逐一总结。第九章未收到答题提交，网站显示待答。
 
 第十一、十二章各十二节课堂整理、课堂 SVG 重绘、完整原题、逐题评价与认知深化、章节总结、参考资料及卡片内容契约已归档。第十一章题解为依据课堂补充的标准解析，未伪造个人回答；第十二章复盘记录实际成绩。正式贴图号图片尚未生成验收。
+
+第十三章十三节实际课堂整理、十四张 SVG 重绘（含复盘图）、原题与逐题评价和认知深化已归档；静态站复用既有交卷机制。贴图号交付顺序为先图、再标题、最后正文。
