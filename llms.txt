@@ -42,6 +42,7 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 ## 问道
 - [高价值问题索引](inquiries/README.md): 忠实整理后的学习者提问、完整讨论、图解与后续复盘。
 - [知识工程与记忆工程是否都属于上下文工程？](inquiries/001-context-memory-knowledge/discussion.md): 广义和狭义上下文工程、信息生命周期及认知工程的抽象层级；三张 SVG 图解。
+- [系统提示词是 Agent 的灵魂吗？](inquiries/002-agent-soul-system-prompt/discussion.md): Agent 宪章、使命与能力、六大本质体系、七张 SVG 图解；课程讨论，待后续深化。
 - [结构化问题档案](inquiries.json): 从 Markdown 自动构建，供检索及 Agent 消费。
 
 ## 题目

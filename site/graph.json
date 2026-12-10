@@ -328,6 +328,15 @@
       "name": "领域能力",
       "description": "专业知识、业务口径、受控工具与授权契约。",
       "chapter": "08-coding-general-agents"
+    },
+    {
+      "id": "mission",
+      "label": "Mission",
+      "level": 1,
+      "name": "使命体系（课程讨论）",
+      "description": "以目标、价值原则与行为纲领定义行动方向。系统提示词是使命表达的重要载体，不是全部系统能力；参见问道002。",
+      "chapter": "01-agent-fundamentals",
+      "inquiry": "002-agent-soul-system-prompt"
     }
   ],
   "edges": [
@@ -615,6 +624,21 @@
       "domain-capability",
       "knowledge",
       "契约"
+    ],
+    [
+      "agent",
+      "mission",
+      "方向"
+    ],
+    [
+      "mission",
+      "prompt",
+      "表达"
+    ],
+    [
+      "mission",
+      "harness",
+      "落实约束"
     ]
   ]
 }

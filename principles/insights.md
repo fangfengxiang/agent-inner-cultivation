@@ -215,3 +215,21 @@
 - 解读：代码可动态组合能力，但不自动获得授权。
 - 关联章节：[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)
 - 课程归档：[章节精要](../chapters/round-01/08-coding-general-agents/knowledge-cards/post.md)
+
+## 道智法器
+
+> 道为纲，智为本，工程为体，实践为证。
+
+- 出处：问道002 · 课程点睛
+- 解读：系统提示词具有纲领性地位；模型、知识、工具、运行机制与验证协同形成 Agent 的整体特质。
+- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)
+- 课程归档：[问道002](../inquiries/002-agent-soul-system-prompt/discussion.md)
+
+## 原则与落实
+
+> 系统提示词表达原则，Harness 落实原则。
+
+- 出处：问道002 · 课程点睛
+- 解读：自然语言指导不能替代确定性授权、业务校验及执行控制。
+- 关联章节：[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)
+- 课程归档：[问道002](../inquiries/002-agent-soul-system-prompt/discussion.md)

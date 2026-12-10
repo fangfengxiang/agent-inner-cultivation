@@ -81,7 +81,7 @@ function graphView(){
  const levels=Array.from({length:levelCount},(_,i)=>graph.nodes.filter(n=>n.level===i)),positions={};levels.forEach((nodes,i)=>nodes.forEach((n,j)=>positions[n.id]={x:(j+1)*graphWidth/(nodes.length+1),y:45+i*105}));
  const S=(tag,attrs,text)=>{const x=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))x.setAttribute(k,v);if(text)x.textContent=text;return x};
  graph.edges.forEach(([a,b,l])=>{const x=positions[a],y=positions[b];svg.append(S('line',{x1:x.x,y1:x.y,x2:y.x,y2:y.y}),S('text',{x:(x.x+y.x)/2,y:(x.y+y.y)/2-4,'text-anchor':'middle',class:'edge-label'},l))});
- const detail=panel('概念详情');const render=n=>{detail.replaceChildren(el('h2',n.label+' · '+n.name),el('p',n.description),link('进入关联章节','#chapter/'+n.chapter,'btn'));svg.querySelectorAll('g').forEach(g=>g.classList.toggle('active',g.dataset.id===n.id))};
+ const detail=panel('概念详情');const render=n=>{detail.replaceChildren(el('h2',n.label+' · '+n.name),el('p',n.description),link('进入关联章节','#chapter/'+n.chapter,'btn'),...(n.inquiry?[link('阅读关联问道','#inquiry/'+n.inquiry)]:[]));svg.querySelectorAll('g').forEach(g=>g.classList.toggle('active',g.dataset.id===n.id))};
  graph.nodes.forEach(n=>{const {x,y}=positions[n.id],g=S('g',{tabindex:0,role:'button','aria-label':n.label+' '+n.name});g.dataset.id=n.id;g.append(S('rect',{x:x-70,y:y-20,width:140,height:40,rx:8,fill:'#dce2d1',stroke:'#657667'}),S('text',{x,y:y+5,'text-anchor':'middle'},n.label));g.onclick=()=>render(n);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();render(n)}};svg.append(g)});
  w.append(svg);p.append(w,el('small','图谱为课程概念关系整理，不代表严格本体模型。'));root.append(p,detail);render(graph.nodes[0])
 }
@@ -137,7 +137,7 @@ function principlesView(initial='all'){
     const a=el('article',null,kind==='engineering'?'principle-entry':'quote-entry');
     if(kind==='engineering')a.append(el('small',x.theme),el('h3',x.title),el('p',x.principle),el('p','工程实践：'+x.practice,'principle-practice'));
     else a.append(el('blockquote',x.quote),el('p','—— '+x.attribution,'meta'),el('p',x.meaning));
-    a.append(bar(...x.chapters.map(id=>link(chapter(id).title,'#chapter/'+id)),...(x.source?[link('课程归档',x.source)]:[])));p.append(a)
+    a.append(bar(...x.chapters.map(id=>link(chapter(id).title,'#chapter/'+id)),...(x.source?[x.source.startsWith('inquiries/')?link('阅读问道原文','#inquiry/'+x.source.split('/')[1]):link('课程归档',x.source)]:[])));p.append(a)
    });if(p.children.length>1){p.append(link('阅读 Markdown 原文','principles/'+kind+'.md'));list.append(p)}
   }
   if(!count)list.append(el('p','没有匹配的心法、名言或问题。'));

@@ -121,3 +121,11 @@
 - 原则：通用运行机制承载灵活组合，领域能力保证稳定业务契约。确定性逻辑固化，探索性逻辑受控动态执行。
 - 实践：财务 Agent 用领域工具保障正式指标计算，用受控代码完成临时分析和报告，不为架构形式额外拆分 Agent。
 - 关联章节：[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)
+
+## 宪章与制度
+
+- 分类：使命与运行控制
+- 原则：系统提示词以精简、稳定的方式表达使命与基本行为原则；知识方法独立供给，安全权限及确定性业务约束由工程落实，实际表现由评估检验。
+- 实践：业务 Agent 的系统提示词定义服务范围、核心判断标准及行为方向；领域口径、计算、授权与验收交给相应能力及确定性机制，依据真实任务评测优化。
+- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)
+- 讨论来源：[问道002](../inquiries/002-agent-soul-system-prompt/discussion.md)
