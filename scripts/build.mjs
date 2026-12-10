@@ -34,7 +34,7 @@ const chapters=catalog.chapters.map(c=>{
  });
  const post=read(join(root,'knowledge-cards/post.md')),review=read(join(root,'review.md')),lesson=read(join(root,'lesson.md'));
  assert.ok(lesson.trim(),'lesson.md is mandatory');
- const lessonDiagrams=[...new Set([...lesson.matchAll(/!\[[^\]]*\]\((diagrams\/[A-Za-z0-9._-]+\.svg)\)/g)].map(m=>m[1]))];
+ const lessonDiagrams=[...new Set([...(lesson+'\n'+review).matchAll(/!\[[^\]]*\]\((diagrams\/[A-Za-z0-9._-]+\.svg)\)/g)].map(m=>m[1]))];
  assert.ok(lessonDiagrams.length,'lesson requires diagrams');
  for(const d of lessonDiagrams){const src=join(root,d),dst=join(dist,root,d);assert.ok(existsSync(src),'missing lesson diagram '+src);mkdirSync(resolve(dst,'..'),{recursive:true});copyFileSync(src,dst)}
  const essayCount=quiz.questions.filter(q=>q.type==='essay').length;assert.ok(essayCount>0,'chapter must include subjective questions: '+c.id);if(c.authorEssayTotal!==undefined){assert.equal(c.authorEssayTotal,essayCount);assert.ok(Number.isInteger(c.authorEssayAnswered)&&c.authorEssayAnswered>=0&&c.authorEssayAnswered<=essayCount);assert.equal(c.authorEssayStatus==='answered',c.authorEssayAnswered===essayCount);}
