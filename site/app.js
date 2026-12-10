@@ -33,7 +33,7 @@ function home(){
  root.append(hero('Agent 内功心法','从概念到原理，从原理到系统性工程。'));
  const p=panel('三遍读书法');p.append(bar(...data.rounds.map((name,i)=>el('span',['第一遍','第二遍','第三遍'][i]+' · '+name+(i?'（待建设）':''),'tag'))),el('p','选择章节开始学习，完成知识图解后进入题目。个人答题与进度保存在本浏览器。'));
  root.append(p);
- const g=el('div',null,'grid');data.chapters.forEach((c,i)=>{const s=read('score:'+c.id,null);g.append(append(el('article',null,'card'),el('div','第 0'+(i+1)+' 章 · 第一遍','number'),el('h3',c.title),el('p',c.cards.cards[0].subtitle),el('p','作者客观题：'+c.authorScore.correct+'/'+c.authorScore.total+(c.authorEssayTotal?' · 作者主观题：'+c.authorEssayAnswered+'/'+c.authorEssayTotal+(c.authorEssayStatus==='deferred'?'（待补答）':''):'')+' · '+(s?'你的成绩：'+s.correct+'/'+s.total:'尚未提交本地答题'),'meta'),bar(link('章节学习','#chapter/'+c.id,'btn'),link('题目','#quiz/'+c.id),link('学习复盘','#review/'+c.id))))});
+ const g=el('div',null,'grid');data.chapters.forEach((c,i)=>{const s=read('score:'+c.id,null);g.append(append(el('article',null,'card'),el('div','第 '+String(i+1).padStart(2,'0')+' 章 · 第一遍','number'),el('h3',c.title),el('p',c.cards.cards[0].subtitle),el('p','作者客观题：'+(c.authorScore?c.authorScore.correct+'/'+c.authorScore.total:'待答')+(c.authorEssayTotal?' · 作者主观题：'+c.authorEssayAnswered+'/'+c.authorEssayTotal+(c.authorEssayStatus==='deferred'?'（待补答）':''):'')+' · '+(s?'你的成绩：'+s.correct+'/'+s.total:'尚未提交本地答题'),'meta'),bar(link('章节学习','#chapter/'+c.id,'btn'),link('题目','#quiz/'+c.id),link('学习复盘','#review/'+c.id))))});
  data.planned.forEach(c=>g.append(append(el('article',null,'card'),el('h3',c.title),el('p','待建设 · 尚未归档'))));root.append(g);
 }
 function openGallery(images,index){
@@ -116,7 +116,7 @@ function reviewView(c){root.append(hero('公开学习复盘 · '+c.title,'作者
 function mistakes(){
  root.append(hero('错题本与认知纠偏','个人练习保存在本地，作者公开复盘作为学习案例。'));
  const p=panel('我的错题');const wrong=Object.values(read('wrong',{}));if(!wrong.length)p.append(el('p','尚无本地错题，完成客观题后自动记录。'));wrong.forEach(w=>p.append(append(el('article',null,'card'),el('h3',w.question),el('p','你的选择 '+w.chosen+' · 正确 '+w.answer+' · '+(w.resolved?'已复测正确':'待复测')),link('回到本章练习','#quiz/'+w.chapter))));root.append(p);
- const a=panel('作者公开错题与认知盲区');data.chapters.forEach(c=>{const s=c.review.match(/^## [^\n]*(?:错题本与认知纠偏)[^\n]*\n[\s\S]*?(?=\n## |$)/m);a.append(el('h3',c.title+' · '+c.authorScore.correct+'/'+c.authorScore.total),s?markdown(s[0]):el('p','详见本章复盘。'),link('完整复盘与复测题','#review/'+c.id))});root.append(a)
+ const a=panel('作者公开错题与认知盲区');data.chapters.forEach(c=>{const s=c.review.match(/^## [^\n]*(?:错题本与认知纠偏)[^\n]*\n[\s\S]*?(?=\n## |$)/m);a.append(el('h3',c.title+' · '+(c.authorScore?c.authorScore.correct+'/'+c.authorScore.total:'待答')),s?markdown(s[0]):el('p','详见本章复盘。'),link('完整复盘与复测题','#review/'+c.id))});root.append(a)
 }
 function principlesView(initial='all'){
  root.append(hero('心法','由术入道 · 工程思想与名言'));

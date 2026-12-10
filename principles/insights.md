@@ -233,3 +233,39 @@
 - 解读：自然语言指导不能替代确定性授权、业务校验及执行控制。
 - 关联章节：[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)
 - 课程归档：[问道002](../inquiries/002-agent-soul-system-prompt/discussion.md)
+
+## 连接与运行
+
+> 流式解决如何观察，异步解决如何运行。
+
+- 出处：第九章 · 课程点睛
+- 解读：区分反馈协议和任务生命周期。
+- 关联章节：[交互与长时任务](../chapters/round-01/09-interaction-long-running/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/09-interaction-long-running/knowledge-cards/post.md)
+
+## 持续服务
+
+> 持续服务，不等于持续推理。
+
+- 出处：第九章 · 课程点睛
+- 解读：通过事件系统按需唤醒智能。
+- 关联章节：[交互与长时任务](../chapters/round-01/09-interaction-long-running/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/09-interaction-long-running/knowledge-cards/post.md)
+
+## 评估与价值
+
+> 评估不是给智能打分，而是让智能的价值、边界与进步能够被证明。
+
+- 出处：第十章 · 课程点睛
+- 解读：建立证据驱动的系统改进闭环。
+- 关联章节：[Agent 评估工程](../chapters/round-01/10-evaluation-engineering/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/10-evaluation-engineering/knowledge-cards/post.md)
+
+## 能力与稳定性
+
+> 能做到，与能稳定做到，是两种不同的系统能力。
+
+- 出处：第十章 · 课程点睛
+- 解读：重复试次区分潜力与稳定性。
+- 关联章节：[Agent 评估工程](../chapters/round-01/10-evaluation-engineering/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/10-evaluation-engineering/knowledge-cards/post.md)

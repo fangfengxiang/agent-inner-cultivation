@@ -4,7 +4,7 @@
 
 Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 
-目前第一遍前八章已有教程、课堂图解、题目、卡片内容契约及学习复盘。第四至八章源自已实际授课内容；客观题各 7/7，主观题各两道待补答，正式卡片原图待生成。第一章恢复旧教学整理稿，第二、三章为待核对的教学恢复稿，正式知识卡片图片仍有缺口；第二、三遍尚未建设。按需读取相关章节，区分知识正文与学员作答，答案索引不应在独立测试前主动展示。
+目前第一遍前十章已有教程、课堂图解、题目、卡片内容契约及学习复盘。第四至八章源自已实际授课内容；客观题各 7/7，主观题各两道待补答，正式卡片原图待生成。第一章恢复旧教学整理稿，第二、三章为待核对的教学恢复稿，正式知识卡片图片仍有缺口；第九章答题待确认，第十章客观题7/7，主观题待补答。第十一至十四章及第二、三遍尚未建设。按需读取相关章节，区分知识正文与学员作答，答案索引不应在独立测试前主动展示。
 
 ## Agent 入口
 - [课程维护规范](AGENTS.md): Coding Agent 的协作契约。
@@ -33,6 +33,11 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [Coding Agent 与通用 Agent](chapters/round-01/08-coding-general-agents/lesson.md): 实际课堂教程及图解。
 - [Coding Agent 与通用 Agent · 知识卡片](chapters/round-01/08-coding-general-agents/knowledge-cards/cards.json): 八张内容契约，正式图片待生成。
 
+- [交互与长时任务](chapters/round-01/09-interaction-long-running/lesson.md): 实际课堂整理与图解。
+- [交互与长时任务 · 知识卡片](chapters/round-01/09-interaction-long-running/knowledge-cards/cards.json): 首封面尾心法，数量按内容决定。
+- [Agent 评估工程](chapters/round-01/10-evaluation-engineering/lesson.md): 实际课堂整理与图解。
+- [Agent 评估工程 · 知识卡片](chapters/round-01/10-evaluation-engineering/knowledge-cards/cards.json): 首封面尾心法，数量按内容决定。
+
 ## 心法
 - [工程心法](principles/engineering.md): 跨章节工程原则与实践。
 - [经典名言](principles/classics.md): 引文出处与课程解读。
@@ -59,6 +64,9 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 
 - [Coding Agent 与通用 Agent · 题库](chapters/round-01/08-coding-general-agents/quiz.json): 原课堂七道客观题、两道待补答主观题。
 
+- [交互与长时任务 · 题库](chapters/round-01/09-interaction-long-running/quiz.json): 七道客观题及两道主观题。
+- [Agent 评估工程 · 题库](chapters/round-01/10-evaluation-engineering/quiz.json): 七道客观题及两道主观题。
+
 ## Optional
 - [Agent 的本质 · 公开复盘](chapters/round-01/01-agent-fundamentals/review.md): 作者授权公开的回答、认知纠偏与复测记录。
 - [上下文工程 · 公开复盘](chapters/round-01/02-context-engineering/review.md): 作者授权公开的回答、认知纠偏与复测记录。
@@ -68,5 +76,7 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [反思与自我纠正 · 公开复盘](chapters/round-01/06-reflection-correction/review.md): 实际答题与逐题评价。
 - [Harness 工程 · 公开复盘](chapters/round-01/07-harness-engineering/review.md): 真实回答、逐题评价与待补答状态。
 - [Coding Agent 与通用 Agent · 公开复盘](chapters/round-01/08-coding-general-agents/review.md): 真实回答、逐题评价与待补答状态。
+- [交互与长时任务 · 复盘](chapters/round-01/09-interaction-long-running/review.md): 真实作答或待答状态。
+- [Agent 评估工程 · 复盘](chapters/round-01/10-evaluation-engineering/review.md): 真实作答或待答状态。
 - [视觉规范](design-system/README.md): 统一卡片设计系统。
 - [源代码](https://github.com/fangfengxiang/agent-inner-cultivation): 构建与维护。

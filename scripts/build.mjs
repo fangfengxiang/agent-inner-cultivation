@@ -10,7 +10,7 @@ const dist='dist';rmSync(dist,{recursive:true,force:true});mkdirSync(dist,{recur
 for(const file of ['index.html','style.css','app.js','graph.json'])copyFileSync(join('site',file),join(dist,file));
 const chapters=catalog.chapters.map(c=>{
  const root=c.path,cards=json(join(root,'knowledge-cards/cards.json')),quiz=json(join(root,'quiz.json'));
- assert.equal(cards.cards.length,8,'eight card contracts required');assert.equal(new Set(cards.cards.map(x=>x.id)).size,8);
+ assert.ok(Array.isArray(cards.cards)&&cards.cards.length>=2,'cover and final principles card required');assert.equal(new Set(cards.cards.map(x=>x.id)).size,cards.cards.length);assert.equal(cards.cards[0].template,'cover');assert.equal(cards.cards.at(-1).template,'principles');assert.ok(cards.cards.slice(1,-1).every(x=>x.template==='diagram'),'middle cards must be diagrams');
  assert.equal(new Set(quiz.questions.map(q=>q.id)).size,quiz.questions.length);
  quiz.questions.forEach(q=>{assert.ok(q.question);if(q.type==='choice'){assert.equal(q.options.length,4);assert.match(q.answer,/^[ABCD]$/)}else assert.equal(q.type,'essay')});
  cards.cards=cards.cards.map(card=>{
@@ -38,7 +38,7 @@ const chapters=catalog.chapters.map(c=>{
  assert.ok(lessonDiagrams.length,'lesson requires diagrams');
  for(const d of lessonDiagrams){const src=join(root,d),dst=join(dist,root,d);assert.ok(existsSync(src),'missing lesson diagram '+src);mkdirSync(resolve(dst,'..'),{recursive:true});copyFileSync(src,dst)}
  const essayCount=quiz.questions.filter(q=>q.type==='essay').length;assert.ok(essayCount>0,'chapter must include subjective questions: '+c.id);if(c.authorEssayTotal!==undefined){assert.equal(c.authorEssayTotal,essayCount);assert.ok(Number.isInteger(c.authorEssayAnswered)&&c.authorEssayAnswered>=0&&c.authorEssayAnswered<=essayCount);assert.equal(c.authorEssayStatus==='answered',c.authorEssayAnswered===essayCount);}
- const keys=quiz.questions.filter(q=>q.type==='choice').map(q=>q.answer);assert.equal(keys.length,c.authorScore.total);assert.equal(c.authorChoices.filter((a,i)=>a===keys[i]).length,c.authorScore.correct);
+ const keys=quiz.questions.filter(q=>q.type==='choice').map(q=>q.answer);if(c.authorObjectiveStatus==='pending'){assert.equal(c.authorScore,null);assert.equal(c.authorChoices.length,0)}else{assert.equal(keys.length,c.authorScore.total);assert.equal(c.authorChoices.length,keys.length);assert.equal(c.authorChoices.filter((a,i)=>a===keys[i]).length,c.authorScore.correct)}
  return {...c,cards,quiz,post,review,lesson,lessonDiagrams};
 });
 const ids=new Set(graph.nodes.map(n=>n.id));graph.edges.forEach(([a,b])=>{assert.ok(ids.has(a)&&ids.has(b))});graph.nodes.forEach(n=>assert.ok(chapters.some(c=>c.id===n.chapter)));

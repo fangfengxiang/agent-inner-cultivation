@@ -173,17 +173,44 @@
       "authorEssayStatus": "deferred",
       "authorEssayTotal": 2,
       "authorEssayAnswered": 0
+    },
+    {
+      "id": "09-interaction-long-running",
+      "title": "交互与长时任务",
+      "path": "chapters/round-01/09-interaction-long-running",
+      "round": 1,
+      "authorScore": null,
+      "authorObjectiveStatus": "pending",
+      "authorChoices": [],
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 0
+    },
+    {
+      "id": "10-evaluation-engineering",
+      "title": "Agent 评估工程",
+      "path": "chapters/round-01/10-evaluation-engineering",
+      "round": 1,
+      "authorScore": {
+        "correct": 7,
+        "total": 7
+      },
+      "authorObjectiveStatus": "graded",
+      "authorChoices": [
+        "C",
+        "B",
+        "D",
+        "A",
+        "C",
+        "B",
+        "D"
+      ],
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 0
     }
   ],
   "planned": [
-    {
-      "title": "交互与长时任务",
-      "round": 1
-    },
-    {
-      "title": "Agent 评估工程",
-      "round": 1
-    },
     {
       "title": "模型训练与能力边界",
       "round": 1

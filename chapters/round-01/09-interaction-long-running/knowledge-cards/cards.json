@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "chapter": "09",
+  "title": "交互与长时任务",
+  "style": "design-system/v1",
+  "contentProvenance": "依据完整章节独立选取图解；首封面尾心法，数量按内容决定。正式图面待制作验收。",
+  "imageStatus": "pending_generation",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "交互与长时任务",
+      "subtitle": "跨越时间与中断",
+      "diagram": "对话→任务→持续协作。",
+      "takeaway": "连接可断，环境可换，任务可续。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "三个独立生命周期",
+      "subtitle": "连接、运行、执行环境",
+      "diagram": "Connection、Run、Worker 时间轴。",
+      "takeaway": "交运分离。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "HTTP 与 SSE 事件流",
+      "subtitle": "命令与反馈",
+      "diagram": "HTTP 提交、事件游标重放、快照恢复。",
+      "takeaway": "进展是运行事实的投影。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "任务领域模型与状态机",
+      "subtitle": "可恢复的运行",
+      "diagram": "Session、Run、Task、Event、Checkpoint、Artifact；状态转换、幂等恢复。",
+      "takeaway": "恢复不等于重跑。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "人在回路与事件驱动",
+      "subtitle": "按需唤醒",
+      "diagram": "持久审批、授权有效性、事件去重与唤醒。",
+      "takeaway": "持续服务不等于持续推理。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "企业长任务工作台",
+      "subtitle": "最小闭环",
+      "diagram": "工作台、Run Manager、成熟 Harness、状态与证据。",
+      "takeaway": "先持续完成，再规模化。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "07",
+      "template": "principles",
+      "title": "交互与长时任务 · 心法",
+      "subtitle": "从完整章节提炼",
+      "diagram": "以事为本：任务是协作载体；以态续行：连接与环境变化不丢失任务；应事而动：以事件与关键人类决策驱动；行远有终：进退受目标、授权、预算和证据约束。",
+      "takeaway": "动静有时，进退有序，行远有终。",
+      "image": null,
+      "status": "pending_generation"
+    }
+  ]
+}

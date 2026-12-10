@@ -107,3 +107,30 @@
 - 解读：课程借用：通用原理服务不同领域。
 - 关联章节：[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)
 - 课程归档：[章节精要](../chapters/round-01/08-coding-general-agents/knowledge-cards/post.md)
+
+## 慎终如始
+
+> 慎终如始，则无败事。
+
+- 出处：《道德经》第六十四章
+- 解读：长任务须保留目标与终止验收。
+- 关联章节：[交互与长时任务](../chapters/round-01/09-interaction-long-running/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/09-interaction-long-running/knowledge-cards/post.md)
+
+## 权度
+
+> 权，然后知轻重；度，然后知长短。
+
+- 出处：《孟子·梁惠王上》
+- 解读：建立合理尺度再评价表现。
+- 关联章节：[Agent 评估工程](../chapters/round-01/10-evaluation-engineering/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/10-evaluation-engineering/knowledge-cards/post.md)
+
+## 观其行
+
+> 听其言而观其行。
+
+- 出处：《论语·公冶长》
+- 解读：依据实际行为和结果而非语言判断。
+- 关联章节：[Agent 评估工程](../chapters/round-01/10-evaluation-engineering/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/10-evaluation-engineering/knowledge-cards/post.md)

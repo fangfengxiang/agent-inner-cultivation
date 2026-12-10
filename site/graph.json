@@ -337,6 +337,70 @@
       "description": "以目标、价值原则与行为纲领定义行动方向。系统提示词是使命表达的重要载体，不是全部系统能力；参见问道002。",
       "chapter": "01-agent-fundamentals",
       "inquiry": "002-agent-soul-system-prompt"
+    },
+    {
+      "id": "run",
+      "label": "Run",
+      "name": "任务运行",
+      "description": "独立于交互连接的持久任务运行实例。",
+      "chapter": "09-interaction-long-running",
+      "level": 3
+    },
+    {
+      "id": "event-log",
+      "label": "Event Log",
+      "name": "事件日志",
+      "description": "持久化运行事实，支持游标重放。",
+      "chapter": "09-interaction-long-running",
+      "level": 4
+    },
+    {
+      "id": "checkpoint",
+      "label": "Checkpoint",
+      "name": "检查点",
+      "description": "结合真实业务状态恢复任务。",
+      "chapter": "09-interaction-long-running",
+      "level": 4
+    },
+    {
+      "id": "hitl",
+      "label": "HITL",
+      "name": "人在回路",
+      "description": "关键决策节点的人工确认及受控恢复。",
+      "chapter": "09-interaction-long-running",
+      "level": 3
+    },
+    {
+      "id": "eval-harness",
+      "label": "Eval Harness",
+      "name": "测评运行体系",
+      "description": "控制实验环境、重复试次、采集及评分。",
+      "chapter": "10-evaluation-engineering",
+      "level": 3
+    },
+    {
+      "id": "outcome",
+      "label": "Outcome",
+      "name": "真实结果",
+      "description": "外部业务状态及可验证产物，而非仅回答。",
+      "chapter": "10-evaluation-engineering",
+      "level": 4
+    },
+    {
+      "id": "grader",
+      "label": "Grader",
+      "name": "评估器",
+      "description": "程序断言、模型评价、人工校准。",
+      "chapter": "10-evaluation-engineering",
+      "level": 4
+    },
+    {
+      "id": "regression",
+      "label": "Regression",
+      "name": "回归评估",
+      "description": "防止已经具备的重要能力退化。",
+      "chapter": "10-evaluation-engineering",
+      "level": 5
     }
   ],
   "edges": [
@@ -639,6 +703,46 @@
       "mission",
       "harness",
       "落实约束"
+    ],
+    [
+      "session",
+      "run",
+      "运行"
+    ],
+    [
+      "run",
+      "event-log",
+      "记录"
+    ],
+    [
+      "run",
+      "checkpoint",
+      "恢复"
+    ],
+    [
+      "policy",
+      "hitl",
+      "审批"
+    ],
+    [
+      "evaluation",
+      "eval-harness",
+      "实验"
+    ],
+    [
+      "eval-harness",
+      "outcome",
+      "证据"
+    ],
+    [
+      "eval-harness",
+      "grader",
+      "评价"
+    ],
+    [
+      "evaluation",
+      "regression",
+      "保护能力"
     ]
   ]
 }

@@ -42,14 +42,14 @@
 - 分类：反馈控制
 - 原则：行动后观察结果、检查证据、调整下一步，并依据验收条件停止。
 - 实践：代码修改后的测试结果应驱动下一步，而不是把执行成功等同于任务成功。
-- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)、[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)
+- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)、[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)、[Agent 评估工程](../chapters/round-01/10-evaluation-engineering/lesson.md)
 
 ## 事实有据
 
 - 分类：知识治理
 - 原则：记忆有择，知识有界；记录来源、适用范围、版本和业务有效期，以真实任务验证价值。
 - 实践：历史报表使用相应有效期的指标口径，不混用新旧规则。
-- 关联章节：[记忆与知识工程](../chapters/round-01/03-memory-knowledge/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)
+- 关联章节：[记忆与知识工程](../chapters/round-01/03-memory-knowledge/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)、[Agent 评估工程](../chapters/round-01/10-evaluation-engineering/lesson.md)
 
 ## 接口有契
 
@@ -63,7 +63,7 @@
 - 分类：目标控制
 - 原则：先确定目标与验收条件，允许依据证据改变路径，不擅自变更目标或授权。
 - 实践：Coding Agent 发现真正问题在其他文件时调整计划，超出授权范围重新确认。
-- 关联章节：[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)
+- 关联章节：[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)、[Agent 评估工程](../chapters/round-01/10-evaluation-engineering/lesson.md)
 
 ## 依赖为序
 
@@ -77,7 +77,7 @@
 - 分类：运行控制
 - 原则：计划由智能提出，任务状态、权限、预算、停止条件由工程系统维护；宏观有序，微观自主。
 - 实践：确定性工作流组织交付阶段，动态编排阶段内部任务，局部 Agent Loop 解决不确定性。
-- 关联章节：[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)、[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)
+- 关联章节：[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)、[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[交互与长时任务](../chapters/round-01/09-interaction-long-running/lesson.md)
 
 ## 资产与视图
 
@@ -99,7 +99,7 @@
 - 分类：经验验证
 - 原则：反思形成的经验先作为候选，经审核、复测和后续复用效果评估后再纳入长期资产；反思受预算与停止条件约束。
 - 实践：Coding Agent 的失败经验形成 Skill 变更，必须通过回归测试及后续任务评估，避免固化未经验证的规则。
-- 关联章节：[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)
+- 关联章节：[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)、[Agent 评估工程](../chapters/round-01/10-evaluation-engineering/lesson.md)
 
 ## 环境可读
 
@@ -129,3 +129,17 @@
 - 实践：业务 Agent 的系统提示词定义服务范围、核心判断标准及行为方向；领域口径、计算、授权与验收交给相应能力及确定性机制，依据真实任务评测优化。
 - 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)
 - 讨论来源：[问道002](../inquiries/002-agent-soul-system-prompt/discussion.md)
+
+## 交运分离
+
+- 分类：持久化运行
+- 原则：交互连接、任务运行与执行环境独立管理，以运行状态和外部真实事实维持任务连续性。
+- 实践：SSE 断线只恢复事件；Worker 崩溃按检查点、幂等键与业务状态恢复；审批持久等待。
+- 关联章节：[交互与长时任务](../chapters/round-01/09-interaction-long-running/lesson.md)
+
+## 以值立尺
+
+- 分类：价值与评价
+- 原则：先定义真实价值与验收标准，再选择度量方式；必要业务及安全边界不可被高分补偿，度量不可代替价值。
+- 实践：预约测评核对真实订单状态；设置权限门禁后比较质量、效率及成本，留出测试防止过拟合指标。
+- 关联章节：[Agent 评估工程](../chapters/round-01/10-evaluation-engineering/lesson.md)

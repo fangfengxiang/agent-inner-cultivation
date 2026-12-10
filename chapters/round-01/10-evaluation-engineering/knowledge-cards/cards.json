@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "chapter": "10",
+  "title": "Agent 评估工程",
+  "style": "design-system/v1",
+  "contentProvenance": "依据完整章节独立选取图解；首封面尾心法，数量按内容决定。正式图面待制作验收。",
+  "imageStatus": "pending_generation",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "Agent 评估工程",
+      "subtitle": "以事实证其能",
+      "diagram": "期望、实际、评价与改进。",
+      "takeaway": "以实证智，以证求进。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "Output 与 Outcome",
+      "subtitle": "真实业务验收",
+      "diagram": "语言回答与实际状态对照；预约案例。",
+      "takeaway": "声称成功不等于真实成功。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "三类评估器",
+      "subtitle": "确定性与语义结合",
+      "diagram": "程序、模型、人工，校准评价器。",
+      "takeaway": "评估器自身也需要验证。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "能力与稳定性",
+      "subtitle": "pass@k 与 pass^k",
+      "diagram": "独立概率曲线：80% 单次，三次99.2%与51.2%。",
+      "takeaway": "能做到与稳定做到不同。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "数据集与证据",
+      "subtitle": "真实风险覆盖",
+      "diagram": "正常、边界、歧义、异常、对抗、历史错题；Trace 与归因。",
+      "takeaway": "轨迹提供线索，实验验证因果。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "Skill A/B 测评",
+      "subtitle": "验证边际价值",
+      "diagram": "同任务、固定变量、独立试次、有无 Skill 对照。",
+      "takeaway": "不以文档质量代替任务表现。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "Gate 与 Score",
+      "subtitle": "约束与多目标优化",
+      "diagram": "安全及核心正确性门禁；合格后比较质量、成本。",
+      "takeaway": "硬性约束不可补偿。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "08",
+      "template": "diagram",
+      "title": "评估平台与持续进化",
+      "subtitle": "证据驱动闭环",
+      "diagram": "数据集、Runner、Evaluator、证据、报告、回归。",
+      "takeaway": "评估是价值的观测手段。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "09",
+      "template": "principles",
+      "title": "Agent 评估工程 · 心法",
+      "subtitle": "独立研读整章提炼",
+      "diagram": "以值立尺：先明所求之价值，再立衡量之尺度。不可让容易度量的指标，取代真正重要的目标。；循实求真：不以言辞论成败，不以表象断因果。以真实行为与客观结果检验系统。；以界衡优：先守不可逾越的边界，再追求质量、效率与成本之间的最优取舍。；以证求进：改进必须经过对照与验证。知其增益，察其代价，守其已有，方可称进。",
+      "takeaway": "以实证智，以证求进。",
+      "image": null,
+      "status": "pending_generation"
+    }
+  ]
+}
