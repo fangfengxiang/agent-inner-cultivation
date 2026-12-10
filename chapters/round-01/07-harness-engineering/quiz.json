@@ -11,7 +11,12 @@
         "专门用于存储向量的数据库",
         "一种新的模型训练算法"
       ],
-      "answer": "B"
+      "answer": "B",
+      "feedback": {
+        "evaluation": "Harness 是组织、承载和控制模型智能的运行工程系统。",
+        "deepening": "模型提供智能，Harness 将智能转化为可持续运行、可控制、可验证的系统能力。",
+        "source": "依据本章 review.md 逐题评价与认知深化整理"
+      }
     },
     {
       "id": "q2",
@@ -23,7 +28,12 @@
         "Agent Loop 是 Harness 的运行核心之一，但不是全部",
         "Harness 不需要运行循环"
       ],
-      "answer": "C"
+      "answer": "C",
+      "feedback": {
+        "evaluation": "Agent Loop 是 Harness 的运行核心之一，但不是全部。",
+        "deepening": "循环解决持续运行，Harness 还管理信息、能力、状态、环境与约束。",
+        "source": "依据本章 review.md 逐题评价与认知深化整理"
+      }
     },
     {
       "id": "q3",
@@ -35,7 +45,12 @@
         "每次压缩后重新开始整个任务",
         "无限增加系统提示词长度"
       ],
-      "answer": "A"
+      "answer": "A",
+      "feedback": {
+        "evaluation": "独立保存任务状态和必要运行历史，按需重建上下文。",
+        "deepening": "上下文窗口是认知资源限制，不应成为任务生命周期限制。",
+        "source": "依据本章 review.md 逐题评价与认知深化整理"
+      }
     },
     {
       "id": "q4",
@@ -47,7 +62,12 @@
         "只要工具描述足够详细，就不需要校验",
         "由确定性授权机制控制调用，隔离敏感凭证与执行环境"
       ],
-      "answer": "D"
+      "answer": "D",
+      "feedback": {
+        "evaluation": "由确定性授权机制控制调用，隔离敏感凭证与执行环境。",
+        "deepening": "提出行动不等于批准行动；决策、执行、授权职责应区分。",
+        "source": "依据本章 review.md 逐题评价与认知深化整理"
+      }
     },
     {
       "id": "q5",
@@ -59,7 +79,12 @@
         "AGENTS.md 可以代替运行时 Harness",
         "工程环境只影响人类工程师"
       ],
-      "answer": "B"
+      "answer": "B",
+      "feedback": {
+        "evaluation": "运行时 Harness 和环境侧 Harness 分别改善运行机制及工作环境，共同影响表现。",
+        "deepening": "改善运行机制之外，也能通过改造工作环境改善表现。",
+        "source": "依据本章 review.md 逐题评价与认知深化整理"
+      }
     },
     {
       "id": "q6",
@@ -71,7 +96,12 @@
         "复用成熟 Harness，验证业务闭环，再依据真实需求演进",
         "将所有业务确定性规则交给模型"
       ],
-      "answer": "C"
+      "answer": "C",
+      "feedback": {
+        "evaluation": "复用成熟 Harness，验证业务闭环，再依据真实需求演进。",
+        "deepening": "领域知识、业务能力、数据契约与验收标准是企业重要资产，不必重造底层。",
+        "source": "依据本章 review.md 逐题评价与认知深化整理"
+      }
     },
     {
       "id": "q7",
@@ -83,7 +113,12 @@
         "删除全部权限及验证机制",
         "每次升级都重写整个 Harness"
       ],
-      "answer": "A"
+      "answer": "A",
+      "feedback": {
+        "evaluation": "保留必要业务约束，重新测评并去除不再必要的补偿机制。",
+        "deepening": "必要约束长期存在，阶段性补偿应依据测评做减法。",
+        "source": "依据本章 review.md 逐题评价与认知深化整理"
+      }
     },
     {
       "id": "q8",

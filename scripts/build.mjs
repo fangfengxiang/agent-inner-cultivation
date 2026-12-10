@@ -7,12 +7,12 @@ import {loadInquiries} from './inquiries.mjs';
 const json=p=>JSON.parse(readFileSync(p,'utf8')),read=p=>readFileSync(p,'utf8');
 const catalog=json('site/catalog.json'),graph=json('site/graph.json');
 const dist='dist';rmSync(dist,{recursive:true,force:true});mkdirSync(dist,{recursive:true});
-for(const file of ['index.html','style.css','app.js','graph.json'])copyFileSync(join('site',file),join(dist,file));
+for(const file of ['index.html','style.css','app.js','assessment.js','graph.json'])copyFileSync(join('site',file),join(dist,file));
 const chapters=catalog.chapters.map(c=>{
  const root=c.path,cards=json(join(root,'knowledge-cards/cards.json')),quiz=json(join(root,'quiz.json'));
  assert.ok(Array.isArray(cards.cards)&&cards.cards.length>=2,'cover and final principles card required');assert.equal(new Set(cards.cards.map(x=>x.id)).size,cards.cards.length);assert.equal(cards.cards[0].template,'cover');assert.equal(cards.cards.at(-1).template,'principles');assert.ok(cards.cards.slice(1,-1).every(x=>x.template==='diagram'),'middle cards must be diagrams');
  assert.equal(new Set(quiz.questions.map(q=>q.id)).size,quiz.questions.length);
- quiz.questions.forEach(q=>{assert.ok(q.question);if(q.type==='choice'){assert.equal(q.options.length,4);assert.match(q.answer,/^[ABCD]$/)}else assert.equal(q.type,'essay')});
+ quiz.questions.forEach(q=>{assert.ok(q.question);if(q.type==='choice'){assert.equal(q.options.length,4);assert.match(q.answer,/^[ABCD]$/);for(const key of ['evaluation','deepening','source'])assert.ok(typeof q.feedback?.[key]==='string'&&q.feedback[key].trim(),'missing objective feedback '+c.id+':'+q.id+':'+key)}else assert.equal(q.type,'essay')});
  cards.cards=cards.cards.map(card=>{
   const candidate=card.imageCandidate; let relative=card.status==='approved'?card.image:null;
   if(candidate){

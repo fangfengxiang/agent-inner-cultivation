@@ -24,3 +24,5 @@ body.gallery-open{overflow:hidden}.lightbox{box-sizing:border-box;width:min(100v
 @media(max-width:640px){header nav{display:flex;flex-wrap:wrap;gap:6px 14px}header nav a{white-space:nowrap}}
 
 .principles-list{margin-top:20px}.principle-entry,.quote-entry{padding:18px 0;border-top:1px solid var(--line)}.principle-entry h3{margin:6px 0;font-size:24px}.principle-practice{background:var(--sage);padding:10px 14px;border-radius:3px}.quote-entry blockquote{font-size:clamp(20px,3vw,27px);font-weight:600;color:var(--ink);margin:5px 0 10px}.quote-entry .meta{margin:8px 0}.principles-list .bar{gap:6px}.principles-list .btn{font-size:12px;padding:6px 10px}
+
+.assessment-item{padding:20px 0;border-top:1px solid var(--line)}.assessment-item h3{font-size:clamp(17px,3vw,21px);line-height:1.55;margin:0 0 10px}.assessment-item h4{font-size:15px;color:var(--ink);margin:16px 0 5px}.assessment-item p{line-height:1.75;margin:6px 0}.assessment-deepening{background:var(--sage);border-left:3px solid var(--ink);padding:10px 14px;overflow-wrap:anywhere}.assessment-item.incorrect h3{color:#98503a}

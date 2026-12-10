@@ -11,7 +11,12 @@
         "生成尽可能详细的任务列表",
         "建立多 Agent 系统"
       ],
-      "answer": "B"
+      "answer": "B",
+      "feedback": {
+        "evaluation": "规划从目标、当前状态及约束出发，而不是已有工具或技术架构。",
+        "deepening": "规划是寻找可行路径，而不是创造复杂流程。",
+        "source": "依据本章 review.md 逐题评价与认知深化整理"
+      }
     },
     {
       "id": "q2",
@@ -23,7 +28,12 @@
         "Orchestrator 负责模型训练",
         "Planner 形成行动计划，Orchestrator 组织任务执行"
       ],
-      "answer": "D"
+      "answer": "D",
+      "feedback": {
+        "evaluation": "Planner 形成计划，Orchestrator 组织和调度执行。",
+        "deepening": "逻辑职责分离不代表必须拆分为独立服务或多个 Agent。",
+        "source": "依据本章 review.md 逐题评价与认知深化整理"
+      }
     },
     {
       "id": "q3",
@@ -35,7 +45,12 @@
         "全部任务一次性并行",
         "预先生成所有最终结果"
       ],
-      "answer": "A"
+      "answer": "A",
+      "feedback": {
+        "evaluation": "探索性任务后续行动高度依赖环境反馈，ReAct 更适合局部动态决策。",
+        "deepening": "全局先规划，局部采用 ReAct，可以组合。",
+        "source": "依据本章 review.md 逐题评价与认知深化整理"
+      }
     },
     {
       "id": "q4",
@@ -47,7 +62,12 @@
         "A → B 与 C 并行 → D",
         "先执行 D，再执行其他任务"
       ],
-      "answer": "C"
+      "answer": "C",
+      "feedback": {
+        "evaluation": "A 完成后 B 与 C 并行，D 等待二者完成。",
+        "deepening": "并行来自任务独立性，还需考虑资源冲突与执行约束。",
+        "source": "依据本章 review.md 逐题评价与认知深化整理"
+      }
     },
     {
       "id": "q5",
@@ -59,7 +79,12 @@
         "全部存放在系统提示词中",
         "只记录最终回答"
       ],
-      "answer": "B"
+      "answer": "B",
+      "feedback": {
+        "evaluation": "任务状态由运行系统显式维护，长任务需要持久化与恢复。",
+        "deepening": "计划可由模型生成，状态必须以真实运行事实为准。",
+        "source": "依据本章 review.md 逐题评价与认知深化整理"
+      }
     },
     {
       "id": "q6",
@@ -71,7 +96,12 @@
         "直接放弃整个任务",
         "在原有目标和授权边界内，根据证据重新规划"
       ],
-      "answer": "D"
+      "answer": "D",
+      "feedback": {
+        "evaluation": "依据新证据调整计划，不擅自扩大目标与授权。",
+        "deepening": "区分目标变更与路径变更，避免任务漂移。",
+        "source": "依据本章 review.md 逐题评价与认知深化整理"
+      }
     },
     {
       "id": "q7",
@@ -83,7 +113,12 @@
         "将所有业务状态和规则交给模型",
         "所有任务一律使用动态 DAG"
       ],
-      "answer": "A"
+      "answer": "A",
+      "feedback": {
+        "evaluation": "从简单工作流起步，实际需求驱动动态规划。",
+        "deepening": "自主性不是越高越好，复杂度服从实际价值。",
+        "source": "依据本章 review.md 逐题评价与认知深化整理"
+      }
     },
     {
       "id": "q8",
