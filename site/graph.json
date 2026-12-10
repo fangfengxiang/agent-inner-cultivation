@@ -401,6 +401,86 @@
       "description": "防止已经具备的重要能力退化。",
       "chapter": "10-evaluation-engineering",
       "level": 5
+    },
+    {
+      "id": "model-training",
+      "label": "Training",
+      "name": "模型训练",
+      "description": "预训练及后训练塑造参数能力。",
+      "chapter": "11-model-training-boundaries",
+      "level": 2
+    },
+    {
+      "id": "sft",
+      "label": "SFT",
+      "name": "监督微调",
+      "description": "通过示范优化行为倾向。",
+      "chapter": "11-model-training-boundaries",
+      "level": 3
+    },
+    {
+      "id": "rl",
+      "label": "RL",
+      "name": "强化学习",
+      "description": "依据奖励优化策略。",
+      "chapter": "11-model-training-boundaries",
+      "level": 3
+    },
+    {
+      "id": "test-time-compute",
+      "label": "Test-time Compute",
+      "name": "推理时计算",
+      "description": "运用模型与外部计算资源求解。",
+      "chapter": "11-model-training-boundaries",
+      "level": 3
+    },
+    {
+      "id": "model-routing",
+      "label": "Model Routing",
+      "name": "模型路由",
+      "description": "按任务难度、风险和能力需求分配预算。",
+      "chapter": "11-model-training-boundaries",
+      "level": 4
+    },
+    {
+      "id": "evolution",
+      "label": "Evolution",
+      "name": "持续进化",
+      "description": "跨任务可持续、可复用、可验证的能力改善。",
+      "chapter": "12-agent-evolution",
+      "level": 2
+    },
+    {
+      "id": "dreaming",
+      "label": "Dreaming",
+      "name": "离线整理",
+      "description": "回顾历史经历，提炼及治理候选认知资产。",
+      "chapter": "12-agent-evolution",
+      "level": 4
+    },
+    {
+      "id": "experience-distillation",
+      "label": "Experience Distillation",
+      "name": "经验蒸馏",
+      "description": "抽象规律并保留证据与适用边界。",
+      "chapter": "12-agent-evolution",
+      "level": 4
+    },
+    {
+      "id": "stability-plasticity",
+      "label": "Stability / Plasticity",
+      "name": "稳定性与可塑性",
+      "description": "兼顾新能力、回归保护及治理。",
+      "chapter": "12-agent-evolution",
+      "level": 5
+    },
+    {
+      "id": "evolution-governance",
+      "label": "Evolution Governance",
+      "name": "进化治理",
+      "description": "候选、独立验证、审核、发布、回滚。",
+      "chapter": "12-agent-evolution",
+      "level": 5
     }
   ],
   "edges": [
@@ -743,6 +823,81 @@
       "evaluation",
       "regression",
       "保护能力"
+    ],
+    [
+      "model",
+      "model-training",
+      "塑造"
+    ],
+    [
+      "model-training",
+      "sft",
+      "示范"
+    ],
+    [
+      "model-training",
+      "rl",
+      "反馈"
+    ],
+    [
+      "model",
+      "test-time-compute",
+      "发挥"
+    ],
+    [
+      "test-time-compute",
+      "model-routing",
+      "分配"
+    ],
+    [
+      "agent",
+      "evolution",
+      "成长"
+    ],
+    [
+      "reflection",
+      "evolution",
+      "经验"
+    ],
+    [
+      "memory",
+      "dreaming",
+      "整理"
+    ],
+    [
+      "evolution",
+      "dreaming",
+      "提炼"
+    ],
+    [
+      "evolution",
+      "experience-distillation",
+      "抽象"
+    ],
+    [
+      "experience-distillation",
+      "skill",
+      "复用"
+    ],
+    [
+      "evolution",
+      "stability-plasticity",
+      "平衡"
+    ],
+    [
+      "evaluation",
+      "evolution-governance",
+      "验证"
+    ],
+    [
+      "evolution",
+      "evolution-governance",
+      "治理"
+    ],
+    [
+      "regression",
+      "stability-plasticity",
+      "保护"
     ]
   ]
 }

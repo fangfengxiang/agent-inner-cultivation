@@ -269,3 +269,21 @@
 - 解读：重复试次区分潜力与稳定性。
 - 关联章节：[Agent 评估工程](../chapters/round-01/10-evaluation-engineering/lesson.md)
 - 课程归档：[章节精要](../chapters/round-01/10-evaluation-engineering/knowledge-cards/post.md)
+
+## 智能与工程
+
+> 模型训练塑造智能，Agent 工程成就智能，真实实践检验智能。
+
+- 出处：第十一章 · 课程点睛
+- 解读：内在智能与外部工程共同创造价值。
+- 关联章节：[模型训练与能力边界](../chapters/round-01/11-model-training-boundaries/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/11-model-training-boundaries/knowledge-cards/post.md)
+
+## 经历与能力
+
+> 真正的进化，不是把过去的一切带向未来，而是让未来拥有更好的解决问题的能力。
+
+- 出处：第十二章 · 课程点睛
+- 解读：以验证的成长代替资产和复杂度的单向增长。
+- 关联章节：[Agent 持续进化](../chapters/round-01/12-agent-evolution/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/12-agent-evolution/knowledge-cards/post.md)

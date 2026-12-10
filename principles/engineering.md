@@ -28,7 +28,7 @@
 - 分类：智能与确定性
 - 原则：模型负责处理不确定性，工程负责落实可确定的状态、预算、权限与校验。
 - 实践：调用次数、授权与业务计算交由确定性机制控制。
-- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)、[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)
+- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)、[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)、[模型训练与能力边界](../chapters/round-01/11-model-training-boundaries/lesson.md)
 
 ## 少而充分
 
@@ -42,14 +42,14 @@
 - 分类：反馈控制
 - 原则：行动后观察结果、检查证据、调整下一步，并依据验收条件停止。
 - 实践：代码修改后的测试结果应驱动下一步，而不是把执行成功等同于任务成功。
-- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)、[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)、[Agent 评估工程](../chapters/round-01/10-evaluation-engineering/lesson.md)
+- 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)、[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)、[Agent 评估工程](../chapters/round-01/10-evaluation-engineering/lesson.md)、[Agent 持续进化](../chapters/round-01/12-agent-evolution/lesson.md)
 
 ## 事实有据
 
 - 分类：知识治理
 - 原则：记忆有择，知识有界；记录来源、适用范围、版本和业务有效期，以真实任务验证价值。
 - 实践：历史报表使用相应有效期的指标口径，不混用新旧规则。
-- 关联章节：[记忆与知识工程](../chapters/round-01/03-memory-knowledge/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)、[Agent 评估工程](../chapters/round-01/10-evaluation-engineering/lesson.md)
+- 关联章节：[记忆与知识工程](../chapters/round-01/03-memory-knowledge/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)、[Agent 评估工程](../chapters/round-01/10-evaluation-engineering/lesson.md)、[Agent 持续进化](../chapters/round-01/12-agent-evolution/lesson.md)
 
 ## 接口有契
 
@@ -92,14 +92,14 @@
 - 分类：系统性反思
 - 原则：从结果追溯过程、认知与系统缺陷，以证据定位真实根因，在问题所在层次进行纠正。
 - 实践：利润分析错误分别检查计算工具、语义映射、指标口径及 Harness，而不是一律修改提示词。
-- 关联章节：[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)
+- 关联章节：[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)、[模型训练与能力边界](../chapters/round-01/11-model-training-boundaries/lesson.md)、[Agent 持续进化](../chapters/round-01/12-agent-evolution/lesson.md)
 
 ## 过而能学
 
 - 分类：经验验证
 - 原则：反思形成的经验先作为候选，经审核、复测和后续复用效果评估后再纳入长期资产；反思受预算与停止条件约束。
 - 实践：Coding Agent 的失败经验形成 Skill 变更，必须通过回归测试及后续任务评估，避免固化未经验证的规则。
-- 关联章节：[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)、[Agent 评估工程](../chapters/round-01/10-evaluation-engineering/lesson.md)
+- 关联章节：[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)、[Agent 评估工程](../chapters/round-01/10-evaluation-engineering/lesson.md)、[Agent 持续进化](../chapters/round-01/12-agent-evolution/lesson.md)
 
 ## 环境可读
 
@@ -113,7 +113,7 @@
 - 分类：动态极简工程
 - 原则：区分长期业务约束和阶段性模型补偿；以重新测评证明可删除机制，保留必要授权及验收边界。
 - 实践：模型升级后评测任务拆分、反思与压缩策略，不盲目保留或删除。
-- 关联章节：[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)
+- 关联章节：[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[模型训练与能力边界](../chapters/round-01/11-model-training-boundaries/lesson.md)、[Agent 持续进化](../chapters/round-01/12-agent-evolution/lesson.md)
 
 ## 通专相成
 

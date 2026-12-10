@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "chapter": "11",
+  "title": "模型训练与能力边界",
+  "style": "design-system/v1",
+  "contentProvenance": "完整章节提炼，首封面尾心法，中间按内容决定；正式图面待制作验收。",
+  "imageStatus": "pending_generation",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "模型训练与能力边界",
+      "subtitle": "知其所能，亦知其所不能",
+      "diagram": "模型能力与外部工程的关系。",
+      "takeaway": "智有所长，术有所用，道有所守。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "模型训练与后训练",
+      "subtitle": "从数据到参数能力",
+      "diagram": "预训练、持续预训练、SFT、偏好优化、RLVR；LoRA 是参数高效方法。",
+      "takeaway": "训练塑造能力，推理运用能力。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "学习发生在哪里",
+      "subtitle": "参数与外部资产",
+      "diagram": "上下文适应、外部经验、参数训练。",
+      "takeaway": "模型不变，Agent 也可以成长。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "训练时与推理时计算",
+      "subtitle": "计算的不同作用",
+      "diagram": "塑造能力 vs 运用能力；外部事实仍须获取。",
+      "takeaway": "思考不能凭空创造事实。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "能力边界与工程取舍",
+      "subtitle": "先定位真正瓶颈",
+      "diagram": "事实、方法、推理、执行、验证；选择知识、工具、模型及 Harness。",
+      "takeaway": "不求一器尽万法。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "快慢双系统",
+      "subtitle": "按任务分配智能资源",
+      "diagram": "路由、升级、共同授权与验证；成本与质量权衡。",
+      "takeaway": "智能资源与任务价值匹配。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "企业模型工程",
+      "subtitle": "先业务闭环，按需微调",
+      "diagram": "基线、工程优化、适配、灰度与回归。",
+      "takeaway": "核心认知资产跨模型复用。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "08",
+      "template": "principles",
+      "title": "模型训练与能力边界 · 心法",
+      "subtitle": "独立提炼全章",
+      "diagram": "知能明限：理解智能的潜力，也认识其局限。不以能力推测事实，不以自信代替证据。；内外相成：内在能力与外部知识、经验、工具及工程相互补充。不求一器尽万法。；因障施治：辨明真正的能力瓶颈，在问题所在的层次施以改进，以最小充分的代价创造价值。",
+      "takeaway": "智有所长，术有所用，道有所守。",
+      "image": null,
+      "status": "pending_generation"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "chapter": "12",
+  "title": "Agent 持续进化",
+  "style": "design-system/v1",
+  "contentProvenance": "完整章节提炼，首封面尾心法，中间按内容决定；正式图面待制作验收。",
+  "imageStatus": "pending_generation",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "Agent 持续进化",
+      "subtitle": "历事而得其知",
+      "diagram": "从经历、反思到可验证成长。",
+      "takeaway": "经历不等于经验，经验不等于能力。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "执行与进化双闭环",
+      "subtitle": "不同时间尺度的反馈",
+      "diagram": "当前任务行动与验证；跨任务提炼、验证、治理。",
+      "takeaway": "执行产生经验，进化改善执行。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "经验蒸馏与 Dreaming",
+      "subtitle": "从事实到可复用认知",
+      "diagram": "保留条件、来源与反例；在线执行与离线整理分离。",
+      "takeaway": "不把偶然当成规律。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "Skill 受控自进化",
+      "subtitle": "提出改进与批准改进分离",
+      "diagram": "经验、候选版本、A/B、回归、授权发布及回滚。",
+      "takeaway": "自我提出改进，独立验证改进。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "稳定性与可塑性",
+      "subtitle": "增益与回归保护",
+      "diagram": "新任务成功率、已有能力门禁、综合表现；学习并非只做加法。",
+      "takeaway": "纳新而不失其正。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "企业认知资产治理",
+      "subtitle": "经验归属与最小闭环",
+      "diagram": "日志、Markdown、Git、测评；语义层、工具、Skill、工单分层。",
+      "takeaway": "在真实问题所在层次改善系统。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "07",
+      "template": "principles",
+      "title": "Agent 持续进化 · 心法",
+      "subtitle": "独立提炼全章",
+      "diagram": "历事求理：不止于经历，不囿于成败。从个别事实探求共性规律，又以事实约束规律的适用边界。；损益有道：成长不只是增加能力，也在于去除错误与冗余。纳新而不失其正，守成而不滞于旧。；以证立新：新知、新法、新制皆须经实践检验。进化应当有据、有界、有序，而非任由系统自我改变。",
+      "takeaway": "由事入理，由理成法，因证而进。",
+      "image": null,
+      "status": "pending_generation"
+    }
+  ]
+}

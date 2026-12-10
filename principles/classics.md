@@ -87,7 +87,7 @@
 
 - 出处：《道德经》第四十八章
 - 解读：通过测评去除不再必要的复杂度。
-- 关联章节：[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)
+- 关联章节：[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[Agent 持续进化](../chapters/round-01/12-agent-evolution/lesson.md)
 - 课程归档：[章节精要](../chapters/round-01/07-harness-engineering/knowledge-cards/post.md)
 
 ## 善假于物
@@ -134,3 +134,39 @@
 - 解读：依据实际行为和结果而非语言判断。
 - 关联章节：[Agent 评估工程](../chapters/round-01/10-evaluation-engineering/lesson.md)
 - 课程归档：[章节精要](../chapters/round-01/10-evaluation-engineering/knowledge-cards/post.md)
+
+## 知之为知之
+
+> 知之为知之，不知为不知，是知也。
+
+- 出处：《论语·为政》
+- 解读：区分知识、推断与尚未获取的事实。
+- 关联章节：[模型训练与能力边界](../chapters/round-01/11-model-training-boundaries/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/11-model-training-boundaries/knowledge-cards/post.md)
+
+## 术业专攻
+
+> 闻道有先后，术业有专攻。
+
+- 出处：韩愈《师说》
+- 解读：根据能力边界组织专业分工。
+- 关联章节：[模型训练与能力边界](../chapters/round-01/11-model-training-boundaries/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/11-model-training-boundaries/knowledge-cards/post.md)
+
+## 自知者明
+
+> 知人者智，自知者明。
+
+- 出处：《道德经》第三十三章
+- 解读：以评估认识系统的能力与局限。
+- 关联章节：[模型训练与能力边界](../chapters/round-01/11-model-training-boundaries/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/11-model-training-boundaries/knowledge-cards/post.md)
+
+## 日日新
+
+> 苟日新，日日新，又日新。
+
+- 出处：《礼记·大学》引汤之盘铭
+- 解读：以经过验证的改进推动持续成长。
+- 关联章节：[Agent 持续进化](../chapters/round-01/12-agent-evolution/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/12-agent-evolution/knowledge-cards/post.md)

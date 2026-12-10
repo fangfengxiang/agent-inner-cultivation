@@ -208,17 +208,44 @@
       "authorEssayStatus": "deferred",
       "authorEssayTotal": 2,
       "authorEssayAnswered": 0
+    },
+    {
+      "id": "11-model-training-boundaries",
+      "title": "模型训练与能力边界",
+      "path": "chapters/round-01/11-model-training-boundaries",
+      "round": 1,
+      "authorScore": null,
+      "authorObjectiveStatus": "pending",
+      "authorChoices": [],
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 0
+    },
+    {
+      "id": "12-agent-evolution",
+      "title": "Agent 持续进化",
+      "path": "chapters/round-01/12-agent-evolution",
+      "round": 1,
+      "authorScore": {
+        "correct": 7,
+        "total": 7
+      },
+      "authorObjectiveStatus": "graded",
+      "authorChoices": [
+        "D",
+        "A",
+        "C",
+        "B",
+        "D",
+        "A",
+        "C"
+      ],
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 0
     }
   ],
   "planned": [
-    {
-      "title": "模型训练与能力边界",
-      "round": 1
-    },
-    {
-      "title": "Agent 持续进化",
-      "round": 1
-    },
     {
       "title": "多 Agent 协作",
       "round": 1
