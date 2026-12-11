@@ -202,3 +202,8 @@ python3 inquiries/005-agent-metric-query-engine/experiments/sqlite-metric-experi
 本轮核对公开资料：[Data Cube 原始研究报告](https://www.microsoft.com/en-us/research/publication/data-cube-a-relational-aggregation-operator-generalizing-group-by-cross-tab-and-sub-totals/)、[MetricFlow README](https://github.com/dbt-labs/metricflow)、[Cube 预聚合实践](https://cube.dev/blog/cube-cloud-deep-dive-mastering-pre-aggregations)、[Doris 4.x 异步物化视图概述](https://doris.apache.org/docs/4.x/query-acceleration/materialized-view/async-materialized-view/overview/)、[Anthropic Writing effective tools for AI agents](https://www.anthropic.com/research/writing-tools-for-agents)、[Power BI AI 准备](https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-prepare-data-ai)、[Genie 概念](https://docs.databricks.com/aws/en/genie-agents/concepts)、[Cortex Analyst 验证查询](https://docs.snowflake.com/en/user-guide/views-semantic/verified-query-repository)。未部署相关产品或完整审计源码。
 
 2026-12-12 专题重整，沿用课程 SVG 视觉规范；公开内容仅保留知识、原理、虚构示例、对照实验与开放问题，不收录非知识性对话或内部标识、真实数据、供应商非公开交流。旧版保留于 Git 历史。后续原理精研与融会贯通继续依据真实证据深化。
+
+
+## 专题衔接
+
+关于未来模型能力演进下 Data Agent 是否必要的进一步追问，独立研究于[问道006 · 面向未来智能的 Agent 架构](../006-future-intelligence-agent-boundaries/discussion.md)。问道005继续聚焦指标数据需求组织与确定性执行。
