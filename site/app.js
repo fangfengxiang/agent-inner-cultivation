@@ -35,7 +35,7 @@ const roundLabel=n=>roundNames[n-1]+' · '+data.rounds[n-1];
 const currentChapters=()=>roundChapters(data.chapters,activeRound);
 function roundSwitcher(view){
  const wrap=el('div',null,'round-switch');wrap.setAttribute('aria-label','学习轮次');
- for(const n of ROUND_NUMBERS){const list=roundChapters(data.chapters,n),a=link('',roundRoute(view,n),'round-tab');a.append(el('small',roundNames[n-1]),el('strong',data.rounds[n-1]),el('small',list.length?list.length+' 章已归档':data.roundDocuments?.[n]?.kind==='plan'?'规划讨论中':'尚未授课'));a.setAttribute('aria-current',String(activeRound===n));wrap.append(a)}return wrap;
+ for(const n of ROUND_NUMBERS){const list=roundChapters(data.chapters,n),a=link('',roundRoute(view,n),'round-tab');a.append(el('strong',data.rounds[n-1]),el('small',list.length?list.length+' 章已归档':data.roundDocuments?.[n]?.kind==='plan'?'课程设计中':'尚未授课'));a.setAttribute('aria-current',String(activeRound===n));wrap.append(a)}return wrap;
 }
 function chapterSelect(c,view){const s=el('select');s.setAttribute('aria-label','选择 '+roundLabel(c.round)+' 章节');roundChapters(data.chapters,c.round).forEach(x=>{const o=el('option',x.title);o.value=x.id;s.append(o)});s.value=c.id;s.onchange=()=>location.hash=view+'/'+s.value;return s}
 function roundDocLinks(n){const doc=data.roundDocuments?.[n];return doc?bar(link(doc.title,'#round-doc/round-'+n,'btn'),link('Markdown 原文',doc.path)):bar()}
