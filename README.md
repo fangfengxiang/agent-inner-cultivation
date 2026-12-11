@@ -29,7 +29,7 @@
 
 [Design System V1](design-system/README.md) · [课程维护规范](AGENTS.md)
 
-## 在线学习站
+## 课程网站
 
 GitHub Pages 目标地址：https://fangfengxiang.github.io/agent-inner-cultivation/ （须启用 Pages 并成功部署后才可访问）。
 

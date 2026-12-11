@@ -13,7 +13,7 @@ function link(text,href,cls='btn secondary'){const e=el('a',text,cls);e.href=hre
 function button(text,fn,cls=''){const e=el('button',text,cls);e.type='button';e.addEventListener('click',fn);return e}
 function panel(title){return append(el('section',null,'panel'),el('h2',title))}
 function bar(...c){return append(el('div',null,'bar'),...c)}
-function hero(title,sub){return append(el('section',null,'hero'),el('div','AGENT ENGINEERING / 开放学习站','eyebrow'),el('h1',title),el('p',sub))}
+function hero(title,sub){return append(el('section',null,'hero'),el('div','AGENT ENGINEERING','eyebrow'),el('h1',title),el('p',sub))}
 function notice(t){return el('p',t,'notice')}
 function markdown(src,chapter=null){
  const out=el('div',null,'md'),lines=src.split('\n');let i=0;
