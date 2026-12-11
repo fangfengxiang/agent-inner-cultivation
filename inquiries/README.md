@@ -12,7 +12,9 @@
 
 - [003 · 业务认知工程：从业务词典到企业语义层](003-business-cognition-semantics/discussion.md)：跨章专题；第一性原理、业界对标、语义投影、架构取舍与测评计划，待后续原理精研。
 
-- [004 · 数据能力工程：从业务认知到可信数据执行](004-data-capability-engineering/discussion.md)：跨章专题；Data Skill、Data Tool、Harness、Doris 与 DuckDB 的职责、取数契约及渐进式路线，待 Doris 实际表结构补充和验证。
+- [004 · 数据能力工程：从业务认知到可信数据执行](004-data-capability-engineering/discussion.md)：跨章专题；Data Skill、Data Tool、Harness、计算引擎的通用职责、取数契约及渐进式路线。
+
+- [005 · 面向 Agent 的语义化批量指标取数引擎：从 Doris 到可信指标消费](005-agent-metric-query-engine/discussion.md)：独立研究专题；脱敏现状、读时与发布时计算、业界对标、批量取数及实验，持续开放。
 
 每个问题独立目录，discussion.md 为唯一正文，diagrams/ 保存对应图解。构建自动发现目录并生成机器可读数据。网站「心法 → 问道」展示索引及完整讨论，不新增一级导航。
 
