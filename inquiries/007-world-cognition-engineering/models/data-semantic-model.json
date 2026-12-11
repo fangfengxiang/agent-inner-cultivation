@@ -1,0 +1,103 @@
+{
+  "name": "order-analysis",
+  "datasets": [
+    {
+      "name": "orders",
+      "source": "demo.orders",
+      "grain": "one row per order",
+      "primary_key": [
+        "order_id"
+      ],
+      "fields": [
+        "order_id",
+        "region",
+        "status",
+        "paid_at",
+        "total_minor"
+      ]
+    },
+    {
+      "name": "order_lines",
+      "source": "demo.order_lines",
+      "grain": "one row per order line",
+      "primary_key": [
+        "order_id",
+        "line_no"
+      ],
+      "fields": [
+        "order_id",
+        "line_no",
+        "product_id",
+        "quantity"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": "order_lines.order_id",
+      "to": "orders.order_id",
+      "cardinality": "many_to_one"
+    }
+  ],
+  "dimensions": [
+    {
+      "name": "region",
+      "source": "orders.region"
+    },
+    {
+      "name": "paid_date",
+      "source": "DATE(orders.paid_at)",
+      "type": "time"
+    }
+  ],
+  "measures": [
+    {
+      "name": "order_amount",
+      "source": "orders.total_minor",
+      "unit": "minor_currency_unit",
+      "grain": "order",
+      "aggregation": "sum_on_unique_orders"
+    }
+  ],
+  "filters": [
+    {
+      "name": "paid_orders",
+      "expression": "orders.status = 'paid'"
+    }
+  ],
+  "metrics": [
+    {
+      "name": "paid_order_total",
+      "measure": "order_amount",
+      "population": "paid_orders",
+      "aggregation": "sum",
+      "time_dimension": "paid_date",
+      "allowed_groupings": [
+        "region",
+        "paid_date"
+      ],
+      "null_policy": "missing_is_not_zero"
+    }
+  ],
+  "mappings": [
+    {
+      "concept": "Order",
+      "identity": "orders.order_id",
+      "properties": {
+        "status": "orders.status",
+        "paid_at": "orders.paid_at"
+      }
+    },
+    {
+      "concept": "OrderLine",
+      "identity": [
+        "order_lines.order_id",
+        "order_lines.line_no"
+      ]
+    }
+  ],
+  "provenance": {
+    "source": "synthetic course fixture",
+    "version": "v1"
+  }
+}

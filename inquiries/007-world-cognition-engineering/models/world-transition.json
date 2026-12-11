@@ -1,0 +1,33 @@
+{
+  "name": "inventory-transition",
+  "state": [
+    "available",
+    "version"
+  ],
+  "observation": {
+    "source": "read_inventory",
+    "fields": [
+      "available",
+      "version"
+    ],
+    "freshness": "as_of observation"
+  },
+  "transition": {
+    "action": "reserve_inventory",
+    "preconditions": [
+      "quantity > 0",
+      "available >= quantity"
+    ],
+    "effect": "available - quantity",
+    "assumptions": [
+      "no intervening state change",
+      "valid quantity"
+    ]
+  },
+  "execution": {
+    "require_authorization": true,
+    "atomic_version_check": true,
+    "idempotency_key": true
+  },
+  "verification": "read current inventory and action receipt; reconcile expected vs actual"
+}

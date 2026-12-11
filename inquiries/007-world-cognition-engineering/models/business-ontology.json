@@ -1,0 +1,106 @@
+{
+  "name": "order-domain",
+  "concepts": [
+    {
+      "name": "Customer",
+      "identity": "customer_id"
+    },
+    {
+      "name": "Order",
+      "identity": "order_id",
+      "properties": {
+        "status": "OrderStatus",
+        "created_at": "DateTime",
+        "paid_at": "DateTime?"
+      }
+    },
+    {
+      "name": "OrderLine",
+      "identity": [
+        "order_id",
+        "line_no"
+      ],
+      "properties": {
+        "quantity": "Integer"
+      }
+    },
+    {
+      "name": "Payment",
+      "identity": "payment_id"
+    },
+    {
+      "name": "Product",
+      "identity": "product_id"
+    },
+    {
+      "name": "Inventory",
+      "identity": [
+        "warehouse_id",
+        "product_id"
+      ],
+      "properties": {
+        "available": "Integer",
+        "version": "Integer"
+      }
+    }
+  ],
+  "value_types": {
+    "OrderStatus": [
+      "pending",
+      "paid",
+      "cancelled"
+    ],
+    "Money": "integer minor currency units"
+  },
+  "relationships": [
+    {
+      "name": "places",
+      "from": "Customer",
+      "to": "Order",
+      "cardinality": "one_to_many"
+    },
+    {
+      "name": "contains",
+      "from": "Order",
+      "to": "OrderLine",
+      "cardinality": "one_to_many"
+    },
+    {
+      "name": "references",
+      "from": "OrderLine",
+      "to": "Product",
+      "cardinality": "many_to_one"
+    },
+    {
+      "name": "has_payment",
+      "from": "Order",
+      "to": "Payment",
+      "cardinality": "one_to_many"
+    }
+  ],
+  "constraints": [
+    "inventory.available >= 0"
+  ],
+  "events": [
+    "OrderPaid",
+    "InventoryReserved"
+  ],
+  "actions": [
+    {
+      "name": "reserve_inventory",
+      "inputs": [
+        "warehouse_id",
+        "product_id",
+        "quantity",
+        "expected_version"
+      ],
+      "preconditions": [
+        "quantity > 0",
+        "available >= quantity",
+        "version == expected_version",
+        "authorized"
+      ],
+      "effect": "available := available - quantity; version := version + 1"
+    }
+  ]
+}
