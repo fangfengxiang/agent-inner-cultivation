@@ -4,7 +4,7 @@
 
 Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 
-目前第一遍前十四章已有教程、课堂图解、题目、卡片内容契约及学习复盘。第四至八章源自已实际授课内容；客观题各 7/7，主观题各两道待补答，正式卡片原图待生成。第一章恢复旧教学整理稿，第二、三章为待核对的教学恢复稿，正式知识卡片图片仍有缺口；第九章答题待确认，第十章客观题7/7，主观题待补答。第十一章客观题待答；第十二章7/7，主观题待补答。第十三章7/7，主观题待补答；第十四章7/7，主观题待补答；第一遍全部授课，第二、三遍尚未授课。按需读取相关章节，区分知识正文与学员作答，答案索引不应在独立测试前主动展示。
+目前第一遍前十四章已有教程、课堂图解、题目、卡片内容契约及学习复盘。第四至八章源自已实际授课内容；客观题各 7/7，主观题各两道待补答，正式卡片原图待生成。第一章恢复旧教学整理稿，第二、三章为待核对的教学恢复稿，正式知识卡片图片仍有缺口；第九章客观题7/7，主观题待答，第十章客观题7/7，主观题待补答。第十一章客观题待答；第十二章7/7，主观题待补答。第十三章7/7，主观题待补答；第十四章7/7，主观题待补答；第一遍全部授课，第二、三遍尚未授课。按需读取相关章节，区分知识正文与学员作答，答案索引不应在独立测试前主动展示。
 
 ## Agent 入口
 - [课程维护规范](AGENTS.md): Coding Agent 的协作契约。
@@ -98,7 +98,7 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [反思与自我纠正 · 公开复盘](chapters/round-01/06-reflection-correction/review.md): 实际答题与逐题评价。
 - [Harness 工程 · 公开复盘](chapters/round-01/07-harness-engineering/review.md): 真实回答、逐题评价与待补答状态。
 - [Coding Agent 与通用 Agent · 公开复盘](chapters/round-01/08-coding-general-agents/review.md): 真实回答、逐题评价与待补答状态。
-- [交互与长时任务 · 复盘](chapters/round-01/09-interaction-long-running/review.md): 真实作答或待答状态。
+- [交互与长时任务 · 复盘](chapters/round-01/09-interaction-long-running/review.md): 实际补答7/7、逐题评价、认知深化及主观题待答状态。
 - [Agent 评估工程 · 复盘](chapters/round-01/10-evaluation-engineering/review.md): 真实作答或待答状态。
 - [模型训练与能力边界 · 复盘](chapters/round-01/11-model-training-boundaries/review.md): 实际作答或待答状态。
 - [Agent 持续进化 · 复盘](chapters/round-01/12-agent-evolution/review.md): 实际作答或待答状态。

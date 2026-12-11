@@ -179,9 +179,20 @@
       "title": "交互与长时任务",
       "path": "chapters/round-01/09-interaction-long-running",
       "round": 1,
-      "authorScore": null,
-      "authorObjectiveStatus": "pending",
-      "authorChoices": [],
+      "authorScore": {
+        "correct": 7,
+        "total": 7
+      },
+      "authorObjectiveStatus": "graded",
+      "authorChoices": [
+        "C",
+        "B",
+        "D",
+        "A",
+        "C",
+        "B",
+        "D"
+      ],
       "authorEssayStatus": "deferred",
       "authorEssayTotal": 2,
       "authorEssayAnswered": 0
