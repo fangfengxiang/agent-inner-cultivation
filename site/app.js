@@ -43,10 +43,10 @@ function emptyRound(view){const p=el('section',null,'round-empty');p.append(el('
 function roundDocView(){const doc=data.roundDocuments?.[activeRound];root.append(hero(roundLabel(activeRound),doc?.kind==='review'?'阶段学习复盘':'学习计划 · 讨论稿'));if(!doc){emptyRound('home');return}const p=panel(doc.title);p.classList.add('round-doc');p.append(markdown(doc.body),bar(link('Markdown 原文',doc.path),link('返回本轮教程',roundRoute('home',activeRound))));root.append(p)}
 function home(){
  root.append(hero('Agent 内功心法','从概念到原理，从原理到系统性工程。'));
- const p=panel(roundLabel(activeRound));const list=currentChapters();
- p.append(el('p',['建立完整认知地图；保留真实作答及历史纠偏。','深入原理、论文、源码、机制与可复现实验。','面向真实系统的设计、反证与工程实践。'][activeRound-1]),el('p','各轮题库、卡片和本地成绩独立，图谱与心法贯通全局。','meta'),roundDocLinks(activeRound));root.append(p);
- const g=el('div',null,'grid');list.forEach((c,i)=>{const s=read('score:'+c.id,null);g.append(append(el('article',null,'card'),el('div','第 '+String(i+1).padStart(2,'0')+' 章 · '+roundNames[c.round-1],'number'),el('h3',c.title),el('p',c.cards.cards[0].subtitle),el('p','作者客观题：'+(c.authorScore?c.authorScore.correct+'/'+c.authorScore.total:'待答')+(c.authorEssayTotal?' · 作者主观题：'+c.authorEssayAnswered+'/'+c.authorEssayTotal+(c.authorEssayStatus==='deferred'?'（待补答）':''):'')+' · '+(s?'你的成绩：'+s.correct+'/'+s.total:'尚未提交本地答题'),'meta'),bar(link('章节学习','#chapter/'+c.id,'btn'),link('题目','#quiz/'+c.id),link('学习复盘','#review/'+c.id))))});
+ const list=currentChapters();
+ const g=el('div',null,'grid');list.forEach((c,i)=>{const s=read('score:'+c.id,null);g.append(append(el('article',null,'card'),el('div','第 '+String(i+1).padStart(2,'0')+' 章 · '+roundNames[c.round-1],'number'),el('h3',c.title),el('p',c.cards.cards[0].subtitle),el('p','作者客观题：'+(c.authorScore?c.authorScore.correct+'/'+c.authorScore.total:'待答')+(c.authorEssayTotal?' · 作者主观题：'+c.authorEssayAnswered+'/'+c.authorEssayTotal+(c.authorEssayStatus==='deferred'?'（待补答）':''):'')+' · '+(s?'你的成绩：'+s.correct+'/'+s.total:'尚未提交本地答题'),'meta'),bar(link('章节学习','#chapter/'+c.id,'btn'),link('核心认知','#summary/'+c.id,'btn secondary'),link('题目','#quiz/'+c.id),link('学习复盘','#review/'+c.id))))});
  const planned=data.planned.filter(c=>c.round===activeRound);planned.forEach(c=>g.append(append(el('article',null,'card'),el('h3',c.title),el('p','待建设 · 尚未归档'))));if(list.length||planned.length)root.append(g);else root.append(notice('本轮尚未授课。学习规划与已授课资源保持区分。'));
+ const doc=data.roundDocuments?.[activeRound];if(doc)root.append(append(el('div',null,'round-document-link'),link(doc.kind==='review'?'本轮总复盘':'本轮学习规划','#round-doc/round-'+activeRound)));
 }
 function openGallery(images,index){
  const dialog=el('dialog',null,'lightbox');dialog.setAttribute('aria-label','卡片大图浏览');
@@ -66,7 +66,7 @@ function openGallery(images,index){
 function cardsView(c,full=false){
  root.append(hero(c.title,roundLabel(c.round)+' · '+(full?'章节教程 · 正文与课堂图解':'卡片 · 高清图集')));
  root.append(chapterSelect(c,full?'chapter':'cards'));if(c.prerequisites?.length)root.append(bar(...c.prerequisites.map(id=>link('回看 · '+chapter(id).title,'#chapter/'+id))));
- if(full){const p=panel('章节教程');if(c.lesson){const article=markdown(c.lesson,c),toc=el('div',null,'lesson-toc');toc.append(el('h3','本章目录'));article.querySelectorAll('h3').forEach(h=>toc.append(button(h.textContent,()=>h.scrollIntoView({behavior:'smooth',block:'start'}),'secondary')));p.append(toc,article,bar(link('阅读 Markdown 原文',c.path+'/lesson.md'),link('GitHub 源文件','https://github.com/fangfengxiang/agent-inner-cultivation/blob/main/'+c.path+'/lesson.md')))}else p.append(notice('正式教程尚未归档，不能用章节精要代替。'));root.append(p,bar(link('卡片','#cards/'+c.id),link('开始答题','#quiz/'+c.id,'btn'),link('公开学习复盘','#review/'+c.id)));return}
+ if(full){root.append(bar(link('核心认知','#summary/'+c.id,'btn secondary')));const p=panel('章节教程');if(c.lesson){const article=markdown(c.lesson,c),toc=el('div',null,'lesson-toc');toc.append(el('h3','本章目录'));article.querySelectorAll('h3').forEach(h=>toc.append(button(h.textContent,()=>h.scrollIntoView({behavior:'smooth',block:'start'}),'secondary')));p.append(toc,article,bar(link('阅读 Markdown 原文',c.path+'/lesson.md'),link('GitHub 源文件','https://github.com/fangfengxiang/agent-inner-cultivation/blob/main/'+c.path+'/lesson.md')))}else p.append(notice('正式教程尚未归档，不能用章节精要代替。'));root.append(p,bar(link('卡片','#cards/'+c.id),link('开始答题','#quiz/'+c.id,'btn'),link('公开学习复盘','#review/'+c.id)));return}
  const postPanel=panel('章节精要');postPanel.classList.add('chapter-digest');
  if(c.post&&c.post.trim()){
   postPanel.append(markdown(c.post));
@@ -146,6 +146,13 @@ function settingsView(c){
  const msg=el('p','','meta');const saveCfg=()=>{const u=new URL(endpoint.value.trim());if(u.protocol!=='https:'&&!(u.protocol==='http:'&&['localhost','127.0.0.1','[::1]'].includes(u.hostname)))throw Error('请输入 HTTPS 或本机 HTTP 地址。');if(u.username||u.password||u.hash||u.search)throw Error('端点不得包含凭据、查询串或片段。');if(!model.value.trim())throw Error('请输入模型名称。');sessionKey=key.value.trim();save('settings',{endpoint:u.toString(),model:model.value.trim(),key:remember.checked?sessionKey:''});msg.textContent=storeError?'本地保存失败':'配置已保存';};
  form.append(bar(button('保存配置',()=>{try{saveCfg()}catch(e){msg.textContent=e.message}}),button('测试连接',async()=>{try{saveCfg();if(!confirm('向配置的服务发送一条测试消息，可能产生 API 费用。继续？'))return;msg.textContent='测试中…';await callAI([{role:'user',content:'Reply OK.'}]);msg.textContent='连接成功'}catch(e){msg.textContent=e.message}},'secondary'),button('清除配置',()=>{save('settings',{});sessionKey='';endpoint.value=model.value=key.value='';remember.checked=false;msg.textContent='已清除配置'},'secondary')),msg);form.onsubmit=e=>e.preventDefault();p.append(form);root.append(p,bar(link('返回本章题目','#quiz/'+c.id,'btn')))
 }
+function summaryView(c){
+ root.append(hero(c.title,roundLabel(c.round)+' · 核心认知'),chapterSelect(c,'summary'));
+ const p=panel('核心认知');p.classList.add('chapter-summary');
+ if(c.summary?.trim())p.append(markdown(c.summary,c));else p.append(notice('本章核心认知尚未归档。'));
+ root.append(p,bar(link('完整教程','#chapter/'+c.id,'btn'),link('题目','#quiz/'+c.id),link('学习复盘','#review/'+c.id),link('返回章节列表',roundRoute('home',c.round))));
+ if(c.summary?.trim())root.append(bar(link('Markdown 原文',c.path+'/summary.md')));
+}
 function reviewView(c){root.append(hero('公开学习复盘 · '+c.title,roundLabel(c.round)+' · 作者授权公开的学习记录 · 原始观点与教师评价分离'),chapterSelect(c,'review'),append(panel('完整复盘'),markdown(c.review,c)),link('回到课程','#chapter/'+c.id))}
 function mistakes(){
  root.append(hero('错题本与认知纠偏',roundLabel(activeRound)+' · 个人练习保存在本地，作者公开复盘作为学习案例。'));
@@ -184,14 +191,14 @@ function inquiryView(id){
 }
 function render(){
  const [view='home',id]=location.hash.slice(1).split('/');root.replaceChildren();
- const scoped=['home','chapter','cards','quiz','review','settings','mistakes','round-doc'].includes(view);
+ const scoped=['home','chapter','cards','quiz','review','summary','settings','mistakes','round-doc'].includes(view);
  const resolved=resolveRoundRoute(data.chapters,id,activeRound);if(scoped)activeRound=resolved.round;
  const c=resolved.chapter;
- const navView=view==='settings'?'quiz':view==='chapter'||view==='review'||view==='round-doc'?'home':view==='knowledge'||view==='inquiry'?'principles':view||'home';
+ const navView=view==='settings'?'quiz':view==='chapter'||view==='review'||view==='summary'||view==='round-doc'?'home':view==='knowledge'||view==='inquiry'?'principles':view||'home';
  document.querySelectorAll('nav a').forEach(a=>{const key=a.dataset.view||a.getAttribute('href').slice(1).split('/')[0];a.dataset.view=key;a.href=['home','cards','quiz','mistakes'].includes(key)?roundRoute(key,activeRound):'#'+key;if(key===navView)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
- if(view==='graph')graphView();else if(view==='principles'||view==='knowledge')principlesView(id);else if(view==='inquiry')inquiryView(id);else if(view==='round-doc')roundDocView();else if(view==='mistakes')mistakes();else if(['cards','chapter','quiz','review','settings'].includes(view)){
+ if(view==='graph')graphView();else if(view==='principles'||view==='knowledge')principlesView(id);else if(view==='inquiry')inquiryView(id);else if(view==='round-doc')roundDocView();else if(view==='mistakes')mistakes();else if(['cards','chapter','quiz','review','summary','settings'].includes(view)){
   if(!c){root.append(hero(roundLabel(activeRound),'本轮学习资源'));if(id&&!parseRound(id))root.append(notice('指定章节不存在。'));emptyRound(view)}
-  else if(view==='cards')cardsView(c);else if(view==='chapter')cardsView(c,true);else if(view==='quiz')quizView(c);else if(view==='review')reviewView(c);else settingsView(c);
+  else if(view==='cards')cardsView(c);else if(view==='chapter')cardsView(c,true);else if(view==='quiz')quizView(c);else if(view==='review')reviewView(c);else if(view==='summary')summaryView(c);else settingsView(c);
  }else home();
  if(scoped||!view){const target=['cards','quiz','mistakes'].includes(view)?view:'home';const tabs=roundSwitcher(target);const h=root.querySelector('.hero');if(h)h.after(tabs);else root.prepend(tabs)}
  window.scrollTo(0,0)

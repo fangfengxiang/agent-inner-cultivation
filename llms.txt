@@ -49,6 +49,22 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [Agent 系统工程](chapters/round-01/14-agent-system-engineering/lesson.md): 收官章节课堂整理及重绘图解。
 - [Agent 系统工程 · 知识卡片](chapters/round-01/14-agent-system-engineering/knowledge-cards/cards.json): 内容契约，正式图片待制作。
 
+## 每章核心认知
+- [Agent 的本质 · 核心认知](chapters/round-01/01-agent-fundamentals/summary.md): 核心结论、关键认知、图解、边界与点睛。
+- [上下文工程 · 核心认知](chapters/round-01/02-context-engineering/summary.md): 核心结论、关键认知、图解、边界与点睛。
+- [记忆与知识工程 · 核心认知](chapters/round-01/03-memory-knowledge/summary.md): 核心结论、关键认知、图解、边界与点睛。
+- [工具与能力工程 · 核心认知](chapters/round-01/04-tools-capabilities/summary.md): 核心结论、关键认知、图解、边界与点睛。
+- [规划与任务编排 · 核心认知](chapters/round-01/05-planning-orchestration/summary.md): 核心结论、关键认知、图解、边界与点睛。
+- [反思与自我纠正 · 核心认知](chapters/round-01/06-reflection-correction/summary.md): 核心结论、关键认知、图解、边界与点睛。
+- [Harness 工程 · 核心认知](chapters/round-01/07-harness-engineering/summary.md): 核心结论、关键认知、图解、边界与点睛。
+- [Coding Agent 与通用 Agent · 核心认知](chapters/round-01/08-coding-general-agents/summary.md): 核心结论、关键认知、图解、边界与点睛。
+- [交互与长时任务 · 核心认知](chapters/round-01/09-interaction-long-running/summary.md): 核心结论、关键认知、图解、边界与点睛。
+- [Agent 评估工程 · 核心认知](chapters/round-01/10-evaluation-engineering/summary.md): 核心结论、关键认知、图解、边界与点睛。
+- [模型训练与能力边界 · 核心认知](chapters/round-01/11-model-training-boundaries/summary.md): 核心结论、关键认知、图解、边界与点睛。
+- [Agent 持续进化 · 核心认知](chapters/round-01/12-agent-evolution/summary.md): 核心结论、关键认知、图解、边界与点睛。
+- [多 Agent 协作 · 核心认知](chapters/round-01/13-multi-agent-collaboration/summary.md): 核心结论、关键认知、图解、边界与点睛。
+- [Agent 系统工程 · 核心认知](chapters/round-01/14-agent-system-engineering/summary.md): 核心结论、关键认知、图解、边界与点睛。
+
 ## 心法
 - [工程心法](principles/engineering.md): 跨章节工程原则与实践。
 - [经典名言](principles/classics.md): 引文出处与课程解读。

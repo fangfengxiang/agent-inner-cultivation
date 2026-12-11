@@ -41,3 +41,6 @@ body.gallery-open{overflow:hidden}.lightbox{box-sizing:border-box;width:min(100v
 .round-doc .md{max-width:900px}.round-doc .md h3{margin-top:26px}
 @media(max-width:850px){header{gap:12px}.repository-actions{margin-left:auto}header nav{order:3;width:100%}}
 @media(max-width:640px){header .brand{font-size:18px}.repo-link,.repo-star{padding:6px 8px}.round-switch{gap:6px}.round-tab{padding:9px 7px}.round-tab strong{font-size:14px}.round-tab small{font-size:11px}}
+
+/* Core cognition is a chapter resource; the round overview is not a home panel. */
+.chapter-summary .md{max-width:900px}.round-document-link{margin:12px 0 0;text-align:right;font-size:13px;color:var(--muted)}.round-document-link a{color:var(--muted)}
