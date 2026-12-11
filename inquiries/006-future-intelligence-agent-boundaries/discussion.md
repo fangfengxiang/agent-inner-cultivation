@@ -4,7 +4,7 @@
 - 阶段：认知筑基 · 跨章问道
 - 关联章节：01-agent-fundamentals、02-context-engineering、04-tools-capabilities、05-planning-orchestration、07-harness-engineering、10-evaluation-engineering、14-agent-system-engineering
 - 回顾阶段：原理精研、融会贯通
-- 状态：开放研究；阶段性认知与可验证假设
+- 状态：认知筑基课堂已讲授；开放研究，真实 Agent 对照测评待验证
 - 摘要：从张涛北大演讲的未来智能视角出发，区分能力专业化与智能主体专业化，辨析 Data Tool、Skill、Workflow、Subagent 与独立 Data Agent 的边界，研究模型进步、上下文隔离、并行探索、验证及委托成本，并建立可证伪的架构选择方法。
 
 ## 学习者提问（整理稿）
@@ -21,6 +21,10 @@
 
 一个业务任务需要理解目标、获取事实、做出判断并反馈结果。一个 Agent 是具有模型决策、工具观测及运行状态的行动主体，而数据能力可以是语义知识、专业方法、确定性程序或执行服务。它们在逻辑上独立，不必各自拥有模型和自主循环。
 
+![人类岗位与智能主体的边界](diagrams/10-role-vs-capability.svg)
+
+人类分工受到各自知识、学习时间与精力限制。相同基础模型的多个 Agent 则主要通过目标、上下文、工具、状态及控制边界区分。人类组织结构不能机械映射为智能主体结构。专业模型或不同推理预算也可能有独立价值，故不假定所有 Agent 都等价。一个面向用户的业务 Agent 可以多轮调用模型、并行工具、使用多个模型或按需创建子 Agent；单主体不等于单次模型调用。
+
 **数据能力专业化，不等于智能主体专业化。** 企业必须使业务 Agent 能够取得可信事实，却未必需要独立 Data Agent。只有新增一个自主决策主体能够解决已有工具、方法及运行机制无法充分解决的问题，才值得增加这一边界。
 
 ## 02｜面向未来智能，而非固化今日的不足
@@ -28,6 +32,10 @@
 ![稳定契约与可演进的决策结构](diagrams/02-future-intelligence.svg)
 
 2026年11月18日，Manus 联合创始人兼 CPO 张涛在北大分享 AI 产品创新。根据[公开演讲整理](https://www.eet-china.com/mp/a540757.html)，其团队强调 Less Structure, More Intelligence，并从模型未来数月的能力演进考虑产品形态。报道转述团队升级模型而无需修改 Harness 即获得内部评测改善；这并非本课程独立复现的结果。
+
+![架构承接模型成长的能力](diagrams/11-intelligence-dividend.svg)
+
+根据[公开录音整理稿](https://blog.hyperindex.org/manus-zhang-tao-ai-era-product-design-pku-talk/)第1.6节，团队从 Claude 3.5 Sonnet V2 切换至 Claude 3.7 Sonnet，未修改 Harness，原本未解决的内部评测问题约20%—30%得到解决。这是讲者自述，不是绝对准确率提升，也不是通用基准。智能红利（Intelligence Dividend）是本篇提出的分析概念：系统能否以少量结构变更获得模型升级的任务能力增益。模型升级仍需实测，不能将概念曲线视为真实预测。
 
 这启发一种设计方法：区分长期有效的结构（目标、权限、业务契约、可观测性、资源限制、验证）与补偿当前模型不足的结构（手写决策路径、重复意图路由、固定角色接力）。前者通常需要保留，后者应允许在模型提升后被删减。
 
@@ -49,6 +57,10 @@ Rich Sutton 的 [The Bitter Lesson](http://www.incompleteideas.net/IncIdeas/Bitt
 | 模型算错标准指标 | 确定性执行，不由模型发明公式 |
 | 模型不懂怎样组织分析 | 精简 Skill、工具设计与任务评估 |
 | 模型已取得事实但不知下一步 | 业务 Agent 的分析能力 |
+
+![固定中转与直接使用权威数据能力](diagrams/12-direct-vs-delegate.svg)
+
+对于已确认对象、指标与周期的任务，主 Agent 可以直接使用语义和工具获取事实并分析；固定 Data Agent 中转使用相同权威数据源，却多出独立的模型循环与意图交接。若它确能补足当前模型短板，可暂时保留并评测；若只是机械转发，缺少独立决策价值，应优先考虑直接工具调用。
 
 再增加一个模型不能自动修复错误口径、数据源错误或工具权限缺陷。它也可能增加意图误解与事实转译。独立验证 Agent 若有独立证据、方法及明确判断标准，可能发现错误，但不能用两个模型的一致意见替代权威事实校验。
 
@@ -81,6 +93,16 @@ Anthropic 在2026年10月22日发布的 [When to fold subagents into your main a
 
 两组证据并不矛盾：模型变强会削弱部分固定角色与人工路由的必要性；独立上下文、可分解的开放探索及独立验证仍可能有价值。真正应该度量的是任务特性与智能边界，而非追求 Agent 数量。
 
+### 研究反证：更强模型不必然让多 Agent 消失
+
+Google Research 于2026年1月28日发布的[研究解读](https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/)及[论文](https://arxiv.org/abs/2512.08296)，比较了三类模型家族、五种拓扑和180个配置。集中式多 Agent 在可分解的 Finance-Agent 任务上取得80.9%相对提升；严格顺序推理的 PlanCraft 上，测试的多 Agent 方案相对下降39%—70%。这些是特定基准结果，不外推到企业财务查数；Finance-Agent 是复杂金融推理任务，不等同于标准指标查询。
+
+![可分解与强依赖任务的对照](diagrams/13-task-structure.svg)
+
+结合 Anthropic 的两个案例，关键在于任务可分解性、上下文耦合、协调代价和独立证据的价值。模型更强，既可能使原先用于补偿其缺陷的角色不再必要，也可能使动态委托更可靠，让可并行开放任务获得更多推理容量。未来架构应支持随任务选择单循环或委托，而不是固定全单或全多。
+
+Anthropic 2026-10-22 的合并实践还明确区分跨团队能力治理与 Agent 所有权：专业团队可维护自己的知识、Skill、Tool 和评测，统一 Agent 负责端到端质量。不要仅因组织部门不同就设立固定智能中转层。
+
 ## 06｜什么时候需要 Data Agent？
 
 ![独立委托的条件](diagrams/06-delegation-gates.svg)
@@ -94,6 +116,16 @@ Anthropic 在2026年10月22日发布的 [When to fold subagents into your main a
 
 权限隔离、组织分工、工具数量或执行时间本身不是增加智能主体的充分条件。不同授权可以由能力作用域和程序落实；长任务可以由 Harness 维护；工具发现可以渐进披露。只有其剩余不确定性确需独立推理，才进一步评估委托。
 
+### Data Agent 的三个典型任务
+
+| 任务 | 是否默认独立委托 | 理由 |
+|---|---|---|
+| 查已定义指标并做同比 | 否 | 权威语义、确定性取数和分析方法已能覆盖 |
+| 发现下降后按既定维度下钻 | 否 | 主 Agent 保持业务上下文，已知查询可并行；未知分支由同一主体判断 |
+| 多来源数据矛盾且原因未知，独立追溯口径、生产流程、缺失与证据 | 候选 | 可分解的开放探索、独立上下文与验证可能提供增量价值 |
+
+第三类也不强制采用 Data Agent：若现有校验程序或主 Agent 能充分完成，仍优先简单结构。子 Agent 交付证据而非仅自然语言结论；返回来源、版本、查询范围、不确定性和失败状态。
+
 ## 07｜委托是一种有成本的抽象
 
 ![共享上下文与委托边界](diagrams/07-handoff-cost.svg)
@@ -103,6 +135,10 @@ Anthropic 在2026年10月22日发布的 [When to fold subagents into your main a
 可将委托的决策抽象为：预期任务质量、隔离与并行收益，是否足以抵消新增推理、交接、维护及错误风险。这个式子是定性决策框架，不是可直接相加的货币公式。
 
 一个思想实验：若三条独立开放研究分支各耗时20秒，串行60秒，理想并行且协调耗时5秒时为25秒；若必须依次依赖前一分支结果，则委托只会增加协调开销。确定性工具同样可以并行执行已知查询，所以不能用这个实验直接证明多 Agent 必要。所有时间均为假设，不是基准测试。
+
+![判断依据：能否形成独立的认知闭环](diagrams/14-decision-boundary.svg)
+
+检验新增智能主体的必要性：移除它，将其现有知识、方法与工具供给主 Agent，保持预算、权限、事实来源与任务一致；若能力不下降，则该主体不具备已证明的独立必要性。若效果下降，进一步识别原因是上下文隔离、并行推理、独立验证、专用模型还是工具设计，并与更简单替代方案对照。模型升级后重复此实验。
 
 ## 08｜最小充分架构：先赋能，再委托
 
@@ -140,6 +176,9 @@ Anthropic 在2026年10月22日发布的 [When to fold subagents into your main a
 课程自检：如果模型能力提高十倍，哪些结构还需要保留？如果把 Data Agent 换成同样的工具、Skill 和受控程序，丢失的究竟是什么？如果答案只是取数准确性，那么问题是否本来就应该由数据能力工程解决？
 
 ## 参考资料与证据边界
+
+- [张涛北大分享录音整理稿，第1.6节](https://blog.hyperindex.org/manus-zhang-tao-ai-era-product-design-pku-talk/)（媒体整理，讲者内部评测自述）。
+- [Google Research：Towards a science of scaling agent systems，2026-01-28](https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/)；[论文](https://arxiv.org/abs/2512.08296)。
 
 - [张涛北大演讲公开整理，2026-11-20](https://www.eet-china.com/mp/a540757.html)（分享发生于11月18日，非课程独立采访或官方原始录像）。
 - [Manus：Context Engineering for AI Agents](https://www.manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus)。
