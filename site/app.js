@@ -1,4 +1,5 @@
 import {gradeObjective,updateWrongBook} from './assessment.js';
+import {ROUND_NUMBERS,parseRound,roundChapters,roundRoute,resolveRoundRoute} from './rounds.js';
 const root=document.querySelector('#app');
 const NS='http://www.w3.org/2000/svg';
 const prefix='agent-inner-cultivation:v1:';
@@ -26,16 +27,26 @@ function markdown(src,chapter=null){
  out.append(el('p',s.replace(/\*\*/g,'')));
  }return out
 }
-let data, graph;
+let data, graph, activeRound=1;
 const chapter=id=>data.chapters.find(c=>c.id===id)||data.chapters[0];
 const draft=c=>read('draft:'+c.id,{});
-function chapterSelect(c,view){const s=el('select');s.setAttribute('aria-label','选择章节');data.chapters.forEach(x=>{const o=el('option',x.title);o.value=x.id;s.append(o)});s.value=c.id;s.onchange=()=>location.hash=view+'/'+s.value;return s}
+const roundNames=['第一遍','第二遍','第三遍'];
+const roundLabel=n=>roundNames[n-1]+' · '+data.rounds[n-1];
+const currentChapters=()=>roundChapters(data.chapters,activeRound);
+function roundSwitcher(view){
+ const wrap=el('div',null,'round-switch');wrap.setAttribute('aria-label','学习轮次');
+ for(const n of ROUND_NUMBERS){const list=roundChapters(data.chapters,n),a=link('',roundRoute(view,n),'round-tab');a.append(el('small',roundNames[n-1]),el('strong',data.rounds[n-1]),el('small',list.length?list.length+' 章已归档':data.roundDocuments?.[n]?.kind==='plan'?'规划讨论中':'尚未授课'));a.setAttribute('aria-current',String(activeRound===n));wrap.append(a)}return wrap;
+}
+function chapterSelect(c,view){const s=el('select');s.setAttribute('aria-label','选择 '+roundLabel(c.round)+' 章节');roundChapters(data.chapters,c.round).forEach(x=>{const o=el('option',x.title);o.value=x.id;s.append(o)});s.value=c.id;s.onchange=()=>location.hash=view+'/'+s.value;return s}
+function roundDocLinks(n){const doc=data.roundDocuments?.[n];return doc?bar(link(doc.title,'#round-doc/round-'+n,'btn'),link('Markdown 原文',doc.path)):bar()}
+function emptyRound(view){const p=el('section',null,'round-empty');p.append(el('h2',roundLabel(activeRound)),el('p','本轮尚未归档正式章节，不将规划内容显示为已授课资源。'),roundDocLinks(activeRound),link('返回本轮教程',roundRoute('home',activeRound)));root.append(p)}
+function roundDocView(){const doc=data.roundDocuments?.[activeRound];root.append(hero(roundLabel(activeRound),doc?.kind==='review'?'阶段学习复盘':'学习计划 · 讨论稿'));if(!doc){emptyRound('home');return}const p=panel(doc.title);p.classList.add('round-doc');p.append(markdown(doc.body),bar(link('Markdown 原文',doc.path),link('返回本轮教程',roundRoute('home',activeRound))));root.append(p)}
 function home(){
  root.append(hero('Agent 内功心法','从概念到原理，从原理到系统性工程。'));
- const p=panel('三遍读书法');p.append(bar(...data.rounds.map((name,i)=>el('span',['第一遍','第二遍','第三遍'][i]+' · '+name+(i?'（待建设）':''),'tag'))),el('p','选择章节开始学习，完成知识图解后进入题目。个人答题与进度保存在本浏览器。'));
- root.append(p);
- const g=el('div',null,'grid');data.chapters.forEach((c,i)=>{const s=read('score:'+c.id,null);g.append(append(el('article',null,'card'),el('div','第 '+String(i+1).padStart(2,'0')+' 章 · 第一遍','number'),el('h3',c.title),el('p',c.cards.cards[0].subtitle),el('p','作者客观题：'+(c.authorScore?c.authorScore.correct+'/'+c.authorScore.total:'待答')+(c.authorEssayTotal?' · 作者主观题：'+c.authorEssayAnswered+'/'+c.authorEssayTotal+(c.authorEssayStatus==='deferred'?'（待补答）':''):'')+' · '+(s?'你的成绩：'+s.correct+'/'+s.total:'尚未提交本地答题'),'meta'),bar(link('章节学习','#chapter/'+c.id,'btn'),link('题目','#quiz/'+c.id),link('学习复盘','#review/'+c.id))))});
- data.planned.forEach(c=>g.append(append(el('article',null,'card'),el('h3',c.title),el('p','待建设 · 尚未归档'))));root.append(g);
+ const p=panel(roundLabel(activeRound));const list=currentChapters();
+ p.append(el('p',['建立完整认知地图；保留真实作答及历史纠偏。','深入原理、论文、源码、机制与可复现实验。','面向真实系统的设计、反证与工程实践。'][activeRound-1]),el('p','各轮题库、卡片和本地成绩独立，图谱与心法贯通全局。','meta'),roundDocLinks(activeRound));root.append(p);
+ const g=el('div',null,'grid');list.forEach((c,i)=>{const s=read('score:'+c.id,null);g.append(append(el('article',null,'card'),el('div','第 '+String(i+1).padStart(2,'0')+' 章 · '+roundNames[c.round-1],'number'),el('h3',c.title),el('p',c.cards.cards[0].subtitle),el('p','作者客观题：'+(c.authorScore?c.authorScore.correct+'/'+c.authorScore.total:'待答')+(c.authorEssayTotal?' · 作者主观题：'+c.authorEssayAnswered+'/'+c.authorEssayTotal+(c.authorEssayStatus==='deferred'?'（待补答）':''):'')+' · '+(s?'你的成绩：'+s.correct+'/'+s.total:'尚未提交本地答题'),'meta'),bar(link('章节学习','#chapter/'+c.id,'btn'),link('题目','#quiz/'+c.id),link('学习复盘','#review/'+c.id))))});
+ const planned=data.planned.filter(c=>c.round===activeRound);planned.forEach(c=>g.append(append(el('article',null,'card'),el('h3',c.title),el('p','待建设 · 尚未归档'))));if(list.length||planned.length)root.append(g);else root.append(notice('本轮尚未授课。学习规划与已授课资源保持区分。'));
 }
 function openGallery(images,index){
  const dialog=el('dialog',null,'lightbox');dialog.setAttribute('aria-label','卡片大图浏览');
@@ -53,8 +64,8 @@ function openGallery(images,index){
  document.body.append(dialog);show(index);dialog.showModal();document.body.classList.add('gallery-open');close.focus()
 }
 function cardsView(c,full=false){
- root.append(hero(c.title,full?'章节教程 · 正文与课堂图解':'卡片 · 高清图集'));
- root.append(chapterSelect(c,full?'chapter':'cards'));
+ root.append(hero(c.title,roundLabel(c.round)+' · '+(full?'章节教程 · 正文与课堂图解':'卡片 · 高清图集')));
+ root.append(chapterSelect(c,full?'chapter':'cards'));if(c.prerequisites?.length)root.append(bar(...c.prerequisites.map(id=>link('回看 · '+chapter(id).title,'#chapter/'+id))));
  if(full){const p=panel('章节教程');if(c.lesson){const article=markdown(c.lesson,c),toc=el('div',null,'lesson-toc');toc.append(el('h3','本章目录'));article.querySelectorAll('h3').forEach(h=>toc.append(button(h.textContent,()=>h.scrollIntoView({behavior:'smooth',block:'start'}),'secondary')));p.append(toc,article,bar(link('阅读 Markdown 原文',c.path+'/lesson.md'),link('GitHub 源文件','https://github.com/fangfengxiang/agent-inner-cultivation/blob/main/'+c.path+'/lesson.md')))}else p.append(notice('正式教程尚未归档，不能用章节精要代替。'));root.append(p,bar(link('卡片','#cards/'+c.id),link('开始答题','#quiz/'+c.id,'btn'),link('公开学习复盘','#review/'+c.id)));return}
  const postPanel=panel('章节精要');postPanel.classList.add('chapter-digest');
  if(c.post&&c.post.trim()){
@@ -77,7 +88,7 @@ function cardsView(c,full=false){
  root.append(bar(link('开始答题','#quiz/'+c.id,'btn'),link('作者公开学习复盘','#review/'+c.id),link('心法','#principles')));
 }
 function graphView(){
- root.append(hero('图谱','选择节点，查看概念定义和关联章节。'));
+ root.append(hero('图谱','跨轮次共享知识图谱 · 选择节点查看概念定义和关联章节。'));
  const p=panel('Agent 工程概念网络'),w=el('div',null,'graph-wrap'),svg=document.createElementNS(NS,'svg');const maxLevel=Math.max(...graph.nodes.map(n=>n.level)),levelCount=maxLevel+1,graphWidth=Math.max(860,Math.max(...Array.from({length:levelCount},(_,i)=>graph.nodes.filter(n=>n.level===i).length))*170+170);svg.setAttribute('viewBox','0 0 '+graphWidth+' '+(maxLevel*105+100));svg.style.minWidth=graphWidth+'px';svg.setAttribute('class','graph');
  const levels=Array.from({length:levelCount},(_,i)=>graph.nodes.filter(n=>n.level===i)),positions={};levels.forEach((nodes,i)=>nodes.forEach((n,j)=>positions[n.id]={x:(j+1)*graphWidth/(nodes.length+1),y:45+i*105}));
  const S=(tag,attrs,text)=>{const x=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))x.setAttribute(k,v);if(text)x.textContent=text;return x};
@@ -87,7 +98,7 @@ function graphView(){
  w.append(svg);p.append(w,el('small','图谱为课程概念关系整理，不代表严格本体模型。'));root.append(p,detail);render(graph.nodes[0])
 }
 function quizView(c){
- root.append(hero('题目 · '+c.title,'先独立回答，再查看评价。客观题无需 AI 即可评分。'));root.append(chapterSelect(c,'quiz'));if(c.authorEssayStatus==='deferred')root.append(notice('作者主观题待补答，题目完整保留；不计入客观题成绩。'));
+ root.append(hero('题目 · '+c.title,roundLabel(c.round)+' · 先独立回答，再查看评价。客观题无需 AI 即可评分。'));root.append(chapterSelect(c,'quiz'));if(c.authorEssayStatus==='deferred')root.append(notice('作者主观题待补答，题目完整保留；不计入客观题成绩。'));
  const answers=draft(c),form=el('form'),result=panel('本次评价');result.hidden=true;
  c.quiz.questions.forEach((q,i)=>{const p=append(el('section',null,'question'),el('h3',(i+1)+'. '+q.question));
  if(q.type==='choice')q.options.forEach((o,j)=>{const label=el('label',null,'option'),r=el('input');r.type='radio';r.name=q.id;r.value='ABCD'[j];r.checked=answers[q.id]===r.value;r.onchange=()=>{answers[q.id]=r.value;save('draft:'+c.id,answers)};label.append(r,document.createTextNode(r.value+'. '+o));p.append(label)});
@@ -135,11 +146,11 @@ function settingsView(c){
  const msg=el('p','','meta');const saveCfg=()=>{const u=new URL(endpoint.value.trim());if(u.protocol!=='https:'&&!(u.protocol==='http:'&&['localhost','127.0.0.1','[::1]'].includes(u.hostname)))throw Error('请输入 HTTPS 或本机 HTTP 地址。');if(u.username||u.password||u.hash||u.search)throw Error('端点不得包含凭据、查询串或片段。');if(!model.value.trim())throw Error('请输入模型名称。');sessionKey=key.value.trim();save('settings',{endpoint:u.toString(),model:model.value.trim(),key:remember.checked?sessionKey:''});msg.textContent=storeError?'本地保存失败':'配置已保存';};
  form.append(bar(button('保存配置',()=>{try{saveCfg()}catch(e){msg.textContent=e.message}}),button('测试连接',async()=>{try{saveCfg();if(!confirm('向配置的服务发送一条测试消息，可能产生 API 费用。继续？'))return;msg.textContent='测试中…';await callAI([{role:'user',content:'Reply OK.'}]);msg.textContent='连接成功'}catch(e){msg.textContent=e.message}},'secondary'),button('清除配置',()=>{save('settings',{});sessionKey='';endpoint.value=model.value=key.value='';remember.checked=false;msg.textContent='已清除配置'},'secondary')),msg);form.onsubmit=e=>e.preventDefault();p.append(form);root.append(p,bar(link('返回本章题目','#quiz/'+c.id,'btn')))
 }
-function reviewView(c){root.append(hero('公开学习复盘 · '+c.title,'作者授权公开的学习记录 · 原始观点与教师评价分离'),chapterSelect(c,'review'),append(panel('完整复盘'),markdown(c.review,c)),link('回到课程','#chapter/'+c.id))}
+function reviewView(c){root.append(hero('公开学习复盘 · '+c.title,roundLabel(c.round)+' · 作者授权公开的学习记录 · 原始观点与教师评价分离'),chapterSelect(c,'review'),append(panel('完整复盘'),markdown(c.review,c)),link('回到课程','#chapter/'+c.id))}
 function mistakes(){
- root.append(hero('错题本与认知纠偏','个人练习保存在本地，作者公开复盘作为学习案例。'));
- const p=panel('我的错题');const wrong=Object.values(read('wrong',{}));if(!wrong.length)p.append(el('p','尚无本地错题，完成客观题后自动记录。'));wrong.forEach(w=>p.append(append(el('article',null,'card'),el('h3',w.question),el('p','你的选择 '+w.chosen+' · 正确 '+w.answer+' · '+(w.resolved?'已复测正确':'待复测')),el('p','题目评价：'+(w.feedback?.evaluation||chapter(w.chapter).quiz.questions.find(q=>q.id===w.qid)?.feedback?.evaluation||'请重新交卷查看题解。')),el('p','认知深化：'+(w.feedback?.deepening||chapter(w.chapter).quiz.questions.find(q=>q.id===w.qid)?.feedback?.deepening||'请重新交卷查看题解。'),'assessment-deepening'),link('回到本章练习','#quiz/'+w.chapter))));root.append(p);
- const a=panel('作者公开错题与认知盲区');data.chapters.forEach(c=>{const s=c.review.match(/^## [^\n]*(?:错题本与认知纠偏)[^\n]*\n[\s\S]*?(?=\n## |$)/m);a.append(el('h3',c.title+' · '+(c.authorScore?c.authorScore.correct+'/'+c.authorScore.total:'待答')),s?markdown(s[0]):el('p','详见本章复盘。'),link('完整复盘与复测题','#review/'+c.id))});root.append(a)
+ root.append(hero('错题本与认知纠偏',roundLabel(activeRound)+' · 个人练习保存在本地，作者公开复盘作为学习案例。'));
+ const p=panel('我的错题');const wrong=Object.values(read('wrong',{})).filter(w=>currentChapters().some(c=>c.id===w.chapter));if(!wrong.length)p.append(el('p','尚无本地错题，完成客观题后自动记录。'));wrong.forEach(w=>p.append(append(el('article',null,'card'),el('h3',w.question),el('p','你的选择 '+w.chosen+' · 正确 '+w.answer+' · '+(w.resolved?'已复测正确':'待复测')),el('p','题目评价：'+(w.feedback?.evaluation||chapter(w.chapter).quiz.questions.find(q=>q.id===w.qid)?.feedback?.evaluation||'请重新交卷查看题解。')),el('p','认知深化：'+(w.feedback?.deepening||chapter(w.chapter).quiz.questions.find(q=>q.id===w.qid)?.feedback?.deepening||'请重新交卷查看题解。'),'assessment-deepening'),link('回到本章练习','#quiz/'+w.chapter))));root.append(p);
+ const a=panel('作者公开错题与认知盲区');currentChapters().forEach(c=>{const s=c.review.match(/^## [^\n]*(?:错题本与认知纠偏)[^\n]*\n[\s\S]*?(?=\n## |$)/m);a.append(el('h3',c.title+' · '+(c.authorScore?c.authorScore.correct+'/'+c.authorScore.total:'待答')),s?markdown(s[0]):el('p','详见本章复盘。'),link('完整复盘与复测题','#review/'+c.id))});root.append(a)
 }
 function principlesView(initial='all'){
  root.append(hero('心法','由术入道 · 工程思想与名言'));
@@ -171,5 +182,18 @@ function inquiryView(id){
  const item=(data.inquiries||[]).find(x=>x.id===id);if(!item){root.append(notice('问题档案不存在。'),link('返回问道','#principles/inquiries','btn'));return}
  root.append(hero(item.title,item.date+' · '+item.stage),bar(link('返回问道','#principles/inquiries'),link('阅读 Markdown 原文',item.path+'/discussion.md'),...item.chapters.map(id=>link(chapter(id).title,'#chapter/'+id))),append(panel('问题与完整讨论'),markdown(item.body,item)));
 }
-function render(){const [view='home',id]=location.hash.slice(1).split('/');root.replaceChildren();document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')==='#'+(view==='settings'?'quiz':view==='chapter'?'home':(view==='knowledge'||view==='inquiry')?'principles':view)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));const c=chapter(id);if(view==='graph')graphView();else if(view==='cards')cardsView(c);else if(view==='chapter')cardsView(c,true);else if(view==='quiz')quizView(c);else if(view==='review')reviewView(c);else if(view==='mistakes')mistakes();else if(view==='principles'||view==='knowledge')principlesView(id);else if(view==='inquiry')inquiryView(id);else if(view==='settings')settingsView(c);else home();window.scrollTo(0,0)}
+function render(){
+ const [view='home',id]=location.hash.slice(1).split('/');root.replaceChildren();
+ const scoped=['home','chapter','cards','quiz','review','settings','mistakes','round-doc'].includes(view);
+ const resolved=resolveRoundRoute(data.chapters,id,activeRound);if(scoped)activeRound=resolved.round;
+ const c=resolved.chapter;
+ const navView=view==='settings'?'quiz':view==='chapter'||view==='review'||view==='round-doc'?'home':view==='knowledge'||view==='inquiry'?'principles':view||'home';
+ document.querySelectorAll('nav a').forEach(a=>{const key=a.dataset.view||a.getAttribute('href').slice(1).split('/')[0];a.dataset.view=key;a.href=['home','cards','quiz','mistakes'].includes(key)?roundRoute(key,activeRound):'#'+key;if(key===navView)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ if(view==='graph')graphView();else if(view==='principles'||view==='knowledge')principlesView(id);else if(view==='inquiry')inquiryView(id);else if(view==='round-doc')roundDocView();else if(view==='mistakes')mistakes();else if(['cards','chapter','quiz','review','settings'].includes(view)){
+  if(!c){root.append(hero(roundLabel(activeRound),'本轮学习资源'));if(id&&!parseRound(id))root.append(notice('指定章节不存在。'));emptyRound(view)}
+  else if(view==='cards')cardsView(c);else if(view==='chapter')cardsView(c,true);else if(view==='quiz')quizView(c);else if(view==='review')reviewView(c);else settingsView(c);
+ }else home();
+ if(scoped||!view){const target=['cards','quiz','mistakes'].includes(view)?view:'home';const tabs=roundSwitcher(target);const h=root.querySelector('.hero');if(h)h.after(tabs);else root.prepend(tabs)}
+ window.scrollTo(0,0)
+}
 try{const [d,g]=await Promise.all([fetch('./data.json').then(r=>{if(!r.ok)throw Error('课程资产加载失败');return r.json()}),fetch('./graph.json').then(r=>{if(!r.ok)throw Error('图谱加载失败');return r.json()})]);data=d;graph=g;window.addEventListener('hashchange',render);render()}catch(e){root.replaceChildren(notice(e.message+'。请从 HTTP/HTTPS 站点打开，或检查部署构建结果。'))}

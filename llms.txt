@@ -4,7 +4,7 @@
 
 Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 
-目前第一遍前十三章已有教程、课堂图解、题目、卡片内容契约及学习复盘。第四至八章源自已实际授课内容；客观题各 7/7，主观题各两道待补答，正式卡片原图待生成。第一章恢复旧教学整理稿，第二、三章为待核对的教学恢复稿，正式知识卡片图片仍有缺口；第九章答题待确认，第十章客观题7/7，主观题待补答。第十一章客观题待答；第十二章7/7，主观题待补答。第十三章7/7，主观题待补答；第十四章及第二、三遍尚未建设。按需读取相关章节，区分知识正文与学员作答，答案索引不应在独立测试前主动展示。
+目前第一遍前十四章已有教程、课堂图解、题目、卡片内容契约及学习复盘。第四至八章源自已实际授课内容；客观题各 7/7，主观题各两道待补答，正式卡片原图待生成。第一章恢复旧教学整理稿，第二、三章为待核对的教学恢复稿，正式知识卡片图片仍有缺口；第九章答题待确认，第十章客观题7/7，主观题待补答。第十一章客观题待答；第十二章7/7，主观题待补答。第十三章7/7，主观题待补答；第十四章7/7，主观题待补答；第一遍全部授课，第二、三遍尚未授课。按需读取相关章节，区分知识正文与学员作答，答案索引不应在独立测试前主动展示。
 
 ## Agent 入口
 - [课程维护规范](AGENTS.md): Coding Agent 的协作契约。
@@ -46,6 +46,9 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [多 Agent 协作](chapters/round-01/13-multi-agent-collaboration/lesson.md): 实际课堂及重绘图解。
 - [多 Agent 协作 · 知识卡片](chapters/round-01/13-multi-agent-collaboration/knowledge-cards/cards.json): 主题契约，原图待生成。
 
+- [Agent 系统工程](chapters/round-01/14-agent-system-engineering/lesson.md): 收官章节课堂整理及重绘图解。
+- [Agent 系统工程 · 知识卡片](chapters/round-01/14-agent-system-engineering/knowledge-cards/cards.json): 内容契约，正式图片待制作。
+
 ## 心法
 - [工程心法](principles/engineering.md): 跨章节工程原则与实践。
 - [经典名言](principles/classics.md): 引文出处与课程解读。
@@ -80,6 +83,12 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 
 - [多 Agent 协作 · 题库](chapters/round-01/13-multi-agent-collaboration/quiz.json): 原题、逐题评价、认知深化及主观题。
 
+- [Agent 系统工程 · 题库](chapters/round-01/14-agent-system-engineering/quiz.json): 原题、逐题评价及认知深化。
+
+## 学习轮次
+- [第一遍全局复盘](rounds/round-01-review.md): 真实成绩、历史错题与认知地图。
+- [第二遍学习规划](rounds/round-02-plan.md): 讨论稿，未授课。
+
 ## Optional
 - [Agent 的本质 · 公开复盘](chapters/round-01/01-agent-fundamentals/review.md): 作者授权公开的回答、认知纠偏与复测记录。
 - [上下文工程 · 公开复盘](chapters/round-01/02-context-engineering/review.md): 作者授权公开的回答、认知纠偏与复测记录。
@@ -94,5 +103,6 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [模型训练与能力边界 · 复盘](chapters/round-01/11-model-training-boundaries/review.md): 实际作答或待答状态。
 - [Agent 持续进化 · 复盘](chapters/round-01/12-agent-evolution/review.md): 实际作答或待答状态。
 - [多 Agent 协作 · 复盘](chapters/round-01/13-multi-agent-collaboration/review.md): 实际答题、逐题评价、待补答状态。
+- [Agent 系统工程 · 复盘](chapters/round-01/14-agent-system-engineering/review.md): 真实答题、逐题反馈及待补答状态。
 - [视觉规范](design-system/README.md): 统一卡片设计系统。
 - [源代码](https://github.com/fangfengxiang/agent-inner-cultivation): 构建与维护。

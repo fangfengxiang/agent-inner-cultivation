@@ -4,6 +4,6 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "test": "node --check site/app.js && node --test scripts/test-assessment.mjs && node scripts/build.mjs"
+    "test": "node --check site/app.js && node --test scripts/test-assessment.mjs scripts/test-rounds.mjs && node scripts/build.mjs"
   }
 }

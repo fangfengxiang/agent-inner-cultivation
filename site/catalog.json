@@ -266,17 +266,47 @@
       "authorEssayStatus": "deferred",
       "authorEssayTotal": 2,
       "authorEssayAnswered": 0
-    }
-  ],
-  "planned": [
+    },
     {
+      "id": "14-agent-system-engineering",
       "title": "Agent 系统工程",
-      "round": 1
+      "path": "chapters/round-01/14-agent-system-engineering",
+      "round": 1,
+      "authorScore": {
+        "correct": 7,
+        "total": 7
+      },
+      "authorObjectiveStatus": "graded",
+      "authorChoices": [
+        "B",
+        "C",
+        "A",
+        "D",
+        "B",
+        "C",
+        "A"
+      ],
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 0
     }
   ],
+  "planned": [],
   "rounds": [
     "认知筑基",
     "原理精研",
     "融会贯通"
-  ]
+  ],
+  "roundDocuments": {
+    "1": {
+      "kind": "review",
+      "title": "认知筑基 · 第一遍总复盘",
+      "path": "rounds/round-01-review.md"
+    },
+    "2": {
+      "kind": "plan",
+      "title": "原理精研 · 第二遍学习规划（讨论稿）",
+      "path": "rounds/round-02-plan.md"
+    }
+  }
 }

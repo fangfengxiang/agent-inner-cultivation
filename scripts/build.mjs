@@ -6,8 +6,12 @@ import {loadPrinciples} from './principles.mjs';
 import {loadInquiries} from './inquiries.mjs';
 const json=p=>JSON.parse(readFileSync(p,'utf8')),read=p=>readFileSync(p,'utf8');
 const catalog=json('site/catalog.json'),graph=json('site/graph.json');
+const chapterIds=new Set(catalog.chapters.map(c=>c.id));
+assert.equal(chapterIds.size,catalog.chapters.length,'duplicate chapter ID across rounds');
+for(const c of catalog.chapters){assert.ok([1,2,3].includes(c.round),'invalid round: '+c.id);assert.equal(c.path,'chapters/round-'+String(c.round).padStart(2,'0')+'/'+c.id);if(c.round>1)assert.ok(c.id.startsWith('r0'+c.round+'-'),'new round chapter ID must be namespaced');for(const id of c.prerequisites||[]){const prior=catalog.chapters.find(x=>x.id===id);assert.ok(prior&&prior.round<c.round,'invalid prerequisite: '+id)}}
+const roundDocuments={};for(const [n,doc] of Object.entries(catalog.roundDocuments||{})){assert.match(n,/^[123]$/);assert.ok(['review','plan'].includes(doc.kind));assert.equal(doc.path,'rounds/round-0'+n+'-'+doc.kind+'.md');roundDocuments[n]={...doc,body:read(doc.path)}}
 const dist='dist';rmSync(dist,{recursive:true,force:true});mkdirSync(dist,{recursive:true});
-for(const file of ['index.html','style.css','app.js','assessment.js','graph.json'])copyFileSync(join('site',file),join(dist,file));
+for(const file of ['index.html','style.css','app.js','assessment.js','rounds.js','graph.json'])copyFileSync(join('site',file),join(dist,file));
 const chapters=catalog.chapters.map(c=>{
  const root=c.path,cards=json(join(root,'knowledge-cards/cards.json')),quiz=json(join(root,'quiz.json'));
  assert.ok(Array.isArray(cards.cards)&&cards.cards.length>=2,'cover and final principles card required');assert.equal(new Set(cards.cards.map(x=>x.id)).size,cards.cards.length);assert.equal(cards.cards[0].template,'cover');assert.equal(cards.cards.at(-1).template,'principles');assert.ok(cards.cards.slice(1,-1).every(x=>x.template==='diagram'),'middle cards must be diagrams');
@@ -45,11 +49,12 @@ const ids=new Set(graph.nodes.map(n=>n.id));graph.edges.forEach(([a,b])=>{assert
 const principles=loadPrinciples(chapters),inquiries=loadInquiries(chapters);
 writeFileSync(join(dist,'inquiries.json'),JSON.stringify(inquiries,null,2));
 writeFileSync(join(dist,'principles.json'),JSON.stringify(principles,null,2));
-writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters,principles,inquiries}));writeFileSync(join(dist,'.nojekyll'),'');console.log('Validated '+chapters.length+' chapters, '+chapters.reduce((n,c)=>n+c.cards.cards.length,0)+' card contracts; built dist/');
+writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters,principles,inquiries,roundDocuments}));writeFileSync(join(dist,'.nojekyll'),'');console.log('Validated '+chapters.length+' chapters, '+chapters.reduce((n,c)=>n+c.cards.cards.length,0)+' card contracts; built dist/');
 
  // AI-readable publication: explicit allowlist; no local user state or secrets.
  const publish=p=>{const target=join(dist,p);mkdirSync(resolve(target,'..'),{recursive:true});copyFileSync(p,target)};
  for(const p of ['AGENTS.md','llms.txt','design-system/README.md','design-system/tokens.json','principles/README.md','principles/engineering.md','principles/classics.md','principles/insights.md'])publish(p);
+ for(const doc of Object.values(roundDocuments))publish(doc.path);
  publish('inquiries/README.md');
  for(const item of inquiries){publish(item.path+'/discussion.md');for(const d of item.lessonDiagrams)publish(item.path+'/'+d)}
  copyFileSync('site/catalog.json',join(dist,'catalog.json'));

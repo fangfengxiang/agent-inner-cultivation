@@ -305,3 +305,12 @@
 - 解读：以净收益和独立任务需求证明架构复杂度。
 - 关联章节：[多 Agent 协作](../chapters/round-01/13-multi-agent-collaboration/lesson.md)
 - 课程归档：[章节精要](../chapters/round-01/13-multi-agent-collaboration/knowledge-cards/post.md)
+
+## 工程之价值
+
+> 工程的最高价值，不在于构建复杂的系统，而在于使复杂的问题能够被简单、可靠、持续地解决。
+
+- 出处：第十四章 · 课程点睛
+- 解读：最小充分的架构以真实价值与独立证据证明必要性。
+- 关联章节：[Agent 系统工程](../chapters/round-01/14-agent-system-engineering/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/14-agent-system-engineering/knowledge-cards/post.md)

@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "chapter": "14",
+  "title": "Agent 系统工程",
+  "style": "design-system/v1",
+  "contentProvenance": "完整章节提炼，首封面尾心法，数量依内容决定；正式原图待制作验收",
+  "imageStatus": "pending_generation",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "Agent 系统工程",
+      "subtitle": "究其本质，观其全局",
+      "diagram": "目标、认知、行动、控制、反馈与进化。",
+      "takeaway": "立其秩序，成其价值。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "系统工程全景",
+      "subtitle": "六个逻辑体系",
+      "diagram": "使命、智能、认知、能力、运行、验证与进化。",
+      "takeaway": "逻辑上完备，物理上极简。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "从价值推导架构",
+      "subtitle": "第一性原理",
+      "diagram": "愿景、问题、能力、职责、最小架构、验证；Verification 与 Validation。",
+      "takeaway": "以价值立其始，以实证定其终。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "稳定内核与变化边界",
+      "subtitle": "智能与确定性",
+      "diagram": "业务规则、真实状态、权限、契约、验收；模型及 Harness 按需替换。",
+      "takeaway": "守正应变。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "四流架构",
+      "subtitle": "数据、控制、状态、反馈",
+      "diagram": "任务入口、运行核心、认知资产、行动环境、证据与治理。",
+      "takeaway": "架构是职责图，不是部署清单。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "极简工程与生产治理",
+      "subtitle": "必要复杂度",
+      "diagram": "L0–L5 按需采用；预防、控制、验证、恢复、治理；任务可靠性。",
+      "takeaway": "复杂性应来自问题。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "企业财务 Agent",
+      "subtitle": "最小充分架构",
+      "diagram": "业务 Agent、语义仓库、指标工具、宽表字段、计算工具、验收。",
+      "takeaway": "算清楚、解释清楚、证明清楚。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "08",
+      "template": "diagram",
+      "title": "评估驱动与 AI-Native",
+      "subtitle": "反馈改善系统",
+      "diagram": "真实任务基线、根因、对照实验、回归门禁；环境可读、可执行、可验证、可恢复。",
+      "takeaway": "以评估发现不足，以工程改善能力。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "09",
+      "template": "principles",
+      "title": "Agent 系统工程 · 心法",
+      "subtitle": "独立提炼全章",
+      "diagram": "究本立道：不从已有技术推导问题，而从真实价值探求必要能力。明其所求，方知何为。；观全定分：察整体之关系，明局部之职责。以分解化其繁，以组合成其事，不以局部之优代替全局之善。；执简御繁：以最小充分之制驾驭复杂问题。必要之复杂不可省，无益之复杂不可留。；守正应变：守业务之本、事实之真、行动之界；随智能与环境之变化而调整工程，不执一时之术为永恒之法。；循实求进：凡设计皆有假设，凡改进皆须验证。以实践证其成败，以反馈修其不足，以损益求其长久。",
+      "takeaway": "道明则术简，理通则事成。",
+      "image": null,
+      "status": "pending_generation"
+    }
+  ]
+}

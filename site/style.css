@@ -26,3 +26,18 @@ body.gallery-open{overflow:hidden}.lightbox{box-sizing:border-box;width:min(100v
 .principles-list{margin-top:20px}.principle-entry,.quote-entry{padding:18px 0;border-top:1px solid var(--line)}.principle-entry h3{margin:6px 0;font-size:24px}.principle-practice{background:var(--sage);padding:10px 14px;border-radius:3px}.quote-entry blockquote{font-size:clamp(20px,3vw,27px);font-weight:600;color:var(--ink);margin:5px 0 10px}.quote-entry .meta{margin:8px 0}.principles-list .bar{gap:6px}.principles-list .btn{font-size:12px;padding:6px 10px}
 
 .assessment-item{padding:20px 0;border-top:1px solid var(--line)}.assessment-item h3{font-size:clamp(17px,3vw,21px);line-height:1.55;margin:0 0 10px}.assessment-item h4{font-size:15px;color:var(--ink);margin:16px 0 5px}.assessment-item p{line-height:1.75;margin:6px 0}.assessment-deepening{background:var(--sage);border-left:3px solid var(--ink);padding:10px 14px;overflow-wrap:anywhere}.assessment-item.incorrect h3{color:#98503a}
+
+/* Three-pass learning; repository links use GitHub directly without credentials. */
+.repository-actions{display:flex;align-items:center;gap:8px;margin-left:auto;font:13px system-ui;white-space:nowrap}
+.repo-link,.repo-star{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);border-radius:4px;padding:7px 10px;text-decoration:none;min-height:34px}
+.repo-star{background:var(--ink);color:var(--white);border-color:var(--ink)}
+.repo-link:hover{background:var(--sage)}.repo-star:hover{background:#38654f}
+.round-switch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 20px}
+.round-tab{display:flex;flex-direction:column;gap:3px;border:1px solid var(--line);border-radius:4px;background:var(--white);text-decoration:none;padding:12px 14px;line-height:1.5}
+.round-tab[aria-current=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink);background:var(--sage)}
+.round-tab strong{font-size:17px}.round-tab small{font:12px/1.5 system-ui;color:var(--muted)}
+.round-label{display:block;color:var(--muted);font:12px/1.5 system-ui;margin:8px 0}
+.round-empty{border:1px dashed var(--line);padding:24px;background:var(--white);margin-bottom:16px}
+.round-doc .md{max-width:900px}.round-doc .md h3{margin-top:26px}
+@media(max-width:850px){header{gap:12px}.repository-actions{margin-left:auto}header nav{order:3;width:100%}}
+@media(max-width:640px){header .brand{font-size:18px}.repo-link,.repo-star{padding:6px 8px}.round-switch{gap:6px}.round-tab{padding:9px 7px}.round-tab strong{font-size:14px}.round-tab small{font-size:11px}}

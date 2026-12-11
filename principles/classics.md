@@ -197,3 +197,30 @@
 - 解读：共同目标与验收使协作收敛。
 - 关联章节：[多 Agent 协作](../chapters/round-01/13-multi-agent-collaboration/lesson.md)
 - 课程归档：[章节精要](../chapters/round-01/13-multi-agent-collaboration/knowledge-cards/post.md)
+
+## 本末终始
+
+> 物有本末，事有终始。知所先后，则近道矣。
+
+- 出处：《礼记·大学》
+- 解读：先价值本质，后手段实现。
+- 关联章节：[Agent 系统工程](../chapters/round-01/14-agent-system-engineering/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/14-agent-system-engineering/knowledge-cards/post.md)
+
+## 图难于其易
+
+> 图难于其易，为大于其细。天下难事，必作于易；天下大事，必作于细。
+
+- 出处：《道德经》第六十三章
+- 解读：从最小充分闭环开始，渐进解复杂问题。
+- 关联章节：[Agent 系统工程](../chapters/round-01/14-agent-system-engineering/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/14-agent-system-engineering/knowledge-cards/post.md)
+
+## 道不远人
+
+> 道不远人。
+
+- 出处：《礼记·中庸》
+- 解读：工程须回到人的实际需求与实践。
+- 关联章节：[Agent 系统工程](../chapters/round-01/14-agent-system-engineering/lesson.md)
+- 课程归档：[章节精要](../chapters/round-01/14-agent-system-engineering/knowledge-cards/post.md)
