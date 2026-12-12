@@ -341,19 +341,19 @@
   ],
   "planned": [],
   "rounds": [
-    "认知筑基",
-    "原理精研",
-    "融会贯通"
+    "筑基篇",
+    "研习篇",
+    "会通篇"
   ],
   "roundDocuments": {
     "1": {
       "kind": "review",
-      "title": "认知筑基 · 第一遍总复盘",
+      "title": "筑基篇 · 总复盘",
       "path": "rounds/round-01-review.md"
     },
     "2": {
       "kind": "plan",
-      "title": "原理精研 · 课程设计",
+      "title": "研习篇 · 课程设计",
       "path": "rounds/round-02-plan.md"
     }
   }
