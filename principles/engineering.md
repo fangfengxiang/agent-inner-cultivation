@@ -26,8 +26,8 @@
 ## 智工相济
 
 - 分类：智能与确定性
-- 原则：模型负责处理不确定性，工程负责落实可确定的状态、预算、权限与校验。
-- 实践：调用次数、授权与业务计算交由确定性机制控制。
+- 原则：智能适合开放问题的动态求解，工程落实明确规则并治理不确定性。区分设计态约束与运行态决策；确定性不等于正确性。领域内自治其责，领域间契约相连。
+- 实践：明确的业务计算、状态、预算、授权和不变量由工程落实；外部操作超时通过权威状态与幂等契约恢复，而非猜测。认知深化见第四章第9题学习复盘。
 - 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)、[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)、[模型训练与能力边界](../chapters/round-01/11-model-training-boundaries/lesson.md)、[多 Agent 协作](../chapters/round-01/13-multi-agent-collaboration/lesson.md)、[Agent 系统工程](../chapters/round-01/14-agent-system-engineering/lesson.md)
 
 ## 少而充分
@@ -54,8 +54,8 @@
 ## 接口有契
 
 - 分类：能力工程
-- 原则：以任务决定工具粒度，明确输入、输出、错误与权限；发现、加载和授权分别处理。
-- 实践：高风险业务操作使用受控领域工具，探索性任务采用合适的通用执行器。
+- 原则：能力组织以业务域为纲、供给以权威系统为源、表达以消费者需求为本。以任务决定粒度，明确输入、输出、错误与权限；发现、加载与授权分别处理。
+- 实践：高风险业务操作使用受控领域工具，探索性任务采用合适的通用执行器。协议转换不替代能力语义；Skill 或工具目录可按需供给能力，均不替代授权。认知深化见第四章第8题学习复盘。
 - 关联章节：[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)、[多 Agent 协作](../chapters/round-01/13-multi-agent-collaboration/lesson.md)、[Agent 系统工程](../chapters/round-01/14-agent-system-engineering/lesson.md)
 
 ## 以终为始
