@@ -225,9 +225,20 @@
       "title": "模型训练与能力边界",
       "path": "chapters/round-01/11-model-training-boundaries",
       "round": 1,
-      "authorScore": null,
-      "authorObjectiveStatus": "pending",
-      "authorChoices": [],
+      "authorScore": {
+        "correct": 7,
+        "total": 7
+      },
+      "authorObjectiveStatus": "graded",
+      "authorChoices": [
+        "B",
+        "D",
+        "A",
+        "C",
+        "B",
+        "D",
+        "A"
+      ],
       "authorEssayStatus": "deferred",
       "authorEssayTotal": 2,
       "authorEssayAnswered": 0
