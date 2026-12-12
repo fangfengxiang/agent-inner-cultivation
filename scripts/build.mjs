@@ -36,7 +36,7 @@ const chapters=catalog.chapters.map(c=>{
    }
   }
   // A separately archived PNG edition is not a recovered historical original.
-  if(card.pngEdition&&(!relative||relative.endsWith('.svg'))){
+  if(card.pngEdition&&card.preferredEdition!=='portrait_v4'&&(!relative||relative.endsWith('.svg'))){
    const e=card.pngEdition,asset=resolve(root,'knowledge-cards',e.file);
    assert.ok(asset.startsWith(resolve(root,'knowledge-cards')+'/')&&asset.endsWith('.png'),'unsafe PNG edition path');
    assert.ok(existsSync(asset),'missing PNG edition: '+e.file);

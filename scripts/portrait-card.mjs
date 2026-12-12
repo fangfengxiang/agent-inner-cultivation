@@ -36,7 +36,7 @@ function graph(mode,nodes,top,bottom){
  const arrow={arrow:true};
  if(mode==='hub'){
   const [focus,...arms]=nodes, x=528,y=mid-14,r=arms.length===3?112:91;
-  const points=arms.map((_,i)=>{const a=-Math.PI/2+i*2*Math.PI/arms.length;return [x+Math.cos(a)*303,y+Math.sin(a)*Math.min(224,H*.36)]});
+  const points=arms.map((_,i)=>{const a=-Math.PI/2+i*2*Math.PI/arms.length;return [x-Math.cos(a)*303,y+Math.sin(a)*Math.min(224,H*.36)]});
   out+='<ellipse cx="528" cy="'+y+'" rx="305" ry="'+Math.min(224,H*.36)+'" fill="none" stroke="#708f7c" stroke-width="2" stroke-dasharray="9 11"/>';
   points.forEach(([a,b])=>out+=seg(x,y,a,b));
   points.forEach(([a,b],i)=>{
