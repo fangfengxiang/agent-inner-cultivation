@@ -36,7 +36,7 @@ function markdown(src,chapter=null){
  if(fig&&chapter&&chapter.lessonDiagrams?.includes(fig[2])){const url=chapter.path+'/'+fig[2],img=el('img',null,'lesson-diagram');img.src=url;img.alt=fig[1];img.loading='lazy';const b=button('',()=>openGallery([{image:url,title:fig[1]}],0),'lesson-figure-trigger');b.setAttribute('aria-label','放大图解：'+fig[1]);b.append(img);out.append(append(el('figure',null,'lesson-figure'),b,el('figcaption',fig[1]+' · 点击放大')));continue}
  if(s.startsWith('|')){const rows=[s];while(i<lines.length&&lines[i].startsWith('|'))rows.push(lines[i++]);const t=el('table');rows.filter(x=>!/^\|[\s:|-]+\|$/.test(x)).forEach((r,j)=>{const tr=el('tr');r.split('|').slice(1,-1).forEach(c=>tr.append(inlineMarkdown(el(j===0?'th':'td'),c.trim(),chapter)));t.append(tr)});out.append(append(el('div',null,'table-wrap'),t));continue}
  if(s.startsWith('>')){const a=[s.replace(/^>\s?/,'')];while(i<lines.length&&lines[i].startsWith('>'))a.push(lines[i++].replace(/^>\s?/,''));out.append(inlineMarkdown(el('blockquote'),a.join('\n'),chapter));continue}
- const h=s.match(/^(#{1,6}) (.*)$/);if(h){out.append(el('h'+Math.min(6,h[1].length+1),h[2]));continue}
+ const h=s.match(/^(#{1,6}) (.*)$/);if(h){const heading=el('h'+Math.min(6,h[1].length+1),h[2]);if(h[1]==='##'){heading.dataset.knowledgeSection=h[2].match(/^(\d+)｜/)?.[1]||h[2];}out.append(heading);continue}
  if(s.startsWith('- ')){const u=el('ul');u.append(inlineMarkdown(el('li'),s.slice(2),chapter));while(i<lines.length&&lines[i].startsWith('- '))u.append(inlineMarkdown(el('li'),lines[i++].slice(2),chapter));out.append(u);continue}
  out.append(inlineMarkdown(el('p'),s,chapter));
  }return out
@@ -82,7 +82,7 @@ function openGallery(images,index){
 function cardsView(c,full=false){
  root.append(hero(c.title,roundLabel(c.round)+' · '+(full?'章节教程 · 正文与课堂图解':'卡片 · 高清图集')));
  root.append(chapterSelect(c,full?'chapter':'cards'));if(c.prerequisites?.length)root.append(bar(...c.prerequisites.map(id=>link('回看 · '+chapter(id).title,'#chapter/'+id))));
- if(full){root.append(bar(link('核心认知','#summary/'+c.id,'btn secondary')));const p=panel('章节教程');if(c.lesson){const article=markdown(c.lesson,c),toc=el('div',null,'lesson-toc');toc.append(el('h3','本章目录'));article.querySelectorAll('h3').forEach(h=>toc.append(button(h.textContent,()=>h.scrollIntoView({behavior:'smooth',block:'start'}),'secondary')));p.append(toc,article,bar(link('阅读 Markdown 原文',c.path+'/lesson.md'),link('GitHub 源文件','https://github.com/fangfengxiang/agent-inner-cultivation/blob/main/'+c.path+'/lesson.md')))}else p.append(notice('正式教程尚未归档，不能用章节精要代替。'));root.append(p,chapterReferences(c),bar(link('卡片','#cards/'+c.id),link('开始答题','#quiz/'+c.id,'btn'),link('公开学习复盘','#review/'+c.id)));return}
+ if(full){root.append(bar(link('核心认知','#summary/'+c.id,'btn secondary'),link('本章图谱','#graph/chapters/'+c.id,'btn secondary')));const p=panel('章节教程');if(c.lesson){const article=markdown(c.lesson,c),toc=el('div',null,'lesson-toc');toc.append(el('h3','本章目录'));article.querySelectorAll('h3').forEach(h=>toc.append(button(h.textContent,()=>h.scrollIntoView({behavior:'smooth',block:'start'}),'secondary')));p.append(toc,article,bar(link('阅读 Markdown 原文',c.path+'/lesson.md'),link('GitHub 源文件','https://github.com/fangfengxiang/agent-inner-cultivation/blob/main/'+c.path+'/lesson.md')))}else p.append(notice('正式教程尚未归档，不能用章节精要代替。'));root.append(p,chapterReferences(c),bar(link('卡片','#cards/'+c.id),link('开始答题','#quiz/'+c.id,'btn'),link('公开学习复盘','#review/'+c.id)));return}
  const postPanel=panel('章节精要');postPanel.classList.add('chapter-digest');
  if(c.post&&c.post.trim()){
   postPanel.append(markdown(c.post));
@@ -209,6 +209,9 @@ function render(){
   else if(view==='cards')cardsView(c);else if(view==='chapter')cardsView(c,true);else if(view==='quiz')quizView(c);else if(view==='review')reviewView(c);else if(view==='summary')summaryView(c);else settingsView(c);
  }else home();
  if(scoped||!view){const target=['cards','quiz','mistakes'].includes(view)?view:'home';const tabs=roundSwitcher(target);const h=root.querySelector('.hero');if(h)h.after(tabs);else root.prepend(tabs)}
- window.scrollTo(0,0)
+ const sectionToken=location.hash.slice(1).split('/')[2];
+ let section='';if((view==='chapter'||view==='review')&&sectionToken?.startsWith('section-')){try{section=decodeURIComponent(sectionToken.slice(8))}catch{}}
+ const heading=section?[...root.querySelectorAll('[data-knowledge-section]')].find(n=>n.dataset.knowledgeSection===section):null;
+ if(heading){heading.classList.add('knowledge-source-target');heading.scrollIntoView({block:'start'});}else window.scrollTo(0,0)
 }
 try{const [d,g]=await Promise.all([fetch('./data.json').then(r=>{if(!r.ok)throw Error('课程资产加载失败');return r.json()}),fetch('./graph.json').then(r=>{if(!r.ok)throw Error('图谱加载失败');return r.json()})]);data=d;graph=g;window.addEventListener('hashchange',render);render()}catch(e){root.replaceChildren(notice(e.message+'。请从 HTTP/HTTPS 站点打开，或检查部署构建结果。'))}
