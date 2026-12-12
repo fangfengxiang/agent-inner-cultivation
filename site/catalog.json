@@ -82,9 +82,9 @@
         "C",
         "D"
       ],
-      "authorEssayStatus": "deferred",
+      "authorEssayStatus": "answered",
       "authorEssayTotal": 2,
-      "authorEssayAnswered": 0
+      "authorEssayAnswered": 2
     },
     {
       "id": "05-planning-orchestration",
