@@ -49,3 +49,12 @@ body.gallery-open{overflow:hidden}.lightbox{box-sizing:border-box;width:min(100v
 .md .review-error{color:#a12624;font-weight:600}.md .review-gap{color:#80541c}.md .review-uncertain{color:#657667}.md p.review-error{border-left:3px solid #a12624;padding-left:10px}.md p.review-gap{border-left:3px solid #ac803e;padding-left:10px}
 
 .card-download{display:block;text-align:center;font:13px system-ui;padding:5px 8px 10px;color:var(--ink)}
+
+/* 篇名与四字教学副标题同行，状态仍独立一行。 */
+.round-tab{min-width:0;container-type:inline-size}
+.round-tab-heading{display:flex;align-items:baseline;justify-content:space-between;gap:4px;min-width:0;white-space:nowrap}
+.round-tab-heading strong{flex:none}
+.round-tab-subtitle{color:var(--muted);font:12px/1.5 system-ui;letter-spacing:0;flex:none}
+@media(max-width:640px){.round-tab-heading{gap:3px}.round-tab-heading strong{font-size:13px}.round-tab-subtitle{font-size:10px}.round-tab{padding-inline:6px}}
+@container (max-width:84px){.round-tab-heading strong{font-size:12px}.round-tab-subtitle{font-size:9px}.round-tab-heading{gap:2px}}
+@container (max-width:74px){.round-tab-heading{flex-wrap:wrap;row-gap:0}}

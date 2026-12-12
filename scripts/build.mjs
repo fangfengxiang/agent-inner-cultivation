@@ -7,6 +7,7 @@ import {loadInquiries} from './inquiries.mjs';
 import {renderFallbackCard} from './card-svg.mjs';
 const json=p=>JSON.parse(readFileSync(p,'utf8')),read=p=>readFileSync(p,'utf8');
 const catalog=json('site/catalog.json'),graph=json('site/graph.json');
+assert.deepEqual(catalog.rounds,['筑基篇','研习篇','会通篇']);assert.deepEqual(catalog.roundSubtitles,['认知筑基','原理精研','融会贯通']);
 const courseDesign=read('resources/course-design.md');const courseDesignDiagrams=[...new Set([...courseDesign.matchAll(/!\[[^\]]*\]\((diagrams\/[A-Za-z0-9._-]+\.svg)\)/g)].map(m=>m[1]))];assert.ok(courseDesign.trim()&&courseDesignDiagrams.length>=2,'course design page and diagrams required');
 const readingLibrary=read('resources/reading-library.md');assert.ok(readingLibrary.trim(),'reading library is mandatory');
 const chapterIds=new Set(catalog.chapters.map(c=>c.id));
