@@ -7,7 +7,7 @@ import {loadInquiries} from './inquiries.mjs';
 import {renderFallbackCard} from './card-svg.mjs';
 const json=p=>JSON.parse(readFileSync(p,'utf8')),read=p=>readFileSync(p,'utf8');
 const catalog=json('site/catalog.json'),graph=json('site/graph.json');
-assert.deepEqual(catalog.rounds,['筑基篇','研习篇','会通篇']);assert.deepEqual(catalog.roundSubtitles,['认知筑基','原理精研','融会贯通']);
+assert.deepEqual(catalog.rounds,['筑基篇','研习篇','会通篇']);assert.deepEqual(catalog.roundSubtitles,['认知筑基','原理解析','融会贯通']);
 const courseDesign=read('resources/course-design.md');const courseDesignDiagrams=[...new Set([...courseDesign.matchAll(/!\[[^\]]*\]\((diagrams\/[A-Za-z0-9._-]+\.svg)\)/g)].map(m=>m[1]))];assert.ok(courseDesign.trim()&&courseDesignDiagrams.length>=2,'course design page and diagrams required');
 const readingLibrary=read('resources/reading-library.md');assert.ok(readingLibrary.trim(),'reading library is mandatory');
 const chapterIds=new Set(catalog.chapters.map(c=>c.id));
@@ -60,6 +60,7 @@ const chapters=catalog.chapters.map(c=>{
  });
  const post=read(join(root,'knowledge-cards/post.md')),review=read(join(root,'review.md')),lesson=read(join(root,'lesson.md'));
  assert.ok(lesson.trim(),'lesson.md is mandatory');
+ if(c.round>1){for(const name of ['本章心法','本章点睛'])assert.ok(lesson.includes('## '+name+'\n'),'missing chapter section '+name+': '+c.id);}
  const summary=read(join(root,'summary.md'));assert.ok(summary.trim(),'summary.md is mandatory: '+c.id);
  const lessonDiagrams=[...new Set([...(lesson+'\n'+review+'\n'+summary).matchAll(/!\[[^\]]*\]\((diagrams\/[A-Za-z0-9._-]+\.svg)\)/g)].map(m=>m[1]))];
  assert.ok(lessonDiagrams.length,'lesson requires diagrams');

@@ -314,3 +314,21 @@
 - 解读：最小充分的架构以真实价值与独立证据证明必要性。
 - 关联章节：[Agent 系统工程](../chapters/round-01/14-agent-system-engineering/lesson.md)
 - 课程归档：[章节精要](../chapters/round-01/14-agent-system-engineering/knowledge-cards/post.md)
+
+## 智能有界
+
+> 智能有界，认知有据，行动有契。
+
+- 出处：研习篇第一章 · 原课堂点睛
+- 解读：推理须基于证据；实际行动遵循环境条件与业务契约。
+- 关联章节：[Agent 的本质与智能边界](../chapters/round-02/r02-01-agent-fundamentals/lesson.md)
+- 课程归档：[章节精要](../chapters/round-02/r02-01-agent-fundamentals/knowledge-cards/post.md)
+
+## 智能连接世界
+
+> Agent 不单是智能，它还要连接世界、感知世界，并在世界中可靠地运行。
+
+- 出处：研习篇第一章第8题 · 学习者独立初答
+- 解读：模型能力与完整智能体职责不同；环境交互和可靠运行具有独立价值。
+- 关联章节：[Agent 的本质与智能边界](../chapters/round-02/r02-01-agent-fundamentals/lesson.md)
+- 课程归档：[章节精要](../chapters/round-02/r02-01-agent-fundamentals/knowledge-cards/post.md)
