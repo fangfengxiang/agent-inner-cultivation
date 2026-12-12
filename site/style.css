@@ -44,3 +44,6 @@ body.gallery-open{overflow:hidden}.lightbox{box-sizing:border-box;width:min(100v
 
 /* Core cognition is a chapter resource; the round overview is not a home panel. */
 .chapter-summary .md{max-width:900px}.round-document-link{margin:12px 0 0;text-align:right;font-size:13px;color:var(--muted)}.round-document-link a{color:var(--muted)}
+
+/* 认知诊断以文字标识和颜色同时呈现。 */
+.md .review-error{color:#a12624;font-weight:600}.md .review-gap{color:#80541c}.md .review-uncertain{color:#657667}.md p.review-error{border-left:3px solid #a12624;padding-left:10px}.md p.review-gap{border-left:3px solid #ac803e;padding-left:10px}

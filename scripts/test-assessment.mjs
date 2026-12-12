@@ -22,3 +22,12 @@ for(const c of cat.chapters){
  const blank=gradeObjective(q.questions,{});assert.deepEqual(updateWrongBook(wrong,c.id,blank),wrong);
 }
 console.log('Validated objective feedback, grading, local snapshots and wrong-book transitions for '+count+' questions');
+
+
+import {extractCognitionReview,cognitionClass} from '../site/cognition-review.js';
+assert.equal(cognitionClass('【错误】C01'),'review-error');
+assert.equal(cognitionClass('【需巩固】C02'),'review-gap');
+assert.equal(cognitionClass('【待确认】C03'),'review-uncertain');
+assert.equal(cognitionClass('正确观点'),'');
+assert.equal(extractCognitionReview('# 无错题\n## 复盘\n内容'),'');
+for(const c of cat.chapters.filter(c=>["01-agent-fundamentals","02-context-engineering","03-memory-knowledge","04-tools-capabilities"].includes(c.id))){const review=readFileSync(c.path+'/review.md','utf8');const section=extractCognitionReview(review);assert.ok(section.includes('【需巩固】'),c.id);assert.ok(!section.includes('## 主观题评分'),c.id);}
