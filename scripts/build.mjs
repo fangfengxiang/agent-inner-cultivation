@@ -57,9 +57,10 @@ const chapters=catalog.chapters.map(c=>{
   if(!relative&&c.round===1){
    const key=c.id.slice(0,2)+card.id,plan=portraitPlans[key];
    assert.ok(card.template==='principles'||plan,'missing independent portrait layout: '+key);
-   const dst=join('images',c.id,card.id+'-portrait-v4.svg');
+   const version=card.template==='cover'?'v4':'v5';
+   const dst=join('images',c.id,card.id+'-portrait-'+version+'.svg');
    mkdirSync(join(dist,'images',c.id),{recursive:true});writeFileSync(join(dist,dst),renderPortraitCard(c,card,plan));
-   return {...card,originalStatus:card.status,status:'designed_svg',image:dst,imageFormat:'svg',artworkVersion:'v4',artworkStatus:'new_design'};
+   return {...card,originalStatus:card.status,status:'designed_svg',image:dst,imageFormat:'svg',artworkVersion:version,artworkStatus:'new_design'};
   }
   if(!relative){const dst=join('images',c.id,card.id+'-study.svg');mkdirSync(join(dist,'images',c.id),{recursive:true});writeFileSync(join(dist,dst),renderFallbackCard(c,card,index));return {...card,originalStatus:card.status,status:'svg_fallback',image:dst};}
   const path=resolve(root,'knowledge-cards',relative);
