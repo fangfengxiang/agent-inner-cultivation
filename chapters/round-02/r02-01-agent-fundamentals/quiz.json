@@ -132,5 +132,6 @@
       "type": "essay",
       "question": "假设你需要设计一个能够自主分析企业经营异常的 Agent。请不要从 MCP、Skill、RAG 或框架选型出发，而是从智能体与环境之间的基本关系出发，结合 PEAS、理性决策、反馈机制及工程约束，解释你会如何确定这个智能体的能力、职责和自主性边界。"
     }
-  ]
+  ],
+  "essayReferenceArchive": "transition"
 }

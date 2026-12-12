@@ -4,6 +4,7 @@ import {join} from 'node:path';
 
 // Reuse corresponding chapter figures. These SVG study editions are distinct from approved originals.
 export const diagramMap={
+  'r02-01-agent-fundamentals': [['01-environment'],['01-environment'],['02-peas'],['03-rationality'],['04-observation'],['05-action','06-feedback'],['07-world-model','08-harness'],['09-time','10-voi']],
   "01-agent-fundamentals": [
     [
       2
@@ -388,7 +389,7 @@ export function renderFallbackCard(chapter,card,index){
  }else{
   const figs=diagramMap[chapter.id]?.[index];
   assert.ok(figs?.length,'SVG fallback requires chapter-diagram mapping: '+chapter.id+'/'+card.id);
-  const raws=figs.map(n=>readFileSync(join(chapter.path,'diagrams',String(n).padStart(2,'0')+'.svg'),'utf8'));
+  const raws=figs.map(n=>readFileSync(join(chapter.path,'diagrams',(typeof n==='string'?n:String(n).padStart(2,'0'))+'.svg'),'utf8'));
   const cap=wrap(card.diagram,38),capY=1090-(cap.length-1)*35,avail=capY-top-35;
   assert.ok(avail>350,'card diagram area too small: '+chapter.id+'/'+card.id);
   if(raws.length===2&&chapter.id==='01-agent-fundamentals')body+=embedded(raws[0],72,top,452,avail,'f1')+embedded(raws[1],532,top,452,avail,'f2');

@@ -232,4 +232,4 @@
 - 出处：《庄子·养生主》
 - 解读：有限资源与无穷知识之间的张力；课程借用以说明认知应随任务目标与信息价值取舍，不等同于现代有限理性理论。
 - 关联章节：[Agent 的本质与智能边界](../chapters/round-02/r02-01-agent-fundamentals/lesson.md)
-- 课程归档：[第8题研习讨论](../chapters/round-02/r02-01-agent-fundamentals/review.md)
+- 课程归档：[章节精要](../chapters/round-02/r02-01-agent-fundamentals/knowledge-cards/post.md)

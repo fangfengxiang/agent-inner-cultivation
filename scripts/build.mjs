@@ -49,6 +49,7 @@ const chapters=catalog.chapters.map(c=>{
  const lessonDiagrams=[...new Set([...(lesson+'\n'+review+'\n'+summary).matchAll(/!\[[^\]]*\]\((diagrams\/[A-Za-z0-9._-]+\.svg)\)/g)].map(m=>m[1]))];
  assert.ok(lessonDiagrams.length,'lesson requires diagrams');
  for(const d of lessonDiagrams){const src=join(root,d),dst=join(dist,root,d);assert.ok(existsSync(src),'missing lesson diagram '+src);mkdirSync(resolve(dst,'..'),{recursive:true});copyFileSync(src,dst)}
+ if(c.round>1){const essayRef=join(root,'essay-reference.md');assert.ok(existsSync(essayRef),'missing essay reference archive: '+c.id);const refBody=read(essayRef);for(const q of quiz.questions.filter(q=>q.type==='essay'))assert.ok(new RegExp('^## '+q.id+'(?:\\s|$)','m').test(refBody),'missing essay reference section: '+c.id+':'+q.id);assert.ok(c.id==='r02-01-agent-fundamentals'||quiz.essayReferenceArchive==='pre_question','new chapter must declare pre-question essay archive: '+c.id);}
  const essayCount=quiz.questions.filter(q=>q.type==='essay').length;assert.ok(essayCount>0,'chapter must include subjective questions: '+c.id);if(c.authorEssayTotal!==undefined){assert.equal(c.authorEssayTotal,essayCount);assert.ok(Number.isInteger(c.authorEssayAnswered)&&c.authorEssayAnswered>=0&&c.authorEssayAnswered<=essayCount);assert.equal(c.authorEssayStatus==='answered',c.authorEssayAnswered===essayCount);}
  const keys=quiz.questions.filter(q=>q.type==='choice').map(q=>q.answer);if(c.authorObjectiveStatus==='pending'){assert.equal(c.authorScore,null);assert.equal(c.authorChoices.length,0)}else{assert.equal(keys.length,c.authorScore.total);assert.equal(c.authorChoices.length,keys.length);assert.equal(c.authorChoices.filter((a,i)=>a===keys[i]).length,c.authorScore.correct)}
  const referencePath=join(root,'references.md'),references=existsSync(referencePath)?read(referencePath):'';
@@ -74,5 +75,6 @@ writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters,princip
  for(const c of chapters){for(const name of ['knowledge-cards/post.md','knowledge-cards/cards.json','quiz.json','review.md','lesson.md','summary.md','references.md']){const p=join(c.path,name);if(existsSync(p))publish(p)}}
  const llm=read('llms.txt');for(const match of llm.matchAll(/\]\(([^)]+)\)/g)){const p=match[1];if(!/^https?:\/\//.test(p))assert.ok(existsSync(join(dist,p)),'missing LLM resource: '+p)}
  assert.ok(!existsSync(join(dist,'curriculum-notes')),'curriculum discussions must not be published');
+ for(const c of chapters)assert.ok(!existsSync(join(dist,c.path,'essay-reference.md')),'essay references must not be published: '+c.id);
  console.log('Validated AI-readable resource index');
 
