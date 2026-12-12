@@ -8,6 +8,22 @@ Agent 内功心法不以掌握某一框架、API 或产品为目标，而是从�
 
 继续沿用李博杰《深入理解 AI Agent》与吴恩达《Agentic AI》作为课程参考，结合原始论文、正式规范、代表性源码及真实实践深化。避免成为教材复述、模型训练专课、框架教程或产品功能目录。模型技术仅深入到理解智能边界与 Agent 工程决策所需的层次。学习不追求章节数、图解数或技术覆盖率。
 
+## 参考书体系：以经典为根，以现代 Agent 为主线
+
+2026-12-12：回归学习者原始约定，第二遍「由浅入深、由点到面、细看」。全面盘点 Agent 基础理论、思想、机制及其联系；兼顾高度与深度，把基本功打扎实。源码、公式和实验是讲透原理的辅助手段，并非课程目标；第三遍集中进行系统性思维、全局取舍与复杂工程综合。
+
+| 核心参考 | 研读定位 |
+|---|---|
+| 李伯杰《深入理解 AI Agent》([在线原著](https://bojieli.github.io/ai-agent-book/)) | 现代 Agent 工程知识主线 |
+| 吴恩达 [Agentic AI](https://www.deeplearning.ai/courses/agentic-ai)（官方课程，非传统出版书籍） | 反思、工具使用、规划、协作 |
+| Russell、Norvig《Artificial Intelligence: A Modern Approach》第四版 ([官网](https://aima.cs.berkeley.edu/)) | 智能体、环境、理性、搜索、知识表示、规划、不确定性、决策 |
+| Chip Huyen《AI Engineering》(2025；[目录](https://github.com/chiphuyen/aie-book/blob/main/ToC.md)) | 基础模型应用、上下文、评估、RAG、Agent、推理及反馈 |
+| Antonio Gullí《Agentic Design Patterns》(2025；[Springer](https://link.springer.com/book/10.1007/978-3-032-01402-3)) | 设计模式的原理、条件、反例及可替代性 |
+
+按知识缺口精读：Sutton、Barto《Reinforcement Learning: An Introduction》第二版（[MIT Press](https://mitpress.mit.edu/9780262039246/reinforcement-learning/)）的状态、策略、价值及反馈；Alammar、Grootendorst《Hands-On Large Language Models》（[作者网站](https://www.llm-book.com/)）的 Token、向量及生成机制；Herbert Simon《The Sciences of the Artificial》（[MIT Press](https://mitpress.mit.edu/9780262537537/the-sciences-of-the-artificial/)）的有限理性、设计科学与复杂系统。经典强化学习与现代 LLM Agent 不直接等同。
+
+筛选依据是官方目录、出版资料、教学采用与课程契合度。AIMA 官网称超过1500所学校采用；其余不虚构统一好评排名。本轮是参考书筛选，尚未逐本阅读全文。以知识点而非书目为单位综合精读，按需引用原始论文、标准及现代实践；授课时标明实际研读的章节与版本。不可取得全文时不冒充已读。主动纳入更好的资源，不追求书目数量。保留原课程 SVG 图文教学、经典名句、案例、费曼学习、总结及归档。先建立直觉，再探究起源、定义、机制、条件和失效边界，最后联系 Agent 全局。
+
 ## 二、从第一遍出发
 
 依据 [认知筑基总复盘](round-01-review.md)，十四章已授课；当时已评定客观题88/89，第三章第5题涉及知识版本和历史口径；第十一章客观题与部分主观题仍待补答。成绩表明已有概念基础，不等同于生产工程能力。历史不覆盖，待答不计错，也不阻断第二遍。第二遍在相应章节复测时间语义、知识版本及历史口径选择，保留实际结果。
