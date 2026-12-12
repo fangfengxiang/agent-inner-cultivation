@@ -32,6 +32,20 @@ const chapters=catalog.chapters.map(c=>{
     relative=candidate.file;
    }
   }
+  // A separately archived PNG edition is not a recovered historical original.
+  if(card.pngEdition&&(!relative||relative.endsWith('.svg'))){
+   const e=card.pngEdition,asset=resolve(root,'knowledge-cards',e.file);
+   assert.ok(asset.startsWith(resolve(root,'knowledge-cards')+'/')&&asset.endsWith('.png'),'unsafe PNG edition path');
+   assert.ok(existsSync(asset),'missing PNG edition: '+e.file);
+   const bytes=readFileSync(asset);
+   assert.equal(bytes.subarray(0,8).toString('hex'),'89504e470d0a1a0a','not PNG');
+   assert.equal(bytes.readUInt32BE(16),1056,'incorrect PNG width');
+   assert.equal(bytes.readUInt32BE(20),1408,'incorrect PNG height');
+   assert.equal(createHash('sha256').update(bytes).digest('hex'),e.sha256,'PNG edition checksum mismatch');
+   const dst=join('images',c.id,card.id+'-'+basename(asset));
+   mkdirSync(join(dist,'images',c.id),{recursive:true});copyFileSync(asset,join(dist,dst));
+   return {...card,originalStatus:card.status,status:'png_rendered',image:dst,imageFormat:'png'};
+  }
   if(!relative&&card.vectorArtwork){
    const path=resolve(root,'knowledge-cards',card.vectorArtwork);assert.ok(path.startsWith(resolve(root,'knowledge-cards')+'/')&&path.endsWith('.svg'),'unsafe artwork path');assert.ok(existsSync(path),'missing independent artwork');
    const dst=join('images',c.id,card.id+'-artwork.svg');mkdirSync(join(dist,'images',c.id),{recursive:true});copyFileSync(path,join(dist,dst));return {...card,status:'designed_svg',image:dst,imageFormat:'svg'};
