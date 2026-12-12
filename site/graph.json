@@ -1,342 +1,1069 @@
 {
+  "schemaVersion": 2,
+  "description": "教学知识网络；跨篇共享实体，来源指向实际教材或研习。知识语义、前置建议与学习证据独立；不声称形式本体或自动推理。",
+  "domains": [
+    {
+      "id": "foundation",
+      "title": "智能与决策",
+      "description": "智能体、目标、环境、世界模型及模型学习",
+      "nodes": [
+        "agent",
+        "model",
+        "mission",
+        "r02-peas",
+        "r02-rationality",
+        "r02-partial-observability",
+        "r02-world-model",
+        "r02-voi",
+        "environment",
+        "observation",
+        "action-space",
+        "performance",
+        "bounded-rationality",
+        "agent-function",
+        "belief-state",
+        "autonomy",
+        "model-training",
+        "sft",
+        "rl",
+        "test-time-compute",
+        "model-routing"
+      ]
+    },
+    {
+      "id": "cognition",
+      "title": "认知与知识",
+      "description": "信息供给、记忆、知识、语义和检索",
+      "nodes": [
+        "context",
+        "prompt",
+        "state",
+        "memory",
+        "knowledge",
+        "rag",
+        "retrieval",
+        "governance",
+        "cognition-engineering",
+        "context-window",
+        "progressive-disclosure",
+        "knowledge-version",
+        "semantic-model"
+      ]
+    },
+    {
+      "id": "action",
+      "title": "工具与能力",
+      "description": "能力发现、调用契约、授权执行及通用能力",
+      "nodes": [
+        "tools",
+        "tool-calling",
+        "aci",
+        "mcp",
+        "sandbox",
+        "discovery",
+        "skill",
+        "coding-agent",
+        "code-execution",
+        "workspace",
+        "computer-use",
+        "domain-capability",
+        "authorization",
+        "idempotency"
+      ]
+    },
+    {
+      "id": "runtime",
+      "title": "规划与运行",
+      "description": "规划、编排、运行循环、状态、交互与恢复",
+      "nodes": [
+        "harness",
+        "react",
+        "planning",
+        "orchestration",
+        "dag",
+        "evaluation",
+        "task-state",
+        "agent-loop",
+        "session",
+        "control-plane",
+        "execution-plane",
+        "environment-harness",
+        "run",
+        "event-log",
+        "checkpoint",
+        "hitl",
+        "workflow",
+        "sse"
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "反馈与进化",
+      "description": "真实结果、反馈纠正、实验验证、学习及演进",
+      "nodes": [
+        "feedback",
+        "reflection",
+        "verification",
+        "correction",
+        "reflexion",
+        "eval-harness",
+        "outcome",
+        "grader",
+        "regression",
+        "evolution",
+        "dreaming",
+        "experience-distillation",
+        "stability-plasticity",
+        "evolution-governance",
+        "evidence",
+        "dataset",
+        "experiment"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "协作与系统",
+      "description": "多主体协作、系统工程、业务边界与可靠性",
+      "nodes": [
+        "multi-agent",
+        "subagent",
+        "task-contract",
+        "a2a",
+        "collaboration-topology",
+        "handoff",
+        "coordination-cost",
+        "system-engineering",
+        "business-contract",
+        "validation",
+        "slo",
+        "observability",
+        "first-principles"
+      ]
+    }
+  ],
+  "relationTypes": {
+    "has": "包含/组成",
+    "supports": "支撑",
+    "uses": "使用",
+    "provides": "供给",
+    "governs": "约束/治理",
+    "implements": "实现",
+    "observes": "观测",
+    "informs": "提供依据",
+    "produces": "产生",
+    "contrasts": "辨析",
+    "extends": "深化",
+    "related": "关联"
+  },
   "nodes": [
     {
       "id": "agent",
       "label": "Agent",
-      "level": 0,
       "name": "Agent 的本质",
       "description": "面向目标、与环境持续交互的智能系统。",
-      "chapter": "01-agent-fundamentals"
+      "chapter": "01-agent-fundamentals",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "01-agent-fundamentals",
+          "section": "01"
+        },
+        {
+          "chapter": "14-agent-system-engineering",
+          "section": "02"
+        },
+        {
+          "chapter": "r02-01-agent-fundamentals",
+          "section": "01"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "Agent 的本质",
+        "Agent"
+      ]
     },
     {
       "id": "model",
       "label": "Model",
-      "level": 1,
       "name": "模型",
       "description": "理解、推理、规划与行动选择。",
-      "chapter": "01-agent-fundamentals"
+      "chapter": "01-agent-fundamentals",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "01-agent-fundamentals",
+          "section": "02"
+        },
+        {
+          "chapter": "11-model-training-boundaries",
+          "section": "01"
+        },
+        {
+          "chapter": "r02-01-agent-fundamentals",
+          "section": "11"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "模型",
+        "Model"
+      ]
     },
     {
       "id": "harness",
       "label": "Harness",
-      "level": 1,
       "name": "运行工程",
       "description": "组织运行、约束、验证、纠错。",
-      "chapter": "01-agent-fundamentals"
+      "chapter": "01-agent-fundamentals",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "01-agent-fundamentals",
+          "section": "08"
+        },
+        {
+          "chapter": "07-harness-engineering",
+          "section": "01"
+        },
+        {
+          "chapter": "14-agent-system-engineering",
+          "section": "06"
+        },
+        {
+          "chapter": "r02-01-agent-fundamentals",
+          "section": "11"
+        }
+      ],
+      "domain": "runtime",
+      "aliases": [
+        "运行工程",
+        "Harness"
+      ]
     },
     {
       "id": "react",
       "label": "ReAct",
-      "level": 2,
-      "name": "反馈闭环",
+      "name": "推理与行动循环",
       "description": "推理、行动、观测、再决策。",
-      "chapter": "01-agent-fundamentals"
+      "chapter": "01-agent-fundamentals",
+      "type": "模式",
+      "sources": [
+        {
+          "chapter": "01-agent-fundamentals",
+          "section": "03"
+        },
+        {
+          "chapter": "05-planning-orchestration",
+          "section": "03"
+        }
+      ],
+      "domain": "runtime",
+      "aliases": [
+        "反馈闭环",
+        "ReAct"
+      ]
     },
     {
       "id": "context",
       "label": "Context",
-      "level": 2,
       "name": "上下文",
       "description": "当前模型可利用的信息。",
-      "chapter": "02-context-engineering"
+      "chapter": "02-context-engineering",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "02-context-engineering",
+          "section": "02"
+        },
+        {
+          "chapter": "07-harness-engineering",
+          "section": "05"
+        },
+        {
+          "chapter": "r02-01-agent-fundamentals",
+          "section": "06"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "上下文",
+        "Context"
+      ]
     },
     {
       "id": "tools",
       "label": "Tools",
-      "level": 2,
       "name": "工具",
       "description": "扩展观测与行动能力。",
-      "chapter": "01-agent-fundamentals"
+      "chapter": "01-agent-fundamentals",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "01-agent-fundamentals",
+          "section": "04"
+        },
+        {
+          "chapter": "04-tools-capabilities",
+          "section": "01"
+        },
+        {
+          "chapter": "r02-01-agent-fundamentals",
+          "section": "07"
+        }
+      ],
+      "domain": "action",
+      "aliases": [
+        "工具",
+        "Tools"
+      ]
     },
     {
       "id": "prompt",
       "label": "Prompt",
-      "level": 3,
       "name": "规则与指令",
       "description": "基础行为指导，不替代授权。",
-      "chapter": "02-context-engineering"
+      "chapter": "02-context-engineering",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "02-context-engineering",
+          "section": "03"
+        },
+        {
+          "chapter": "14-agent-system-engineering",
+          "section": "04"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "规则与指令",
+        "Prompt"
+      ]
     },
     {
       "id": "skill",
       "label": "Skill",
-      "level": 3,
       "name": "专业方法",
       "description": "渐进式披露可复用流程。",
-      "chapter": "02-context-engineering"
+      "chapter": "02-context-engineering",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "02-context-engineering",
+          "section": "05"
+        },
+        {
+          "chapter": "04-tools-capabilities",
+          "section": "05"
+        },
+        {
+          "chapter": "12-agent-evolution",
+          "section": "06"
+        }
+      ],
+      "domain": "action",
+      "aliases": [
+        "专业方法",
+        "Skill"
+      ]
     },
     {
       "id": "state",
       "label": "State",
-      "level": 3,
       "name": "运行状态",
-      "description": "由工程维护确定性状态。",
-      "chapter": "02-context-engineering"
+      "description": "系统或任务当前的运行状态；不要与真实环境状态混同。",
+      "chapter": "02-context-engineering",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "02-context-engineering",
+          "section": "06"
+        },
+        {
+          "chapter": "07-harness-engineering",
+          "section": "05"
+        },
+        {
+          "chapter": "r02-01-agent-fundamentals",
+          "section": "06"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "运行状态",
+        "State"
+      ]
     },
     {
       "id": "memory",
       "label": "Memory",
-      "level": 4,
       "name": "记忆",
       "description": "跨会话延续经历与偏好。",
-      "chapter": "03-memory-knowledge"
+      "chapter": "03-memory-knowledge",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "03-memory-knowledge",
+          "section": "02"
+        },
+        {
+          "chapter": "07-harness-engineering",
+          "section": "05"
+        },
+        {
+          "chapter": "12-agent-evolution",
+          "section": "05"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "记忆",
+        "Memory"
+      ]
     },
     {
       "id": "knowledge",
       "label": "Knowledge",
-      "level": 4,
       "name": "知识",
       "description": "领域事实、规则与概念。",
-      "chapter": "03-memory-knowledge"
+      "chapter": "03-memory-knowledge",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "03-memory-knowledge",
+          "section": "07"
+        },
+        {
+          "chapter": "11-model-training-boundaries",
+          "section": "08"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "知识",
+        "Knowledge"
+      ]
     },
     {
       "id": "rag",
       "label": "RAG",
-      "level": 5,
       "name": "检索增强生成",
       "description": "按需检索并注入上下文。",
-      "chapter": "03-memory-knowledge"
+      "chapter": "03-memory-knowledge",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "03-memory-knowledge",
+          "section": "05"
+        },
+        {
+          "chapter": "11-model-training-boundaries",
+          "section": "08"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "检索增强生成",
+        "RAG"
+      ]
     },
     {
       "id": "retrieval",
       "label": "Retrieval",
-      "level": 6,
       "name": "检索技术",
       "description": "精确、关键词、向量、混合检索。",
-      "chapter": "03-memory-knowledge"
+      "chapter": "03-memory-knowledge",
+      "type": "方法",
+      "sources": [
+        {
+          "chapter": "03-memory-knowledge",
+          "section": "06"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "检索技术",
+        "Retrieval"
+      ]
     },
     {
       "id": "governance",
       "label": "Governance",
-      "level": 6,
       "name": "知识治理",
       "description": "来源、版本、时态、权限。",
-      "chapter": "03-memory-knowledge"
+      "chapter": "03-memory-knowledge",
+      "type": "方法",
+      "sources": [
+        {
+          "chapter": "03-memory-knowledge",
+          "section": "09"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "知识治理",
+        "Governance"
+      ]
     },
     {
       "id": "tool-calling",
       "label": "Tool Calling",
-      "level": 3,
       "name": "工具调用",
       "description": "模型提出结构化请求，运行系统校验、授权并执行。",
-      "chapter": "04-tools-capabilities"
+      "chapter": "04-tools-capabilities",
+      "type": "机制",
+      "sources": [
+        {
+          "chapter": "04-tools-capabilities",
+          "section": "03"
+        }
+      ],
+      "domain": "action",
+      "aliases": [
+        "工具调用",
+        "Tool Calling"
+      ]
     },
     {
       "id": "aci",
       "label": "ACI",
-      "level": 3,
       "name": "Agent 接口设计",
       "description": "匹配任务领域的工具契约与参数、结果语义。",
-      "chapter": "04-tools-capabilities"
+      "chapter": "04-tools-capabilities",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "04-tools-capabilities",
+          "section": "04"
+        }
+      ],
+      "domain": "action",
+      "aliases": [
+        "Agent 接口设计",
+        "ACI",
+        "Agent Computer Interface"
+      ]
     },
     {
       "id": "mcp",
       "label": "MCP",
-      "level": 4,
       "name": "能力连接",
       "description": "标准化能力发现与连接，不替代授权。",
-      "chapter": "04-tools-capabilities"
+      "chapter": "04-tools-capabilities",
+      "type": "协议",
+      "sources": [
+        {
+          "chapter": "04-tools-capabilities",
+          "section": "05"
+        }
+      ],
+      "domain": "action",
+      "aliases": [
+        "能力连接",
+        "MCP"
+      ]
     },
     {
       "id": "sandbox",
       "label": "Sandbox",
-      "level": 4,
       "name": "执行隔离",
       "description": "限制工具运行环境与资源、权限。",
-      "chapter": "04-tools-capabilities"
+      "chapter": "04-tools-capabilities",
+      "type": "机制",
+      "sources": [
+        {
+          "chapter": "04-tools-capabilities",
+          "section": "08"
+        },
+        {
+          "chapter": "08-coding-general-agents",
+          "section": "08"
+        }
+      ],
+      "domain": "action",
+      "aliases": [
+        "执行隔离",
+        "Sandbox"
+      ]
     },
     {
       "id": "discovery",
       "label": "Discovery",
-      "level": 4,
       "name": "能力发现",
       "description": "按任务匹配并加载必要能力。",
-      "chapter": "04-tools-capabilities"
+      "chapter": "04-tools-capabilities",
+      "type": "方法",
+      "sources": [
+        {
+          "chapter": "04-tools-capabilities",
+          "section": "06"
+        }
+      ],
+      "domain": "action",
+      "aliases": [
+        "能力发现",
+        "Discovery"
+      ]
     },
     {
       "id": "planning",
-      "label": "Planner",
-      "level": 2,
+      "label": "Planning",
       "name": "规划",
       "description": "从目标、状态与约束形成行动路径。",
-      "chapter": "05-planning-orchestration"
+      "chapter": "05-planning-orchestration",
+      "type": "方法",
+      "sources": [
+        {
+          "chapter": "05-planning-orchestration",
+          "section": "01"
+        },
+        {
+          "chapter": "r02-01-agent-fundamentals",
+          "section": "08"
+        }
+      ],
+      "domain": "runtime",
+      "aliases": [
+        "规划",
+        "Planner"
+      ]
     },
     {
       "id": "orchestration",
       "label": "Orchestration",
-      "level": 3,
       "name": "任务编排",
       "description": "按依赖调度、并发与处理失败。",
-      "chapter": "05-planning-orchestration"
+      "chapter": "05-planning-orchestration",
+      "type": "方法",
+      "sources": [
+        {
+          "chapter": "05-planning-orchestration",
+          "section": "02"
+        }
+      ],
+      "domain": "runtime",
+      "aliases": [
+        "任务编排",
+        "Orchestration"
+      ]
     },
     {
       "id": "dag",
       "label": "DAG",
-      "level": 4,
       "name": "任务依赖图",
       "description": "以有向无环依赖表达任务执行秩序。",
-      "chapter": "05-planning-orchestration"
+      "chapter": "05-planning-orchestration",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "05-planning-orchestration",
+          "section": "04"
+        }
+      ],
+      "domain": "runtime",
+      "aliases": [
+        "任务依赖图",
+        "DAG"
+      ]
     },
     {
       "id": "evaluation",
-      "label": "Evaluator",
-      "level": 5,
+      "label": "Evaluation",
       "name": "结果验证",
       "description": "用验收条件与真实证据判断是否达成目标。",
-      "chapter": "05-planning-orchestration"
+      "chapter": "05-planning-orchestration",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "05-planning-orchestration",
+          "section": "01"
+        },
+        {
+          "chapter": "10-evaluation-engineering",
+          "section": "01"
+        }
+      ],
+      "domain": "runtime",
+      "aliases": [
+        "结果验证",
+        "Evaluator"
+      ]
     },
     {
       "id": "task-state",
       "label": "Task State",
-      "level": 5,
       "name": "任务状态",
       "description": "运行系统显式维护状态与恢复条件。",
-      "chapter": "05-planning-orchestration"
+      "chapter": "05-planning-orchestration",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "05-planning-orchestration",
+          "section": "07"
+        }
+      ],
+      "domain": "runtime",
+      "aliases": [
+        "任务状态",
+        "Task State"
+      ]
     },
     {
       "id": "cognition-engineering",
       "label": "Cognition",
-      "level": 1,
       "name": "认知工程（课程讨论）",
       "description": "课程提出的上位归纳：上下文、记忆、知识与检索工程共同服务认知供给；并非业界统一分类。参见心法·问道001。",
       "chapter": "02-context-engineering",
-      "inquiry": "001-context-memory-knowledge"
+      "type": "概念",
+      "inquiry": "001-context-memory-knowledge",
+      "sources": [
+        {
+          "chapter": "02-context-engineering",
+          "section": "01"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "认知工程（课程讨论）",
+        "Cognition"
+      ]
     },
     {
       "id": "reflection",
       "label": "Reflection",
-      "level": 3,
       "name": "反思",
       "description": "将自身认知、决策、行动及结果重新作为认知对象审视。",
-      "chapter": "06-reflection-correction"
+      "chapter": "06-reflection-correction",
+      "type": "方法",
+      "sources": [
+        {
+          "chapter": "06-reflection-correction",
+          "section": "01"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "反思",
+        "Reflection"
+      ]
     },
     {
       "id": "feedback",
       "label": "Feedback",
-      "level": 4,
       "name": "反馈",
       "description": "观测执行结果与实际状态，供比较偏差。",
-      "chapter": "06-reflection-correction"
+      "chapter": "06-reflection-correction",
+      "type": "原理",
+      "sources": [
+        {
+          "chapter": "06-reflection-correction",
+          "section": "02"
+        },
+        {
+          "chapter": "r02-01-agent-fundamentals",
+          "section": "09"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "反馈",
+        "Feedback"
+      ]
     },
     {
       "id": "verification",
-      "label": "Verifier",
-      "level": 5,
+      "label": "Verification",
       "name": "验证",
       "description": "测试、计算、业务规则、专家审核等提供真实证据。",
-      "chapter": "06-reflection-correction"
+      "chapter": "06-reflection-correction",
+      "type": "方法",
+      "sources": [
+        {
+          "chapter": "06-reflection-correction",
+          "section": "05"
+        },
+        {
+          "chapter": "10-evaluation-engineering",
+          "section": "04"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "验证",
+        "Verifier"
+      ]
     },
     {
       "id": "correction",
       "label": "Correction",
-      "level": 4,
       "name": "纠正",
       "description": "针对根因实施可验证的行动修正。",
-      "chapter": "06-reflection-correction"
+      "chapter": "06-reflection-correction",
+      "type": "方法",
+      "sources": [
+        {
+          "chapter": "06-reflection-correction",
+          "section": "02"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "纠正",
+        "Correction"
+      ]
     },
     {
       "id": "reflexion",
       "label": "Reflexion",
-      "level": 5,
       "name": "经验反思",
       "description": "将语言形式的反思经验用于后续尝试，不直接更新模型权重。",
-      "chapter": "06-reflection-correction"
+      "chapter": "06-reflection-correction",
+      "type": "模式",
+      "sources": [
+        {
+          "chapter": "06-reflection-correction",
+          "section": "03"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "经验反思",
+        "Reflexion"
+      ]
     },
     {
       "id": "agent-loop",
       "label": "Agent Loop",
-      "level": 2,
       "name": "运行循环",
       "description": "构建上下文、模型决策、受控行动、记录结果与结束判断。",
-      "chapter": "07-harness-engineering"
+      "chapter": "07-harness-engineering",
+      "type": "机制",
+      "sources": [
+        {
+          "chapter": "07-harness-engineering",
+          "section": "03"
+        }
+      ],
+      "domain": "runtime",
+      "aliases": [
+        "运行循环",
+        "Agent Loop"
+      ]
     },
     {
       "id": "session",
       "label": "Session",
-      "level": 3,
       "name": "运行会话",
       "description": "可持久化的会话与运行事件历史，与当前上下文区分。",
-      "chapter": "07-harness-engineering"
+      "chapter": "07-harness-engineering",
+      "type": "机制",
+      "sources": [
+        {
+          "chapter": "07-harness-engineering",
+          "section": "05"
+        }
+      ],
+      "domain": "runtime",
+      "aliases": [
+        "运行会话",
+        "Session"
+      ]
     },
     {
       "id": "control-plane",
       "label": "Control Plane",
-      "level": 3,
       "name": "控制面",
       "description": "运行调度、授权、预算和任务状态。",
-      "chapter": "07-harness-engineering"
+      "chapter": "07-harness-engineering",
+      "type": "机制",
+      "sources": [
+        {
+          "chapter": "07-harness-engineering",
+          "section": "06"
+        }
+      ],
+      "domain": "runtime",
+      "aliases": [
+        "控制面",
+        "Control Plane"
+      ]
     },
     {
       "id": "execution-plane",
       "label": "Execution Plane",
-      "level": 4,
       "name": "执行面",
       "description": "沙盒、工具和业务接口落实行动并反馈。",
-      "chapter": "07-harness-engineering"
+      "chapter": "07-harness-engineering",
+      "type": "机制",
+      "sources": [
+        {
+          "chapter": "07-harness-engineering",
+          "section": "06"
+        }
+      ],
+      "domain": "runtime",
+      "aliases": [
+        "执行面",
+        "Execution Plane"
+      ]
     },
     {
       "id": "observability",
       "label": "Observability",
-      "level": 5,
       "name": "运行观测",
       "description": "Trace、日志、成本、耗时及证据。",
-      "chapter": "07-harness-engineering"
+      "chapter": "07-harness-engineering",
+      "type": "机制",
+      "sources": [
+        {
+          "chapter": "07-harness-engineering",
+          "section": "04"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "运行观测",
+        "Observability"
+      ]
     },
     {
       "id": "environment-harness",
-      "label": "Environment",
-      "level": 4,
+      "label": "Environment Harness",
       "name": "环境侧 Harness",
       "description": "工程文档、Skill、测试及约束使工作环境易于理解和验证。",
-      "chapter": "07-harness-engineering"
+      "chapter": "07-harness-engineering",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "07-harness-engineering",
+          "section": "08"
+        },
+        {
+          "chapter": "08-coding-general-agents",
+          "section": "11"
+        }
+      ],
+      "domain": "runtime",
+      "aliases": [
+        "环境侧 Harness",
+        "Environment"
+      ]
     },
     {
       "id": "coding-agent",
       "label": "Coding Agent",
-      "level": 2,
       "name": "编程智能体",
       "description": "与工程环境形成执行、观测及反馈闭环。",
-      "chapter": "08-coding-general-agents"
+      "chapter": "08-coding-general-agents",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "08-coding-general-agents",
+          "section": "01"
+        }
+      ],
+      "domain": "action",
+      "aliases": [
+        "编程智能体",
+        "Coding Agent"
+      ]
     },
     {
       "id": "code-execution",
       "label": "Code Execution",
-      "level": 4,
       "name": "代码执行",
       "description": "生成、组合并执行新的任务逻辑。",
-      "chapter": "08-coding-general-agents"
+      "chapter": "08-coding-general-agents",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "08-coding-general-agents",
+          "section": "02"
+        }
+      ],
+      "domain": "action",
+      "aliases": [
+        "代码执行",
+        "Code Execution"
+      ]
     },
     {
       "id": "workspace",
       "label": "Workspace",
-      "level": 4,
       "name": "工作空间",
       "description": "外部材料、过程资产、产物与验证证据。",
-      "chapter": "08-coding-general-agents"
+      "chapter": "08-coding-general-agents",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "08-coding-general-agents",
+          "section": "04"
+        }
+      ],
+      "domain": "action",
+      "aliases": [
+        "工作空间",
+        "Workspace"
+      ]
     },
     {
       "id": "computer-use",
       "label": "Computer Use",
-      "level": 4,
       "name": "计算机操作",
       "description": "通过界面观测和操作软件。",
-      "chapter": "08-coding-general-agents"
+      "chapter": "08-coding-general-agents",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "08-coding-general-agents",
+          "section": "06"
+        }
+      ],
+      "domain": "action",
+      "aliases": [
+        "计算机操作",
+        "Computer Use"
+      ]
     },
     {
       "id": "domain-capability",
       "label": "Domain Capability",
-      "level": 5,
       "name": "领域能力",
       "description": "专业知识、业务口径、受控工具与授权契约。",
-      "chapter": "08-coding-general-agents"
+      "chapter": "08-coding-general-agents",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "08-coding-general-agents",
+          "section": "11"
+        }
+      ],
+      "domain": "action",
+      "aliases": [
+        "领域能力",
+        "Domain Capability"
+      ]
     },
     {
       "id": "mission",
       "label": "Mission",
-      "level": 1,
       "name": "使命体系（课程讨论）",
       "description": "以目标、价值原则与行为纲领定义行动方向。系统提示词是使命表达的重要载体，不是全部系统能力；参见问道002。",
       "chapter": "01-agent-fundamentals",
-      "inquiry": "002-agent-soul-system-prompt"
+      "type": "概念",
+      "inquiry": "002-agent-soul-system-prompt",
+      "sources": [
+        {
+          "chapter": "01-agent-fundamentals",
+          "section": "01"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "使命体系（课程讨论）",
+        "Mission"
+      ]
     },
     {
       "id": "run",
@@ -344,7 +1071,22 @@
       "name": "任务运行",
       "description": "独立于交互连接的持久任务运行实例。",
       "chapter": "09-interaction-long-running",
-      "level": 3
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "09-interaction-long-running",
+          "section": "06"
+        },
+        {
+          "chapter": "07-harness-engineering",
+          "section": "07"
+        }
+      ],
+      "domain": "runtime",
+      "aliases": [
+        "任务运行",
+        "Run"
+      ]
     },
     {
       "id": "event-log",
@@ -352,7 +1094,18 @@
       "name": "事件日志",
       "description": "持久化运行事实，支持游标重放。",
       "chapter": "09-interaction-long-running",
-      "level": 4
+      "type": "机制",
+      "sources": [
+        {
+          "chapter": "09-interaction-long-running",
+          "section": "08"
+        }
+      ],
+      "domain": "runtime",
+      "aliases": [
+        "事件日志",
+        "Event Log"
+      ]
     },
     {
       "id": "checkpoint",
@@ -360,7 +1113,18 @@
       "name": "检查点",
       "description": "结合真实业务状态恢复任务。",
       "chapter": "09-interaction-long-running",
-      "level": 4
+      "type": "机制",
+      "sources": [
+        {
+          "chapter": "09-interaction-long-running",
+          "section": "07"
+        }
+      ],
+      "domain": "runtime",
+      "aliases": [
+        "检查点",
+        "Checkpoint"
+      ]
     },
     {
       "id": "hitl",
@@ -368,7 +1132,18 @@
       "name": "人在回路",
       "description": "关键决策节点的人工确认及受控恢复。",
       "chapter": "09-interaction-long-running",
-      "level": 3
+      "type": "机制",
+      "sources": [
+        {
+          "chapter": "09-interaction-long-running",
+          "section": "09"
+        }
+      ],
+      "domain": "runtime",
+      "aliases": [
+        "人在回路",
+        "HITL"
+      ]
     },
     {
       "id": "eval-harness",
@@ -376,7 +1151,18 @@
       "name": "测评运行体系",
       "description": "控制实验环境、重复试次、采集及评分。",
       "chapter": "10-evaluation-engineering",
-      "level": 3
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "10-evaluation-engineering",
+          "section": "11"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "测评运行体系",
+        "Eval Harness"
+      ]
     },
     {
       "id": "outcome",
@@ -384,7 +1170,18 @@
       "name": "真实结果",
       "description": "外部业务状态及可验证产物，而非仅回答。",
       "chapter": "10-evaluation-engineering",
-      "level": 4
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "10-evaluation-engineering",
+          "section": "04"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "真实结果",
+        "Outcome"
+      ]
     },
     {
       "id": "grader",
@@ -392,7 +1189,18 @@
       "name": "评估器",
       "description": "程序断言、模型评价、人工校准。",
       "chapter": "10-evaluation-engineering",
-      "level": 4
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "10-evaluation-engineering",
+          "section": "05"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "评估器",
+        "Grader"
+      ]
     },
     {
       "id": "regression",
@@ -400,7 +1208,18 @@
       "name": "回归评估",
       "description": "防止已经具备的重要能力退化。",
       "chapter": "10-evaluation-engineering",
-      "level": 5
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "10-evaluation-engineering",
+          "section": "12"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "回归评估",
+        "Regression"
+      ]
     },
     {
       "id": "model-training",
@@ -408,7 +1227,18 @@
       "name": "模型训练",
       "description": "预训练及后训练塑造参数能力。",
       "chapter": "11-model-training-boundaries",
-      "level": 2
+      "type": "模式",
+      "sources": [
+        {
+          "chapter": "11-model-training-boundaries",
+          "section": "02"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "模型训练",
+        "Training"
+      ]
     },
     {
       "id": "sft",
@@ -416,7 +1246,18 @@
       "name": "监督微调",
       "description": "通过示范优化行为倾向。",
       "chapter": "11-model-training-boundaries",
-      "level": 3
+      "type": "模式",
+      "sources": [
+        {
+          "chapter": "11-model-training-boundaries",
+          "section": "03"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "监督微调",
+        "SFT"
+      ]
     },
     {
       "id": "rl",
@@ -424,7 +1265,23 @@
       "name": "强化学习",
       "description": "依据奖励优化策略。",
       "chapter": "11-model-training-boundaries",
-      "level": 3
+      "type": "理论",
+      "sources": [
+        {
+          "chapter": "11-model-training-boundaries",
+          "section": "04"
+        },
+        {
+          "chapter": "01-agent-fundamentals",
+          "section": "12"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "强化学习",
+        "RL",
+        "Reinforcement Learning"
+      ]
     },
     {
       "id": "test-time-compute",
@@ -432,7 +1289,18 @@
       "name": "推理时计算",
       "description": "运用模型与外部计算资源求解。",
       "chapter": "11-model-training-boundaries",
-      "level": 3
+      "type": "方法",
+      "sources": [
+        {
+          "chapter": "11-model-training-boundaries",
+          "section": "06"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "推理时计算",
+        "Test-time Compute"
+      ]
     },
     {
       "id": "model-routing",
@@ -440,7 +1308,18 @@
       "name": "模型路由",
       "description": "按任务难度、风险和能力需求分配预算。",
       "chapter": "11-model-training-boundaries",
-      "level": 4
+      "type": "方法",
+      "sources": [
+        {
+          "chapter": "11-model-training-boundaries",
+          "section": "09"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "模型路由",
+        "Model Routing"
+      ]
     },
     {
       "id": "evolution",
@@ -448,7 +1327,22 @@
       "name": "持续进化",
       "description": "跨任务可持续、可复用、可验证的能力改善。",
       "chapter": "12-agent-evolution",
-      "level": 2
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "12-agent-evolution",
+          "section": "01"
+        },
+        {
+          "chapter": "14-agent-system-engineering",
+          "section": "12"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "持续进化",
+        "Evolution"
+      ]
     },
     {
       "id": "dreaming",
@@ -456,7 +1350,18 @@
       "name": "离线整理",
       "description": "回顾历史经历，提炼及治理候选认知资产。",
       "chapter": "12-agent-evolution",
-      "level": 4
+      "type": "机制",
+      "sources": [
+        {
+          "chapter": "12-agent-evolution",
+          "section": "05"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "离线整理",
+        "Dreaming"
+      ]
     },
     {
       "id": "experience-distillation",
@@ -464,7 +1369,18 @@
       "name": "经验蒸馏",
       "description": "抽象规律并保留证据与适用边界。",
       "chapter": "12-agent-evolution",
-      "level": 4
+      "type": "方法",
+      "sources": [
+        {
+          "chapter": "12-agent-evolution",
+          "section": "04"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "经验蒸馏",
+        "Experience Distillation"
+      ]
     },
     {
       "id": "stability-plasticity",
@@ -472,7 +1388,18 @@
       "name": "稳定性与可塑性",
       "description": "兼顾新能力、回归保护及治理。",
       "chapter": "12-agent-evolution",
-      "level": 5
+      "type": "原理",
+      "sources": [
+        {
+          "chapter": "12-agent-evolution",
+          "section": "07"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "稳定性与可塑性",
+        "Stability / Plasticity"
+      ]
     },
     {
       "id": "evolution-governance",
@@ -480,667 +1407,3547 @@
       "name": "进化治理",
       "description": "候选、独立验证、审核、发布、回滚。",
       "chapter": "12-agent-evolution",
-      "level": 5
+      "type": "方法",
+      "sources": [
+        {
+          "chapter": "12-agent-evolution",
+          "section": "11"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "进化治理",
+        "Evolution Governance"
+      ]
     },
     {
       "id": "multi-agent",
       "label": "Multi-Agent",
       "name": "多 Agent 协作",
       "description": "合理分工与协调形成组织能力。",
-      "level": 2,
-      "chapter": "13-multi-agent-collaboration"
+      "chapter": "13-multi-agent-collaboration",
+      "type": "模式",
+      "sources": [
+        {
+          "chapter": "13-multi-agent-collaboration",
+          "section": "01"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "多 Agent 协作",
+        "Multi-Agent"
+      ]
     },
     {
       "id": "subagent",
       "label": "Subagent",
       "name": "子智能体",
       "description": "独立认知与子任务执行。",
-      "level": 3,
-      "chapter": "13-multi-agent-collaboration"
+      "chapter": "13-multi-agent-collaboration",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "13-multi-agent-collaboration",
+          "section": "03"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "子智能体",
+        "Subagent"
+      ]
     },
     {
       "id": "task-contract",
       "label": "Task Contract",
       "name": "任务契约",
       "description": "目标、范围、输入、预算、成果和验收。",
-      "level": 4,
-      "chapter": "13-multi-agent-collaboration"
+      "chapter": "13-multi-agent-collaboration",
+      "type": "约束",
+      "sources": [
+        {
+          "chapter": "13-multi-agent-collaboration",
+          "section": "05"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "任务契约",
+        "Task Contract"
+      ]
     },
     {
       "id": "a2a",
       "label": "A2A",
       "name": "Agent2Agent",
       "description": "独立 Agent 跨系统互操作。",
-      "level": 4,
-      "chapter": "13-multi-agent-collaboration"
+      "chapter": "13-multi-agent-collaboration",
+      "type": "协议",
+      "sources": [
+        {
+          "chapter": "13-multi-agent-collaboration",
+          "section": "06"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "Agent2Agent",
+        "A2A"
+      ]
     },
     {
       "id": "collaboration-topology",
       "label": "Topology",
       "name": "协作拓扑",
       "description": "顺序、中心、层级、对等、评审等组织方式。",
-      "level": 3,
-      "chapter": "13-multi-agent-collaboration"
+      "chapter": "13-multi-agent-collaboration",
+      "type": "模式",
+      "sources": [
+        {
+          "chapter": "13-multi-agent-collaboration",
+          "section": "04"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "协作拓扑",
+        "Topology"
+      ]
     },
     {
       "id": "handoff",
       "label": "Handoff",
       "name": "控制权移交",
       "description": "将后续交互控制权交给另一主体。",
-      "level": 4,
-      "chapter": "13-multi-agent-collaboration"
+      "chapter": "13-multi-agent-collaboration",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "13-multi-agent-collaboration",
+          "section": "04"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "控制权移交",
+        "Handoff"
+      ]
     },
     {
       "id": "coordination-cost",
       "label": "Coordination Cost",
       "name": "协调成本",
       "description": "通信、同步、验证与治理损耗。",
-      "level": 5,
-      "chapter": "13-multi-agent-collaboration"
+      "chapter": "13-multi-agent-collaboration",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "13-multi-agent-collaboration",
+          "section": "08"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "协调成本",
+        "Coordination Cost"
+      ]
     },
     {
       "id": "system-engineering",
       "label": "Systems Engineering",
       "name": "Agent 系统工程",
       "description": "围绕价值组织认知、行动、控制、验证与进化。",
-      "level": 1,
-      "chapter": "14-agent-system-engineering"
+      "chapter": "14-agent-system-engineering",
+      "type": "思想",
+      "sources": [
+        {
+          "chapter": "14-agent-system-engineering",
+          "section": "01"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "Agent 系统工程",
+        "Systems Engineering"
+      ]
     },
     {
       "id": "business-contract",
       "label": "Business Contract",
       "name": "稳定业务契约",
       "description": "业务语义、权限、规则与验收独立治理。",
-      "level": 4,
-      "chapter": "14-agent-system-engineering"
+      "chapter": "14-agent-system-engineering",
+      "type": "约束",
+      "sources": [
+        {
+          "chapter": "14-agent-system-engineering",
+          "section": "05"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "稳定业务契约",
+        "Business Contract"
+      ]
     },
     {
       "id": "validation",
       "label": "Validation",
       "name": "实际需求确认",
       "description": "验证系统是否满足真正的使用需求，区别于按要求实现。",
-      "level": 5,
-      "chapter": "14-agent-system-engineering"
+      "chapter": "14-agent-system-engineering",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "14-agent-system-engineering",
+          "section": "03"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "实际需求确认",
+        "Validation"
+      ]
     },
     {
       "id": "slo",
       "label": "SLO",
       "name": "服务目标",
       "description": "以用户价值及真实任务可靠性定义生产目标。",
-      "level": 5,
-      "chapter": "14-agent-system-engineering"
+      "chapter": "14-agent-system-engineering",
+      "type": "约束",
+      "sources": [
+        {
+          "chapter": "14-agent-system-engineering",
+          "section": "08"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "服务目标",
+        "SLO"
+      ]
     },
     {
       "id": "r02-peas",
       "label": "PEAS",
       "name": "任务环境",
       "description": "性能评价、环境、执行器、感知器",
-      "level": 2,
-      "chapter": "r02-01-agent-fundamentals"
+      "chapter": "r02-01-agent-fundamentals",
+      "type": "框架",
+      "sources": [
+        {
+          "chapter": "r02-01-agent-fundamentals",
+          "section": "03"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "任务环境",
+        "PEAS",
+        "Performance Environment Actuators Sensors"
+      ]
     },
     {
       "id": "r02-rationality",
       "label": "Rationality",
       "name": "理性决策",
       "description": "在可用信息与约束下选择预期效用较好的行动",
-      "level": 2,
-      "chapter": "r02-01-agent-fundamentals"
+      "chapter": "r02-01-agent-fundamentals",
+      "type": "理论",
+      "sources": [
+        {
+          "chapter": "r02-01-agent-fundamentals",
+          "section": "04"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "理性决策",
+        "Rationality"
+      ]
     },
     {
       "id": "r02-partial-observability",
       "label": "Partial Observability",
       "name": "部分可观测性",
       "description": "不同状态可产生相同观测",
-      "level": 2,
-      "chapter": "r02-01-agent-fundamentals"
+      "chapter": "r02-01-agent-fundamentals",
+      "type": "原理",
+      "sources": [
+        {
+          "chapter": "r02-01-agent-fundamentals",
+          "section": "06"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "部分可观测性",
+        "Partial Observability"
+      ]
     },
     {
       "id": "r02-world-model",
       "label": "World Model",
       "name": "世界模型",
       "description": "刻画世界状态及变化规律，区别于实时事实",
-      "level": 2,
-      "chapter": "r02-01-agent-fundamentals"
+      "chapter": "r02-01-agent-fundamentals",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "r02-01-agent-fundamentals",
+          "section": "11"
+        },
+        {
+          "chapter": "01-agent-fundamentals",
+          "section": "04"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "世界模型",
+        "World Model"
+      ]
     },
     {
       "id": "r02-voi",
       "label": "VOI",
       "name": "信息价值",
       "description": "新增证据的预期效用增益与综合成本",
-      "level": 2,
-      "chapter": "r02-01-agent-fundamentals"
+      "chapter": "r02-01-agent-fundamentals",
+      "type": "原理",
+      "sources": [
+        {
+          "chapter": "r02-01-agent-fundamentals",
+          "section": "05",
+          "resource": "review"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "信息价值",
+        "VOI",
+        "Value of Information"
+      ]
+    },
+    {
+      "id": "environment",
+      "label": "Environment",
+      "name": "真实环境",
+      "description": "智能体之外、可被观测或影响的真实世界；区别于环境侧 Harness。",
+      "chapter": "r02-01-agent-fundamentals",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "r02-01-agent-fundamentals",
+          "section": "02"
+        },
+        {
+          "chapter": "01-agent-fundamentals",
+          "section": "04"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "真实环境",
+        "Environment"
+      ]
+    },
+    {
+      "id": "observation",
+      "label": "Observation",
+      "name": "观测",
+      "description": "环境状态经过感知机制形成的信息，可能不完整、延迟或有噪声。",
+      "chapter": "r02-01-agent-fundamentals",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "r02-01-agent-fundamentals",
+          "section": "06"
+        },
+        {
+          "chapter": "01-agent-fundamentals",
+          "section": "04"
+        },
+        {
+          "chapter": "04-tools-capabilities",
+          "section": "07"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "观测",
+        "Observation"
+      ]
+    },
+    {
+      "id": "action-space",
+      "label": "Action Space",
+      "name": "行动空间",
+      "description": "智能体可选择的抽象行动集合；实际可执行还受授权与环境状态约束。",
+      "chapter": "r02-01-agent-fundamentals",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "r02-01-agent-fundamentals",
+          "section": "07"
+        },
+        {
+          "chapter": "01-agent-fundamentals",
+          "section": "04"
+        },
+        {
+          "chapter": "04-tools-capabilities",
+          "section": "01"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "行动空间",
+        "Action Space"
+      ]
+    },
+    {
+      "id": "performance",
+      "label": "Performance Measure",
+      "name": "性能评价",
+      "description": "评价任务是否达成的标准，理性行动以预期表现为依据。",
+      "chapter": "r02-01-agent-fundamentals",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "r02-01-agent-fundamentals",
+          "section": "03"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "性能评价",
+        "Performance Measure"
+      ]
+    },
+    {
+      "id": "bounded-rationality",
+      "label": "Bounded Rationality",
+      "name": "有限理性",
+      "description": "在有限信息、时间与计算资源约束下进行决策；不追求无成本的全知最优。",
+      "chapter": "r02-01-agent-fundamentals",
+      "type": "理论",
+      "sources": [
+        {
+          "chapter": "r02-01-agent-fundamentals",
+          "section": "05"
+        },
+        {
+          "chapter": "01-agent-fundamentals",
+          "section": "12"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "有限理性",
+        "Bounded Rationality"
+      ]
+    },
+    {
+      "id": "agent-function",
+      "label": "Agent Function",
+      "name": "智能体函数",
+      "description": "从有限观测历史到行动的抽象映射；可由不同程序或随机策略实现。",
+      "chapter": "r02-01-agent-fundamentals",
+      "type": "原理",
+      "sources": [
+        {
+          "chapter": "r02-01-agent-fundamentals",
+          "section": "08"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "智能体函数",
+        "Agent Function"
+      ]
+    },
+    {
+      "id": "belief-state",
+      "label": "Belief State",
+      "name": "信念状态",
+      "description": "对真实状态的不确定估计，形式模型中可用概率分布表达。",
+      "chapter": "r02-01-agent-fundamentals",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "r02-01-agent-fundamentals",
+          "section": "06"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "信念状态",
+        "Belief State"
+      ]
+    },
+    {
+      "id": "autonomy",
+      "label": "Autonomy",
+      "name": "自主性",
+      "description": "在目标、约束和证据之内动态决定求解路径的程度。",
+      "chapter": "r02-01-agent-fundamentals",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "r02-01-agent-fundamentals",
+          "section": "12"
+        },
+        {
+          "chapter": "01-agent-fundamentals",
+          "section": "07"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "自主性",
+        "Autonomy"
+      ]
+    },
+    {
+      "id": "context-window",
+      "label": "Context Window",
+      "name": "上下文窗口",
+      "description": "一次模型处理的输入容量约束，与相关性、信息选择及计算成本不同。",
+      "chapter": "02-context-engineering",
+      "type": "机制",
+      "sources": [
+        {
+          "chapter": "02-context-engineering",
+          "section": "04"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "上下文窗口",
+        "Context Window"
+      ]
+    },
+    {
+      "id": "progressive-disclosure",
+      "label": "Progressive Disclosure",
+      "name": "渐进式披露",
+      "description": "先提供概要或索引，再按任务需要加载详细知识与能力。",
+      "chapter": "02-context-engineering",
+      "type": "方法",
+      "sources": [
+        {
+          "chapter": "02-context-engineering",
+          "section": "05"
+        },
+        {
+          "chapter": "04-tools-capabilities",
+          "section": "06"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "渐进式披露",
+        "Progressive Disclosure"
+      ]
+    },
+    {
+      "id": "knowledge-version",
+      "label": "Knowledge Version",
+      "name": "知识版本与时效",
+      "description": "知识定义、适用范围和业务生效时间需可追溯，按任务选择正确版本。",
+      "chapter": "03-memory-knowledge",
+      "type": "方法",
+      "sources": [
+        {
+          "chapter": "03-memory-knowledge",
+          "section": "09"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "知识版本与时效",
+        "Knowledge Version"
+      ]
+    },
+    {
+      "id": "semantic-model",
+      "label": "Semantic Model",
+      "name": "语义模型",
+      "description": "明确业务概念、术语、指标及关系的结构化表达；不是向量相似度本身。",
+      "chapter": "03-memory-knowledge",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "03-memory-knowledge",
+          "section": "07"
+        },
+        {
+          "chapter": "14-agent-system-engineering",
+          "section": "05"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "语义模型",
+        "Semantic Model"
+      ]
+    },
+    {
+      "id": "authorization",
+      "label": "Authorization",
+      "name": "授权与权限",
+      "description": "可信系统按主体、对象与业务状态决定是否允许实际操作。",
+      "chapter": "04-tools-capabilities",
+      "type": "约束",
+      "sources": [
+        {
+          "chapter": "04-tools-capabilities",
+          "section": "08"
+        },
+        {
+          "chapter": "07-harness-engineering",
+          "section": "06"
+        },
+        {
+          "chapter": "r02-01-agent-fundamentals",
+          "section": "07"
+        }
+      ],
+      "domain": "action",
+      "aliases": [
+        "授权与权限",
+        "Authorization"
+      ]
+    },
+    {
+      "id": "idempotency",
+      "label": "Idempotency",
+      "name": "幂等与恢复",
+      "description": "重复请求不造成不应重复的业务效果；超时后须核实权威状态。",
+      "chapter": "04-tools-capabilities",
+      "type": "原理",
+      "sources": [
+        {
+          "chapter": "04-tools-capabilities",
+          "section": "08"
+        },
+        {
+          "chapter": "09-interaction-long-running",
+          "section": "07"
+        }
+      ],
+      "domain": "action",
+      "aliases": [
+        "幂等与恢复",
+        "Idempotency"
+      ]
+    },
+    {
+      "id": "workflow",
+      "label": "Workflow",
+      "name": "工作流",
+      "description": "预定义路径编排模型、程序与工具，与动态自主求解互补。",
+      "chapter": "01-agent-fundamentals",
+      "type": "模式",
+      "sources": [
+        {
+          "chapter": "01-agent-fundamentals",
+          "section": "07"
+        },
+        {
+          "chapter": "05-planning-orchestration",
+          "section": "03"
+        },
+        {
+          "chapter": "r02-01-agent-fundamentals",
+          "section": "12"
+        }
+      ],
+      "domain": "runtime",
+      "aliases": [
+        "工作流",
+        "Workflow"
+      ]
+    },
+    {
+      "id": "sse",
+      "label": "SSE",
+      "name": "服务端事件流",
+      "description": "服务端到客户端的事件流传输，与持久任务运行生命周期相互独立。",
+      "chapter": "09-interaction-long-running",
+      "type": "协议",
+      "sources": [
+        {
+          "chapter": "09-interaction-long-running",
+          "section": "04"
+        }
+      ],
+      "domain": "runtime",
+      "aliases": [
+        "服务端事件流",
+        "SSE"
+      ]
+    },
+    {
+      "id": "evidence",
+      "label": "Evidence",
+      "name": "证据",
+      "description": "支撑或反驳任务结论的可核实信息，不能由模型自信代替。",
+      "chapter": "06-reflection-correction",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "06-reflection-correction",
+          "section": "05"
+        },
+        {
+          "chapter": "10-evaluation-engineering",
+          "section": "04"
+        },
+        {
+          "chapter": "r02-01-agent-fundamentals",
+          "section": "09"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "证据",
+        "Evidence"
+      ]
+    },
+    {
+      "id": "dataset",
+      "label": "Dataset",
+      "name": "评估数据集",
+      "description": "用于评估的代表性任务、输入、预期约束与可检查标准集合。",
+      "chapter": "10-evaluation-engineering",
+      "type": "概念",
+      "sources": [
+        {
+          "chapter": "10-evaluation-engineering",
+          "section": "07"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "评估数据集",
+        "Dataset"
+      ]
+    },
+    {
+      "id": "experiment",
+      "label": "Controlled Experiment",
+      "name": "对照实验",
+      "description": "控制关键变量比较行为差异，必要时重复试次并检查回归。",
+      "chapter": "10-evaluation-engineering",
+      "type": "方法",
+      "sources": [
+        {
+          "chapter": "10-evaluation-engineering",
+          "section": "05"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "对照实验",
+        "Controlled Experiment"
+      ]
+    },
+    {
+      "id": "first-principles",
+      "label": "First Principles",
+      "name": "第一性原理",
+      "description": "从目标、真实约束与基本关系推导职责和架构，而非从工具清单出发。",
+      "chapter": "14-agent-system-engineering",
+      "type": "思想",
+      "sources": [
+        {
+          "chapter": "14-agent-system-engineering",
+          "section": "03"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "第一性原理",
+        "First Principles"
+      ]
     }
   ],
   "edges": [
-    [
-      "agent",
-      "model",
-      "包含"
-    ],
-    [
-      "agent",
-      "harness",
-      "运行"
-    ],
-    [
-      "model",
-      "react",
-      "决策"
-    ],
-    [
-      "harness",
-      "react",
-      "组织"
-    ],
-    [
-      "harness",
-      "context",
-      "管理"
-    ],
-    [
-      "harness",
-      "tools",
-      "调度"
-    ],
-    [
-      "context",
-      "prompt",
-      "供给"
-    ],
-    [
-      "context",
-      "skill",
-      "加载"
-    ],
-    [
-      "context",
-      "state",
-      "注入"
-    ],
-    [
-      "context",
-      "memory",
-      "按需获取"
-    ],
-    [
-      "context",
-      "knowledge",
-      "按需获取"
-    ],
-    [
-      "memory",
-      "rag",
-      "可使用"
-    ],
-    [
-      "knowledge",
-      "rag",
-      "可使用"
-    ],
-    [
-      "rag",
-      "retrieval",
-      "检索"
-    ],
-    [
-      "knowledge",
-      "governance",
-      "治理"
-    ],
-    [
-      "memory",
-      "governance",
-      "治理"
-    ],
-    [
-      "tools",
-      "tool-calling",
-      "请求"
-    ],
-    [
-      "tools",
-      "aci",
-      "契约"
-    ],
-    [
-      "tools",
-      "mcp",
-      "连接"
-    ],
-    [
-      "harness",
-      "sandbox",
-      "隔离"
-    ],
-    [
-      "aci",
-      "discovery",
-      "供给"
-    ],
-    [
-      "model",
-      "planning",
-      "决策"
-    ],
-    [
-      "planning",
-      "orchestration",
-      "计划"
-    ],
-    [
-      "orchestration",
-      "dag",
-      "依赖"
-    ],
-    [
-      "orchestration",
-      "task-state",
-      "维护"
-    ],
-    [
-      "harness",
-      "orchestration",
-      "调度"
-    ],
-    [
-      "orchestration",
-      "evaluation",
-      "验收"
-    ],
-    [
-      "evaluation",
-      "planning",
-      "反馈"
-    ],
-    [
-      "agent",
-      "cognition-engineering",
-      "认知"
-    ],
-    [
-      "cognition-engineering",
-      "context",
-      "视图"
-    ],
-    [
-      "cognition-engineering",
-      "memory",
-      "资产"
-    ],
-    [
-      "cognition-engineering",
-      "knowledge",
-      "资产"
-    ],
-    [
-      "react",
-      "feedback",
-      "观测"
-    ],
-    [
-      "feedback",
-      "reflection",
-      "依据"
-    ],
-    [
-      "evaluation",
-      "verification",
-      "校验"
-    ],
-    [
-      "reflection",
-      "correction",
-      "修正"
-    ],
-    [
-      "correction",
-      "verification",
-      "复验"
-    ],
-    [
-      "verification",
-      "reflection",
-      "反馈"
-    ],
-    [
-      "reflection",
-      "reflexion",
-      "提炼"
-    ],
-    [
-      "reflexion",
-      "memory",
-      "经验"
-    ],
-    [
-      "harness",
-      "reflection",
-      "控制"
-    ],
-    [
-      "harness",
-      "agent-loop",
-      "驱动"
-    ],
-    [
-      "agent-loop",
-      "session",
-      "记录"
-    ],
-    [
-      "session",
-      "context",
-      "重建"
-    ],
-    [
-      "harness",
-      "control-plane",
-      "调度"
-    ],
-    [
-      "control-plane",
-      "execution-plane",
-      "授权"
-    ],
-    [
-      "execution-plane",
-      "sandbox",
-      "隔离"
-    ],
-    [
-      "harness",
-      "observability",
-      "观测"
-    ],
-    [
-      "environment-harness",
-      "skill",
-      "组织"
-    ],
-    [
-      "coding-agent",
-      "agent-loop",
-      "复用"
-    ],
-    [
-      "coding-agent",
-      "workspace",
-      "操作"
-    ],
-    [
-      "coding-agent",
-      "code-execution",
-      "执行"
-    ],
-    [
-      "code-execution",
-      "sandbox",
-      "限制"
-    ],
-    [
-      "tools",
-      "computer-use",
-      "操作"
-    ],
-    [
-      "workspace",
-      "context",
-      "按需读取"
-    ],
-    [
-      "code-execution",
-      "domain-capability",
-      "受控组合"
-    ],
-    [
-      "domain-capability",
-      "knowledge",
-      "契约"
-    ],
-    [
-      "agent",
-      "mission",
-      "方向"
-    ],
-    [
-      "mission",
-      "prompt",
-      "表达"
-    ],
-    [
-      "mission",
-      "harness",
-      "落实约束"
-    ],
-    [
-      "session",
-      "run",
-      "运行"
-    ],
-    [
-      "run",
-      "event-log",
-      "记录"
-    ],
-    [
-      "run",
-      "checkpoint",
-      "恢复"
-    ],
-    [
-      "control-plane",
-      "hitl",
-      "审批"
-    ],
-    [
-      "evaluation",
-      "eval-harness",
-      "实验"
-    ],
-    [
-      "eval-harness",
-      "outcome",
-      "证据"
-    ],
-    [
-      "eval-harness",
-      "grader",
-      "评价"
-    ],
-    [
-      "evaluation",
-      "regression",
-      "保护能力"
-    ],
-    [
-      "model",
-      "model-training",
-      "塑造"
-    ],
-    [
-      "model-training",
-      "sft",
-      "示范"
-    ],
-    [
-      "model-training",
-      "rl",
-      "反馈"
-    ],
-    [
-      "model",
-      "test-time-compute",
-      "发挥"
-    ],
-    [
-      "test-time-compute",
-      "model-routing",
-      "分配"
-    ],
-    [
-      "agent",
-      "evolution",
-      "成长"
-    ],
-    [
-      "reflection",
-      "evolution",
-      "经验"
-    ],
-    [
-      "memory",
-      "dreaming",
-      "整理"
-    ],
-    [
-      "evolution",
-      "dreaming",
-      "提炼"
-    ],
-    [
-      "evolution",
-      "experience-distillation",
-      "抽象"
-    ],
-    [
-      "experience-distillation",
-      "skill",
-      "复用"
-    ],
-    [
-      "evolution",
-      "stability-plasticity",
-      "平衡"
-    ],
-    [
-      "evaluation",
-      "evolution-governance",
-      "验证"
-    ],
-    [
-      "evolution",
-      "evolution-governance",
-      "治理"
-    ],
-    [
-      "regression",
-      "stability-plasticity",
-      "保护"
-    ],
-    [
-      "agent",
-      "multi-agent",
-      "组织"
-    ],
-    [
-      "multi-agent",
-      "subagent",
-      "委派"
-    ],
-    [
-      "multi-agent",
-      "collaboration-topology",
-      "组织方式"
-    ],
-    [
-      "subagent",
-      "task-contract",
-      "约束"
-    ],
-    [
-      "multi-agent",
-      "a2a",
-      "互操作"
-    ],
-    [
-      "mcp",
-      "a2a",
-      "互补"
-    ],
-    [
-      "multi-agent",
-      "handoff",
-      "控制权"
-    ],
-    [
-      "collaboration-topology",
-      "coordination-cost",
-      "代价"
-    ],
-    [
-      "verification",
-      "task-contract",
-      "验收"
-    ],
-    [
-      "context",
-      "subagent",
-      "认知隔离"
-    ],
-    [
-      "agent",
-      "system-engineering",
-      "整体"
-    ],
-    [
-      "system-engineering",
-      "mission",
-      "价值"
-    ],
-    [
-      "system-engineering",
-      "business-contract",
-      "稳定内核"
-    ],
-    [
-      "system-engineering",
-      "harness",
-      "运行"
-    ],
-    [
-      "system-engineering",
-      "validation",
-      "确认价值"
-    ],
-    [
-      "verification",
-      "validation",
-      "互补"
-    ],
-    [
-      "observability",
-      "slo",
-      "度量"
-    ],
-    [
-      "system-engineering",
-      "evolution",
-      "反馈"
-    ],
-    [
-      "agent",
-      "r02-peas",
-      "原理深化"
-    ],
-    [
-      "agent",
-      "r02-rationality",
-      "原理深化"
-    ],
-    [
-      "state",
-      "r02-partial-observability",
-      "原理深化"
-    ],
-    [
-      "model",
-      "r02-world-model",
-      "原理深化"
-    ],
-    [
-      "context",
-      "r02-voi",
-      "原理深化"
-    ]
+    {
+      "from": "agent",
+      "to": "environment",
+      "type": "observes",
+      "claim": "智能体通过观测获得环境信息，并通过行动影响环境。",
+      "source": {
+        "chapter": "r02-01-agent-fundamentals",
+        "section": "02"
+      }
+    },
+    {
+      "from": "environment",
+      "to": "observation",
+      "type": "produces",
+      "claim": "环境状态经感知产生观测，观测并非真实状态本身。",
+      "source": {
+        "chapter": "r02-01-agent-fundamentals",
+        "section": "02"
+      }
+    },
+    {
+      "from": "agent",
+      "to": "model",
+      "type": "uses",
+      "claim": "LLM 是现代智能体的一种决策实现，不是所有智能体的必要组成。",
+      "source": {
+        "chapter": "r02-01-agent-fundamentals",
+        "section": "02"
+      }
+    },
+    {
+      "from": "r02-peas",
+      "to": "performance",
+      "type": "has",
+      "claim": "PEAS 以性能评价标准描述任务成功条件。",
+      "source": {
+        "chapter": "r02-01-agent-fundamentals",
+        "section": "03"
+      }
+    },
+    {
+      "from": "r02-peas",
+      "to": "environment",
+      "type": "has",
+      "claim": "PEAS 明确智能体所处的任务环境。",
+      "source": {
+        "chapter": "r02-01-agent-fundamentals",
+        "section": "03"
+      }
+    },
+    {
+      "from": "r02-peas",
+      "to": "action-space",
+      "type": "informs",
+      "claim": "执行器的可用能力帮助界定行动选择。",
+      "source": {
+        "chapter": "r02-01-agent-fundamentals",
+        "section": "03"
+      }
+    },
+    {
+      "from": "r02-peas",
+      "to": "observation",
+      "type": "informs",
+      "claim": "感知器帮助界定可获得的观测。",
+      "source": {
+        "chapter": "r02-01-agent-fundamentals",
+        "section": "03"
+      }
+    },
+    {
+      "from": "performance",
+      "to": "r02-rationality",
+      "type": "informs",
+      "claim": "理性决策相对于评价标准和当时可用信息判断。",
+      "source": {
+        "chapter": "r02-01-agent-fundamentals",
+        "section": "04"
+      }
+    },
+    {
+      "from": "r02-rationality",
+      "to": "outcome",
+      "type": "contrasts",
+      "claim": "理性决策不等于单次结果成功。",
+      "source": {
+        "chapter": "r02-01-agent-fundamentals",
+        "section": "04"
+      }
+    },
+    {
+      "from": "bounded-rationality",
+      "to": "r02-rationality",
+      "type": "governs",
+      "claim": "资源、时间和信息限制实际决策。",
+      "source": {
+        "chapter": "r02-01-agent-fundamentals",
+        "section": "05"
+      }
+    },
+    {
+      "from": "bounded-rationality",
+      "to": "r02-voi",
+      "type": "related",
+      "claim": "信息价值可支持有限资源下的信息获取取舍。",
+      "source": {
+        "chapter": "r02-01-agent-fundamentals",
+        "section": "05"
+      }
+    },
+    {
+      "from": "bounded-rationality",
+      "to": "context",
+      "type": "governs",
+      "claim": "信息供给需要考虑目标、相关性和资源预算。",
+      "source": {
+        "chapter": "r02-01-agent-fundamentals",
+        "section": "05"
+      }
+    },
+    {
+      "from": "r02-partial-observability",
+      "to": "observation",
+      "type": "governs",
+      "claim": "不同真实状态可能产生相同观测。",
+      "source": {
+        "chapter": "r02-01-agent-fundamentals",
+        "section": "06"
+      }
+    },
+    {
+      "from": "observation",
+      "to": "belief-state",
+      "type": "informs",
+      "claim": "观测为对真实状态的估计提供依据。",
+      "source": {
+        "chapter": "r02-01-agent-fundamentals",
+        "section": "06"
+      }
+    },
+    {
+      "from": "observation",
+      "to": "context",
+      "type": "provides",
+      "claim": "选取的观测可以进入当次上下文。",
+      "source": {
+        "chapter": "r02-01-agent-fundamentals",
+        "section": "06"
+      }
+    },
+    {
+      "from": "environment",
+      "to": "state",
+      "type": "contrasts",
+      "claim": "环境真实状态与系统运行状态不是同一概念。",
+      "source": {
+        "chapter": "r02-01-agent-fundamentals",
+        "section": "06"
+      }
+    },
+    {
+      "from": "r02-world-model",
+      "to": "observation",
+      "type": "contrasts",
+      "claim": "描述变化规律不能替代当前真实观测。",
+      "source": {
+        "chapter": "r02-01-agent-fundamentals",
+        "section": "06"
+      }
+    },
+    {
+      "from": "tools",
+      "to": "action-space",
+      "type": "supports",
+      "claim": "工具扩展可实现的观测与行动能力。",
+      "source": {
+        "chapter": "r02-01-agent-fundamentals",
+        "section": "07"
+      }
+    },
+    {
+      "from": "authorization",
+      "to": "action-space",
+      "type": "governs",
+      "claim": "可发现的行动仍须通过授权与前置条件约束。",
+      "source": {
+        "chapter": "r02-01-agent-fundamentals",
+        "section": "07"
+      }
+    },
+    {
+      "from": "agent-function",
+      "to": "agent",
+      "type": "informs",
+      "claim": "智能体函数抽象描述从观测历史选择行动的行为。",
+      "source": {
+        "chapter": "r02-01-agent-fundamentals",
+        "section": "08"
+      }
+    },
+    {
+      "from": "feedback",
+      "to": "correction",
+      "type": "informs",
+      "claim": "真实反馈可为下一次行为纠正提供证据。",
+      "source": {
+        "chapter": "r02-01-agent-fundamentals",
+        "section": "09"
+      }
+    },
+    {
+      "from": "feedback",
+      "to": "evolution",
+      "type": "contrasts",
+      "claim": "任务内反馈不等于已发生跨任务进化。",
+      "source": {
+        "chapter": "r02-01-agent-fundamentals",
+        "section": "09"
+      }
+    },
+    {
+      "from": "r02-world-model",
+      "to": "model",
+      "type": "contrasts",
+      "claim": "决策模型与世界建模职责不能简单等同。",
+      "source": {
+        "chapter": "r02-01-agent-fundamentals",
+        "section": "11"
+      }
+    },
+    {
+      "from": "harness",
+      "to": "model",
+      "type": "supports",
+      "claim": "Harness 组织模型调用、状态、约束与验证。",
+      "source": {
+        "chapter": "r02-01-agent-fundamentals",
+        "section": "11"
+      }
+    },
+    {
+      "from": "harness",
+      "to": "authorization",
+      "type": "governs",
+      "claim": "可信运行边界落实实际授权。",
+      "source": {
+        "chapter": "r02-01-agent-fundamentals",
+        "section": "11"
+      }
+    },
+    {
+      "from": "workflow",
+      "to": "autonomy",
+      "type": "contrasts",
+      "claim": "预定义工作流与动态求解的控制路径不同，可组合使用。",
+      "source": {
+        "chapter": "r02-01-agent-fundamentals",
+        "section": "12"
+      }
+    },
+    {
+      "from": "autonomy",
+      "to": "harness",
+      "type": "governs",
+      "claim": "自主求解仍需受控运行、证据和停止条件。",
+      "source": {
+        "chapter": "r02-01-agent-fundamentals",
+        "section": "12"
+      }
+    },
+    {
+      "from": "agent",
+      "to": "context",
+      "type": "uses",
+      "claim": "现代 LLM Agent 将相关上下文用于模型决策。",
+      "source": {
+        "chapter": "01-agent-fundamentals",
+        "section": "02"
+      }
+    },
+    {
+      "from": "agent",
+      "to": "tools",
+      "type": "uses",
+      "claim": "现代 LLM Agent 利用工具连接外部能力。",
+      "source": {
+        "chapter": "01-agent-fundamentals",
+        "section": "02"
+      }
+    },
+    {
+      "from": "agent",
+      "to": "harness",
+      "type": "supports",
+      "claim": "Harness 将智能决策组织成可运行系统。",
+      "source": {
+        "chapter": "01-agent-fundamentals",
+        "section": "02"
+      }
+    },
+    {
+      "from": "react",
+      "to": "feedback",
+      "type": "uses",
+      "claim": "ReAct 根据行动后的观测更新求解过程。",
+      "source": {
+        "chapter": "01-agent-fundamentals",
+        "section": "03"
+      }
+    },
+    {
+      "from": "prompt",
+      "to": "context",
+      "type": "provides",
+      "claim": "指令与目标可以成为运行时上下文的一部分。",
+      "source": {
+        "chapter": "02-context-engineering",
+        "section": "03"
+      }
+    },
+    {
+      "from": "context",
+      "to": "model",
+      "type": "provides",
+      "claim": "上下文向模型提供当前决策所需信息。",
+      "source": {
+        "chapter": "02-context-engineering",
+        "section": "03"
+      }
+    },
+    {
+      "from": "context-window",
+      "to": "context",
+      "type": "governs",
+      "claim": "窗口容量约束一次可提交的信息量。",
+      "source": {
+        "chapter": "02-context-engineering",
+        "section": "04"
+      }
+    },
+    {
+      "from": "progressive-disclosure",
+      "to": "context",
+      "type": "implements",
+      "claim": "渐进式披露按需组织上下文供给。",
+      "source": {
+        "chapter": "02-context-engineering",
+        "section": "05"
+      }
+    },
+    {
+      "from": "skill",
+      "to": "progressive-disclosure",
+      "type": "uses",
+      "claim": "Skill 可采用概要发现、按需加载详细方法。",
+      "source": {
+        "chapter": "02-context-engineering",
+        "section": "05"
+      }
+    },
+    {
+      "from": "memory",
+      "to": "context",
+      "type": "provides",
+      "claim": "检索到的历史经验可进入当次上下文。",
+      "source": {
+        "chapter": "03-memory-knowledge",
+        "section": "02"
+      }
+    },
+    {
+      "from": "memory",
+      "to": "knowledge",
+      "type": "contrasts",
+      "claim": "记忆是历史与经验保存机制，知识可表达稳定事实与规则；可重叠。",
+      "source": {
+        "chapter": "03-memory-knowledge",
+        "section": "02"
+      }
+    },
+    {
+      "from": "rag",
+      "to": "retrieval",
+      "type": "uses",
+      "claim": "RAG 通过检索获取外部信息并参与生成。",
+      "source": {
+        "chapter": "03-memory-knowledge",
+        "section": "05"
+      }
+    },
+    {
+      "from": "knowledge",
+      "to": "rag",
+      "type": "supports",
+      "claim": "知识资产可以作为检索增强的来源。",
+      "source": {
+        "chapter": "03-memory-knowledge",
+        "section": "05"
+      }
+    },
+    {
+      "from": "retrieval",
+      "to": "context",
+      "type": "provides",
+      "claim": "检索为上下文提供候选信息，相关性不保证正确性。",
+      "source": {
+        "chapter": "03-memory-knowledge",
+        "section": "06"
+      }
+    },
+    {
+      "from": "semantic-model",
+      "to": "knowledge",
+      "type": "implements",
+      "claim": "语义模型结构化表达部分领域知识及关系。",
+      "source": {
+        "chapter": "03-memory-knowledge",
+        "section": "07"
+      }
+    },
+    {
+      "from": "governance",
+      "to": "knowledge-version",
+      "type": "has",
+      "claim": "知识治理需要维护版本、适用范围与生效时间。",
+      "source": {
+        "chapter": "03-memory-knowledge",
+        "section": "09"
+      }
+    },
+    {
+      "from": "governance",
+      "to": "knowledge",
+      "type": "governs",
+      "claim": "知识需要来源、审核与更新治理。",
+      "source": {
+        "chapter": "03-memory-knowledge",
+        "section": "09"
+      }
+    },
+    {
+      "from": "tool-calling",
+      "to": "tools",
+      "type": "uses",
+      "claim": "模型生成工具调用请求，系统实际执行并返回结果。",
+      "source": {
+        "chapter": "04-tools-capabilities",
+        "section": "03"
+      }
+    },
+    {
+      "from": "tool-calling",
+      "to": "authorization",
+      "type": "uses",
+      "claim": "执行工具请求时必须由可信层落实授权。",
+      "source": {
+        "chapter": "04-tools-capabilities",
+        "section": "03"
+      }
+    },
+    {
+      "from": "aci",
+      "to": "tools",
+      "type": "governs",
+      "claim": "面向 Agent 的接口设计明确能力、输入输出及错误语义。",
+      "source": {
+        "chapter": "04-tools-capabilities",
+        "section": "04"
+      }
+    },
+    {
+      "from": "aci",
+      "to": "discovery",
+      "type": "supports",
+      "claim": "清晰能力描述帮助 Agent 发现适合任务的工具。",
+      "source": {
+        "chapter": "04-tools-capabilities",
+        "section": "04"
+      }
+    },
+    {
+      "from": "mcp",
+      "to": "tools",
+      "type": "supports",
+      "claim": "MCP 是连接与暴露外部工具等能力的协议。",
+      "source": {
+        "chapter": "04-tools-capabilities",
+        "section": "05"
+      }
+    },
+    {
+      "from": "skill",
+      "to": "tools",
+      "type": "contrasts",
+      "claim": "Skill 表达可复用方法，Tool 是实际能力接口。",
+      "source": {
+        "chapter": "04-tools-capabilities",
+        "section": "05"
+      }
+    },
+    {
+      "from": "mcp",
+      "to": "skill",
+      "type": "contrasts",
+      "claim": "连接协议与领域方法的职责不同。",
+      "source": {
+        "chapter": "04-tools-capabilities",
+        "section": "05"
+      }
+    },
+    {
+      "from": "discovery",
+      "to": "progressive-disclosure",
+      "type": "uses",
+      "claim": "能力发现可采用按需披露减少无关能力负担。",
+      "source": {
+        "chapter": "04-tools-capabilities",
+        "section": "06"
+      }
+    },
+    {
+      "from": "idempotency",
+      "to": "tool-calling",
+      "type": "governs",
+      "claim": "有副作用的执行需要处理重复、超时与状态核实。",
+      "source": {
+        "chapter": "04-tools-capabilities",
+        "section": "08"
+      }
+    },
+    {
+      "from": "authorization",
+      "to": "tool-calling",
+      "type": "governs",
+      "claim": "调用成功前应落实权限，不能由模型自行授权。",
+      "source": {
+        "chapter": "04-tools-capabilities",
+        "section": "08"
+      }
+    },
+    {
+      "from": "evidence",
+      "to": "verification",
+      "type": "supports",
+      "claim": "执行结果需权威事实支持，而非仅模型声称。",
+      "source": {
+        "chapter": "04-tools-capabilities",
+        "section": "08"
+      }
+    },
+    {
+      "from": "planning",
+      "to": "orchestration",
+      "type": "contrasts",
+      "claim": "规划决定做什么与依赖，编排组织实际运行。",
+      "source": {
+        "chapter": "05-planning-orchestration",
+        "section": "02"
+      }
+    },
+    {
+      "from": "orchestration",
+      "to": "task-state",
+      "type": "has",
+      "claim": "编排需要维护可恢复的任务状态。",
+      "source": {
+        "chapter": "05-planning-orchestration",
+        "section": "02"
+      }
+    },
+    {
+      "from": "dag",
+      "to": "orchestration",
+      "type": "supports",
+      "claim": "DAG 可表达无环任务依赖及可并行的分支。",
+      "source": {
+        "chapter": "05-planning-orchestration",
+        "section": "04"
+      }
+    },
+    {
+      "from": "feedback",
+      "to": "planning",
+      "type": "informs",
+      "claim": "执行反馈可触发重新规划。",
+      "source": {
+        "chapter": "05-planning-orchestration",
+        "section": "08"
+      }
+    },
+    {
+      "from": "evaluation",
+      "to": "planning",
+      "type": "informs",
+      "claim": "验收目标与结果帮助调整计划。",
+      "source": {
+        "chapter": "05-planning-orchestration",
+        "section": "08"
+      }
+    },
+    {
+      "from": "reflection",
+      "to": "feedback",
+      "type": "uses",
+      "claim": "反思依据反馈重新审视结果或求解过程。",
+      "source": {
+        "chapter": "06-reflection-correction",
+        "section": "02"
+      }
+    },
+    {
+      "from": "reflection",
+      "to": "correction",
+      "type": "supports",
+      "claim": "反思可以提出纠正方案，但不代替执行。",
+      "source": {
+        "chapter": "06-reflection-correction",
+        "section": "02"
+      }
+    },
+    {
+      "from": "evidence",
+      "to": "reflection",
+      "type": "informs",
+      "claim": "有效外部证据比无依据的重复自我反思更重要。",
+      "source": {
+        "chapter": "06-reflection-correction",
+        "section": "05"
+      }
+    },
+    {
+      "from": "verification",
+      "to": "correction",
+      "type": "informs",
+      "claim": "独立验证决定修正是否达到目标。",
+      "source": {
+        "chapter": "06-reflection-correction",
+        "section": "05"
+      }
+    },
+    {
+      "from": "reflection",
+      "to": "evolution",
+      "type": "contrasts",
+      "claim": "任务内反思与可验证的跨任务进化不同。",
+      "source": {
+        "chapter": "06-reflection-correction",
+        "section": "08"
+      }
+    },
+    {
+      "from": "reflexion",
+      "to": "memory",
+      "type": "uses",
+      "claim": "Reflexion 可将经验反馈记录为后续尝试的输入。",
+      "source": {
+        "chapter": "06-reflection-correction",
+        "section": "08"
+      }
+    },
+    {
+      "from": "harness",
+      "to": "agent-loop",
+      "type": "has",
+      "claim": "常见自主运行 Harness 组织循环、停止和反馈。",
+      "source": {
+        "chapter": "07-harness-engineering",
+        "section": "03"
+      }
+    },
+    {
+      "from": "agent-loop",
+      "to": "tool-calling",
+      "type": "uses",
+      "claim": "运行循环可执行模型提出的工具调用。",
+      "source": {
+        "chapter": "07-harness-engineering",
+        "section": "03"
+      }
+    },
+    {
+      "from": "agent-loop",
+      "to": "feedback",
+      "type": "uses",
+      "claim": "循环依赖观测反馈选择后续行动。",
+      "source": {
+        "chapter": "07-harness-engineering",
+        "section": "03"
+      }
+    },
+    {
+      "from": "session",
+      "to": "context",
+      "type": "supports",
+      "claim": "Session 支持恢复和构建当前上下文。",
+      "source": {
+        "chapter": "07-harness-engineering",
+        "section": "05"
+      }
+    },
+    {
+      "from": "session",
+      "to": "state",
+      "type": "has",
+      "claim": "会话需要维护相关运行状态。",
+      "source": {
+        "chapter": "07-harness-engineering",
+        "section": "05"
+      }
+    },
+    {
+      "from": "harness",
+      "to": "context",
+      "type": "governs",
+      "claim": "运行系统组织上下文供给。",
+      "source": {
+        "chapter": "07-harness-engineering",
+        "section": "05"
+      }
+    },
+    {
+      "from": "harness",
+      "to": "control-plane",
+      "type": "has",
+      "claim": "控制面负责运行编排、策略与控制。",
+      "source": {
+        "chapter": "07-harness-engineering",
+        "section": "06"
+      }
+    },
+    {
+      "from": "harness",
+      "to": "execution-plane",
+      "type": "has",
+      "claim": "执行面落实具体能力调用。",
+      "source": {
+        "chapter": "07-harness-engineering",
+        "section": "06"
+      }
+    },
+    {
+      "from": "control-plane",
+      "to": "execution-plane",
+      "type": "governs",
+      "claim": "控制面约束执行面，不替代实际执行。",
+      "source": {
+        "chapter": "07-harness-engineering",
+        "section": "06"
+      }
+    },
+    {
+      "from": "environment-harness",
+      "to": "harness",
+      "type": "related",
+      "claim": "环境侧 Harness 与运行时 Harness 分工互补。",
+      "source": {
+        "chapter": "07-harness-engineering",
+        "section": "08"
+      }
+    },
+    {
+      "from": "environment-harness",
+      "to": "skill",
+      "type": "supports",
+      "claim": "环境侧工程可组织领域知识和可复用方法。",
+      "source": {
+        "chapter": "07-harness-engineering",
+        "section": "08"
+      }
+    },
+    {
+      "from": "coding-agent",
+      "to": "code-execution",
+      "type": "uses",
+      "claim": "Coding Agent 可用代码执行操作与分析。",
+      "source": {
+        "chapter": "08-coding-general-agents",
+        "section": "02"
+      }
+    },
+    {
+      "from": "code-execution",
+      "to": "domain-capability",
+      "type": "supports",
+      "claim": "通用代码能力可组合受控领域能力。",
+      "source": {
+        "chapter": "08-coding-general-agents",
+        "section": "02"
+      }
+    },
+    {
+      "from": "coding-agent",
+      "to": "workspace",
+      "type": "uses",
+      "claim": "工作空间承载文件与任务产物。",
+      "source": {
+        "chapter": "08-coding-general-agents",
+        "section": "04"
+      }
+    },
+    {
+      "from": "workspace",
+      "to": "context",
+      "type": "provides",
+      "claim": "文件内容按需读取进入上下文。",
+      "source": {
+        "chapter": "08-coding-general-agents",
+        "section": "04"
+      }
+    },
+    {
+      "from": "tools",
+      "to": "computer-use",
+      "type": "related",
+      "claim": "计算机操作是工具提供的一种行动接口。",
+      "source": {
+        "chapter": "08-coding-general-agents",
+        "section": "06"
+      }
+    },
+    {
+      "from": "sandbox",
+      "to": "code-execution",
+      "type": "governs",
+      "claim": "隔离环境限制代码执行的实际权限与影响范围。",
+      "source": {
+        "chapter": "08-coding-general-agents",
+        "section": "08"
+      }
+    },
+    {
+      "from": "session",
+      "to": "run",
+      "type": "related",
+      "claim": "会话与任务运行有独立生命周期和关联。",
+      "source": {
+        "chapter": "09-interaction-long-running",
+        "section": "03"
+      }
+    },
+    {
+      "from": "run",
+      "to": "sse",
+      "type": "contrasts",
+      "claim": "任务运行与事件流连接不是同一生命周期。",
+      "source": {
+        "chapter": "09-interaction-long-running",
+        "section": "03"
+      }
+    },
+    {
+      "from": "run",
+      "to": "checkpoint",
+      "type": "uses",
+      "claim": "持久检查点支持长任务恢复。",
+      "source": {
+        "chapter": "09-interaction-long-running",
+        "section": "07"
+      }
+    },
+    {
+      "from": "task-state",
+      "to": "checkpoint",
+      "type": "supports",
+      "claim": "持久化任务状态帮助恢复执行位置。",
+      "source": {
+        "chapter": "09-interaction-long-running",
+        "section": "07"
+      }
+    },
+    {
+      "from": "run",
+      "to": "event-log",
+      "type": "produces",
+      "claim": "任务事件日志可支持进展查询和重放。",
+      "source": {
+        "chapter": "09-interaction-long-running",
+        "section": "08"
+      }
+    },
+    {
+      "from": "sse",
+      "to": "event-log",
+      "type": "uses",
+      "claim": "重连可按已消费位置补读持久化事件。",
+      "source": {
+        "chapter": "09-interaction-long-running",
+        "section": "08"
+      }
+    },
+    {
+      "from": "hitl",
+      "to": "authorization",
+      "type": "supports",
+      "claim": "必要人工审批参与高风险操作控制。",
+      "source": {
+        "chapter": "09-interaction-long-running",
+        "section": "09"
+      }
+    },
+    {
+      "from": "outcome",
+      "to": "evidence",
+      "type": "provides",
+      "claim": "权威结果是判断任务达成的重要证据。",
+      "source": {
+        "chapter": "10-evaluation-engineering",
+        "section": "04"
+      }
+    },
+    {
+      "from": "evaluation",
+      "to": "outcome",
+      "type": "uses",
+      "claim": "评估应关注真实任务结果而非只看输出文本。",
+      "source": {
+        "chapter": "10-evaluation-engineering",
+        "section": "04"
+      }
+    },
+    {
+      "from": "grader",
+      "to": "evaluation",
+      "type": "implements",
+      "claim": "评估器将评价标准落实为检查或判断。",
+      "source": {
+        "chapter": "10-evaluation-engineering",
+        "section": "05"
+      }
+    },
+    {
+      "from": "experiment",
+      "to": "evaluation",
+      "type": "supports",
+      "claim": "对照实验有助于识别改动贡献。",
+      "source": {
+        "chapter": "10-evaluation-engineering",
+        "section": "05"
+      }
+    },
+    {
+      "from": "dataset",
+      "to": "eval-harness",
+      "type": "provides",
+      "claim": "评估数据集为执行体系提供代表性测试任务。",
+      "source": {
+        "chapter": "10-evaluation-engineering",
+        "section": "07"
+      }
+    },
+    {
+      "from": "eval-harness",
+      "to": "grader",
+      "type": "uses",
+      "claim": "评估运行体系调度评估器处理执行证据。",
+      "source": {
+        "chapter": "10-evaluation-engineering",
+        "section": "11"
+      }
+    },
+    {
+      "from": "eval-harness",
+      "to": "experiment",
+      "type": "supports",
+      "claim": "评估运行体系支持复现实验与比较。",
+      "source": {
+        "chapter": "10-evaluation-engineering",
+        "section": "11"
+      }
+    },
+    {
+      "from": "regression",
+      "to": "evolution",
+      "type": "governs",
+      "claim": "回归评估检查改进是否损害既有能力。",
+      "source": {
+        "chapter": "10-evaluation-engineering",
+        "section": "12"
+      }
+    },
+    {
+      "from": "model-training",
+      "to": "model",
+      "type": "produces",
+      "claim": "训练改变模型参数及能力。",
+      "source": {
+        "chapter": "11-model-training-boundaries",
+        "section": "02"
+      }
+    },
+    {
+      "from": "sft",
+      "to": "model-training",
+      "type": "implements",
+      "claim": "监督微调是模型后训练的方式之一。",
+      "source": {
+        "chapter": "11-model-training-boundaries",
+        "section": "02"
+      }
+    },
+    {
+      "from": "rl",
+      "to": "model-training",
+      "type": "implements",
+      "claim": "强化学习通过奖励信号优化策略，可用于模型后训练。",
+      "source": {
+        "chapter": "11-model-training-boundaries",
+        "section": "04"
+      }
+    },
+    {
+      "from": "test-time-compute",
+      "to": "model",
+      "type": "supports",
+      "claim": "推理时计算可增加求解资源，但不能补足未知事实。",
+      "source": {
+        "chapter": "11-model-training-boundaries",
+        "section": "06"
+      }
+    },
+    {
+      "from": "model-routing",
+      "to": "model",
+      "type": "uses",
+      "claim": "路由根据任务选择适合的模型和计算预算。",
+      "source": {
+        "chapter": "11-model-training-boundaries",
+        "section": "09"
+      }
+    },
+    {
+      "from": "experience-distillation",
+      "to": "memory",
+      "type": "uses",
+      "claim": "经验蒸馏从实际经历提取可复用认知。",
+      "source": {
+        "chapter": "12-agent-evolution",
+        "section": "04"
+      }
+    },
+    {
+      "from": "experience-distillation",
+      "to": "skill",
+      "type": "produces",
+      "claim": "经验证的经验可以形成或更新 Skill。",
+      "source": {
+        "chapter": "12-agent-evolution",
+        "section": "04"
+      }
+    },
+    {
+      "from": "dreaming",
+      "to": "memory",
+      "type": "uses",
+      "claim": "离线整理可回顾、筛选和组织历史经验。",
+      "source": {
+        "chapter": "12-agent-evolution",
+        "section": "05"
+      }
+    },
+    {
+      "from": "stability-plasticity",
+      "to": "evolution",
+      "type": "governs",
+      "claim": "持续进化需要在新能力和旧能力稳定之间权衡。",
+      "source": {
+        "chapter": "12-agent-evolution",
+        "section": "07"
+      }
+    },
+    {
+      "from": "regression",
+      "to": "stability-plasticity",
+      "type": "supports",
+      "claim": "回归验证帮助识别旧能力退化。",
+      "source": {
+        "chapter": "12-agent-evolution",
+        "section": "07"
+      }
+    },
+    {
+      "from": "evolution-governance",
+      "to": "evolution",
+      "type": "governs",
+      "claim": "候选更新需要评估、授权、发布和回滚。",
+      "source": {
+        "chapter": "12-agent-evolution",
+        "section": "11"
+      }
+    },
+    {
+      "from": "multi-agent",
+      "to": "subagent",
+      "type": "has",
+      "claim": "多 Agent 组织中可包含不同职责和上下文的子主体。",
+      "source": {
+        "chapter": "13-multi-agent-collaboration",
+        "section": "03"
+      }
+    },
+    {
+      "from": "subagent",
+      "to": "context",
+      "type": "uses",
+      "claim": "子智能体可以维护隔离的任务上下文。",
+      "source": {
+        "chapter": "13-multi-agent-collaboration",
+        "section": "03"
+      }
+    },
+    {
+      "from": "collaboration-topology",
+      "to": "multi-agent",
+      "type": "supports",
+      "claim": "拓扑组织主体之间的任务流和协调方式。",
+      "source": {
+        "chapter": "13-multi-agent-collaboration",
+        "section": "04"
+      }
+    },
+    {
+      "from": "handoff",
+      "to": "multi-agent",
+      "type": "supports",
+      "claim": "控制权移交是协作组织方式之一。",
+      "source": {
+        "chapter": "13-multi-agent-collaboration",
+        "section": "04"
+      }
+    },
+    {
+      "from": "task-contract",
+      "to": "subagent",
+      "type": "governs",
+      "claim": "任务契约明确委派目标、输入输出和验收。",
+      "source": {
+        "chapter": "13-multi-agent-collaboration",
+        "section": "05"
+      }
+    },
+    {
+      "from": "a2a",
+      "to": "multi-agent",
+      "type": "supports",
+      "claim": "A2A 可支持跨 Agent 互操作。",
+      "source": {
+        "chapter": "13-multi-agent-collaboration",
+        "section": "06"
+      }
+    },
+    {
+      "from": "mcp",
+      "to": "a2a",
+      "type": "contrasts",
+      "claim": "MCP 的能力连接与 A2A 的智能体互操作定位不同。",
+      "source": {
+        "chapter": "13-multi-agent-collaboration",
+        "section": "06"
+      }
+    },
+    {
+      "from": "coordination-cost",
+      "to": "multi-agent",
+      "type": "governs",
+      "claim": "协作通信、状态耦合和验证成本约束拆分价值。",
+      "source": {
+        "chapter": "13-multi-agent-collaboration",
+        "section": "08"
+      }
+    },
+    {
+      "from": "first-principles",
+      "to": "system-engineering",
+      "type": "informs",
+      "claim": "由真实目标和约束推导系统职责与设计。",
+      "source": {
+        "chapter": "14-agent-system-engineering",
+        "section": "03"
+      }
+    },
+    {
+      "from": "mission",
+      "to": "system-engineering",
+      "type": "informs",
+      "claim": "使命与真实需求决定系统的价值目标。",
+      "source": {
+        "chapter": "14-agent-system-engineering",
+        "section": "03"
+      }
+    },
+    {
+      "from": "validation",
+      "to": "mission",
+      "type": "informs",
+      "claim": "需求确认帮助判断系统是否解决正确问题。",
+      "source": {
+        "chapter": "14-agent-system-engineering",
+        "section": "03"
+      }
+    },
+    {
+      "from": "business-contract",
+      "to": "harness",
+      "type": "governs",
+      "claim": "稳定业务契约约束变化的智能运行机制。",
+      "source": {
+        "chapter": "14-agent-system-engineering",
+        "section": "05"
+      }
+    },
+    {
+      "from": "business-contract",
+      "to": "domain-capability",
+      "type": "governs",
+      "claim": "领域能力需遵守业务不变量与口径。",
+      "source": {
+        "chapter": "14-agent-system-engineering",
+        "section": "05"
+      }
+    },
+    {
+      "from": "observability",
+      "to": "slo",
+      "type": "supports",
+      "claim": "可观测性为服务质量目标的度量与排障提供证据。",
+      "source": {
+        "chapter": "14-agent-system-engineering",
+        "section": "08"
+      }
+    },
+    {
+      "from": "slo",
+      "to": "system-engineering",
+      "type": "governs",
+      "claim": "系统设计需要考虑可靠性和真实业务目标。",
+      "source": {
+        "chapter": "14-agent-system-engineering",
+        "section": "08"
+      }
+    },
+    {
+      "from": "system-engineering",
+      "to": "evolution",
+      "type": "supports",
+      "claim": "系统工程通过证据与反馈逐步演进。",
+      "source": {
+        "chapter": "14-agent-system-engineering",
+        "section": "12"
+      }
+    }
+  ],
+  "chapterMaps": [
+    {
+      "chapter": "01-agent-fundamentals",
+      "question": "Agent 为什么不仅是语言模型？",
+      "nodes": [
+        "agent",
+        "model",
+        "context",
+        "tools",
+        "harness",
+        "react",
+        "workflow",
+        "feedback",
+        "mission",
+        "environment",
+        "observation",
+        "action-space"
+      ]
+    },
+    {
+      "chapter": "02-context-engineering",
+      "question": "怎样按需提供足够的决策信息？",
+      "nodes": [
+        "context",
+        "prompt",
+        "context-window",
+        "skill",
+        "progressive-disclosure",
+        "state",
+        "memory",
+        "knowledge",
+        "harness",
+        "cognition-engineering"
+      ]
+    },
+    {
+      "chapter": "03-memory-knowledge",
+      "question": "怎样管理并检索跨时间的认知资产？",
+      "nodes": [
+        "memory",
+        "knowledge",
+        "rag",
+        "retrieval",
+        "semantic-model",
+        "governance",
+        "knowledge-version",
+        "dreaming",
+        "context",
+        "skill"
+      ]
+    },
+    {
+      "chapter": "04-tools-capabilities",
+      "question": "能力如何从发现走向可信执行？",
+      "nodes": [
+        "tools",
+        "tool-calling",
+        "aci",
+        "mcp",
+        "skill",
+        "discovery",
+        "sandbox",
+        "authorization",
+        "idempotency",
+        "action-space",
+        "observation"
+      ]
+    },
+    {
+      "chapter": "05-planning-orchestration",
+      "question": "如何由目标推导任务依赖与动态运行？",
+      "nodes": [
+        "planning",
+        "orchestration",
+        "workflow",
+        "dag",
+        "task-state",
+        "evaluation",
+        "feedback",
+        "agent-loop",
+        "harness"
+      ]
+    },
+    {
+      "chapter": "06-reflection-correction",
+      "question": "何时反思、如何纠错、怎样验证？",
+      "nodes": [
+        "reflection",
+        "feedback",
+        "correction",
+        "verification",
+        "evidence",
+        "reflexion",
+        "memory",
+        "evolution"
+      ]
+    },
+    {
+      "chapter": "07-harness-engineering",
+      "question": "如何把智能组织成可运行系统？",
+      "nodes": [
+        "harness",
+        "agent-loop",
+        "session",
+        "context",
+        "state",
+        "control-plane",
+        "execution-plane",
+        "environment-harness",
+        "authorization",
+        "observability",
+        "checkpoint"
+      ]
+    },
+    {
+      "chapter": "08-coding-general-agents",
+      "question": "通用代码能力与专业业务能力如何协作？",
+      "nodes": [
+        "coding-agent",
+        "code-execution",
+        "workspace",
+        "tools",
+        "computer-use",
+        "domain-capability",
+        "sandbox",
+        "aci",
+        "context",
+        "business-contract"
+      ]
+    },
+    {
+      "chapter": "09-interaction-long-running",
+      "question": "如何独立管理连接、会话与任务生命周期？",
+      "nodes": [
+        "run",
+        "session",
+        "sse",
+        "task-state",
+        "event-log",
+        "checkpoint",
+        "hitl",
+        "idempotency",
+        "harness"
+      ]
+    },
+    {
+      "chapter": "10-evaluation-engineering",
+      "question": "怎样证明 Agent 的真实能力与改进？",
+      "nodes": [
+        "evaluation",
+        "eval-harness",
+        "outcome",
+        "evidence",
+        "grader",
+        "dataset",
+        "experiment",
+        "regression",
+        "authorization",
+        "observability"
+      ]
+    },
+    {
+      "chapter": "11-model-training-boundaries",
+      "question": "模型如何学习、推理，能力边界在哪里？",
+      "nodes": [
+        "model",
+        "model-training",
+        "sft",
+        "rl",
+        "test-time-compute",
+        "model-routing",
+        "context",
+        "knowledge",
+        "harness"
+      ]
+    },
+    {
+      "chapter": "12-agent-evolution",
+      "question": "如何形成可验证的持续进化？",
+      "nodes": [
+        "evolution",
+        "dreaming",
+        "experience-distillation",
+        "stability-plasticity",
+        "evolution-governance",
+        "reflection",
+        "memory",
+        "skill",
+        "regression",
+        "experiment"
+      ]
+    },
+    {
+      "chapter": "13-multi-agent-collaboration",
+      "question": "何时增加独立智能体，如何降低协作成本？",
+      "nodes": [
+        "multi-agent",
+        "subagent",
+        "task-contract",
+        "a2a",
+        "mcp",
+        "collaboration-topology",
+        "handoff",
+        "coordination-cost",
+        "context",
+        "verification",
+        "skill"
+      ]
+    },
+    {
+      "chapter": "14-agent-system-engineering",
+      "question": "如何从真实业务目标推导系统架构？",
+      "nodes": [
+        "system-engineering",
+        "first-principles",
+        "mission",
+        "business-contract",
+        "validation",
+        "slo",
+        "harness",
+        "observability",
+        "evolution",
+        "evaluation"
+      ]
+    },
+    {
+      "chapter": "r02-01-agent-fundamentals",
+      "question": "即使推理能力近乎完美，智能体为何仍有边界？",
+      "nodes": [
+        "agent",
+        "environment",
+        "r02-peas",
+        "performance",
+        "r02-rationality",
+        "bounded-rationality",
+        "r02-voi",
+        "observation",
+        "r02-partial-observability",
+        "belief-state",
+        "context",
+        "action-space",
+        "authorization",
+        "agent-function",
+        "feedback",
+        "r02-world-model",
+        "model",
+        "harness",
+        "autonomy",
+        "workflow"
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "world",
+      "title": "智能与世界",
+      "question": "智能体究竟知道什么、能够做什么？",
+      "nodes": [
+        "agent",
+        "environment",
+        "observation",
+        "r02-partial-observability",
+        "belief-state",
+        "r02-world-model",
+        "action-space",
+        "model",
+        "harness"
+      ],
+      "inquiries": [
+        "007-world-cognition-engineering"
+      ]
+    },
+    {
+      "id": "bounded",
+      "title": "有限理性与信息价值",
+      "question": "认知何时足够，为什么应停止继续获取信息？",
+      "nodes": [
+        "bounded-rationality",
+        "r02-rationality",
+        "r02-voi",
+        "context",
+        "progressive-disclosure",
+        "context-window",
+        "performance",
+        "evidence"
+      ],
+      "inquiries": [
+        "001-context-memory-knowledge"
+      ]
+    },
+    {
+      "id": "knowledge",
+      "title": "业务认知与语义",
+      "question": "业务知识如何变为可信、可复用的运行时信息？",
+      "nodes": [
+        "cognition-engineering",
+        "knowledge",
+        "semantic-model",
+        "retrieval",
+        "rag",
+        "context",
+        "knowledge-version",
+        "governance",
+        "memory",
+        "domain-capability"
+      ],
+      "inquiries": [
+        "001-context-memory-knowledge",
+        "003-business-cognition-semantics",
+        "004-data-capability-engineering",
+        "005-agent-metric-query-engine"
+      ]
+    },
+    {
+      "id": "feedback",
+      "title": "控制、反馈与持续学习",
+      "question": "如何从行为反馈走向可验证的跨任务改进？",
+      "nodes": [
+        "agent-loop",
+        "feedback",
+        "reflection",
+        "evidence",
+        "verification",
+        "correction",
+        "memory",
+        "evolution",
+        "experience-distillation",
+        "regression",
+        "evolution-governance"
+      ],
+      "inquiries": []
+    },
+    {
+      "id": "boundaries",
+      "title": "智能与工程边界",
+      "question": "哪些职责随模型演进改变，哪些约束必须落实？",
+      "nodes": [
+        "model",
+        "harness",
+        "mission",
+        "authorization",
+        "business-contract",
+        "tools",
+        "action-space",
+        "idempotency",
+        "autonomy",
+        "workflow",
+        "first-principles"
+      ],
+      "inquiries": [
+        "002-agent-soul-system-prompt",
+        "006-future-intelligence-agent-boundaries"
+      ]
+    },
+    {
+      "id": "runtime",
+      "title": "长时任务与可靠运行",
+      "question": "断线、失败和上下文变化之后如何继续任务？",
+      "nodes": [
+        "harness",
+        "agent-loop",
+        "session",
+        "run",
+        "state",
+        "task-state",
+        "sse",
+        "event-log",
+        "checkpoint",
+        "idempotency",
+        "hitl",
+        "observability"
+      ],
+      "inquiries": []
+    },
+    {
+      "id": "collaboration",
+      "title": "多主体协作与系统取舍",
+      "question": "增加主体是否真正提高系统价值？",
+      "nodes": [
+        "multi-agent",
+        "subagent",
+        "task-contract",
+        "a2a",
+        "mcp",
+        "collaboration-topology",
+        "handoff",
+        "coordination-cost",
+        "context",
+        "system-engineering",
+        "evaluation"
+      ],
+      "inquiries": [
+        "006-future-intelligence-agent-boundaries"
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "评估与证据",
+      "question": "如何证明任务结果真实、改动有效且未退化？",
+      "nodes": [
+        "performance",
+        "outcome",
+        "evidence",
+        "verification",
+        "evaluation",
+        "dataset",
+        "grader",
+        "experiment",
+        "eval-harness",
+        "regression",
+        "slo"
+      ],
+      "inquiries": []
+    }
+  ],
+  "prerequisites": [
+    {
+      "from": "agent",
+      "to": "model",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "agent",
+      "to": "environment",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "environment",
+      "to": "observation",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "agent",
+      "to": "performance",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "performance",
+      "to": "r02-rationality",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "r02-rationality",
+      "to": "bounded-rationality",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "bounded-rationality",
+      "to": "r02-voi",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "observation",
+      "to": "r02-partial-observability",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "r02-partial-observability",
+      "to": "belief-state",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "observation",
+      "to": "r02-world-model",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "agent",
+      "to": "action-space",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "agent",
+      "to": "agent-function",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "action-space",
+      "to": "authorization",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "model",
+      "to": "context",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "observation",
+      "to": "context",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "context",
+      "to": "prompt",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "context",
+      "to": "context-window",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "context",
+      "to": "progressive-disclosure",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "context",
+      "to": "memory",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "context",
+      "to": "knowledge",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "knowledge",
+      "to": "semantic-model",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "knowledge",
+      "to": "governance",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "governance",
+      "to": "knowledge-version",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "knowledge",
+      "to": "retrieval",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "retrieval",
+      "to": "rag",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "action-space",
+      "to": "tools",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "tools",
+      "to": "tool-calling",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "tools",
+      "to": "aci",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "aci",
+      "to": "discovery",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "tools",
+      "to": "mcp",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "tools",
+      "to": "skill",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "authorization",
+      "to": "idempotency",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "tool-calling",
+      "to": "sandbox",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "agent",
+      "to": "workflow",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "agent",
+      "to": "autonomy",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "performance",
+      "to": "planning",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "planning",
+      "to": "orchestration",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "orchestration",
+      "to": "dag",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "orchestration",
+      "to": "task-state",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "observation",
+      "to": "feedback",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "feedback",
+      "to": "agent-loop",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "tool-calling",
+      "to": "agent-loop",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "agent-loop",
+      "to": "harness",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "context",
+      "to": "harness",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "authorization",
+      "to": "harness",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "harness",
+      "to": "session",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "session",
+      "to": "run",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "run",
+      "to": "sse",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "run",
+      "to": "event-log",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "task-state",
+      "to": "checkpoint",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "run",
+      "to": "checkpoint",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "authorization",
+      "to": "hitl",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "feedback",
+      "to": "reflection",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "observation",
+      "to": "evidence",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "evidence",
+      "to": "verification",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "reflection",
+      "to": "correction",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "verification",
+      "to": "correction",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "performance",
+      "to": "evaluation",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "evidence",
+      "to": "evaluation",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "evaluation",
+      "to": "grader",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "evaluation",
+      "to": "dataset",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "dataset",
+      "to": "experiment",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "evaluation",
+      "to": "eval-harness",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "evaluation",
+      "to": "regression",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "reflection",
+      "to": "evolution",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "regression",
+      "to": "evolution",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "memory",
+      "to": "experience-distillation",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "evolution",
+      "to": "evolution-governance",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "model",
+      "to": "model-training",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "model-training",
+      "to": "sft",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "model-training",
+      "to": "rl",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "model",
+      "to": "test-time-compute",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "harness",
+      "to": "multi-agent",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "orchestration",
+      "to": "multi-agent",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "multi-agent",
+      "to": "task-contract",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "multi-agent",
+      "to": "a2a",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "multi-agent",
+      "to": "coordination-cost",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "agent",
+      "to": "system-engineering",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "harness",
+      "to": "system-engineering",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "evaluation",
+      "to": "system-engineering",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "first-principles",
+      "to": "system-engineering",
+      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    }
+  ],
+  "assessments": {
+    "01-agent-fundamentals": {
+      "q1": [
+        "tools",
+        "observation"
+      ],
+      "q2": [
+        "authorization",
+        "harness"
+      ],
+      "q3": [
+        "autonomy",
+        "workflow"
+      ],
+      "q4": [
+        "feedback",
+        "correction"
+      ],
+      "q5": [
+        "outcome",
+        "verification"
+      ],
+      "q6": [
+        "agent",
+        "model",
+        "context",
+        "tools",
+        "harness",
+        "feedback"
+      ]
+    },
+    "02-context-engineering": {
+      "q1": [
+        "context"
+      ],
+      "q2": [
+        "prompt",
+        "context"
+      ],
+      "q3": [
+        "context-window"
+      ],
+      "q4": [
+        "skill",
+        "progressive-disclosure"
+      ],
+      "q5": [
+        "state",
+        "harness",
+        "authorization"
+      ],
+      "q6": [
+        "context-window",
+        "state"
+      ],
+      "q7": [
+        "authorization",
+        "context"
+      ],
+      "q8": [
+        "context",
+        "context-window",
+        "progressive-disclosure"
+      ],
+      "q9": [
+        "prompt",
+        "skill",
+        "knowledge",
+        "tools",
+        "harness"
+      ]
+    },
+    "03-memory-knowledge": {
+      "q1": [
+        "memory"
+      ],
+      "q2": [
+        "memory",
+        "knowledge",
+        "skill"
+      ],
+      "q3": [
+        "rag",
+        "retrieval"
+      ],
+      "q4": [
+        "retrieval",
+        "semantic-model"
+      ],
+      "q5": [
+        "knowledge-version",
+        "governance"
+      ],
+      "q6": [
+        "retrieval",
+        "knowledge-version"
+      ],
+      "q7": [
+        "skill",
+        "evolution",
+        "regression"
+      ],
+      "q8": [
+        "memory",
+        "knowledge",
+        "context",
+        "retrieval",
+        "governance"
+      ],
+      "q9": [
+        "semantic-model",
+        "knowledge-version",
+        "retrieval",
+        "governance",
+        "memory"
+      ]
+    },
+    "04-tools-capabilities": {
+      "q1": [
+        "authorization",
+        "observation"
+      ],
+      "q2": [
+        "discovery",
+        "progressive-disclosure"
+      ],
+      "q3": [
+        "skill",
+        "tools",
+        "mcp"
+      ],
+      "q4": [
+        "idempotency",
+        "verification"
+      ],
+      "q5": [
+        "domain-capability",
+        "tools"
+      ],
+      "q6": [
+        "authorization",
+        "observation"
+      ],
+      "q7": [
+        "verification",
+        "sandbox"
+      ],
+      "q8": [
+        "aci",
+        "skill",
+        "tools",
+        "mcp",
+        "discovery",
+        "authorization"
+      ],
+      "q9": [
+        "idempotency",
+        "authorization",
+        "harness",
+        "verification"
+      ]
+    },
+    "05-planning-orchestration": {
+      "q1": [
+        "performance",
+        "planning"
+      ],
+      "q2": [
+        "planning",
+        "orchestration"
+      ],
+      "q3": [
+        "planning",
+        "agent-loop"
+      ],
+      "q4": [
+        "dag",
+        "orchestration"
+      ],
+      "q5": [
+        "task-state"
+      ],
+      "q6": [
+        "feedback",
+        "planning"
+      ],
+      "q7": [
+        "orchestration",
+        "first-principles"
+      ],
+      "q8": [
+        "planning",
+        "dag",
+        "evaluation",
+        "orchestration",
+        "harness"
+      ],
+      "q9": [
+        "workflow",
+        "planning",
+        "agent-loop",
+        "task-state",
+        "authorization"
+      ]
+    },
+    "06-reflection-correction": {
+      "q1": [
+        "reflection"
+      ],
+      "q2": [
+        "evidence",
+        "reflection",
+        "knowledge"
+      ],
+      "q3": [
+        "reflection",
+        "reflexion"
+      ],
+      "q4": [
+        "verification",
+        "evidence"
+      ],
+      "q5": [
+        "knowledge-version",
+        "correction"
+      ],
+      "q6": [
+        "skill",
+        "evolution",
+        "regression"
+      ],
+      "q7": [
+        "reflection",
+        "bounded-rationality"
+      ],
+      "q8": [
+        "reflection",
+        "feedback",
+        "evidence",
+        "correction",
+        "verification"
+      ],
+      "q9": [
+        "eval-harness",
+        "experience-distillation",
+        "skill",
+        "regression",
+        "evolution-governance"
+      ]
+    },
+    "07-harness-engineering": {
+      "q1": [
+        "harness"
+      ],
+      "q2": [
+        "agent-loop",
+        "harness"
+      ],
+      "q3": [
+        "session",
+        "state",
+        "checkpoint"
+      ],
+      "q4": [
+        "authorization",
+        "execution-plane"
+      ],
+      "q5": [
+        "harness",
+        "environment-harness"
+      ],
+      "q6": [
+        "first-principles",
+        "harness"
+      ],
+      "q7": [
+        "harness",
+        "evaluation"
+      ],
+      "q8": [
+        "harness",
+        "agent-loop",
+        "context",
+        "tools",
+        "state",
+        "authorization",
+        "verification"
+      ],
+      "q9": [
+        "harness",
+        "session",
+        "sandbox",
+        "environment-harness",
+        "domain-capability"
+      ]
+    },
+    "08-coding-general-agents": {
+      "q1": [
+        "coding-agent",
+        "tools"
+      ],
+      "q2": [
+        "code-execution"
+      ],
+      "q3": [
+        "workspace"
+      ],
+      "q4": [
+        "aci",
+        "tools"
+      ],
+      "q5": [
+        "domain-capability",
+        "code-execution"
+      ],
+      "q6": [
+        "sandbox"
+      ],
+      "q7": [
+        "harness",
+        "domain-capability"
+      ],
+      "q8": [
+        "code-execution",
+        "aci",
+        "sandbox",
+        "business-contract",
+        "authorization"
+      ],
+      "q9": [
+        "harness",
+        "semantic-model",
+        "skill",
+        "tools",
+        "workspace",
+        "code-execution",
+        "authorization"
+      ]
+    },
+    "09-interaction-long-running": {
+      "q1": [
+        "run",
+        "sse"
+      ],
+      "q2": [
+        "run",
+        "sse"
+      ],
+      "q3": [
+        "idempotency",
+        "checkpoint"
+      ],
+      "q4": [
+        "hitl",
+        "run"
+      ],
+      "q5": [
+        "sse",
+        "event-log"
+      ],
+      "q6": [
+        "run",
+        "event-log"
+      ],
+      "q7": [
+        "run",
+        "first-principles"
+      ],
+      "q8": [
+        "session",
+        "run",
+        "state",
+        "checkpoint",
+        "event-log",
+        "sse"
+      ],
+      "q9": [
+        "run",
+        "task-state",
+        "sse",
+        "event-log",
+        "hitl",
+        "workspace",
+        "checkpoint"
+      ]
+    },
+    "10-evaluation-engineering": {
+      "q1": [
+        "performance",
+        "evaluation"
+      ],
+      "q2": [
+        "outcome",
+        "evidence"
+      ],
+      "q3": [
+        "evaluation",
+        "experiment"
+      ],
+      "q4": [
+        "observability",
+        "evaluation"
+      ],
+      "q5": [
+        "experiment",
+        "skill"
+      ],
+      "q6": [
+        "authorization",
+        "evaluation"
+      ],
+      "q7": [
+        "evaluation",
+        "regression"
+      ],
+      "q8": [
+        "dataset",
+        "experiment",
+        "evidence",
+        "evaluation",
+        "authorization"
+      ],
+      "q9": [
+        "eval-harness",
+        "dataset",
+        "grader",
+        "evidence",
+        "regression"
+      ]
+    },
+    "11-model-training-boundaries": {
+      "q1": [
+        "feedback",
+        "model-training"
+      ],
+      "q2": [
+        "sft",
+        "model-training"
+      ],
+      "q3": [
+        "knowledge-version"
+      ],
+      "q4": [
+        "rl"
+      ],
+      "q5": [
+        "test-time-compute",
+        "observation"
+      ],
+      "q6": [
+        "model-routing"
+      ],
+      "q7": [
+        "model-training",
+        "evaluation"
+      ],
+      "q8": [
+        "model",
+        "context",
+        "knowledge",
+        "memory",
+        "skill",
+        "tools",
+        "harness"
+      ],
+      "q9": [
+        "semantic-model",
+        "model-routing",
+        "model-training",
+        "regression"
+      ]
+    },
+    "12-agent-evolution": {
+      "q1": [
+        "evolution",
+        "regression"
+      ],
+      "q2": [
+        "dreaming",
+        "agent-loop"
+      ],
+      "q3": [
+        "knowledge-version",
+        "evolution-governance"
+      ],
+      "q4": [
+        "stability-plasticity"
+      ],
+      "q5": [
+        "evolution-governance",
+        "skill"
+      ],
+      "q6": [
+        "experience-distillation"
+      ],
+      "q7": [
+        "agent-loop",
+        "evolution"
+      ],
+      "q8": [
+        "evolution",
+        "dreaming",
+        "experience-distillation",
+        "stability-plasticity",
+        "evaluation"
+      ],
+      "q9": [
+        "experience-distillation",
+        "skill",
+        "experiment",
+        "regression",
+        "evolution-governance"
+      ]
+    },
+    "13-multi-agent-collaboration": {
+      "q1": [
+        "multi-agent"
+      ],
+      "q2": [
+        "skill",
+        "subagent"
+      ],
+      "q3": [
+        "mcp",
+        "a2a"
+      ],
+      "q4": [
+        "task-contract"
+      ],
+      "q5": [
+        "evidence",
+        "verification"
+      ],
+      "q6": [
+        "coordination-cost",
+        "multi-agent"
+      ],
+      "q7": [
+        "system-engineering",
+        "workflow"
+      ],
+      "q8": [
+        "skill",
+        "tools",
+        "subagent",
+        "a2a",
+        "coordination-cost"
+      ],
+      "q9": [
+        "task-contract",
+        "collaboration-topology",
+        "workspace",
+        "state",
+        "authorization",
+        "verification",
+        "a2a"
+      ]
+    },
+    "14-agent-system-engineering": {
+      "q1": [
+        "first-principles",
+        "mission"
+      ],
+      "q2": [
+        "system-engineering",
+        "harness"
+      ],
+      "q3": [
+        "business-contract",
+        "authorization",
+        "tools"
+      ],
+      "q4": [
+        "knowledge",
+        "domain-capability"
+      ],
+      "q5": [
+        "slo",
+        "outcome"
+      ],
+      "q6": [
+        "evaluation",
+        "coordination-cost",
+        "first-principles"
+      ],
+      "q7": [
+        "evolution",
+        "regression"
+      ],
+      "q8": [
+        "system-engineering",
+        "mission",
+        "cognition-engineering",
+        "action-space",
+        "feedback",
+        "evolution"
+      ],
+      "q9": [
+        "system-engineering",
+        "semantic-model",
+        "tools",
+        "business-contract",
+        "harness",
+        "evaluation"
+      ]
+    },
+    "r02-01-agent-fundamentals": {
+      "q1": [
+        "agent",
+        "model"
+      ],
+      "q2": [
+        "r02-rationality",
+        "outcome"
+      ],
+      "q3": [
+        "r02-partial-observability",
+        "observation"
+      ],
+      "q4": [
+        "r02-world-model",
+        "model"
+      ],
+      "q5": [
+        "feedback",
+        "correction",
+        "evolution"
+      ],
+      "q6": [
+        "authorization",
+        "action-space"
+      ],
+      "q7": [
+        "harness",
+        "autonomy"
+      ],
+      "q8": [
+        "bounded-rationality",
+        "r02-voi",
+        "r02-world-model",
+        "observation",
+        "action-space",
+        "harness"
+      ],
+      "q9": [
+        "r02-peas",
+        "r02-rationality",
+        "autonomy",
+        "feedback",
+        "authorization"
+      ]
+    }
+  },
+  "diagnostics": [
+    {
+      "chapter": "r02-01-agent-fundamentals",
+      "qid": "q8",
+      "key": "C01",
+      "nodes": [
+        "r02-world-model",
+        "environment"
+      ],
+      "label": "世界状态与世界模型的区分",
+      "status": "待复测"
+    },
+    {
+      "chapter": "r02-01-agent-fundamentals",
+      "qid": "q8",
+      "key": "C02",
+      "nodes": [
+        "r02-voi",
+        "authorization",
+        "bounded-rationality"
+      ],
+      "label": "信息获取停止条件与强制约束",
+      "status": "待复测"
+    },
+    {
+      "chapter": "r02-01-agent-fundamentals",
+      "qid": "q8",
+      "key": "C03",
+      "nodes": [
+        "harness",
+        "autonomy"
+      ],
+      "label": "职责必要性与组件可替代性",
+      "status": "待复测"
+    },
+    {
+      "chapter": "r02-01-agent-fundamentals",
+      "qid": "q8",
+      "key": "C04",
+      "nodes": [
+        "model",
+        "context"
+      ],
+      "label": "参数知识规模与失焦关系",
+      "status": "待确认"
+    }
   ]
 }

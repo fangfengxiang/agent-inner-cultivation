@@ -1,3 +1,4 @@
+import {validateGraph} from './knowledge-graph.mjs';
 import {readFileSync,writeFileSync,existsSync,mkdirSync,copyFileSync,rmSync} from 'node:fs';
 import {join,resolve,basename} from 'node:path';
 import assert from 'node:assert/strict';
@@ -15,7 +16,7 @@ assert.equal(chapterIds.size,catalog.chapters.length,'duplicate chapter ID acros
 for(const c of catalog.chapters){assert.ok([1,2,3].includes(c.round),'invalid round: '+c.id);assert.equal(c.path,'chapters/round-'+String(c.round).padStart(2,'0')+'/'+c.id);if(c.round>1)assert.ok(c.id.startsWith('r0'+c.round+'-'),'new round chapter ID must be namespaced');for(const id of c.prerequisites||[]){const prior=catalog.chapters.find(x=>x.id===id);assert.ok(prior&&prior.round<c.round,'invalid prerequisite: '+id)}}
 const roundDocuments={};for(const [n,doc] of Object.entries(catalog.roundDocuments||{})){assert.match(n,/^[123]$/);assert.ok(['review','plan'].includes(doc.kind));assert.equal(doc.path,'rounds/round-0'+n+'-'+doc.kind+'.md');roundDocuments[n]={...doc,body:read(doc.path)}}
 const dist='dist';rmSync(dist,{recursive:true,force:true});mkdirSync(dist,{recursive:true});
-for(const file of ['index.html','style.css','app.js','assessment.js','rounds.js','graph.json','cognition-review.js'])copyFileSync(join('site',file),join(dist,file));
+for(const file of ['index.html','style.css','app.js','assessment.js','rounds.js','graph.json','cognition-review.js','knowledge-graph.js'])copyFileSync(join('site',file),join(dist,file));
 const chapters=catalog.chapters.map(c=>{
  const root=c.path,cards=json(join(root,'knowledge-cards/cards.json')),quiz=json(join(root,'quiz.json'));
  assert.ok(Array.isArray(cards.cards)&&cards.cards.length>=2,'cover and final principles card required');assert.equal(new Set(cards.cards.map(x=>x.id)).size,cards.cards.length);assert.equal(cards.cards[0].template,'cover');assert.equal(cards.cards.at(-1).template,'principles');assert.ok(cards.cards.slice(1,-1).every(x=>x.template==='diagram'),'middle cards must be diagrams');
@@ -74,8 +75,9 @@ const chapters=catalog.chapters.map(c=>{
  assert.ok(cards.cards.every(x=>x.image&&existsSync(join(dist,x.image))),'missing display image: '+c.id);
  return {...c,cards,quiz,post,review,lesson,summary,lessonDiagrams,references};
 });
-const ids=new Set(graph.nodes.map(n=>n.id));graph.edges.forEach(([a,b])=>{assert.ok(ids.has(a)&&ids.has(b))});graph.nodes.forEach(n=>assert.ok(chapters.some(c=>c.id===n.chapter)));
+
 const principles=loadPrinciples(chapters),inquiries=loadInquiries(chapters);
+validateGraph(graph,chapters,inquiries);
 writeFileSync(join(dist,'inquiries.json'),JSON.stringify(inquiries,null,2));
 writeFileSync(join(dist,'principles.json'),JSON.stringify(principles,null,2));
 writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters,principles,inquiries,roundDocuments,readingLibrary,courseDesign,courseDesignDiagrams}));writeFileSync(join(dist,'.nojekyll'),'');console.log('Validated '+chapters.length+' chapters, '+chapters.reduce((n,c)=>n+c.cards.cards.length,0)+' card contracts; built dist/');

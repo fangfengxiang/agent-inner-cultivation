@@ -1,3 +1,4 @@
+import {mountKnowledgeGraph} from './knowledge-graph.js';
 import {extractCognitionReview,cognitionClass} from './cognition-review.js';
 import {gradeObjective,updateWrongBook} from './assessment.js';
 import {ROUND_NUMBERS,parseRound,roundChapters,roundRoute,resolveRoundRoute} from './rounds.js';
@@ -103,16 +104,7 @@ function cardsView(c,full=false){
  });root.append(g,postPanel);
  root.append(bar(link('开始答题','#quiz/'+c.id,'btn'),link('作者公开学习复盘','#review/'+c.id),link('心法','#principles')));
 }
-function graphView(){
- root.append(hero('图谱','跨轮次共享知识图谱 · 选择节点查看概念定义和关联章节。'));
- const p=panel('Agent 工程概念网络'),w=el('div',null,'graph-wrap'),svg=document.createElementNS(NS,'svg');const maxLevel=Math.max(...graph.nodes.map(n=>n.level)),levelCount=maxLevel+1,graphWidth=Math.max(860,Math.max(...Array.from({length:levelCount},(_,i)=>graph.nodes.filter(n=>n.level===i).length))*170+170);svg.setAttribute('viewBox','0 0 '+graphWidth+' '+(maxLevel*105+100));svg.style.minWidth=graphWidth+'px';svg.setAttribute('class','graph');
- const levels=Array.from({length:levelCount},(_,i)=>graph.nodes.filter(n=>n.level===i)),positions={};levels.forEach((nodes,i)=>nodes.forEach((n,j)=>positions[n.id]={x:(j+1)*graphWidth/(nodes.length+1),y:45+i*105}));
- const S=(tag,attrs,text)=>{const x=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))x.setAttribute(k,v);if(text)x.textContent=text;return x};
- graph.edges.forEach(([a,b,l])=>{const x=positions[a],y=positions[b];svg.append(S('line',{x1:x.x,y1:x.y,x2:y.x,y2:y.y}),S('text',{x:(x.x+y.x)/2,y:(x.y+y.y)/2-4,'text-anchor':'middle',class:'edge-label'},l))});
- const detail=panel('概念详情');const render=n=>{detail.replaceChildren(el('h2',n.label+' · '+n.name),el('p',n.description),link('进入关联章节','#chapter/'+n.chapter,'btn'),...(n.inquiry?[link('阅读关联问道','#inquiry/'+n.inquiry)]:[]));svg.querySelectorAll('g').forEach(g=>g.classList.toggle('active',g.dataset.id===n.id))};
- graph.nodes.forEach(n=>{const {x,y}=positions[n.id],g=S('g',{tabindex:0,role:'button','aria-label':n.label+' '+n.name});g.dataset.id=n.id;g.append(S('rect',{x:x-70,y:y-20,width:140,height:40,rx:8,fill:'#dce2d1',stroke:'#657667'}),S('text',{x,y:y+5,'text-anchor':'middle'},n.label));g.onclick=()=>render(n);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();render(n)}};svg.append(g)});
- w.append(svg);p.append(w,el('small','图谱为课程概念关系整理，不代表严格本体模型。'));root.append(p,detail);render(graph.nodes[0])
-}
+function graphView(mode,id){mountKnowledgeGraph(root,graph,data,read,mode,id)}
 function quizView(c){
  root.append(hero('题目 · '+c.title,roundLabel(c.round)+' · 先独立回答，再查看评价。客观题无需 AI 即可评分。'));root.append(chapterSelect(c,'quiz'));if(c.authorEssayStatus==='deferred')root.append(notice('作者主观题待补答，题目完整保留；不计入客观题成绩。'));
  const answers=draft(c),form=el('form'),result=panel('本次评价');result.hidden=true;
@@ -212,7 +204,7 @@ function render(){
  const c=resolved.chapter;
  const navView=view==='settings'?'quiz':view==='chapter'||view==='review'||view==='summary'||view==='round-doc'||view==='reading-library'||view==='course-design'?'home':view==='knowledge'||view==='inquiry'?'principles':view||'home';
  document.querySelectorAll('nav a').forEach(a=>{const key=a.dataset.view||a.getAttribute('href').slice(1).split('/')[0];a.dataset.view=key;a.href=['home','cards','quiz','mistakes'].includes(key)?roundRoute(key,activeRound):'#'+key;if(key===navView)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
- if(view==='graph')graphView();else if(view==='principles'||view==='knowledge')principlesView(id);else if(view==='inquiry')inquiryView(id);else if(view==='round-doc')roundDocView();else if(view==='reading-library')readingLibraryView();else if(view==='course-design')courseDesignView();else if(view==='mistakes')mistakes();else if(['cards','chapter','quiz','review','summary','settings'].includes(view)){
+ if(view==='graph')graphView(id,location.hash.slice(1).split('/')[2]);else if(view==='principles'||view==='knowledge')principlesView(id);else if(view==='inquiry')inquiryView(id);else if(view==='round-doc')roundDocView();else if(view==='reading-library')readingLibraryView();else if(view==='course-design')courseDesignView();else if(view==='mistakes')mistakes();else if(['cards','chapter','quiz','review','summary','settings'].includes(view)){
   if(!c){root.append(hero(roundLabel(activeRound),'本篇学习资源'));if(id&&!parseRound(id))root.append(notice('指定章节不存在。'));emptyRound(view)}
   else if(view==='cards')cardsView(c);else if(view==='chapter')cardsView(c,true);else if(view==='quiz')quizView(c);else if(view==='review')reviewView(c);else if(view==='summary')summaryView(c);else settingsView(c);
  }else home();
