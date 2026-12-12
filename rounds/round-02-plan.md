@@ -67,4 +67,4 @@
 
 ## 八、课程维护与验收
 
-正式第二遍章节使用 chapters/round-02/ 下 r02- 前缀的唯一 ID，catalog 记录 round: 2 及 prerequisites。lesson.md、diagrams/、quiz.json、review.md、summary.md、references.md、知识卡片按既有约定归档。原有章节历史不改写；新的引用规范不伪造旧出处。未授课计划与已授课内容分离，待答不计错。正式课程及教材库公开，课程研发讨论记录单独在仓库维护，不进入网站、搜索索引、课程数据或 Pages 发布产物。验证原理和实际来源，检查图解、题目、链接及发布状态。详见 AGENTS.md。
+正式第二遍章节使用 chapters/round-02/ 下 r02- 前缀的唯一 ID，catalog 记录 round: 2 及 prerequisites。lesson.md、diagrams/、quiz.json、review.md、summary.md、references.md、知识卡片按既有约定归档。原有章节历史不改写；新的引用规范不伪造旧出处。未授课计划与已授课内容分离，待答不计错。正式课程及教材库公开，课程研发讨论记录单独在仓库维护，不进入网站、搜索索引、课程数据或 Pages 发布产物。验证原理和实际来源，检查图解、题目、链接及发布状态。研发流程与质量标准遵循 AGENTS.md 的统一维护规范；内容交付与实际学习效果分开验收，后者依据真实费曼回答与必要验证。具体研发方法及决策记录仅在仓库维护，不作为静态站教程内容。
