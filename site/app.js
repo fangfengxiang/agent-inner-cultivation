@@ -216,4 +216,4 @@ function render(){
  const heading=section?[...root.querySelectorAll('[data-knowledge-section]')].find(n=>n.dataset.knowledgeSection===section):null;
  if(heading){heading.classList.add('knowledge-source-target');heading.scrollIntoView({block:'start'});}else window.scrollTo(0,0)
 }
-try{const [d,g]=await Promise.all([fetch('./data.json').then(r=>{if(!r.ok)throw Error('课程资产加载失败');return r.json()}),fetch('./graph.json').then(r=>{if(!r.ok)throw Error('图谱加载失败');return r.json()})]);data=d;graph=g;window.addEventListener('hashchange',render);render()}catch(e){root.replaceChildren(notice(e.message+'。请从 HTTP/HTTPS 站点打开，或检查部署构建结果。'))}
+try{const revision=new URL(import.meta.url).search;const [d,g]=await Promise.all([fetch('./data.json'+revision).then(r=>{if(!r.ok)throw Error('课程资产加载失败');return r.json()}),fetch('./graph.json'+revision).then(r=>{if(!r.ok)throw Error('图谱加载失败');return r.json()})]);data=d;graph=g;window.addEventListener('hashchange',render);render()}catch(e){root.replaceChildren(notice(e.message+'。请从 HTTP/HTTPS 站点打开，或检查部署构建结果。'))}

@@ -15,6 +15,8 @@ for(const ch of data.chapters)for(const card of ch.cards.cards){
  if(artwork){
   const src=join(dist,card.image),dest=src.replace(/\.svg$/,'.png');
   assert.notEqual(src,dest,'card artwork must be SVG: '+src);
+  const text=Array.from(readFileSync(src,'utf8').matchAll(/<text\b[^>]*>([\s\S]*?)<\/text>/gi),m=>m[1].replace(/<[^>]*>/g,'').replace(/\s+/g,''));
+  assert.ok(!text.some(t=>t.includes('点睛')),'disallowed boilerplate in printed card: '+src);
   const run=spawnSync('rsvg-convert',['-w','1056','-h','1408','-o',dest,src],{encoding:'utf8'});
   assert.equal(run.status,0,run.stderr||String(run.error||'PNG render failed'));
   const bytes=readFileSync(dest);

@@ -139,7 +139,7 @@ export function renderPortraitCard(chapter,card,plan){
  assert.ok(bottom-top>=500,'portrait content region too short');
  const diagram=card.template==='principles'?principles(card.diagram,top,bottom):graph(plan?.[0],plan?.slice(1)??[],top,bottom);
  const cover=card.template==='cover', lead=card.takeaway;
- const banner=card.id==='01'&&chapter.id==='01-agent-fundamentals'?'Agent = LLM + Context + Tools':(chapter.round===1?'筑基篇':'研习篇')+' · 第'+String(chapter.id.match(/^(?:r\d+-)?(\d+)/)?.[1]??'').padStart(2,'0')+'章';
+ const coverNote=card.id==='01'&&chapter.id==='01-agent-fundamentals'?'Agent = LLM + Context + Tools':(chapter.round===1?'筑基篇':'研习篇')+' · 第'+String(chapter.id.match(/^(?:r\d+-)?(\d+)/)?.[1]??'').padStart(2,'0')+'章';
  const footerSize=fit(lead,33,822,2);
  return '<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'" font-family="Noto Serif CJK SC, Source Han Serif SC, serif" role="img"><title>'+esc(card.title)+'</title><desc>'+esc(card.subtitle)+'</desc><defs><linearGradient id="mist" x2="0" y2="1"><stop stop-color="#859e8c" stop-opacity=".25"/><stop offset="1" stop-color="#c5d2c3" stop-opacity=".03"/></linearGradient><linearGradient id="mist2" x2="0" y2="1"><stop stop-color="#7f9b8a" stop-opacity=".22"/><stop offset="1" stop-color="#cbd5c6" stop-opacity=".05"/></linearGradient><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#557963" stroke-width="1.6"/></marker></defs>'
   +rect(0,0,W,H,paper,'none',0)+hills+rect(39,39,978,1330,'none','#939b8d',0)+bamboo
@@ -148,7 +148,6 @@ export function renderPortraitCard(chapter,card,plan){
   +words(card.subtitle,80,sy,32,895,{fill:muted,leading:1.34})
   +rect(911,347,60,98,red,red,1)+words('内\n功'.replace('\n',''),941,383,29,31,{anchor:'middle',fill:paper,bold:true,leading:1.35})
   +diagram
-  +(cover?seg(83,1143,180,1143)+seg(876,1143,973,1143)+rect(194,1106,668,69,soft,line,29)
-    +words(banner,528,1152,fit(banner,33,628,1),628,{anchor:'middle',bold:true}):'')
-  +words(lead,528,cover?1230:1167,footerSize,822,{anchor:'middle',fill:muted,bold:cover})+'</svg>';
+  +(cover?words(coverNote,528,1117,fit(coverNote,28,760,1),760,{anchor:'middle',fill:muted}):'')
+  +words(lead,528,cover?1202:1167,footerSize,822,{anchor:'middle',fill:muted})+'</svg>';
 }

@@ -20,6 +20,11 @@ for(const c of catalog.chapters){assert.ok([1,2,3].includes(c.round),'invalid ro
 const roundDocuments={};for(const [n,doc] of Object.entries(catalog.roundDocuments||{})){assert.match(n,/^[123]$/);assert.ok(['review','plan'].includes(doc.kind));assert.equal(doc.path,'rounds/round-0'+n+'-'+doc.kind+'.md');roundDocuments[n]={...doc,body:read(doc.path)}}
 const dist='dist';rmSync(dist,{recursive:true,force:true});mkdirSync(dist,{recursive:true});
 for(const file of ['index.html','style.css','app.js','assessment.js','rounds.js','graph.json','cognition-review.js','knowledge-graph.js'])copyFileSync(join('site',file),join(dist,file));
+const rev=process.env.GITHUB_SHA??'';
+if(/^[a-f0-9]{40}$/.test(rev)){
+ const file=join(dist,'index.html');
+ writeFileSync(file,read(file).replace('./app.js','./app.js?v='+rev).replace('./style.css','./style.css?v='+rev));
+}
 const chapters=catalog.chapters.map(c=>{
  const root=c.path,cards=json(join(root,'knowledge-cards/cards.json')),quiz=json(join(root,'quiz.json'));
  assert.ok(Array.isArray(cards.cards)&&cards.cards.length>=2,'cover and final principles card required');assert.equal(new Set(cards.cards.map(x=>x.id)).size,cards.cards.length);assert.equal(cards.cards[0].template,'cover');assert.equal(cards.cards.at(-1).template,'principles');assert.ok(cards.cards.slice(1,-1).every(x=>x.template==='diagram'),'middle cards must be diagrams');
@@ -59,7 +64,7 @@ const chapters=catalog.chapters.map(c=>{
    const key=c.id+'/'+card.id;
    const plan=c.round===1?portraitPlans[c.id.slice(0,2)+card.id]:advancedPortraitPlans[c.id]?.[card.id];
    assert.ok(card.template==='principles'||plan,'missing independent portrait layout: '+key);
-   const version=card.template==='cover'?'v4':'v5';
+   const version='v6';
    const dst=join('images',c.id,card.id+'-portrait-'+version+'.svg');
    mkdirSync(join(dist,'images',c.id),{recursive:true});writeFileSync(join(dist,dst),renderPortraitCard(c,card,plan));
    return {...card,originalStatus:card.status,status:'designed_svg',image:dst,imageFormat:'svg',artworkVersion:version,artworkStatus:'new_design'};
