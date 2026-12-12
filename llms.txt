@@ -108,7 +108,7 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 
 ## 学习轮次
 - [第一遍全局复盘](rounds/round-01-review.md): 真实成绩、历史错题与认知地图。
-- [原理精研 · 课程设计](rounds/round-02-plan.md): 第二遍的十二个拟议原理主题、按章理论底本与首章设计；未正式授课。
+- [原理精研 · 课程设计](rounds/round-02-plan.md): 第二遍的十二个原理主题、按章理论底本与认知迁移规划。
 
 ## Optional
 - [Agent 的本质 · 公开复盘](chapters/round-01/01-agent-fundamentals/review.md): 作者授权公开的回答、认知纠偏与复测记录。
@@ -127,3 +127,10 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [Agent 系统工程 · 复盘](chapters/round-01/14-agent-system-engineering/review.md): 真实答题、逐题反馈及待补答状态。
 - [视觉规范](design-system/README.md): 统一卡片设计系统。
 - [源代码](https://github.com/fangfengxiang/agent-inner-cultivation): 构建与维护。
+
+## 原理精研
+- [Agent 的本质与智能边界 · 教程](chapters/round-02/r02-01-agent-fundamentals/lesson.md): 经典智能体、环境、理性、观测、行动、世界模型、Harness。
+- [核心认知](chapters/round-02/r02-01-agent-fundamentals/summary.md): 有限理性与信息价值。
+- [题库](chapters/round-02/r02-01-agent-fundamentals/quiz.json): 7道客观题、2道主观题。
+- [学习复盘](chapters/round-02/r02-01-agent-fundamentals/review.md): 真实初答、引导补答与待补答状态。
+- [参考资料](chapters/round-02/r02-01-agent-fundamentals/references.md): 课堂实际来源及延伸阅读。

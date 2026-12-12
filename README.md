@@ -95,3 +95,7 @@ Node.js 22，无第三方 npm 依赖。执行 `npm test` 进行语法与数据�
 ## 三遍学习
 
 [第一遍全局复盘](rounds/round-01-review.md) · [原理精研 · 课程设计](rounds/round-02-plan.md)。第一遍目录和历史记录不变；后续轮次独立归档，图谱、心法、问道跨轮次共享。
+
+## 原理精研 · 学习进度
+
+[第一章 Agent 的本质与智能边界](chapters/round-02/r02-01-agent-fundamentals/lesson.md) 已授课；[复盘](chapters/round-02/r02-01-agent-fundamentals/review.md)：客观题7/7，主观题1/2（第8题独立85、引导92；第9题待补答）。独立 SVG 课堂重绘与卡片内容契约已归档，正式卡片原图尚待制作。各轮成绩独立统计。

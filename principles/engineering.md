@@ -33,9 +33,10 @@
 ## 少而充分
 
 - 分类：认知资源
-- 原则：信息供给应围绕当前任务，按相关性、时机、权限与预算进行选择。
+- 原则：信息供给应围绕当前任务，按相关性、时机、权限与预算进行选择。 知有所止：信息获取、处理和决策延迟均有成本；按目标、风险、时效及预期信息价值获取最小充分证据，强制约束不得因成本而省略。
 - 实践：分析单一指标时，不必加载完整指标字典。
-- 关联章节：[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[记忆与知识工程](../chapters/round-01/03-memory-knowledge/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[Agent 系统工程](../chapters/round-01/14-agent-system-engineering/lesson.md)
+- 关联章节：[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[记忆与知识工程](../chapters/round-01/03-memory-knowledge/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[Agent 系统工程](../chapters/round-01/14-agent-system-engineering/lesson.md)、[原理精研 · Agent 的本质与智能边界](../chapters/round-02/r02-01-agent-fundamentals/lesson.md)
+
 
 ## 闭环迭代
 

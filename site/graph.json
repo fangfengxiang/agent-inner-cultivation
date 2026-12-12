@@ -569,6 +569,46 @@
       "description": "以用户价值及真实任务可靠性定义生产目标。",
       "level": 5,
       "chapter": "14-agent-system-engineering"
+    },
+    {
+      "id": "r02-peas",
+      "label": "PEAS",
+      "name": "任务环境",
+      "description": "性能评价、环境、执行器、感知器",
+      "level": 2,
+      "chapter": "r02-01-agent-fundamentals"
+    },
+    {
+      "id": "r02-rationality",
+      "label": "Rationality",
+      "name": "理性决策",
+      "description": "在可用信息与约束下选择预期效用较好的行动",
+      "level": 2,
+      "chapter": "r02-01-agent-fundamentals"
+    },
+    {
+      "id": "r02-partial-observability",
+      "label": "Partial Observability",
+      "name": "部分可观测性",
+      "description": "不同状态可产生相同观测",
+      "level": 2,
+      "chapter": "r02-01-agent-fundamentals"
+    },
+    {
+      "id": "r02-world-model",
+      "label": "World Model",
+      "name": "世界模型",
+      "description": "刻画世界状态及变化规律，区别于实时事实",
+      "level": 2,
+      "chapter": "r02-01-agent-fundamentals"
+    },
+    {
+      "id": "r02-voi",
+      "label": "VOI",
+      "name": "信息价值",
+      "description": "新增证据的预期效用增益与综合成本",
+      "level": 2,
+      "chapter": "r02-01-agent-fundamentals"
     }
   ],
   "edges": [
@@ -1076,6 +1116,31 @@
       "system-engineering",
       "evolution",
       "反馈"
+    ],
+    [
+      "agent",
+      "r02-peas",
+      "原理深化"
+    ],
+    [
+      "agent",
+      "r02-rationality",
+      "原理深化"
+    ],
+    [
+      "state",
+      "r02-partial-observability",
+      "原理深化"
+    ],
+    [
+      "model",
+      "r02-world-model",
+      "原理深化"
+    ],
+    [
+      "context",
+      "r02-voi",
+      "原理深化"
     ]
   ]
 }

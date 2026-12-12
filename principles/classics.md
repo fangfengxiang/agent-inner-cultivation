@@ -224,3 +224,12 @@
 - 解读：工程须回到人的实际需求与实践。
 - 关联章节：[Agent 系统工程](../chapters/round-01/14-agent-system-engineering/lesson.md)
 - 课程归档：[章节精要](../chapters/round-01/14-agent-system-engineering/knowledge-cards/post.md)
+
+## 有涯与无涯
+
+> 吾生也有涯，而知也无涯。以有涯随无涯，殆已。
+
+- 出处：《庄子·养生主》
+- 解读：有限资源与无穷知识之间的张力；课程借用以说明认知应随任务目标与信息价值取舍，不等同于现代有限理性理论。
+- 关联章节：[Agent 的本质与智能边界](../chapters/round-02/r02-01-agent-fundamentals/lesson.md)
+- 课程归档：[第8题研习讨论](../chapters/round-02/r02-01-agent-fundamentals/review.md)

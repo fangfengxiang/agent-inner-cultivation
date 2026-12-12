@@ -311,6 +311,32 @@
       "authorEssayStatus": "deferred",
       "authorEssayTotal": 2,
       "authorEssayAnswered": 0
+    },
+    {
+      "id": "r02-01-agent-fundamentals",
+      "title": "Agent 的本质与智能边界",
+      "path": "chapters/round-02/r02-01-agent-fundamentals",
+      "round": 2,
+      "prerequisites": [
+        "01-agent-fundamentals"
+      ],
+      "authorScore": {
+        "correct": 7,
+        "total": 7
+      },
+      "authorObjectiveStatus": "graded",
+      "authorChoices": [
+        "C",
+        "A",
+        "D",
+        "B",
+        "C",
+        "A",
+        "D"
+      ],
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 1
     }
   ],
   "planned": [],
