@@ -6,6 +6,7 @@ import {loadPrinciples} from './principles.mjs';
 import {loadInquiries} from './inquiries.mjs';
 const json=p=>JSON.parse(readFileSync(p,'utf8')),read=p=>readFileSync(p,'utf8');
 const catalog=json('site/catalog.json'),graph=json('site/graph.json');
+const courseDesign=read('resources/course-design.md');const courseDesignDiagrams=[...new Set([...courseDesign.matchAll(/!\[[^\]]*\]\((diagrams\/[A-Za-z0-9._-]+\.svg)\)/g)].map(m=>m[1]))];assert.ok(courseDesign.trim()&&courseDesignDiagrams.length>=2,'course design page and diagrams required');
 const readingLibrary=read('resources/reading-library.md');assert.ok(readingLibrary.trim(),'reading library is mandatory');
 const chapterIds=new Set(catalog.chapters.map(c=>c.id));
 assert.equal(chapterIds.size,catalog.chapters.length,'duplicate chapter ID across rounds');
@@ -53,12 +54,13 @@ const ids=new Set(graph.nodes.map(n=>n.id));graph.edges.forEach(([a,b])=>{assert
 const principles=loadPrinciples(chapters),inquiries=loadInquiries(chapters);
 writeFileSync(join(dist,'inquiries.json'),JSON.stringify(inquiries,null,2));
 writeFileSync(join(dist,'principles.json'),JSON.stringify(principles,null,2));
-writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters,principles,inquiries,roundDocuments,readingLibrary}));writeFileSync(join(dist,'.nojekyll'),'');console.log('Validated '+chapters.length+' chapters, '+chapters.reduce((n,c)=>n+c.cards.cards.length,0)+' card contracts; built dist/');
+writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters,principles,inquiries,roundDocuments,readingLibrary,courseDesign,courseDesignDiagrams}));writeFileSync(join(dist,'.nojekyll'),'');console.log('Validated '+chapters.length+' chapters, '+chapters.reduce((n,c)=>n+c.cards.cards.length,0)+' card contracts; built dist/');
 
  // AI-readable publication: explicit allowlist; no local user state or secrets.
  const publish=p=>{const target=join(dist,p);mkdirSync(resolve(target,'..'),{recursive:true});copyFileSync(p,target)};
  for(const p of ['AGENTS.md','llms.txt','design-system/README.md','design-system/tokens.json','principles/README.md','principles/engineering.md','principles/classics.md','principles/insights.md'])publish(p);
  publish('resources/reading-library.md');
+ publish('resources/course-design.md');for(const d of courseDesignDiagrams)publish('resources/'+d);
  for(const doc of Object.values(roundDocuments))publish(doc.path);
  publish('inquiries/README.md');
  for(const item of inquiries){publish(item.path+'/discussion.md');for(const d of item.lessonDiagrams)publish(item.path+'/'+d)}

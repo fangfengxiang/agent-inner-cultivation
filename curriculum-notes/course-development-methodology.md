@@ -3,7 +3,7 @@
 - 版本：1.2（2026-12-12）
 - 适用范围：课程整体规划、章节设计、课堂教学、学习检验、复盘改进；当前重点为第二遍「原理精研」。
 - 定位：仓库维护者及 AI 教师的研发规范，不是授课正文、问道专题或读者必读材料。
-- 发布边界：仅保存在 GitHub 的 curriculum-notes/，不进入 Pages、课程数据、站内导航或 llms.txt。公开仓库文件不等于私密记录。
+- 发布边界：仅保存在 GitHub 的 curriculum-notes/，不进入 Pages、课程数据、站内导航或 llms.txt；经确认的公开课程设计理念独立维护于 [resources/course-design.md](../resources/course-design.md)，网站页脚可读。公开仓库文件不等于私密记录。
 
 ## 1. 初心、愿景与设计原则
 
