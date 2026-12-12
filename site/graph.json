@@ -1720,7 +1720,7 @@
       "sources": [
         {
           "chapter": "r02-01-agent-fundamentals",
-          "section": "05",
+          "section": "信息价值与停止条件",
           "resource": "review"
         }
       ],
@@ -2438,8 +2438,8 @@
       }
     },
     {
-      "from": "autonomy",
-      "to": "harness",
+      "from": "harness",
+      "to": "autonomy",
       "type": "governs",
       "claim": "自主求解仍需受控运行、证据和停止条件。",
       "source": {
@@ -2468,8 +2468,8 @@
       }
     },
     {
-      "from": "agent",
-      "to": "harness",
+      "from": "harness",
+      "to": "agent",
       "type": "supports",
       "claim": "Harness 将智能决策组织成可运行系统。",
       "source": {
@@ -2622,16 +2622,6 @@
       "to": "tools",
       "type": "uses",
       "claim": "模型生成工具调用请求，系统实际执行并返回结果。",
-      "source": {
-        "chapter": "04-tools-capabilities",
-        "section": "03"
-      }
-    },
-    {
-      "from": "tool-calling",
-      "to": "authorization",
-      "type": "uses",
-      "claim": "执行工具请求时必须由可信层落实授权。",
       "source": {
         "chapter": "04-tools-capabilities",
         "section": "03"
@@ -3426,6 +3416,46 @@
         "chapter": "14-agent-system-engineering",
         "section": "12"
       }
+    },
+    {
+      "from": "cognition-engineering",
+      "to": "context",
+      "type": "provides",
+      "claim": "认知工程面向任务组织所需信息，并通过 Context 供给当前决策。",
+      "source": {
+        "chapter": "02-context-engineering",
+        "section": "01"
+      }
+    },
+    {
+      "from": "cognition-engineering",
+      "to": "knowledge",
+      "type": "uses",
+      "claim": "认知工程组织可复用的领域知识，而不是将全部知识直接塞进模型上下文。",
+      "source": {
+        "chapter": "02-context-engineering",
+        "section": "01"
+      }
+    },
+    {
+      "from": "cognition-engineering",
+      "to": "memory",
+      "type": "uses",
+      "claim": "历史记忆可以成为认知供给的来源之一，按任务和时机选取。",
+      "source": {
+        "chapter": "02-context-engineering",
+        "section": "07"
+      }
+    },
+    {
+      "from": "cognition-engineering",
+      "to": "semantic-model",
+      "type": "related",
+      "claim": "结构化业务语义可以支持领域认知；并非所有认知工程都需要独立本体。",
+      "source": {
+        "chapter": "02-context-engineering",
+        "section": "10"
+      }
     }
   ],
   "chapterMaps": [
@@ -3872,27 +3902,27 @@
     {
       "from": "r02-rationality",
       "to": "bounded-rationality",
-      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+      "reason": "从预期效用决策进一步引入时间、信息及计算约束。"
     },
     {
       "from": "bounded-rationality",
       "to": "r02-voi",
-      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+      "reason": "理解有限资源后，再衡量额外证据的收益与代价。"
     },
     {
       "from": "observation",
       "to": "r02-partial-observability",
-      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+      "reason": "先区分观测和真实状态，再研究何时相同观测无法区分世界状态。"
     },
     {
       "from": "r02-partial-observability",
       "to": "belief-state",
-      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+      "reason": "部分可观测时需要表示对真实状态的不确定估计。"
     },
     {
       "from": "observation",
       "to": "r02-world-model",
-      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+      "reason": "区分当前观测与描述状态变化的模型。"
     },
     {
       "from": "agent",
@@ -3932,7 +3962,7 @@
     {
       "from": "context",
       "to": "progressive-disclosure",
-      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+      "reason": "先理解当前决策信息的职责，再研究按需供给。"
     },
     {
       "from": "context",
@@ -4047,27 +4077,27 @@
     {
       "from": "feedback",
       "to": "agent-loop",
-      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+      "reason": "反馈解释为什么运行循环必须观测行动结果。"
     },
     {
       "from": "tool-calling",
       "to": "agent-loop",
-      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+      "reason": "先理解实际工具调用和结果反馈，再研究循环组织。"
     },
     {
       "from": "agent-loop",
       "to": "harness",
-      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+      "reason": "先理解观测、行动及停止循环，才能辨析 Harness 如何组织循环并落实可靠运行。"
     },
     {
       "from": "context",
       "to": "harness",
-      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+      "reason": "先理解模型消费哪些输入，再研究 Harness 如何组织信息供给。"
     },
     {
       "from": "authorization",
       "to": "harness",
-      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+      "reason": "先区分模型判断与可信授权，再理解控制面和执行面。"
     },
     {
       "from": "harness",
@@ -4097,7 +4127,7 @@
     {
       "from": "run",
       "to": "checkpoint",
-      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+      "reason": "先理解任务运行生命周期，再研究恢复点。"
     },
     {
       "from": "authorization",
@@ -4172,7 +4202,7 @@
     {
       "from": "regression",
       "to": "evolution",
-      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+      "reason": "先掌握如何验证旧能力不退化，再判断经验是否形成有效进化。"
     },
     {
       "from": "memory",
@@ -4242,7 +4272,7 @@
     {
       "from": "evaluation",
       "to": "system-engineering",
-      "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+      "reason": "从可验证的任务价值出发，而不以组件数量衡量架构。"
     },
     {
       "from": "first-principles",
