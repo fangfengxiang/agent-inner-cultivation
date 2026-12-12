@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {loadPrinciples} from './principles.mjs';
 import {loadInquiries} from './inquiries.mjs';
+import {renderFallbackCard} from './card-svg.mjs';
 const json=p=>JSON.parse(readFileSync(p,'utf8')),read=p=>readFileSync(p,'utf8');
 const catalog=json('site/catalog.json'),graph=json('site/graph.json');
 const courseDesign=read('resources/course-design.md');const courseDesignDiagrams=[...new Set([...courseDesign.matchAll(/!\[[^\]]*\]\((diagrams\/[A-Za-z0-9._-]+\.svg)\)/g)].map(m=>m[1]))];assert.ok(courseDesign.trim()&&courseDesignDiagrams.length>=2,'course design page and diagrams required');
@@ -19,7 +20,7 @@ const chapters=catalog.chapters.map(c=>{
  assert.ok(Array.isArray(cards.cards)&&cards.cards.length>=2,'cover and final principles card required');assert.equal(new Set(cards.cards.map(x=>x.id)).size,cards.cards.length);assert.equal(cards.cards[0].template,'cover');assert.equal(cards.cards.at(-1).template,'principles');assert.ok(cards.cards.slice(1,-1).every(x=>x.template==='diagram'),'middle cards must be diagrams');
  assert.equal(new Set(quiz.questions.map(q=>q.id)).size,quiz.questions.length);
  quiz.questions.forEach(q=>{assert.ok(q.question);if(q.type==='choice'){assert.equal(q.options.length,4);assert.match(q.answer,/^[ABCD]$/);for(const key of ['evaluation','deepening','source'])assert.ok(typeof q.feedback?.[key]==='string'&&q.feedback[key].trim(),'missing objective feedback '+c.id+':'+q.id+':'+key)}else assert.equal(q.type,'essay')});
- cards.cards=cards.cards.map(card=>{
+ cards.cards=cards.cards.map((card,index)=>{
   const candidate=card.imageCandidate; let relative=card.status==='approved'?card.image:null;
   if(candidate){
    const file=resolve(root,'knowledge-cards',candidate.file);
@@ -30,7 +31,7 @@ const chapters=catalog.chapters.map(c=>{
     relative=candidate.file;
    }
   }
-  if(!relative)return {...card,image:null};
+  if(!relative){const dst=join('images',c.id,card.id+'-study.svg');mkdirSync(join(dist,'images',c.id),{recursive:true});writeFileSync(join(dist,dst),renderFallbackCard(c,card,index));return {...card,originalStatus:card.status,status:'svg_fallback',image:dst};}
   const path=resolve(root,'knowledge-cards',relative);
   assert.ok(path.startsWith(resolve(root,'knowledge-cards')+'/'),'unsafe image path');
   assert.ok(existsSync(path),'approved image missing');
@@ -48,6 +49,7 @@ const chapters=catalog.chapters.map(c=>{
  const keys=quiz.questions.filter(q=>q.type==='choice').map(q=>q.answer);if(c.authorObjectiveStatus==='pending'){assert.equal(c.authorScore,null);assert.equal(c.authorChoices.length,0)}else{assert.equal(keys.length,c.authorScore.total);assert.equal(c.authorChoices.length,keys.length);assert.equal(c.authorChoices.filter((a,i)=>a===keys[i]).length,c.authorScore.correct)}
  const referencePath=join(root,'references.md'),references=existsSync(referencePath)?read(referencePath):'';
  if(c.round>1){assert.ok(references.trim(),'chapter references are mandatory: '+c.id);assert.ok(/\]\(https?:\/\//.test(references),'chapter reference source URL required: '+c.id);assert.ok(/\]\(references\.md\)/.test(lesson),'lesson must link chapter references: '+c.id);}
+ assert.ok(cards.cards.every(x=>x.image&&existsSync(join(dist,x.image))),'missing display image: '+c.id);
  return {...c,cards,quiz,post,review,lesson,summary,lessonDiagrams,references};
 });
 const ids=new Set(graph.nodes.map(n=>n.id));graph.edges.forEach(([a,b])=>{assert.ok(ids.has(a)&&ids.has(b))});graph.nodes.forEach(n=>assert.ok(chapters.some(c=>c.id===n.chapter)));

@@ -47,3 +47,5 @@ body.gallery-open{overflow:hidden}.lightbox{box-sizing:border-box;width:min(100v
 
 /* 认知诊断以文字标识和颜色同时呈现。 */
 .md .review-error{color:#a12624;font-weight:600}.md .review-gap{color:#80541c}.md .review-uncertain{color:#657667}.md p.review-error{border-left:3px solid #a12624;padding-left:10px}.md p.review-gap{border-left:3px solid #ac803e;padding-left:10px}
+
+.card-download{display:block;text-align:center;font:13px system-ui;padding:5px 8px 10px;color:var(--ink)}
