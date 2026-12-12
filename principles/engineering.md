@@ -48,7 +48,7 @@
 
 - 分类：知识治理
 - 原则：记忆有择，知识有界；记录来源、适用范围、版本和业务有效期，以真实任务验证价值。
-- 实践：历史报表使用相应有效期的指标口径，不混用新旧规则。
+- 实践：解释历史报表时按业务有效期及任务口径选择版本；Git 记录历史不等于业务生效时间，明确标识优先精确检索，按证据引入语义或关系检索。
 - 关联章节：[记忆与知识工程](../chapters/round-01/03-memory-knowledge/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)、[Agent 评估工程](../chapters/round-01/10-evaluation-engineering/lesson.md)、[Agent 持续进化](../chapters/round-01/12-agent-evolution/lesson.md)、[多 Agent 协作](../chapters/round-01/13-multi-agent-collaboration/lesson.md)、[Agent 系统工程](../chapters/round-01/14-agent-system-engineering/lesson.md)
 
 ## 接口有契
@@ -82,7 +82,7 @@
 ## 资产与视图
 
 - 分类：认知工程
-- 原则：知识与记忆是认知资产，上下文是认知视图。资产独立治理，视图按需构建。
+- 原则：知识与记忆是认知资产，上下文是认知视图。资产独立治理，视图按需构建。可访问不等于已供给，资产不等于访问接口；任务状态变化应驱动视图更新。
 - 实践：企业指标口径独立版本治理，Agent 按任务和有效期加载所需口径，而非把全部知识直接注入模型。
 - 关联章节：[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[记忆与知识工程](../chapters/round-01/03-memory-knowledge/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)、[多 Agent 协作](../chapters/round-01/13-multi-agent-collaboration/lesson.md)、[Agent 系统工程](../chapters/round-01/14-agent-system-engineering/lesson.md)
 - 讨论来源：[问道001](../inquiries/001-context-memory-knowledge/discussion.md)
