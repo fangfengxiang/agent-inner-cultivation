@@ -130,7 +130,7 @@ function principles(input,top,bottom){
 const hills='<path d="M40 1300 Q119 1238 178 1267 T308 1286 Q420 1221 510 1275 T680 1264 Q794 1196 889 1266 T1016 1244 V1368H40Z" fill="url(#mist)"/><path d="M40 1330 Q140 1266 218 1300 T401 1320 Q495 1269 575 1309 T752 1306 Q875 1245 960 1310 L1016 1290V1368H40Z" fill="url(#mist2)"/>';
 const bamboo='<g opacity=".48" transform="translate(1025 43)"><path d="M-6 5Q-39 44-91 76Q-146 108-221 184 M-58 52Q-48 93-46 151 M-117 94Q-97 127-104 174 M-83 67Q-135 53-197 71 M-148 120Q-177 137-212 139 M-31 28Q-83 22-134 48" fill="none" stroke="#536e59" stroke-width="3"/><g fill="#667f66"><path d="M-63 54Q-109 37-158 53Q-109 51-63 54M-113 90Q-174 80-207 106Q-154 94-113 90M-147 118Q-201 118-242 156Q-185 136-147 118M-172 144Q-218 170-256 220Q-208 192-172 144M-52 65Q-22 92-17 138Q-39 113-52 65M-48 94Q-62 141-47 182Q-44 132-48 94M-105 102Q-71 133-63 169Q-96 150-105 102M-103 128Q-130 155-138 204Q-112 177-103 128M-30 31Q-5 56 0 93Q-24 64-30 31"/></g></g>';
 export function renderPortraitCard(chapter,card,plan){
- assert.ok(chapter.round===1,'portrait rebuild is scoped to the first round');
+ assert.ok(chapter.round===1||chapter.round===2,'portrait rebuild requires a supported round');
  const titleSize=fit(card.title,card.template==='cover'?82:72,900,2);
  const titleRows=wrap(card.title,900/titleSize).length;
  const ty=218, sy=ty+(titleRows-1)*titleSize*1.16+76;
@@ -139,7 +139,7 @@ export function renderPortraitCard(chapter,card,plan){
  assert.ok(bottom-top>=500,'portrait content region too short');
  const diagram=card.template==='principles'?principles(card.diagram,top,bottom):graph(plan?.[0],plan?.slice(1)??[],top,bottom);
  const cover=card.template==='cover', lead=card.takeaway;
- const banner=card.id==='01'&&chapter.id==='01-agent-fundamentals'?'Agent = LLM + Context + Tools':'筑基篇 · 第'+chapter.id.slice(0,2)+'章';
+ const banner=card.id==='01'&&chapter.id==='01-agent-fundamentals'?'Agent = LLM + Context + Tools':(chapter.round===1?'筑基篇':'研习篇')+' · 第'+String(chapter.id.match(/^(?:r\d+-)?(\d+)/)?.[1]??'').padStart(2,'0')+'章';
  const footerSize=fit(lead,33,822,2);
  return '<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'" font-family="Noto Serif CJK SC, Source Han Serif SC, serif" role="img"><title>'+esc(card.title)+'</title><desc>'+esc(card.subtitle)+'</desc><defs><linearGradient id="mist" x2="0" y2="1"><stop stop-color="#859e8c" stop-opacity=".25"/><stop offset="1" stop-color="#c5d2c3" stop-opacity=".03"/></linearGradient><linearGradient id="mist2" x2="0" y2="1"><stop stop-color="#7f9b8a" stop-opacity=".22"/><stop offset="1" stop-color="#cbd5c6" stop-opacity=".05"/></linearGradient><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#557963" stroke-width="1.6"/></marker></defs>'
   +rect(0,0,W,H,paper,'none',0)+hills+rect(39,39,978,1330,'none','#939b8d',0)+bamboo

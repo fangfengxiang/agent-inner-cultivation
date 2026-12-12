@@ -3,14 +3,15 @@ import {spawnSync} from 'node:child_process';
 import {join} from 'node:path';
 import assert from 'node:assert/strict';
 
-// Publication includes a real PNG for every foundational card. Preserve any
+// Publication includes a real PNG for every foundation and study card. Preserve any
 // recovered original; rasterize independent artwork, never a lecture fallback.
 const dist='dist',p=join(dist,'data.json'),data=JSON.parse(readFileSync(p,'utf8'));
 const signature='89504e470d0a1a0a';
-let rendered=0, verified=0, foundational=0;
+let rendered=0, verified=0, required=0;
+const counts={1:0,2:0};
 for(const ch of data.chapters)for(const card of ch.cards.cards){
- const foundation=ch.round===1;if(foundation)foundational++;
- const artwork=card.status==='designed_svg'||(foundation&&card.status==='approved'&&card.image.endsWith('.svg'));
+ const requiresPng=ch.round===1||ch.round===2;if(requiresPng)required++;
+ const artwork=card.status==='designed_svg'||(requiresPng&&card.status==='approved'&&card.image.endsWith('.svg'));
  if(artwork){
   const src=join(dist,card.image),dest=src.replace(/\.svg$/,'.png');
   assert.notEqual(src,dest,'card artwork must be SVG: '+src);
@@ -21,16 +22,16 @@ for(const ch of data.chapters)for(const card of ch.cards.cards){
   card.image=card.image.replace(/\.svg$/,'.png');card.sourceFormat='svg';
   card.originalStatus??=card.status;card.status='png_rendered';card.imageFormat='png';rendered++;
  }
- if(foundation){
-  assert.ok(card.image.endsWith('.png'),'foundational card requires PNG: '+ch.id+'/'+card.id);
+ if(requiresPng){
+  assert.ok(card.image.endsWith('.png'),'gallery card requires PNG: '+ch.id+'/'+card.id);
   const image=join(dist,card.image);
   assert.ok(existsSync(image),'missing gallery PNG: '+image);
   const bytes=readFileSync(image);
   assert.equal(bytes.subarray(0,8).toString('hex'),signature,'not PNG: '+image);
   assert.equal(bytes.readUInt32BE(16)*4,bytes.readUInt32BE(20)*3,'not 3:4: '+image);
   if(!artwork&&card.status==='approved')card.imageFormat='png';
-  verified++;
+  verified++;counts[ch.round]++;
  }
 }
-assert.equal(verified,foundational);assert.ok(verified>0,'no foundational cards');
-writeFileSync(p,JSON.stringify(data));console.log('Rendered '+rendered+' independent PNGs; verified '+verified+'/'+foundational+' foundational PNGs');
+assert.equal(verified,required);assert.ok(verified>0,'no publishable cards');
+writeFileSync(p,JSON.stringify(data));console.log('Rendered '+rendered+' independent PNGs; verified '+verified+'/'+required+' PNGs (foundation '+counts[1]+', study '+counts[2]+')');

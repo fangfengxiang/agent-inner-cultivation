@@ -93,15 +93,16 @@ function cardsView(c,full=false){
  }else postPanel.append(notice('本章精要尚未归档。'));
  root.append(bar(button('直达章节精要 ↓',()=>postPanel.scrollIntoView({behavior:'smooth',block:'start'}),'secondary')));
  const images=c.cards.cards.filter(x=>x.image);const originals=images.filter(x=>x.status==='approved'&&!x.image.endsWith('.svg')).length,svgCount=images.filter(x=>x.image.endsWith('.svg')).length,pngCount=images.filter(x=>x.status==='png_rendered').length;
- root.append(el('p',images.length+' / '+c.cards.cards.length+' 张卡片 · '+(originals?originals+' 张原图 · ':'')+(pngCount?pngCount+' 张新版 PNG · ':'')+(svgCount?svgCount+' 张 SVG 图解 · ':'')+'点击放大，左右滑动切换','meta gallery-status'));
+ const formats=[originals&&originals+' 张原图',pngCount&&pngCount+' 张 PNG',svgCount&&svgCount+' 张 SVG'].filter(Boolean);
+ root.append(el('p',[images.length+' 张卡片',...formats].join(' · '),'meta gallery-status'));
  const g=el('div',null,'card-gallery');
  c.cards.cards.forEach(x=>{
   const a=el('article',null,'gallery-card'),index=images.indexOf(x);
-  if(index>=0){const img=el('img',null,'gallery-thumbnail');img.src=x.image;img.alt=x.title;img.loading='lazy';img.decoding='async';const b=button('',()=>openGallery(images,index),'gallery-trigger');b.setAttribute('aria-label','查看大图：'+x.title);b.append(img,el('span','查看大图 ↗','gallery-hint'));a.append(b)}
+  if(index>=0){const img=el('img',null,'gallery-thumbnail');img.src=x.image;img.alt=x.title;img.loading='lazy';img.decoding='async';const b=button('',()=>openGallery(images,index),'gallery-trigger');b.setAttribute('aria-label','查看大图：'+x.title);b.append(img);a.append(b)}
   else{a.append(notice('图解资源加载异常，请检查构建。'))}
   a.append(append(el('div',null,'gallery-label'),el('small','CARD '+x.id+(x.image?.endsWith('.svg')?' · SVG 图解':'')),el('h3',x.title)));
   if(x.image){const download=link('保存图片',x.image,'card-download');download.setAttribute('download','Agent-'+c.id+'-'+x.id+'.'+x.image.split('.').at(-1));a.append(download)}
-  const d=el('details',null,'gallery-details');d.append(el('summary','知识点与图解说明'),el('p',x.subtitle),el('div',x.diagram,'diagram'),el('p',x.takeaway,'takeaway'));a.append(d);g.append(a)
+  g.append(a)
  });root.append(g,postPanel);
  root.append(bar(link('开始答题','#quiz/'+c.id,'btn'),link('作者公开学习复盘','#review/'+c.id),link('心法','#principles')));
 }
