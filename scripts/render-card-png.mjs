@@ -2,15 +2,35 @@ import {readFileSync,writeFileSync,existsSync} from 'node:fs';
 import {spawnSync} from 'node:child_process';
 import {join} from 'node:path';
 import assert from 'node:assert/strict';
-// Export independent artwork as real PNG, never convert the rejected generic fallback cards.
+
+// Publication includes a real PNG for every foundational card. Preserve any
+// recovered original; rasterize independent artwork, never a lecture fallback.
 const dist='dist',p=join(dist,'data.json'),data=JSON.parse(readFileSync(p,'utf8'));
-let count=0;
+const signature='89504e470d0a1a0a';
+let rendered=0, verified=0, foundational=0;
 for(const ch of data.chapters)for(const card of ch.cards.cards){
- if(card.status!=='designed_svg')continue;
- const src=join(dist,card.image),dest=src.replace(/\.svg$/,'.png');
- const run=spawnSync('rsvg-convert',['-w','1056','-h','1408','-o',dest,src],{encoding:'utf8'});
- assert.equal(run.status,0,run.stderr||String(run.error||'PNG render failed'));
- const bytes=readFileSync(dest);assert.equal(bytes.subarray(0,8).toString('hex'),'89504e470d0a1a0a');assert.equal(bytes.readUInt32BE(16),1056);assert.equal(bytes.readUInt32BE(20),1408);
- card.image=card.image.replace(/\.svg$/,'.png');card.status='png_rendered';card.imageFormat='png';assert.ok(existsSync(join(dist,card.image)));count++;
+ const foundation=ch.round===1;if(foundation)foundational++;
+ const artwork=card.status==='designed_svg'||(foundation&&card.status==='approved'&&card.image.endsWith('.svg'));
+ if(artwork){
+  const src=join(dist,card.image),dest=src.replace(/\.svg$/,'.png');
+  assert.notEqual(src,dest,'card artwork must be SVG: '+src);
+  const run=spawnSync('rsvg-convert',['-w','1056','-h','1408','-o',dest,src],{encoding:'utf8'});
+  assert.equal(run.status,0,run.stderr||String(run.error||'PNG render failed'));
+  const bytes=readFileSync(dest);
+  assert.equal(bytes.readUInt32BE(16),1056);assert.equal(bytes.readUInt32BE(20),1408);
+  card.image=card.image.replace(/\.svg$/,'.png');card.sourceFormat='svg';
+  card.originalStatus??=card.status;card.status='png_rendered';card.imageFormat='png';rendered++;
+ }
+ if(foundation){
+  assert.ok(card.image.endsWith('.png'),'foundational card requires PNG: '+ch.id+'/'+card.id);
+  const image=join(dist,card.image);
+  assert.ok(existsSync(image),'missing gallery PNG: '+image);
+  const bytes=readFileSync(image);
+  assert.equal(bytes.subarray(0,8).toString('hex'),signature,'not PNG: '+image);
+  assert.equal(bytes.readUInt32BE(16)*4,bytes.readUInt32BE(20)*3,'not 3:4: '+image);
+  if(!artwork&&card.status==='approved')card.imageFormat='png';
+  verified++;
+ }
 }
-writeFileSync(p,JSON.stringify(data));console.log('Rendered '+count+' independent knowledge-card PNGs');
+assert.equal(verified,foundational);assert.ok(verified>0,'no foundational cards');
+writeFileSync(p,JSON.stringify(data));console.log('Rendered '+rendered+' independent PNGs; verified '+verified+'/'+foundational+' foundational PNGs');

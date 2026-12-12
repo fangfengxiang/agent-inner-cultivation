@@ -6,6 +6,8 @@ import {createHash} from 'node:crypto';
 import {loadPrinciples} from './principles.mjs';
 import {loadInquiries} from './inquiries.mjs';
 import {renderFallbackCard} from './card-svg.mjs';
+import {renderPortraitCard} from './portrait-card.mjs';
+const portraitPlans=JSON.parse(readFileSync(new URL('../design-system/foundation-card-layouts.json',import.meta.url),'utf8'));
 const json=p=>JSON.parse(readFileSync(p,'utf8')),read=p=>readFileSync(p,'utf8');
 const catalog=json('site/catalog.json'),graph=json('site/graph.json');
 assert.deepEqual(catalog.rounds,['筑基篇','研习篇','会通篇']);assert.deepEqual(catalog.roundSubtitles,['认知筑基','原理解析','融会贯通']);
@@ -51,6 +53,13 @@ const chapters=catalog.chapters.map(c=>{
   if(!relative&&card.vectorArtwork){
    const path=resolve(root,'knowledge-cards',card.vectorArtwork);assert.ok(path.startsWith(resolve(root,'knowledge-cards')+'/')&&path.endsWith('.svg'),'unsafe artwork path');assert.ok(existsSync(path),'missing independent artwork');
    const dst=join('images',c.id,card.id+'-artwork.svg');mkdirSync(join(dist,'images',c.id),{recursive:true});copyFileSync(path,join(dist,dst));return {...card,status:'designed_svg',image:dst,imageFormat:'svg'};
+  }
+  if(!relative&&c.round===1){
+   const key=c.id.slice(0,2)+card.id,plan=portraitPlans[key];
+   assert.ok(card.template==='principles'||plan,'missing independent portrait layout: '+key);
+   const dst=join('images',c.id,card.id+'-portrait-v4.svg');
+   mkdirSync(join(dist,'images',c.id),{recursive:true});writeFileSync(join(dist,dst),renderPortraitCard(c,card,plan));
+   return {...card,originalStatus:card.status,status:'designed_svg',image:dst,imageFormat:'svg',artworkVersion:'v4',artworkStatus:'new_design'};
   }
   if(!relative){const dst=join('images',c.id,card.id+'-study.svg');mkdirSync(join(dist,'images',c.id),{recursive:true});writeFileSync(join(dist,dst),renderFallbackCard(c,card,index));return {...card,originalStatus:card.status,status:'svg_fallback',image:dst};}
   const path=resolve(root,'knowledge-cards',relative);

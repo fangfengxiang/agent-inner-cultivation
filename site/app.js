@@ -69,8 +69,9 @@ function openGallery(images,index){
  const toolbar=el('div',null,'lightbox-toolbar'),caption=el('span','','lightbox-caption'),close=button('关闭 ×',()=>dialog.close(),'secondary');
  const img=el('img',null,'lightbox-image'),stage=append(el('div',null,'lightbox-stage'),img);
  const previous=button('‹ 上一张',()=>show(index-1),'secondary'),next=button('下一张 ›',()=>show(index+1),'secondary'),original=link('打开图片','#','btn secondary');
- toolbar.append(caption,close);dialog.append(toolbar,stage,append(el('div',null,'lightbox-nav'),previous,original,next));
- function show(i){index=Math.max(0,Math.min(images.length-1,i));const x=images[index];img.src=x.image;img.alt=x.title;caption.textContent=(index+1)+' / '+images.length+' · '+x.title;original.href=x.image;original.target='_blank';original.rel='noopener';previous.disabled=index===0;next.disabled=index===images.length-1}
+ const saveImage=link('保存 PNG','#','btn secondary');
+ toolbar.append(caption,close);dialog.append(toolbar,stage,append(el('div',null,'lightbox-nav'),previous,original,next),append(el('div',null,'lightbox-nav'),saveImage));
+ function show(i){index=Math.max(0,Math.min(images.length-1,i));const x=images[index];img.src=x.image;img.alt=x.title;caption.textContent=(index+1)+' / '+images.length+' · '+x.title;original.href=x.image;original.target='_blank';original.rel='noopener';saveImage.parentElement.style.display=x.image.endsWith('.png')?'':'none';saveImage.href=x.image;saveImage.setAttribute('download',x.image.split('/').at(-1));previous.disabled=index===0;next.disabled=index===images.length-1}
  let touchX=0,touchY=0;
  stage.addEventListener('touchstart',e=>{if(e.touches.length===1){touchX=e.touches[0].clientX;touchY=e.touches[0].clientY}},{passive:true});
  stage.addEventListener('touchend',e=>{if(e.changedTouches.length!==1)return;const dx=e.changedTouches[0].clientX-touchX,dy=e.changedTouches[0].clientY-touchY;if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5)show(index+(dx<0?1:-1))},{passive:true});
