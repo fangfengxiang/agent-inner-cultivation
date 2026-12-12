@@ -27,12 +27,15 @@
       "subtitle": "上下文，是模型此刻能够使用的信息。",
       "diagram": "按确认参考图的观测空间、知识库、Context、Context Engineering 关系展示；观测范围与已加载信息区分。",
       "takeaway": "能看到什么，与此刻看到了什么，是两件不同的事。",
-      "image": null,
-      "status": "pending_original_image_upload",
+      "image": "cards/02.svg",
+      "status": "approved",
       "imageCandidate": {
         "file": "cards/02.png",
         "sha256": "73c9d6095188e59bb622bea7e501ce0ec147902914f861be7d07af7e00d037b1"
-      }
+      },
+      "imageFormat": "svg",
+      "designVersion": "v2",
+      "approval": "2026-12-12 学员确认 SVG 样板"
     },
     {
       "id": "03",
