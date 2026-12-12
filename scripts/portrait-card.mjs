@@ -6,7 +6,14 @@ const width=s=>[...String(s)].reduce((n,c)=>n+unit(c),0);
 function wrap(s,max){
  const lines=[];let a='',n=0;
  for(const part of String(s).match(/[A-Za-z][A-Za-z0-9.'–-]*|./gu)??[]){
-  const w=width(part);if(n+w>max&&a.trim()){lines.push(a.trim());a='';n=0;}
+  const w=width(part);
+  if(n+w>max&&a.trim()){
+   const stayWithNext=/[（《「『【]$/u.test(a);
+   const avoidStart=/^[，。！？；：、）】）》」』]/u.test(part);
+   const last=stayWithNext?a.at(-1):avoidStart?(a.match(/[A-Za-z][A-Za-z0-9.'–-]*$|.$/u)?.[0]??''):'';
+   const left=last?a.slice(0,-last.length).trim():a.trim();
+   if(left){lines.push(left);a=last;n=width(last);}
+  }
   if(!a&&part===' ')continue;a+=part;n+=w;
  }
  if(a.trim())lines.push(a.trim());return lines;
@@ -53,6 +60,28 @@ function graph(mode,nodes,top,bottom){
    out+=seg(x+dx*t,y+dy*t,a-dx*t,b-dy*t,arrow);
   }
   nodes.forEach((v,i)=>out+=node(v,xs[i],ys[i],w,h,{active:i===0}));
+ }else if(mode==='examples'){
+  assert.equal(nodes.length,4,'illustrated explanations require four examples');
+  const w=417,h=235,xs=[91,548],ys=[mid-250,mid+9];
+  nodes.forEach((v,i)=>{
+   const x=xs[i%2],y=ys[Math.floor(i/2)],[labelText,detail]=label(v);
+   const match=labelText.match(/^(.+?) ([A-Za-z][A-Za-z -]*)$/u),name=match?.[1]??labelText,english=match?.[2];
+   assert.ok(detail&&width(detail)>=15,'explain the concept, not just the label: '+name);
+   out+=rect(x,y,w,h,soft,line,11);
+   out+=words(name,x+31,y+59,40,w-60,{bold:true});
+   if(english)out+=words(english,x+32,y+98,27,w-60,{fill:muted});
+   const maxLines=english&&width(detail)<=26?2:3,font=fit(detail,30,w-62,maxLines),detailY=y+(english?148:113);
+   out+=words(detail,x+32,detailY,font,w-62,{fill:ink,leading:1.27});
+  });
+ }else if(mode==='lessonSteps'){
+  const x=171,step=117,y0=top+22;
+  nodes.forEach((v,i)=>{
+   const y=y0+i*step,[name,detail]=label(v);
+   assert.ok(detail&&width(detail)>=10,'step requires an explanation: '+name);
+   if(i<nodes.length-1)out+=seg(x,y+29,x,y+step-27,{arrow:true});
+   out+=circle(x,y,25,faint,line)+words(String(i+1).padStart(2,'0'),x,y+8,23,51,{anchor:'middle',bold:true});
+   out+=words(name,x+58,y+9,38,650,{bold:true})+words(detail,x+58,y+54,28,650,{fill:muted,leading:1.2});
+  });
  }else if(mode==='dag'){
   const y=mid-33;
   out+=node(nodes[0],233,top+9,590,94,{active:true})+curve('M528 '+(top+103)+'V'+(y-34)+'H248 M528 '+(y-34)+'H808');
@@ -112,32 +141,36 @@ function graph(mode,nodes,top,bottom){
  }else throw Error('Unknown portrait topology '+mode);
  return out;
 }
-function principles(input,top,bottom){
+function principles(input,notes,top,bottom){
  const clean=String(input).replace(/^以用户确认的心法参考卡为准：/,'').replace(/。$/,'');
  let items=(/[：]/.test(clean)?clean.split(/；(?=[^；：。]{2,11}：)/):clean.split('；')).map(s=>s.trim()).filter(Boolean);
  if(items.length===1)items=clean.split(/[、，]/).filter(Boolean);
- assert.ok(items.length>=3&&items.length<=9,'invalid portrait principles count');
- const row=Math.min(147,(bottom-top)/items.length), start=(top+bottom-row*items.length)/2;
- return items.map((s,i)=>{
-  const y=start+i*row, p=s.indexOf('：'),name=p>=0?s.slice(0,p):s, detail=p>=0?s.slice(p+1):'';
-  const sz=fit(detail,24,750,Math.max(1,Math.floor((row-64)/26)));
-  return circle(125,y+34,22,faint,'#9daf9d')+words(String(i+1).padStart(2,'0'),125,y+42,22,44,{anchor:'middle',bold:true})
-   +words(name,172,y+43,36,766,{bold:true})
-   +words(detail,172,y+74,sz,750,{fill:muted,leading:1.13})
+ const names=items.map(v=>v.split('：')[0].trim());
+ assert.deepEqual(notes?.map(v=>v[0]),names,'principles must have ordered explanations matching the lesson');
+ const row=Math.min(147,(bottom-top)/notes.length),start=(top+bottom-row*notes.length)/2;
+ return notes.map(([name,detail],i)=>{
+  const y=start+i*row;
+  assert.ok(width(detail)>=13,'principle needs a concrete explanation: '+name);
+  const maxLines=row<109?1:2,sz=fit(detail,28,760,maxLines);
+  assert.ok(wrap(detail,760/sz).length<=maxLines,'resize or edit principle explanation: '+name);
+  return circle(124,y+31,24,faint,'#9daf9d')+words(String(i+1).padStart(2,'0'),124,y+39,22,48,{anchor:'middle',bold:true})
+   +words(name,172,y+40,38,766,{bold:true})
+   +words(detail,172,y+78,sz,760,{fill:muted,leading:1.18})
    +(i<items.length-1?seg(172,y+row-10,926,y+row-10):'');
  }).join('');
 }
 const hills='<path d="M40 1300 Q119 1238 178 1267 T308 1286 Q420 1221 510 1275 T680 1264 Q794 1196 889 1266 T1016 1244 V1368H40Z" fill="url(#mist)"/><path d="M40 1330 Q140 1266 218 1300 T401 1320 Q495 1269 575 1309 T752 1306 Q875 1245 960 1310 L1016 1290V1368H40Z" fill="url(#mist2)"/>';
-const bamboo='<g opacity=".48" transform="translate(1025 43)"><path d="M-6 5Q-39 44-91 76Q-146 108-221 184 M-58 52Q-48 93-46 151 M-117 94Q-97 127-104 174 M-83 67Q-135 53-197 71 M-148 120Q-177 137-212 139 M-31 28Q-83 22-134 48" fill="none" stroke="#536e59" stroke-width="3"/><g fill="#667f66"><path d="M-63 54Q-109 37-158 53Q-109 51-63 54M-113 90Q-174 80-207 106Q-154 94-113 90M-147 118Q-201 118-242 156Q-185 136-147 118M-172 144Q-218 170-256 220Q-208 192-172 144M-52 65Q-22 92-17 138Q-39 113-52 65M-48 94Q-62 141-47 182Q-44 132-48 94M-105 102Q-71 133-63 169Q-96 150-105 102M-103 128Q-130 155-138 204Q-112 177-103 128M-30 31Q-5 56 0 93Q-24 64-30 31"/></g></g>';
-export function renderPortraitCard(chapter,card,plan){
+const bamboo='<g opacity=".36" transform="translate(1025 43) scale(.76)"><path d="M-6 5Q-39 44-91 76Q-146 108-221 184 M-58 52Q-48 93-46 151 M-117 94Q-97 127-104 174 M-83 67Q-135 53-197 71 M-148 120Q-177 137-212 139 M-31 28Q-83 22-134 48" fill="none" stroke="#536e59" stroke-width="3"/><g fill="#667f66"><path d="M-63 54Q-109 37-158 53Q-109 51-63 54M-113 90Q-174 80-207 106Q-154 94-113 90M-147 118Q-201 118-242 156Q-185 136-147 118M-172 144Q-218 170-256 220Q-208 192-172 144M-52 65Q-22 92-17 138Q-39 113-52 65M-48 94Q-62 141-47 182Q-44 132-48 94M-105 102Q-71 133-63 169Q-96 150-105 102M-103 128Q-130 155-138 204Q-112 177-103 128M-30 31Q-5 56 0 93Q-24 64-30 31"/></g></g>';
+export function renderPortraitCard(chapter,card,plan,principleNotes){
  assert.ok(chapter.round===1||chapter.round===2,'portrait rebuild requires a supported round');
- const titleSize=fit(card.title,card.template==='cover'?82:72,900,2);
+ const titleSize=fit(card.title,card.template==='cover'?82:72,card.template==='cover'?900:868,1);
  const titleRows=wrap(card.title,900/titleSize).length;
  const ty=218, sy=ty+(titleRows-1)*titleSize*1.16+76;
- const subRows=wrap(card.subtitle,895/32).length;
+ const intro=chapter.id==='01-agent-fundamentals'&&card.id==='01'?'Agent 理解目标、规划行动，并用工具与环境交互。':card.subtitle;
+ const subRows=wrap(intro,895/32).length;
  const top=Math.max(430,sy+(subRows-1)*43+75), bottom=1053;
  assert.ok(bottom-top>=500,'portrait content region too short');
- const diagram=card.template==='principles'?principles(card.diagram,top,bottom):graph(plan?.[0],plan?.slice(1)??[],top,bottom);
+ const diagram=card.template==='principles'?principles(card.diagram,principleNotes,Math.max(top-22,377),1098):graph(plan?.[0],plan?.slice(1)??[],top,bottom);
  const cover=card.template==='cover', lead=card.takeaway;
  const coverNote=card.id==='01'&&chapter.id==='01-agent-fundamentals'?'Agent = LLM + Context + Tools':(chapter.round===1?'筑基篇':'研习篇')+' · 第'+String(chapter.id.match(/^(?:r\d+-)?(\d+)/)?.[1]??'').padStart(2,'0')+'章';
  const footerSize=fit(lead,33,822,2);
@@ -145,7 +178,7 @@ export function renderPortraitCard(chapter,card,plan){
   +rect(0,0,W,H,paper,'none',0)+hills+rect(39,39,978,1330,'none','#939b8d',0)+bamboo
   +words('Agent 内功心法',78,110,36,460,{bold:true})+seg(78,136,798,136)
   +words(card.title,78,ty,titleSize,900,{bold:true,leading:1.16})
-  +words(card.subtitle,80,sy,32,895,{fill:muted,leading:1.34})
+  +words(intro,80,sy,32,895,{fill:muted,leading:1.34})
   +rect(911,347,60,98,red,red,1)+words('内\n功'.replace('\n',''),941,383,29,31,{anchor:'middle',fill:paper,bold:true,leading:1.35})
   +diagram
   +(cover?words(coverNote,528,1117,fit(coverNote,28,760,1),760,{anchor:'middle',fill:muted}):'')

@@ -9,6 +9,7 @@ import {renderFallbackCard} from './card-svg.mjs';
 import {renderPortraitCard} from './portrait-card.mjs';
 const portraitPlans=JSON.parse(readFileSync(new URL('../design-system/foundation-card-layouts.json',import.meta.url),'utf8'));
 const advancedPortraitPlans=JSON.parse(readFileSync(new URL('../design-system/study-card-layouts.json',import.meta.url),'utf8'));
+const principleNotes=JSON.parse(readFileSync(new URL('../design-system/card-principle-notes.json',import.meta.url),'utf8'));
 const json=p=>JSON.parse(readFileSync(p,'utf8')),read=p=>readFileSync(p,'utf8');
 const catalog=json('site/catalog.json'),graph=json('site/graph.json');
 assert.deepEqual(catalog.rounds,['筑基篇','研习篇','会通篇']);assert.deepEqual(catalog.roundSubtitles,['认知筑基','原理解析','融会贯通']);
@@ -64,9 +65,9 @@ const chapters=catalog.chapters.map(c=>{
    const key=c.id+'/'+card.id;
    const plan=c.round===1?portraitPlans[c.id.slice(0,2)+card.id]:advancedPortraitPlans[c.id]?.[card.id];
    assert.ok(card.template==='principles'||plan,'missing independent portrait layout: '+key);
-   const version='v6';
+   const version='v7';
    const dst=join('images',c.id,card.id+'-portrait-'+version+'.svg');
-   mkdirSync(join(dist,'images',c.id),{recursive:true});writeFileSync(join(dist,dst),renderPortraitCard(c,card,plan));
+   mkdirSync(join(dist,'images',c.id),{recursive:true});writeFileSync(join(dist,dst),renderPortraitCard(c,card,plan,principleNotes[c.id]));
    return {...card,originalStatus:card.status,status:'designed_svg',image:dst,imageFormat:'svg',artworkVersion:version,artworkStatus:'new_design'};
   }
   if(!relative){const dst=join('images',c.id,card.id+'-study.svg');mkdirSync(join(dist,'images',c.id),{recursive:true});writeFileSync(join(dist,dst),renderFallbackCard(c,card,index));return {...card,originalStatus:card.status,status:'svg_fallback',image:dst};}
