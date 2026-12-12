@@ -6,6 +6,7 @@ import {loadPrinciples} from './principles.mjs';
 import {loadInquiries} from './inquiries.mjs';
 const json=p=>JSON.parse(readFileSync(p,'utf8')),read=p=>readFileSync(p,'utf8');
 const catalog=json('site/catalog.json'),graph=json('site/graph.json');
+const readingLibrary=read('resources/reading-library.md');assert.ok(readingLibrary.trim(),'reading library is mandatory');
 const chapterIds=new Set(catalog.chapters.map(c=>c.id));
 assert.equal(chapterIds.size,catalog.chapters.length,'duplicate chapter ID across rounds');
 for(const c of catalog.chapters){assert.ok([1,2,3].includes(c.round),'invalid round: '+c.id);assert.equal(c.path,'chapters/round-'+String(c.round).padStart(2,'0')+'/'+c.id);if(c.round>1)assert.ok(c.id.startsWith('r0'+c.round+'-'),'new round chapter ID must be namespaced');for(const id of c.prerequisites||[]){const prior=catalog.chapters.find(x=>x.id===id);assert.ok(prior&&prior.round<c.round,'invalid prerequisite: '+id)}}
@@ -44,22 +45,26 @@ const chapters=catalog.chapters.map(c=>{
  for(const d of lessonDiagrams){const src=join(root,d),dst=join(dist,root,d);assert.ok(existsSync(src),'missing lesson diagram '+src);mkdirSync(resolve(dst,'..'),{recursive:true});copyFileSync(src,dst)}
  const essayCount=quiz.questions.filter(q=>q.type==='essay').length;assert.ok(essayCount>0,'chapter must include subjective questions: '+c.id);if(c.authorEssayTotal!==undefined){assert.equal(c.authorEssayTotal,essayCount);assert.ok(Number.isInteger(c.authorEssayAnswered)&&c.authorEssayAnswered>=0&&c.authorEssayAnswered<=essayCount);assert.equal(c.authorEssayStatus==='answered',c.authorEssayAnswered===essayCount);}
  const keys=quiz.questions.filter(q=>q.type==='choice').map(q=>q.answer);if(c.authorObjectiveStatus==='pending'){assert.equal(c.authorScore,null);assert.equal(c.authorChoices.length,0)}else{assert.equal(keys.length,c.authorScore.total);assert.equal(c.authorChoices.length,keys.length);assert.equal(c.authorChoices.filter((a,i)=>a===keys[i]).length,c.authorScore.correct)}
- return {...c,cards,quiz,post,review,lesson,summary,lessonDiagrams};
+ const referencePath=join(root,'references.md'),references=existsSync(referencePath)?read(referencePath):'';
+ if(c.round>1){assert.ok(references.trim(),'chapter references are mandatory: '+c.id);assert.ok(/\]\(https?:\/\//.test(references),'chapter reference source URL required: '+c.id);assert.ok(/\]\(references\.md\)/.test(lesson),'lesson must link chapter references: '+c.id);}
+ return {...c,cards,quiz,post,review,lesson,summary,lessonDiagrams,references};
 });
 const ids=new Set(graph.nodes.map(n=>n.id));graph.edges.forEach(([a,b])=>{assert.ok(ids.has(a)&&ids.has(b))});graph.nodes.forEach(n=>assert.ok(chapters.some(c=>c.id===n.chapter)));
 const principles=loadPrinciples(chapters),inquiries=loadInquiries(chapters);
 writeFileSync(join(dist,'inquiries.json'),JSON.stringify(inquiries,null,2));
 writeFileSync(join(dist,'principles.json'),JSON.stringify(principles,null,2));
-writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters,principles,inquiries,roundDocuments}));writeFileSync(join(dist,'.nojekyll'),'');console.log('Validated '+chapters.length+' chapters, '+chapters.reduce((n,c)=>n+c.cards.cards.length,0)+' card contracts; built dist/');
+writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters,principles,inquiries,roundDocuments,readingLibrary}));writeFileSync(join(dist,'.nojekyll'),'');console.log('Validated '+chapters.length+' chapters, '+chapters.reduce((n,c)=>n+c.cards.cards.length,0)+' card contracts; built dist/');
 
  // AI-readable publication: explicit allowlist; no local user state or secrets.
  const publish=p=>{const target=join(dist,p);mkdirSync(resolve(target,'..'),{recursive:true});copyFileSync(p,target)};
  for(const p of ['AGENTS.md','llms.txt','design-system/README.md','design-system/tokens.json','principles/README.md','principles/engineering.md','principles/classics.md','principles/insights.md'])publish(p);
+ publish('resources/reading-library.md');
  for(const doc of Object.values(roundDocuments))publish(doc.path);
  publish('inquiries/README.md');
  for(const item of inquiries){publish(item.path+'/discussion.md');for(const d of item.lessonDiagrams)publish(item.path+'/'+d)}
  copyFileSync('site/catalog.json',join(dist,'catalog.json'));
  for(const c of chapters){for(const name of ['knowledge-cards/post.md','knowledge-cards/cards.json','quiz.json','review.md','lesson.md','summary.md','references.md']){const p=join(c.path,name);if(existsSync(p))publish(p)}}
  const llm=read('llms.txt');for(const match of llm.matchAll(/\]\(([^)]+)\)/g)){const p=match[1];if(!/^https?:\/\//.test(p))assert.ok(existsSync(join(dist,p)),'missing LLM resource: '+p)}
+ assert.ok(!existsSync(join(dist,'curriculum-notes')),'curriculum discussions must not be published');
  console.log('Validated AI-readable resource index');
 
