@@ -18,6 +18,14 @@
       "imageCandidate": {
         "file": "cards/01.png",
         "sha256": "1deb15f4f72371687d98610f72c33b54b217651c933bef8f7c4d4f1fa2812486"
+      },
+      "pngEdition": {
+        "file": "cards/01-png-118ff904b14a.png",
+        "sha256": "118ff904b14adf0519cd97bbe40d1322821cf421fcbcb03e3acdab856ae87ba0",
+        "width": 1086,
+        "height": 1448,
+        "provenance": "independent_generated_png",
+        "visualReview": "pending"
       }
     },
     {

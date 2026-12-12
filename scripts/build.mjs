@@ -39,8 +39,9 @@ const chapters=catalog.chapters.map(c=>{
    assert.ok(existsSync(asset),'missing PNG edition: '+e.file);
    const bytes=readFileSync(asset);
    assert.equal(bytes.subarray(0,8).toString('hex'),'89504e470d0a1a0a','not PNG');
-   assert.equal(bytes.readUInt32BE(16),1056,'incorrect PNG width');
-   assert.equal(bytes.readUInt32BE(20),1408,'incorrect PNG height');
+   assert.equal(bytes.readUInt32BE(16),e.width??1056,'incorrect PNG width');
+   assert.equal(bytes.readUInt32BE(20),e.height??1408,'incorrect PNG height');
+   assert.ok(bytes.readUInt32BE(16)*4===bytes.readUInt32BE(20)*3,'PNG must be portrait 3:4');
    assert.equal(createHash('sha256').update(bytes).digest('hex'),e.sha256,'PNG edition checksum mismatch');
    const dst=join('images',c.id,card.id+'-'+basename(asset));
    mkdirSync(join(dist,'images',c.id),{recursive:true});copyFileSync(asset,join(dist,dst));
