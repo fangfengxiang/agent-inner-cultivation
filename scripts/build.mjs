@@ -31,6 +31,10 @@ const chapters=catalog.chapters.map(c=>{
     relative=candidate.file;
    }
   }
+  if(!relative&&card.vectorArtwork){
+   const path=resolve(root,'knowledge-cards',card.vectorArtwork);assert.ok(path.startsWith(resolve(root,'knowledge-cards')+'/')&&path.endsWith('.svg'),'unsafe artwork path');assert.ok(existsSync(path),'missing independent artwork');
+   const dst=join('images',c.id,card.id+'-artwork.svg');mkdirSync(join(dist,'images',c.id),{recursive:true});copyFileSync(path,join(dist,dst));return {...card,status:'designed_svg',image:dst,imageFormat:'svg'};
+  }
   if(!relative){const dst=join('images',c.id,card.id+'-study.svg');mkdirSync(join(dist,'images',c.id),{recursive:true});writeFileSync(join(dist,dst),renderFallbackCard(c,card,index));return {...card,originalStatus:card.status,status:'svg_fallback',image:dst};}
   const path=resolve(root,'knowledge-cards',relative);
   assert.ok(path.startsWith(resolve(root,'knowledge-cards')+'/'),'unsafe image path');

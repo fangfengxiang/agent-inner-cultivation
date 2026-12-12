@@ -91,8 +91,8 @@ function cardsView(c,full=false){
   postPanel.append(bar(copy,link('查看 Markdown 原文',c.path+'/knowledge-cards/post.md'),status));
  }else postPanel.append(notice('本章精要尚未归档。'));
  root.append(bar(button('直达章节精要 ↓',()=>postPanel.scrollIntoView({behavior:'smooth',block:'start'}),'secondary')));
- const images=c.cards.cards.filter(x=>x.image);const originals=images.filter(x=>x.status==='approved'&&!x.image.endsWith('.svg')).length,svgCount=images.filter(x=>x.image.endsWith('.svg')).length;
- root.append(el('p',images.length+' / '+c.cards.cards.length+' 张卡片 · '+(originals?originals+' 张原图 · ':'')+(svgCount?svgCount+' 张 SVG 图解 · ':'')+'点击放大，左右滑动切换','meta gallery-status'));
+ const images=c.cards.cards.filter(x=>x.image);const originals=images.filter(x=>x.status==='approved'&&!x.image.endsWith('.svg')).length,svgCount=images.filter(x=>x.image.endsWith('.svg')).length,pngCount=images.filter(x=>x.status==='png_rendered').length;
+ root.append(el('p',images.length+' / '+c.cards.cards.length+' 张卡片 · '+(originals?originals+' 张原图 · ':'')+(pngCount?pngCount+' 张新版 PNG · ':'')+(svgCount?svgCount+' 张 SVG 图解 · ':'')+'点击放大，左右滑动切换','meta gallery-status'));
  const g=el('div',null,'card-gallery');
  c.cards.cards.forEach(x=>{
   const a=el('article',null,'gallery-card'),index=images.indexOf(x);

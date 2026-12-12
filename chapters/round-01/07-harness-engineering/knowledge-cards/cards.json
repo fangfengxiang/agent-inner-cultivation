@@ -3,88 +3,112 @@
   "chapter": "07",
   "title": "Harness 工程",
   "style": "design-system/v1",
-  "contentProvenance": "从本次实际课堂十二节提炼的八张卡片内容契约，待正式图面制作及验收。",
-  "imageStatus": "pending_generation",
+  "contentProvenance": "依据完整章节重新提炼，参考学习者给出的原贴图号卡片版式独立绘制；末张采用参考图中的五条心法，保留教程原七条心法不变。新设计并非历史原始图片。",
+  "imageStatus": "independent_artwork_sources",
   "cards": [
     {
       "id": "01",
       "template": "cover",
       "title": "Harness 工程",
-      "subtitle": "以工程承载智能",
+      "subtitle": "以工程承载智能，以秩序驾驭不确定性。",
       "diagram": "Agent ≈ Model + Harness；认知、能力、状态、约束与验证。",
       "takeaway": "模型提供智能，Harness 组织智能。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "vectorArtwork": "cards/01-artwork.svg",
+      "artworkVersion": "v3",
+      "artworkStatus": "new_design_pending_visual_review"
     },
     {
       "id": "02",
       "template": "diagram",
       "title": "Agent Loop",
-      "subtitle": "持续决策与行动",
+      "subtitle": "在行动与反馈中，持续推进任务。",
       "diagram": "构建上下文→模型→解析→校验→执行→记录→结束判断。",
-      "takeaway": "任务完成须经相应验收。",
+      "takeaway": "模型提出结束，工程依据证据验收。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "vectorArtwork": "cards/02-artwork.svg",
+      "artworkVersion": "v3",
+      "artworkStatus": "new_design_pending_visual_review"
     },
     {
       "id": "03",
       "template": "diagram",
       "title": "七大核心职责",
-      "subtitle": "系统运行的职责地图",
+      "subtitle": "完整的是职责，而不是组件数量。",
       "diagram": "认知、能力、运行、状态、边界、验证、观测。",
-      "takeaway": "完备的是职责，而不是组件数量。",
+      "takeaway": "职责可以组合，不必拆成七个系统。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "vectorArtwork": "cards/03-artwork.svg",
+      "artworkVersion": "v3",
+      "artworkStatus": "new_design_pending_visual_review"
     },
     {
       "id": "04",
       "template": "diagram",
       "title": "Session 与 Context",
-      "subtitle": "运行连续性",
+      "subtitle": "区分交互、认知、运行事实与可复用经验。",
       "diagram": "Session、Context、State、Memory 的关系。",
       "takeaway": "上下文可以重建，任务不能丢失。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "vectorArtwork": "cards/04-artwork.svg",
+      "artworkVersion": "v3",
+      "artworkStatus": "new_design_pending_visual_review"
     },
     {
       "id": "05",
       "template": "diagram",
       "title": "控制面与执行面",
-      "subtitle": "决策与执行解耦",
+      "subtitle": "决策与执行解耦，能力与权限分离。",
       "diagram": "控制面→受控调用→Sandbox、API 与业务执行→反馈。",
-      "takeaway": "调用能力不等于底层凭证。",
+      "takeaway": "拥有调用能力，不等于拥有底层凭证。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "vectorArtwork": "cards/05-artwork.svg",
+      "artworkVersion": "v3",
+      "artworkStatus": "new_design_pending_visual_review"
     },
     {
       "id": "06",
       "template": "diagram",
-      "title": "运行时与环境侧 Harness",
-      "subtitle": "让智能更容易工作",
+      "title": "运行时与环境",
+      "subtitle": "运行机制与工程环境共同影响实际表现。",
       "diagram": "Runtime 与 AGENTS.md、Skill、测试、CI/CD。",
-      "takeaway": "运行机制和环境共同影响表现。",
+      "takeaway": "让智能更容易完成正确的工作。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "vectorArtwork": "cards/06-artwork.svg",
+      "artworkVersion": "v3",
+      "artworkStatus": "new_design_pending_visual_review"
     },
     {
       "id": "07",
       "template": "diagram",
-      "title": "企业级 Harness 与演进",
-      "subtitle": "复用、适配与精简",
-      "diagram": "领域层→运行接口→可替换 Harness；长期约束与阶段性补偿。",
-      "takeaway": "随智而简。",
+      "title": "随智而简",
+      "subtitle": "保留长期约束，审视阶段性补偿。",
+      "diagram": "长期约束与阶段性补偿分别治理；复用、薄封装、必要改造。",
+      "takeaway": "善用智能，守住本质，去除过时补偿。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "vectorArtwork": "cards/07-artwork.svg",
+      "artworkVersion": "v3",
+      "artworkStatus": "new_design_pending_visual_review"
     },
     {
       "id": "08",
       "template": "principles",
-      "title": "Harness 工程七大心法",
-      "subtitle": "七条核心工程思想",
-      "diagram": "智工相济、各司其职、以态驭繁、能力有界、环境可读、闭环有证、随智而简。",
-      "takeaway": "智有所依，行有所界，变有所守。",
+      "title": "Harness 工程 · 本章心法",
+      "subtitle": "智有所依，行有所界，变有所守。",
+      "diagram": "智工相济；各司其职；以态驭行；行必有证；随智而简。",
+      "takeaway": "以工程承载智能，以秩序成其事。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "vectorArtwork": "cards/08-artwork.svg",
+      "artworkVersion": "v3",
+      "artworkStatus": "new_design_pending_visual_review"
     }
   ]
 }
