@@ -107,3 +107,7 @@ Node.js 22，无第三方 npm 依赖。执行 `npm test` 进行语法与数据�
 [外部学习资源目录](resources/extended-reading.md) · 通识入门、经典课程、学术公开课、工程实践及中文教材。网站入口为「拓展」，支持分类与搜索，外部课程打开新标签页；与教材引用库分开维护。
 
 [问道008 · 目标工程](inquiries/008-goal-engineering/discussion.md) 已确认纳入教学：研习篇第07章为原理主线，其他章节关联，会通篇拟独立深化。专题研习不替代章节进度。
+
+## 实践
+
+[独立工程实践目录](practices/README.md) · [实践001 · 财务 Agent 的状态工程建设](practices/001-agent-state-practice/practice.md)。关联[问道009](inquiries/009-agent-state-engineering/discussion.md)，不计课程进度。

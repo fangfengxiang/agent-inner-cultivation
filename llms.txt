@@ -144,3 +144,5 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 
 - [问道008 · 目标工程](inquiries/008-goal-engineering/discussion.md): 目标建模、运行验证、持续使命、反馈和价值对齐。
 - [问道009 · 智能体状态工程](inquiries/009-agent-state-engineering/discussion.md): 状态建模、状态机、Loop、Runtime 与恢复。
+- [独立实践目录](practices/README.md): 具体平台和工程实施选读，与问道原理分离。
+- [实践001 · 财务 Agent 状态工程](practices/001-agent-state-practice/practice.md): 平台能力、存储、归档及验证方案（未实测）。

@@ -206,6 +206,13 @@ function principlesView(initial='all'){
  }
  search.oninput=update;update();
 }
+function practiceView(id){
+ const items=data.practices||[],item=items.find(x=>x.id===id);
+ if(id&&!item){root.append(notice('实践档案不存在。'),link('返回实践','#practice','btn'));return}
+ if(item){root.append(hero(item.title,item.date+' · '+item.status),bar(link('返回实践','#practice'),link('Markdown 原文',item.path+'/practice.md'),...item.inquiries.map(q=>link('关联问道 '+q.slice(0,3),'#inquiry/'+q))),append(panel('工程实践'),markdown(item.body,item)));return}
+ root.append(hero('实践','知其理，验其事。独立选读的工程案例与实施方案。'));
+ const list=panel('实践索引');for(const x of items)list.append(append(el('article',null,'principle-entry'),el('small',x.date+' · '+x.status),el('h3',x.title),el('p',x.summary),bar(link('阅读实践','#practice/'+x.id,'btn'),...x.inquiries.map(q=>link('关联问道 '+q.slice(0,3),'#inquiry/'+q)))));root.append(list);
+}
 function inquiryView(id){
  const item=(data.inquiries||[]).find(x=>x.id===id);if(!item){root.append(notice('问题档案不存在。'),link('返回问道','#principles/inquiries','btn'));return}
  root.append(hero(item.title,item.date+' · '+item.stage),bar(link('返回问道','#principles/inquiries'),link('阅读 Markdown 原文',item.path+'/discussion.md'),...item.chapters.map(id=>link(chapter(id).title,'#chapter/'+id))),append(panel('问题与完整讨论'),markdown(item.body,item)));
@@ -217,7 +224,7 @@ function render(){
  const c=resolved.chapter;
  const navView=view==='settings'?'quiz':view==='chapter'||view==='review'||view==='summary'||view==='round-doc'||view==='reading-library'||view==='course-design'?'home':view==='knowledge'||view==='inquiry'?'principles':view||'home';
  document.querySelectorAll('nav a').forEach(a=>{const key=a.dataset.view||a.getAttribute('href').slice(1).split('/')[0];a.dataset.view=key;a.href=['home','cards','quiz','mistakes'].includes(key)?roundRoute(key,activeRound):'#'+key;if(key===navView)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
- if(view==='graph')graphView(id,location.hash.slice(1).split('/')[2]);else if(view==='principles'||view==='knowledge')principlesView(id);else if(view==='inquiry')inquiryView(id);else if(view==='round-doc')roundDocView();else if(view==='reading-library')readingLibraryView();else if(view==='extended-reading')extendedReadingView();else if(view==='course-design')courseDesignView();else if(view==='mistakes')mistakes();else if(['cards','chapter','quiz','review','summary','settings'].includes(view)){
+ if(view==='graph')graphView(id,location.hash.slice(1).split('/')[2]);else if(view==='principles'||view==='knowledge')principlesView(id);else if(view==='inquiry')inquiryView(id);else if(view==='practice')practiceView(id);else if(view==='round-doc')roundDocView();else if(view==='reading-library')readingLibraryView();else if(view==='extended-reading')extendedReadingView();else if(view==='course-design')courseDesignView();else if(view==='mistakes')mistakes();else if(['cards','chapter','quiz','review','summary','settings'].includes(view)){
   if(!c){root.append(hero(roundLabel(activeRound),'本篇学习资源'));if(id&&!parseRound(id))root.append(notice('指定章节不存在。'));emptyRound(view)}
   else if(view==='cards')cardsView(c);else if(view==='chapter')cardsView(c,true);else if(view==='quiz')quizView(c);else if(view==='review')reviewView(c);else if(view==='summary')summaryView(c);else settingsView(c);
  }else home();

@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {loadPrinciples} from './principles.mjs';
 import {loadInquiries} from './inquiries.mjs';
+import {loadPractices} from './practices.mjs';
 import {renderFallbackCard} from './card-svg.mjs';
 import {renderPortraitCard} from './portrait-card.mjs';
 const portraitPlans=JSON.parse(readFileSync(new URL('../design-system/foundation-card-layouts.json',import.meta.url),'utf8'));
@@ -95,11 +96,11 @@ const chapters=catalog.chapters.map(c=>{
  return {...c,cards,quiz,post,review,lesson,summary,lessonDiagrams,references};
 });
 
-const principles=loadPrinciples(chapters),inquiries=loadInquiries(chapters);
+const principles=loadPrinciples(chapters),inquiries=loadInquiries(chapters),practices=loadPractices(inquiries);
 validateGraph(graph,chapters,inquiries);
 writeFileSync(join(dist,'inquiries.json'),JSON.stringify(inquiries,null,2));
 writeFileSync(join(dist,'principles.json'),JSON.stringify(principles,null,2));
-writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters,principles,inquiries,roundDocuments,readingLibrary,extendedReading,courseDesign,courseDesignDiagrams}));writeFileSync(join(dist,'.nojekyll'),'');console.log('Validated '+chapters.length+' chapters, '+chapters.reduce((n,c)=>n+c.cards.cards.length,0)+' card contracts; built dist/');
+writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters,principles,inquiries,practices,roundDocuments,readingLibrary,extendedReading,courseDesign,courseDesignDiagrams}));writeFileSync(join(dist,'.nojekyll'),'');console.log('Validated '+chapters.length+' chapters, '+chapters.reduce((n,c)=>n+c.cards.cards.length,0)+' card contracts; built dist/');
 
  // AI-readable publication: explicit allowlist; no local user state or secrets.
  const publish=p=>{const target=join(dist,p);mkdirSync(resolve(target,'..'),{recursive:true});copyFileSync(p,target)};
@@ -108,6 +109,8 @@ writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters,princip
  publish('resources/course-design.md');for(const d of courseDesignDiagrams)publish('resources/'+d);
  for(const doc of Object.values(roundDocuments))publish(doc.path);
  publish('inquiries/README.md');
+ publish('practices/README.md');for(const item of practices){publish(item.path+'/practice.md');for(const d of [...item.lessonDiagrams,...item.assets])publish(item.path+'/'+d)}
+ writeFileSync(join(dist,'practices.json'),JSON.stringify(practices,null,2));
  for(const item of inquiries){publish(item.path+'/discussion.md');for(const d of item.lessonDiagrams)publish(item.path+'/'+d)}
  copyFileSync('site/catalog.json',join(dist,'catalog.json'));
  for(const c of chapters){for(const name of ['knowledge-cards/post.md','knowledge-cards/cards.json','quiz.json','review.md','lesson.md','summary.md','references.md']){const p=join(c.path,name);if(existsSync(p))publish(p)}}
