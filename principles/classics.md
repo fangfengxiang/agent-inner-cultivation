@@ -233,3 +233,12 @@
 - 解读：有限资源与无穷知识之间的张力；课程借用以说明认知应随任务目标与信息价值取舍，不等同于现代有限理性理论。
 - 关联章节：[Agent 的本质与智能边界](../chapters/round-02/r02-01-agent-fundamentals/lesson.md)
 - 课程归档：[章节精要](../chapters/round-02/r02-01-agent-fundamentals/knowledge-cards/post.md)
+
+## 学思相济
+
+> 学而不思则罔，思而不学则殆。
+
+- 出处：《论语·为政》
+- 解读：知识供给与求解能力相互配合，作为思想类比而非模型机制等同。
+- 关联章节：[模型智能与推理原理](../chapters/round-02/r02-02-model-intelligence/lesson.md)
+- 课程归档：[章节精要](../chapters/round-02/r02-02-model-intelligence/knowledge-cards/post.md)

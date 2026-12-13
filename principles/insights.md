@@ -332,3 +332,12 @@
 - 解读：模型能力与完整智能体职责不同；环境交互和可靠运行具有独立价值。
 - 关联章节：[Agent 的本质与智能边界](../chapters/round-02/r02-01-agent-fundamentals/lesson.md)
 - 课程归档：[章节精要](../chapters/round-02/r02-01-agent-fundamentals/knowledge-cards/post.md)
+
+## 能力的三个层次
+
+> 模型的价值，不在于它能够生成多少看似智慧的语言，而在于它能否在充分的认知条件下，形成有效的决策，并经得起真实世界的验证。
+
+- 出处：研习篇第二章 · 课堂原创点睛
+- 解读：能力形成、发挥与兑现分别需要训练、信息条件及真实任务验证。
+- 关联章节：[模型智能与推理原理](../chapters/round-02/r02-02-model-intelligence/lesson.md)
+- 课程归档：[章节精要](../chapters/round-02/r02-02-model-intelligence/knowledge-cards/post.md)

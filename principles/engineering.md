@@ -114,7 +114,7 @@
 - 分类：动态极简工程
 - 原则：区分长期业务约束和阶段性模型补偿；以重新测评证明可删除机制，保留必要授权及验收边界。
 - 实践：模型升级后评测任务拆分、反思与压缩策略，不盲目保留或删除。
-- 关联章节：[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[模型训练与能力边界](../chapters/round-01/11-model-training-boundaries/lesson.md)、[Agent 持续进化](../chapters/round-01/12-agent-evolution/lesson.md)、[Agent 系统工程](../chapters/round-01/14-agent-system-engineering/lesson.md)
+- 关联章节：[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[模型训练与能力边界](../chapters/round-01/11-model-training-boundaries/lesson.md)、[Agent 持续进化](../chapters/round-01/12-agent-evolution/lesson.md)、[Agent 系统工程](../chapters/round-01/14-agent-system-engineering/lesson.md)、[模型智能与推理原理](../chapters/round-02/r02-02-model-intelligence/lesson.md)
 
 ## 通专相成
 
@@ -143,7 +143,7 @@
 - 分类：价值与评价
 - 原则：先定义真实价值与验收标准，再选择度量方式；必要业务及安全边界不可被高分补偿，度量不可代替价值。
 - 实践：预约测评核对真实订单状态；设置权限门禁后比较质量、效率及成本，留出测试防止过拟合指标。
-- 关联章节：[Agent 评估工程](../chapters/round-01/10-evaluation-engineering/lesson.md)、[Agent 系统工程](../chapters/round-01/14-agent-system-engineering/lesson.md)
+- 关联章节：[Agent 评估工程](../chapters/round-01/10-evaluation-engineering/lesson.md)、[Agent 系统工程](../chapters/round-01/14-agent-system-engineering/lesson.md)、[模型智能与推理原理](../chapters/round-02/r02-02-model-intelligence/lesson.md)
 
 ## 分合有度
 

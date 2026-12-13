@@ -27,7 +27,19 @@
         "sft",
         "rl",
         "test-time-compute",
-        "model-routing"
+        "model-routing",
+        "token",
+        "tokenization",
+        "embedding",
+        "contextual-representation",
+        "conditional-probability",
+        "autoregression",
+        "temperature",
+        "attention",
+        "transformer",
+        "pretraining",
+        "posttraining",
+        "greedy-decoding"
       ]
     },
     {
@@ -47,7 +59,8 @@
         "context-window",
         "progressive-disclosure",
         "knowledge-version",
-        "semantic-model"
+        "semantic-model",
+        "in-context-learning"
       ]
     },
     {
@@ -202,6 +215,10 @@
         {
           "chapter": "r02-01-agent-fundamentals",
           "section": "11"
+        },
+        {
+          "chapter": "r02-02-model-intelligence",
+          "section": "01"
         }
       ],
       "domain": "foundation",
@@ -232,6 +249,10 @@
         },
         {
           "chapter": "r02-01-agent-fundamentals",
+          "section": "11"
+        },
+        {
+          "chapter": "r02-02-model-intelligence",
           "section": "11"
         }
       ],
@@ -283,6 +304,10 @@
         {
           "chapter": "r02-01-agent-fundamentals",
           "section": "06"
+        },
+        {
+          "chapter": "r02-02-model-intelligence",
+          "section": "09"
         }
       ],
       "domain": "cognition",
@@ -310,6 +335,10 @@
         {
           "chapter": "r02-01-agent-fundamentals",
           "section": "07"
+        },
+        {
+          "chapter": "r02-02-model-intelligence",
+          "section": "11"
         }
       ],
       "domain": "action",
@@ -437,6 +466,10 @@
         {
           "chapter": "11-model-training-boundaries",
           "section": "08"
+        },
+        {
+          "chapter": "r02-02-model-intelligence",
+          "section": "11"
         }
       ],
       "domain": "cognition",
@@ -786,6 +819,10 @@
         {
           "chapter": "10-evaluation-engineering",
           "section": "04"
+        },
+        {
+          "chapter": "r02-02-model-intelligence",
+          "section": "11"
         }
       ],
       "domain": "evidence",
@@ -1232,6 +1269,10 @@
         {
           "chapter": "11-model-training-boundaries",
           "section": "02"
+        },
+        {
+          "chapter": "r02-02-model-intelligence",
+          "section": "08"
         }
       ],
       "domain": "foundation",
@@ -1251,6 +1292,10 @@
         {
           "chapter": "11-model-training-boundaries",
           "section": "03"
+        },
+        {
+          "chapter": "r02-02-model-intelligence",
+          "section": "08"
         }
       ],
       "domain": "foundation",
@@ -1274,6 +1319,10 @@
         {
           "chapter": "01-agent-fundamentals",
           "section": "12"
+        },
+        {
+          "chapter": "r02-02-model-intelligence",
+          "section": "08"
         }
       ],
       "domain": "foundation",
@@ -1294,6 +1343,10 @@
         {
           "chapter": "11-model-training-boundaries",
           "section": "06"
+        },
+        {
+          "chapter": "r02-02-model-intelligence",
+          "section": "10"
         }
       ],
       "domain": "foundation",
@@ -1842,6 +1895,10 @@
         {
           "chapter": "01-agent-fundamentals",
           "section": "12"
+        },
+        {
+          "chapter": "r02-02-model-intelligence",
+          "section": "10"
         }
       ],
       "domain": "foundation",
@@ -2173,6 +2230,253 @@
       "aliases": [
         "第一性原理",
         "First Principles"
+      ]
+    },
+    {
+      "id": "token",
+      "label": "Token",
+      "name": "词元",
+      "type": "概念",
+      "description": "文本进入语言模型的离散符号单位，具体取决于 tokenizer。",
+      "chapter": "r02-02-model-intelligence",
+      "sources": [
+        {
+          "chapter": "r02-02-model-intelligence",
+          "section": "02"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "Token",
+        "词元"
+      ]
+    },
+    {
+      "id": "tokenization",
+      "label": "Tokenization",
+      "name": "词元化",
+      "type": "方法",
+      "description": "将文本映射到可复用词元 ID 序列。",
+      "chapter": "r02-02-model-intelligence",
+      "sources": [
+        {
+          "chapter": "r02-02-model-intelligence",
+          "section": "02"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "Tokenization",
+        "词元化"
+      ]
+    },
+    {
+      "id": "embedding",
+      "label": "Embedding",
+      "name": "嵌入表示",
+      "type": "概念",
+      "description": "将离散词元映射为连续向量；与检索嵌入的任务目标不同。",
+      "chapter": "r02-02-model-intelligence",
+      "sources": [
+        {
+          "chapter": "r02-02-model-intelligence",
+          "section": "03"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "Embedding",
+        "嵌入表示"
+      ]
+    },
+    {
+      "id": "contextual-representation",
+      "label": "Contextual Representation",
+      "name": "上下文表示",
+      "type": "概念",
+      "description": "经网络计算形成随上下文变化的内部表示。",
+      "chapter": "r02-02-model-intelligence",
+      "sources": [
+        {
+          "chapter": "r02-02-model-intelligence",
+          "section": "03"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "Contextual Representation",
+        "上下文表示"
+      ]
+    },
+    {
+      "id": "conditional-probability",
+      "label": "Conditional Probability",
+      "name": "条件概率",
+      "type": "原理",
+      "description": "给定已有词元序列时的下一词元概率分布。",
+      "chapter": "r02-02-model-intelligence",
+      "sources": [
+        {
+          "chapter": "r02-02-model-intelligence",
+          "section": "04"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "Conditional Probability",
+        "条件概率"
+      ]
+    },
+    {
+      "id": "autoregression",
+      "label": "Autoregression",
+      "name": "自回归",
+      "type": "机制",
+      "description": "将生成的词元作为后续生成条件。",
+      "chapter": "r02-02-model-intelligence",
+      "sources": [
+        {
+          "chapter": "r02-02-model-intelligence",
+          "section": "04"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "Autoregression",
+        "自回归"
+      ]
+    },
+    {
+      "id": "temperature",
+      "label": "Temperature",
+      "name": "采样温度",
+      "type": "机制",
+      "description": "调节 logits 对应分布的集中程度，不保证正确性。",
+      "chapter": "r02-02-model-intelligence",
+      "sources": [
+        {
+          "chapter": "r02-02-model-intelligence",
+          "section": "05"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "Temperature",
+        "采样温度"
+      ]
+    },
+    {
+      "id": "attention",
+      "label": "Attention",
+      "name": "注意力",
+      "type": "机制",
+      "description": "通过 Q/K 匹配、归一化权重与 V 聚合融合可见位置的信息。",
+      "chapter": "r02-02-model-intelligence",
+      "sources": [
+        {
+          "chapter": "r02-02-model-intelligence",
+          "section": "06"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "Attention",
+        "注意力"
+      ]
+    },
+    {
+      "id": "transformer",
+      "label": "Transformer",
+      "name": "Transformer 架构",
+      "type": "框架",
+      "description": "通过多层注意力、非线性变换等形成表示及预测。",
+      "chapter": "r02-02-model-intelligence",
+      "sources": [
+        {
+          "chapter": "r02-02-model-intelligence",
+          "section": "07"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "Transformer",
+        "Transformer 架构"
+      ]
+    },
+    {
+      "id": "pretraining",
+      "label": "Pretraining",
+      "name": "预训练",
+      "type": "方法",
+      "description": "依据训练目标优化参数，形成基础表示和能力。",
+      "chapter": "r02-02-model-intelligence",
+      "sources": [
+        {
+          "chapter": "r02-02-model-intelligence",
+          "section": "08"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "Pretraining",
+        "预训练"
+      ]
+    },
+    {
+      "id": "posttraining",
+      "label": "Post-training",
+      "name": "后训练",
+      "type": "方法",
+      "description": "利用示范、偏好或奖励等进一步塑造任务能力与行为。",
+      "chapter": "r02-02-model-intelligence",
+      "sources": [
+        {
+          "chapter": "r02-02-model-intelligence",
+          "section": "08"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "Post-training",
+        "后训练"
+      ]
+    },
+    {
+      "id": "in-context-learning",
+      "label": "In-context Learning",
+      "name": "上下文学习",
+      "type": "机制",
+      "description": "不更新参数，通过输入示例或指令适应当前任务。",
+      "chapter": "r02-02-model-intelligence",
+      "sources": [
+        {
+          "chapter": "r02-02-model-intelligence",
+          "section": "09"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "In-context Learning",
+        "上下文学习"
+      ]
+    },
+    {
+      "id": "greedy-decoding",
+      "label": "Greedy Decoding",
+      "name": "贪婪解码",
+      "type": "方法",
+      "description": "在固定分数下选最高分词元，确定性不代表正确性。",
+      "chapter": "r02-02-model-intelligence",
+      "sources": [
+        {
+          "chapter": "r02-02-model-intelligence",
+          "section": "05"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "Greedy Decoding",
+        "贪婪解码"
       ]
     }
   ],
@@ -3456,6 +3760,226 @@
         "chapter": "02-context-engineering",
         "section": "10"
       }
+    },
+    {
+      "from": "tokenization",
+      "to": "token",
+      "type": "produces",
+      "claim": "词元化产生离散词元序列。",
+      "source": {
+        "chapter": "r02-02-model-intelligence",
+        "section": "02"
+      }
+    },
+    {
+      "from": "token",
+      "to": "embedding",
+      "type": "uses",
+      "claim": "词元 ID 经嵌入映射到连续向量。",
+      "source": {
+        "chapter": "r02-02-model-intelligence",
+        "section": "03"
+      }
+    },
+    {
+      "from": "embedding",
+      "to": "contextual-representation",
+      "type": "supports",
+      "claim": "初始向量经上下文相关计算形成动态表示。",
+      "source": {
+        "chapter": "r02-02-model-intelligence",
+        "section": "03"
+      }
+    },
+    {
+      "from": "attention",
+      "to": "contextual-representation",
+      "type": "produces",
+      "claim": "注意力聚合可见位置的信息形成新表示。",
+      "source": {
+        "chapter": "r02-02-model-intelligence",
+        "section": "06"
+      }
+    },
+    {
+      "from": "transformer",
+      "to": "attention",
+      "type": "has",
+      "claim": "Transformer 包含注意力及其他计算模块。",
+      "source": {
+        "chapter": "r02-02-model-intelligence",
+        "section": "07"
+      }
+    },
+    {
+      "from": "model",
+      "to": "transformer",
+      "type": "uses",
+      "claim": "常见自回归 LLM 可采用 decoder-only Transformer。",
+      "source": {
+        "chapter": "r02-02-model-intelligence",
+        "section": "07"
+      }
+    },
+    {
+      "from": "conditional-probability",
+      "to": "autoregression",
+      "type": "supports",
+      "claim": "序列生成使用逐步条件概率。",
+      "source": {
+        "chapter": "r02-02-model-intelligence",
+        "section": "04"
+      }
+    },
+    {
+      "from": "autoregression",
+      "to": "token",
+      "type": "produces",
+      "claim": "自回归逐步生成词元并更新生成条件。",
+      "source": {
+        "chapter": "r02-02-model-intelligence",
+        "section": "04"
+      }
+    },
+    {
+      "from": "temperature",
+      "to": "conditional-probability",
+      "type": "governs",
+      "claim": "温度调节由 logits 计算的采样分布。",
+      "source": {
+        "chapter": "r02-02-model-intelligence",
+        "section": "05"
+      }
+    },
+    {
+      "from": "greedy-decoding",
+      "to": "temperature",
+      "type": "related",
+      "claim": "温度趋零可近似理解为贪婪选择，不等于直接代入零。",
+      "source": {
+        "chapter": "r02-02-model-intelligence",
+        "section": "05"
+      }
+    },
+    {
+      "from": "greedy-decoding",
+      "to": "verification",
+      "type": "related",
+      "claim": "确定性解码仍需独立事实或任务验证。",
+      "source": {
+        "chapter": "r02-02-model-intelligence",
+        "section": "05"
+      }
+    },
+    {
+      "from": "model-training",
+      "to": "pretraining",
+      "type": "has",
+      "claim": "典型训练包含预训练阶段。",
+      "source": {
+        "chapter": "r02-02-model-intelligence",
+        "section": "08"
+      }
+    },
+    {
+      "from": "model-training",
+      "to": "posttraining",
+      "type": "has",
+      "claim": "现代助手模型通常使用后训练进一步塑造能力。",
+      "source": {
+        "chapter": "r02-02-model-intelligence",
+        "section": "08"
+      }
+    },
+    {
+      "from": "posttraining",
+      "to": "sft",
+      "type": "uses",
+      "claim": "SFT 可作为后训练方法之一。",
+      "source": {
+        "chapter": "r02-02-model-intelligence",
+        "section": "08"
+      }
+    },
+    {
+      "from": "posttraining",
+      "to": "rl",
+      "type": "uses",
+      "claim": "基于奖励的强化学习可用于后训练。",
+      "source": {
+        "chapter": "r02-02-model-intelligence",
+        "section": "08"
+      }
+    },
+    {
+      "from": "in-context-learning",
+      "to": "context",
+      "type": "uses",
+      "claim": "示例和指令在上下文中改变当前行为。",
+      "source": {
+        "chapter": "r02-02-model-intelligence",
+        "section": "09"
+      }
+    },
+    {
+      "from": "in-context-learning",
+      "to": "model-training",
+      "type": "contrasts",
+      "claim": "上下文学习不需要因此更新模型参数。",
+      "source": {
+        "chapter": "r02-02-model-intelligence",
+        "section": "09"
+      }
+    },
+    {
+      "from": "test-time-compute",
+      "to": "autoregression",
+      "type": "uses",
+      "claim": "分步生成可以提供后续求解条件；并非唯一推理时计算方式。",
+      "source": {
+        "chapter": "r02-02-model-intelligence",
+        "section": "10"
+      }
+    },
+    {
+      "from": "test-time-compute",
+      "to": "bounded-rationality",
+      "type": "governs",
+      "claim": "额外推理存在成本，应按问题与收益分配预算。",
+      "source": {
+        "chapter": "r02-02-model-intelligence",
+        "section": "10"
+      }
+    },
+    {
+      "from": "model",
+      "to": "knowledge",
+      "type": "contrasts",
+      "claim": "模型参数中的表征不能替代最新的私有知识。",
+      "source": {
+        "chapter": "r02-02-model-intelligence",
+        "section": "11"
+      }
+    },
+    {
+      "from": "model",
+      "to": "tools",
+      "type": "related",
+      "claim": "模型选择求解和行动，工具获取实时事实及执行确定计算。",
+      "source": {
+        "chapter": "r02-02-model-intelligence",
+        "section": "11"
+      }
+    },
+    {
+      "from": "model",
+      "to": "verification",
+      "type": "related",
+      "claim": "生成稳定性与正确性需分别评价。",
+      "source": {
+        "chapter": "r02-02-model-intelligence",
+        "section": "11"
+      }
     }
   ],
   "chapterMaps": [
@@ -3708,6 +4232,36 @@
         "autonomy",
         "workflow"
       ]
+    },
+    {
+      "chapter": "r02-02-model-intelligence",
+      "question": "预测下一词元为何能产生复杂能力，能力又为何有限？",
+      "nodes": [
+        "model",
+        "token",
+        "tokenization",
+        "embedding",
+        "contextual-representation",
+        "conditional-probability",
+        "autoregression",
+        "temperature",
+        "attention",
+        "transformer",
+        "pretraining",
+        "posttraining",
+        "in-context-learning",
+        "greedy-decoding",
+        "model-training",
+        "sft",
+        "rl",
+        "test-time-compute",
+        "context",
+        "knowledge",
+        "tools",
+        "harness",
+        "verification",
+        "bounded-rationality"
+      ]
     }
   ],
   "topics": [
@@ -3869,6 +4423,27 @@
         "eval-harness",
         "regression",
         "slo"
+      ],
+      "inquiries": []
+    },
+    {
+      "id": "model-intelligence",
+      "title": "语言模型与智能边界",
+      "question": "模型的能力如何形成、发挥并经真实世界验证？",
+      "nodes": [
+        "model",
+        "token",
+        "embedding",
+        "conditional-probability",
+        "autoregression",
+        "attention",
+        "transformer",
+        "model-training",
+        "in-context-learning",
+        "test-time-compute",
+        "temperature",
+        "verification",
+        "harness"
       ],
       "inquiries": []
     }
@@ -4278,6 +4853,71 @@
       "from": "first-principles",
       "to": "system-engineering",
       "reason": "建议学习前置：先理解前一概念的职责，再研习后一概念的机制；不表示唯一必修顺序。"
+    },
+    {
+      "from": "model",
+      "to": "token",
+      "reason": "建议先理解前一概念，再研习后一机制；不构成唯一必修顺序。"
+    },
+    {
+      "from": "token",
+      "to": "tokenization",
+      "reason": "建议先理解前一概念，再研习后一机制；不构成唯一必修顺序。"
+    },
+    {
+      "from": "token",
+      "to": "embedding",
+      "reason": "建议先理解前一概念，再研习后一机制；不构成唯一必修顺序。"
+    },
+    {
+      "from": "embedding",
+      "to": "contextual-representation",
+      "reason": "建议先理解前一概念，再研习后一机制；不构成唯一必修顺序。"
+    },
+    {
+      "from": "token",
+      "to": "conditional-probability",
+      "reason": "建议先理解前一概念，再研习后一机制；不构成唯一必修顺序。"
+    },
+    {
+      "from": "conditional-probability",
+      "to": "autoregression",
+      "reason": "建议先理解前一概念，再研习后一机制；不构成唯一必修顺序。"
+    },
+    {
+      "from": "conditional-probability",
+      "to": "temperature",
+      "reason": "建议先理解前一概念，再研习后一机制；不构成唯一必修顺序。"
+    },
+    {
+      "from": "temperature",
+      "to": "greedy-decoding",
+      "reason": "建议先理解前一概念，再研习后一机制；不构成唯一必修顺序。"
+    },
+    {
+      "from": "embedding",
+      "to": "attention",
+      "reason": "建议先理解前一概念，再研习后一机制；不构成唯一必修顺序。"
+    },
+    {
+      "from": "attention",
+      "to": "transformer",
+      "reason": "建议先理解前一概念，再研习后一机制；不构成唯一必修顺序。"
+    },
+    {
+      "from": "model-training",
+      "to": "pretraining",
+      "reason": "建议先理解前一概念，再研习后一机制；不构成唯一必修顺序。"
+    },
+    {
+      "from": "pretraining",
+      "to": "posttraining",
+      "reason": "建议先理解前一概念，再研习后一机制；不构成唯一必修顺序。"
+    },
+    {
+      "from": "context",
+      "to": "in-context-learning",
+      "reason": "建议先理解前一概念，再研习后一机制；不构成唯一必修顺序。"
     }
   ],
   "assessments": {
@@ -4930,6 +5570,61 @@
         "autonomy",
         "feedback",
         "authorization"
+      ]
+    },
+    "r02-02-model-intelligence": {
+      "q1": [
+        "pretraining",
+        "conditional-probability",
+        "model"
+      ],
+      "q2": [
+        "embedding",
+        "contextual-representation"
+      ],
+      "q3": [
+        "temperature",
+        "greedy-decoding",
+        "verification"
+      ],
+      "q4": [
+        "attention",
+        "contextual-representation"
+      ],
+      "q5": [
+        "in-context-learning",
+        "context"
+      ],
+      "q6": [
+        "test-time-compute",
+        "tools",
+        "observation"
+      ],
+      "q7": [
+        "greedy-decoding",
+        "verification"
+      ],
+      "q8": [
+        "token",
+        "embedding",
+        "conditional-probability",
+        "autoregression",
+        "attention",
+        "pretraining",
+        "posttraining",
+        "test-time-compute",
+        "model"
+      ],
+      "q9": [
+        "knowledge",
+        "context",
+        "in-context-learning",
+        "model-training",
+        "test-time-compute",
+        "tools",
+        "verification",
+        "temperature",
+        "harness"
       ]
     }
   },

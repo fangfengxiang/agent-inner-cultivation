@@ -337,6 +337,33 @@
       "authorEssayStatus": "deferred",
       "authorEssayTotal": 2,
       "authorEssayAnswered": 1
+    },
+    {
+      "id": "r02-02-model-intelligence",
+      "title": "模型智能与推理原理",
+      "path": "chapters/round-02/r02-02-model-intelligence",
+      "round": 2,
+      "prerequisites": [
+        "r02-01-agent-fundamentals",
+        "11-model-training-boundaries"
+      ],
+      "authorScore": {
+        "correct": 7,
+        "total": 7
+      },
+      "authorObjectiveStatus": "graded",
+      "authorChoices": [
+        "C",
+        "B",
+        "D",
+        "B",
+        "C",
+        "A",
+        "D"
+      ],
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 0
     }
   ],
   "planned": [],

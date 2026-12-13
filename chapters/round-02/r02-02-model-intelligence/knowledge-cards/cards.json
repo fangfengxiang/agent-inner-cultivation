@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "chapter": "02",
+  "title": "模型智能与推理原理",
+  "style": "design-system/v1",
+  "contentProvenance": "实际课堂整理；独立设计版式经 CI 渲染为 PNG，不冒充历史原图",
+  "imageStatus": "designed_source",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "模型智能与推理原理",
+      "subtitle": "从语言预测到复杂求解",
+      "diagram": "语言与代码／训练材料；概率预测／形成内部表示；推理计算／在上下文中求解；真实任务／以独立证据验证",
+      "takeaway": "能力形成不等于能力兑现。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "Token 与 Embedding",
+      "subtitle": "语言如何变成计算对象",
+      "diagram": "文本／自然语言与代码；Tokenizer／切分为词元 ID；Embedding／映射连续向量；动态表示／随上下文计算",
+      "takeaway": "词元编号不等于语义距离。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "条件概率与自回归",
+      "subtitle": "生成结果成为新的输入条件",
+      "diagram": "已有序列／Agent 能够；预测词元／感知；更新序列／Agent 能够感知；继续生成／环境",
+      "takeaway": "早期错误可能改变后续路径。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "Temperature",
+      "subtitle": "概率分布与解码策略",
+      "diagram": "低温／概率集中，贪婪选择是极限情形；高温／分布平坦，增加其他候选机会",
+      "takeaway": "稳定输出不等于事实正确。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "Attention",
+      "subtitle": "从匹配到信息聚合",
+      "diagram": "Query／匹配需求；Key／匹配特征；Value／待聚合信息；输出／打分、Softmax、加权聚合",
+      "takeaway": "注意力权重不是事实可信度。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "Transformer",
+      "subtitle": "多层表示变换与生成",
+      "diagram": "词元与位置／初始表示；Self-Attention／跨位置交互；MLP／非线性变换与残差；Logits 与解码／输出下一词元",
+      "takeaway": "能力来自网络整体，不是单一组件。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "预训练与后训练",
+      "subtitle": "能力形成与行为塑造",
+      "diagram": "预训练／学习语言与一般能力；SFT／指令与示范；偏好与奖励／调整行为和求解",
+      "takeaway": "参数规模不是唯一价值因素。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "08",
+      "template": "diagram",
+      "title": "上下文学习",
+      "subtitle": "不更新参数也能适应任务",
+      "diagram": "参数学习／更新模型权重；外部资产／更新知识与 Skill；上下文学习／以示例改变当次行为",
+      "takeaway": "行为改变不等于永久学习。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "09",
+      "template": "diagram",
+      "title": "推理时计算",
+      "subtitle": "额外计算何时有价值",
+      "diagram": "直接回答／路径短，但难以检查中间步骤；分步求解／生成中间条件，仍需验证",
+      "takeaway": "深思须有所得，步骤多不保证正确。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "10",
+      "template": "diagram",
+      "title": "模型与工程边界",
+      "subtitle": "先诊断根因，再选择机制",
+      "diagram": "私有知识／语义、词典、上下文；实时事实／权威取数工具；精确计算／SQL 或计算器；行动约束／授权与可信执行",
+      "takeaway": "以真实任务验证每项改进。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "11",
+      "template": "principles",
+      "title": "本章心法",
+      "subtitle": "知智之所能，亦知智之所不能。",
+      "diagram": "知其所学；辨其所知；因境施智；智有其度；智工相济；以证验智",
+      "takeaway": "以证据检验智能，而非语言表象。",
+      "image": null,
+      "status": "pending_generation"
+    }
+  ]
+}
