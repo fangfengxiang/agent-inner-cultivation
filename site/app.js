@@ -56,6 +56,17 @@ function emptyRound(view){const p=el('section',null,'round-empty');p.append(el('
 function roundDocView(){const doc=data.roundDocuments?.[activeRound];root.append(hero(roundLabel(activeRound),doc?.kind==='review'?'阶段学习复盘':'学习计划 · 讨论稿'));if(!doc){emptyRound('home');return}const p=panel(doc.title);p.classList.add('round-doc');p.append(markdown(doc.body,{path:'rounds'}),bar(link('教材与理论文献库','#reading-library'),link('Markdown 原文',doc.path),link('返回本篇教程',roundRoute('home',activeRound))));root.append(p)}
 function courseDesignView(){root.append(hero('课程设计理念','以知识为根，以理解为本，以问题为引，以反馈促成长。'),append(panel('研习之道'),markdown(data.courseDesign||'',{path:'resources',lessonDiagrams:data.courseDesignDiagrams||[]}),bar(link('阅读原文','resources/course-design.md'),link('返回课程',roundRoute('home',activeRound)))))}
 function readingLibraryView(){root.append(hero('教材与理论文献库','主教材 · 按章理论底本 · 专题精读'),append(panel('统一参考书库'),markdown(data.readingLibrary||'',{path:'resources'}),bar(link('Markdown 原文','resources/reading-library.md'),link('返回教程',roundRoute('home',activeRound)))))}
+function extendedReadingView(){
+ root.append(hero('拓展阅读','博采众长，融会贯通。精选全球 Agent 课程、公开课、教材与工程实践。'));
+ const src=data.extendedReading||'',parts=src.split(/^## /m),intro=parts.shift().replace(/^# .*\n/,'').trim();
+ const sections=parts.map(s=>{const i=s.indexOf('\n');return {title:s.slice(0,i).trim(),body:s.slice(i+1).trim()}});
+ const filters=bar(),results=el('div'),search=el('input');search.type='search';search.placeholder='搜索课程、机构或知识点';search.setAttribute('aria-label','搜索拓展阅读');let selected='全部资源';
+ const controls=['全部资源',...sections.map(s=>s.title)].map(name=>{const b=button(name,()=>{selected=name;draw()},'secondary');filters.append(b);return [name,b]});
+ function draw(){results.replaceChildren();controls.forEach(([n,b])=>b.setAttribute('aria-pressed',String(n===selected)));const q=search.value.trim().toLowerCase();let count=0;
+ for(const s of sections){if(selected!=='全部资源'&&selected!==s.title)continue;const entries=s.body.split(/^### /m).filter(x=>x.trim());const visible=entries.filter(x=>!q||(s.title+' '+x).toLowerCase().includes(q));if(!visible.length)continue;count+=visible.length;const p=panel(s.title),grid=el('div',null,'grid');for(const e of visible){const item=el('article',null,'card');item.append(markdown('### '+e,{path:'resources'}));item.querySelectorAll('a').forEach(a=>{if(/^https:\/\//.test(a.href)){a.target='_blank';a.rel='noopener noreferrer'}});grid.append(item)}p.append(grid);results.append(p)}
+ if(!count)results.append(notice('没有匹配的资源，请调整分类或搜索词。'))}
+ search.addEventListener('input',draw);root.append(append(panel('学习资源索引'),el('p',intro),filters,search,bar(link('教材与理论文献库','#reading-library'),link('资源目录原文','resources/extended-reading.md'))),results);draw();
+}
 function chapterReferences(c){const p=panel('本章参考资料');p.append(c.references?.trim()?markdown(c.references,c):notice('本章独立引用明细尚未归档；请查阅教程已有参考入口。'),bar(link('教材与理论文献库','#reading-library','btn'),...(c.references?.trim()?[link('引用明细原文',c.path+'/references.md')]:[])));return p}
 function home(){
  root.append(hero('Agent 内功心法','从概念到原理，从原理到系统性工程。'));
@@ -206,7 +217,7 @@ function render(){
  const c=resolved.chapter;
  const navView=view==='settings'?'quiz':view==='chapter'||view==='review'||view==='summary'||view==='round-doc'||view==='reading-library'||view==='course-design'?'home':view==='knowledge'||view==='inquiry'?'principles':view||'home';
  document.querySelectorAll('nav a').forEach(a=>{const key=a.dataset.view||a.getAttribute('href').slice(1).split('/')[0];a.dataset.view=key;a.href=['home','cards','quiz','mistakes'].includes(key)?roundRoute(key,activeRound):'#'+key;if(key===navView)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
- if(view==='graph')graphView(id,location.hash.slice(1).split('/')[2]);else if(view==='principles'||view==='knowledge')principlesView(id);else if(view==='inquiry')inquiryView(id);else if(view==='round-doc')roundDocView();else if(view==='reading-library')readingLibraryView();else if(view==='course-design')courseDesignView();else if(view==='mistakes')mistakes();else if(['cards','chapter','quiz','review','summary','settings'].includes(view)){
+ if(view==='graph')graphView(id,location.hash.slice(1).split('/')[2]);else if(view==='principles'||view==='knowledge')principlesView(id);else if(view==='inquiry')inquiryView(id);else if(view==='round-doc')roundDocView();else if(view==='reading-library')readingLibraryView();else if(view==='extended-reading')extendedReadingView();else if(view==='course-design')courseDesignView();else if(view==='mistakes')mistakes();else if(['cards','chapter','quiz','review','summary','settings'].includes(view)){
   if(!c){root.append(hero(roundLabel(activeRound),'本篇学习资源'));if(id&&!parseRound(id))root.append(notice('指定章节不存在。'));emptyRound(view)}
   else if(view==='cards')cardsView(c);else if(view==='chapter')cardsView(c,true);else if(view==='quiz')quizView(c);else if(view==='review')reviewView(c);else if(view==='summary')summaryView(c);else settingsView(c);
  }else home();

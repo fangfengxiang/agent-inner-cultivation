@@ -104,6 +104,7 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [Agent 系统工程 · 题库](chapters/round-01/14-agent-system-engineering/quiz.json): 原题、逐题评价及认知深化。
 
 ## 教材与理论文献
+- [拓展阅读](resources/extended-reading.md): 精选外部课程、公开课、教材及工程实践，不代表实际教学引用。
 - [统一参考书库](resources/reading-library.md): 主教材、各章理论底本候选及专题精读；实际使用来源以章末引用明细为准。
 
 ## 学习轮次
