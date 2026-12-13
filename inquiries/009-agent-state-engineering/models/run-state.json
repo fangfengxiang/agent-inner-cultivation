@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "run_id": "run-demo-001",
+  "session_id": "session-demo-001",
+  "goal": {
+    "id": "goal-demo",
+    "version": 1,
+    "acceptance": [
+      "工单存在",
+      "关联异常证据有效"
+    ]
+  },
+  "status": "waiting",
+  "wait_reason": "reconcile_unknown_result",
+  "version": 7,
+  "last_event_seq": 7,
+  "lease_epoch": 2,
+  "checkpoint": {
+    "kind": "tool_intent_committed",
+    "event_seq": 7
+  },
+  "pending_invocation": {
+    "id": "inv-demo-001",
+    "idempotency_key": "anomaly-demo-20261213",
+    "operation": "create_ticket",
+    "status": "unknown",
+    "input_ref": "artifact:request-demo"
+  },
+  "observations": [
+    {
+      "ref": "artifact:metric-demo",
+      "source": "authoritative-metrics",
+      "observed_at": "2026-12-13T07:00:00Z",
+      "version": "snapshot-demo"
+    }
+  ],
+  "budget": {
+    "max_steps": 20,
+    "used_steps": 4
+  },
+  "acceptance_evidence": []
+}

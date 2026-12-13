@@ -4476,6 +4476,36 @@
       "inquiries": [
         "008-goal-engineering"
       ]
+    },
+    {
+      "id": "agent-state-engineering",
+      "title": "智能体状态与持久化运行",
+      "question": "如何让动态决策的智能体跨时间、故障和交互持续可靠运行？",
+      "nodes": [
+        "state",
+        "task-state",
+        "session",
+        "context",
+        "memory",
+        "observation",
+        "belief-state",
+        "r02-world-model",
+        "mission",
+        "planning",
+        "agent-loop",
+        "run",
+        "event-log",
+        "checkpoint",
+        "harness",
+        "hitl",
+        "authorization",
+        "verification",
+        "feedback",
+        "multi-agent"
+      ],
+      "inquiries": [
+        "009-agent-state-engineering"
+      ]
     }
   ],
   "prerequisites": [

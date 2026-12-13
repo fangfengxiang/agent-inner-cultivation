@@ -350,3 +350,12 @@
 - 解读：围绕真实价值组织智能、认知、能力与可信执行；目标和验收可随授权修订。
 - 关联章节：[Agent 的本质与智能边界](../chapters/round-02/r02-01-agent-fundamentals/lesson.md)、[Agent 系统工程](../chapters/round-01/14-agent-system-engineering/lesson.md)
 - 课程归档：[问道008](../inquiries/008-goal-engineering/discussion.md)
+
+## 以态续行与真实记录
+
+> 智能可以自由选择路径，但状态必须如实记录已经走过的路。
+
+- 出处：问道009 · 课程原创点睛
+- 解读：将动态行动选择与可信状态转移分离，依据权威事实恢复运行。
+- 关联章节：[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[交互与长时任务](../chapters/round-01/09-interaction-long-running/lesson.md)
+- 课程归档：[问道009](../inquiries/009-agent-state-engineering/discussion.md)

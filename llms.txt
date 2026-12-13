@@ -143,3 +143,4 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [章节精要](chapters/round-02/r02-02-model-intelligence/knowledge-cards/post.md): 独立卡片与传播文案。
 
 - [问道008 · 目标工程](inquiries/008-goal-engineering/discussion.md): 目标建模、运行验证、持续使命、反馈和价值对齐。
+- [问道009 · 智能体状态工程](inquiries/009-agent-state-engineering/discussion.md): 状态建模、状态机、Loop、Runtime 与恢复。
