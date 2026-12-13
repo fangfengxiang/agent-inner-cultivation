@@ -344,8 +344,8 @@
       "path": "chapters/round-02/r02-02-model-intelligence",
       "round": 2,
       "prerequisites": [
-        "r02-01-agent-fundamentals",
-        "11-model-training-boundaries"
+        "11-model-training-boundaries",
+        "02-context-engineering"
       ],
       "authorScore": {
         "correct": 7,
