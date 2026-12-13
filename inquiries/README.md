@@ -24,6 +24,8 @@
 
 - [009 · 智能体状态工程：从运行状态到持久化智能](009-agent-state-engineering/discussion.md)：状态的必要性、可信转移、Loop 与 Runtime、时间连续性与智能自治；[关联实践001](../practices/001-agent-state-practice/practice.md)。
 
+- [010 · 智能体运行工程：从 Agent Loop、Runtime 到 Harness](010-agent-runtime-engineering/discussion.md)：运行职责、领域自治、企业共性契约及控制权；[关联实践002](../practices/002-agent-runtime-architecture/practice.md)。
+
 具体平台、产品配置、业务实现、存储表结构与实施计划归入独立[实践模块](../practices/README.md)，问道仅保留论证必要的抽象案例与关联入口。
 
 每个问题独立目录，discussion.md 为唯一正文，diagrams/ 保存对应图解。构建自动发现目录并生成机器可读数据。网站「心法 → 问道」展示索引及完整讨论，不新增一级导航。

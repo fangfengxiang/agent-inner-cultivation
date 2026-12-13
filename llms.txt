@@ -146,3 +146,5 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [问道009 · 智能体状态工程](inquiries/009-agent-state-engineering/discussion.md): 状态建模、状态机、Loop、Runtime 与恢复。
 - [独立实践目录](practices/README.md): 具体平台和工程实施选读，与问道原理分离。
 - [实践001 · 财务 Agent 状态工程](practices/001-agent-state-practice/practice.md): 平台能力、存储、归档及验证方案（未实测）。
+- [问道010 · 智能体运行工程](inquiries/010-agent-runtime-engineering/discussion.md): Loop、Runtime、Harness、企业统一契约及自治边界。
+- [实践002 · 企业 Agent 运行架构](practices/002-agent-runtime-architecture/practice.md): 托管、薄封装、自定义内核对比，未实测。

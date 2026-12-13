@@ -92,6 +92,10 @@
 
 [专题正文](../inquiries/009-agent-state-engineering/discussion.md)。建议第05章研究世界状态、认知状态及记忆；第07章研究状态转移与 Loop；第09章为运行状态、持久化、检查点、恢复与异步的主要教学位置；第10章研究并行合并与所有权；第12章研究一致性、幂等、故障及约束。会通篇与目标工程贯通，不新增研习篇章节，不将规划标为已学。
 
+### 智能体运行工程（问道010）
+
+[专题](../inquiries/010-agent-runtime-engineering/discussion.md)：第07章深化运行循环、领域策略与停止；第09章深化 Runtime、Harness、执行与治理；第12章深化企业契约、可靠性与渐进架构。具体平台对比独立归入[实践002](../practices/002-agent-runtime-architecture/practice.md)，不新增正式章节、不改变历史成绩。
+
 ## 八、课程维护与验收
 
 正式第二遍章节使用 chapters/round-02/ 下 r02- 前缀的唯一 ID，catalog 记录 round: 2 及 prerequisites。lesson.md、diagrams/、quiz.json、review.md、summary.md、references.md、知识卡片按既有约定归档。原有章节历史不改写；新的引用规范不伪造旧出处。未授课计划与已授课内容分离，待答不计错。正式课程及教材库公开，课程研发讨论记录单独在仓库维护，不进入网站、搜索索引、课程数据或 Pages 发布产物。验证原理和实际来源，检查图解、题目、链接及发布状态。研发流程与质量标准遵循 AGENTS.md 的统一维护规范；内容交付与实际学习效果分开验收，后者依据真实费曼回答与必要验证。具体研发方法及决策记录仅在仓库维护，不作为静态站教程内容。

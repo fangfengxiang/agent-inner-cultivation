@@ -3,3 +3,4 @@
 实践是独立、可选的工程应用模块。问道研究本质、必要性与可迁移思想；实践负责真实场景、平台选型、接口、存储、实施方案及验收。案例应标明适用条件、查阅日期、事实与假设以及验证状态，不复制问道正文，不计课程成绩。
 
 - [001 · 财务 Agent 的状态工程建设](001-agent-state-practice/practice.md) · [关联问道009](../inquiries/009-agent-state-engineering/discussion.md)
+- [002 · 企业 Agent 运行架构](002-agent-runtime-architecture/practice.md) · [关联问道010](../inquiries/010-agent-runtime-engineering/discussion.md)

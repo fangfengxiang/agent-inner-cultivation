@@ -4382,9 +4382,19 @@
         "checkpoint",
         "idempotency",
         "hitl",
-        "observability"
+        "observability",
+        "control-plane",
+        "execution-plane",
+        "autonomy",
+        "workflow",
+        "business-contract",
+        "authorization",
+        "verification",
+        "system-engineering"
       ],
-      "inquiries": []
+      "inquiries": [
+        "010-agent-runtime-engineering"
+      ]
     },
     {
       "id": "collaboration",
