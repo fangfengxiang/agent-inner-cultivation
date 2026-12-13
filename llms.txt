@@ -141,3 +141,5 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [学习复盘](chapters/round-02/r02-02-model-intelligence/review.md): 真实客观题7/7。
 - [参考资料](chapters/round-02/r02-02-model-intelligence/references.md): 教材与实际引用。
 - [章节精要](chapters/round-02/r02-02-model-intelligence/knowledge-cards/post.md): 独立卡片与传播文案。
+
+- [问道008 · 目标工程](inquiries/008-goal-engineering/discussion.md): 目标建模、运行验证、持续使命、反馈和价值对齐。

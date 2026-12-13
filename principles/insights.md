@@ -341,3 +341,12 @@
 - 解读：能力形成、发挥与兑现分别需要训练、信息条件及真实任务验证。
 - 关联章节：[模型智能与推理原理](../chapters/round-02/r02-02-model-intelligence/lesson.md)
 - 课程归档：[章节精要](../chapters/round-02/r02-02-model-intelligence/knowledge-cards/post.md)
+
+## 目标立向
+
+> 以目标立其向，以认知明其理，以能力成其事，以约束守其界，以证据验其果。
+
+- 出处：问道008 · 课程原创心法
+- 解读：围绕真实价值组织智能、认知、能力与可信执行；目标和验收可随授权修订。
+- 关联章节：[Agent 的本质与智能边界](../chapters/round-02/r02-01-agent-fundamentals/lesson.md)、[Agent 系统工程](../chapters/round-01/14-agent-system-engineering/lesson.md)
+- 课程归档：[问道008](../inquiries/008-goal-engineering/discussion.md)

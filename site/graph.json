@@ -4446,6 +4446,36 @@
         "harness"
       ],
       "inquiries": []
+    },
+    {
+      "id": "goal-engineering",
+      "title": "目标工程与受控自主智能",
+      "question": "如何将人类价值转化为可追求、可验证的目标，并依据反馈持续改善？",
+      "nodes": [
+        "mission",
+        "performance",
+        "r02-rationality",
+        "bounded-rationality",
+        "r02-voi",
+        "planning",
+        "autonomy",
+        "context",
+        "task-contract",
+        "run",
+        "harness",
+        "authorization",
+        "outcome",
+        "evidence",
+        "verification",
+        "validation",
+        "feedback",
+        "evolution",
+        "multi-agent",
+        "system-engineering"
+      ],
+      "inquiries": [
+        "008-goal-engineering"
+      ]
     }
   ],
   "prerequisites": [
