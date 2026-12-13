@@ -66,6 +66,8 @@ AOF/RDB及复制不是零丢失保证。对审批、工单、财务写入，不�
 
 ## 08｜中断、并行及权限
 
+![并行调用与安全汇合](diagrams/08-concurrency.svg)
+
 设 Agent 请求创建一张经营异常工单，业务系统已成功但 Worker 在保存工具响应前崩溃。正确协议：先持久化调用意图及稳定业务幂等键，随后执行外部动作；恢复发现结果未知时优先按键核对权威系统，已成功则补录事实，确认未执行且可安全重试才重试；工具不支持可靠查询/幂等时保留 unknown，暂停并人工对账，不能假定失败。事务 outbox 能避免数据库与消息双写丢失，不能单独保证任意外部动作恰好一次。恢复点粒度由副作用、恢复成本与 RPO/RTO 决定。模型非确定性输出若参与历史决策，应记录已接受的结构化决策、工具输入输出和版本；重放状态转移不应重新调用模型来猜历史，不应重发外部动作。回放、恢复、重试、补偿、重新规划是五个不同操作。
 
 一个 Agent 可以并发获取收入、成本和客流。每个调用独立身份及结果，汇合时检查同一数据期间和口径版本；任一结果失败可单独重试，不将全部结果清空。共享状态使用显式 reducer/合并规则，互斥业务操作由权威系统事务保障。审批暂停应持久化待决动作、参数指纹、授权范围及过期时间，释放非必要资源；恢复时检查审批是否仍适用于当前目标/状态，必要时重审。取消需要停止新动作、通知运行中的执行器、核查已提交副作用并按授权补偿，不等同进程 kill。多 Agent 之间共享的是有来源的事实、任务契约或消息，不随意共享可变整块上下文；明确 owner、版本和并发语义。
@@ -80,10 +82,8 @@ P0 原生平台加轻量指令、领域 Skill 与批量取数；先通过 Trace 
 
 LangGraph Persistence：按 thread 保存图执行检查点，支持恢复及历史状态操作；并行步骤失败时可复用已持久的成功写入。Google ADK State/Session：事件关联 state delta 与会话服务，支持不同作用域键（app:/user:/temp: 等，语言/版本细节以文档为准）；临时状态不能假设可跨调用恢复。OpenAI Agents SDK：Session 用于会话历史，RunState 用于序列化和恢复暂停运行；文档特别提醒有已执行标记却无已提交输出时核对外部结果，不凭标记判定成功。Temporal：以持久 Event History 和确定性工作流重放恢复，LLM/工具等非确定性或副作用操作置于 Activity 等受管边界，Activity 重试仍需幂等。Azure Durable Task 同样体现事件重放和确定性约束。各路线针对不同层次；不能认为 graph checkpoint 自动保证业务一致性，也不能用会话存储替代 durable execution。
 
-![状态优先的最小持久化架构](diagrams/06-storage.svg)
-
 ![渐进式状态工程](diagrams/09-evolution.svg)
 
 ## 关联学习
 
-[返回问道009 · 智能体状态工程](#inquiry/009-agent-state-engineering) · [实践资料与证据边界](references.md)。本实践为独立选读，不计入章节进度或成绩。
+[返回问道009 · 智能体状态工程](#inquiry/009-agent-state-engineering) · [GitHub 问道原文](https://github.com/fangfengxiang/agent-inner-cultivation/blob/main/inquiries/009-agent-state-engineering/discussion.md) · [实践资料与证据边界](references.md)。本实践为独立选读，不计入章节进度或成绩。
