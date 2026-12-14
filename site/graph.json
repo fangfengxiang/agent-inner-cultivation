@@ -100,7 +100,10 @@
         "computer-use",
         "domain-capability",
         "authorization",
-        "idempotency"
+        "idempotency",
+        "capability-abstraction",
+        "programmatic-tool-calling",
+        "action-authorization"
       ]
     },
     {
@@ -358,6 +361,10 @@
         {
           "chapter": "r02-02-model-intelligence",
           "section": "11"
+        },
+        {
+          "chapter": "r02-06-tools-skills-action-space",
+          "section": "02"
         }
       ],
       "domain": "action",
@@ -408,6 +415,10 @@
         {
           "chapter": "12-agent-evolution",
           "section": "06"
+        },
+        {
+          "chapter": "r02-06-tools-skills-action-space",
+          "section": "05"
         }
       ],
       "domain": "action",
@@ -596,6 +607,10 @@
         {
           "chapter": "04-tools-capabilities",
           "section": "04"
+        },
+        {
+          "chapter": "r02-06-tools-skills-action-space",
+          "section": "04"
         }
       ],
       "domain": "action",
@@ -616,6 +631,10 @@
         {
           "chapter": "04-tools-capabilities",
           "section": "05"
+        },
+        {
+          "chapter": "r02-06-tools-skills-action-space",
+          "section": "11"
         }
       ],
       "domain": "action",
@@ -658,6 +677,10 @@
         {
           "chapter": "04-tools-capabilities",
           "section": "06"
+        },
+        {
+          "chapter": "r02-06-tools-skills-action-space",
+          "section": "07"
         }
       ],
       "domain": "action",
@@ -1888,6 +1911,10 @@
         {
           "chapter": "04-tools-capabilities",
           "section": "01"
+        },
+        {
+          "chapter": "r02-06-tools-skills-action-space",
+          "section": "01"
         }
       ],
       "domain": "foundation",
@@ -2877,6 +2904,63 @@
       "aliases": [
         "记忆治理",
         "Memory Governance"
+      ]
+    },
+    {
+      "id": "capability-abstraction",
+      "label": "Capability Abstraction",
+      "name": "能力抽象",
+      "description": "按业务目标选择工具粒度与封装稳定契约。",
+      "type": "概念",
+      "chapter": "r02-06-tools-skills-action-space",
+      "sources": [
+        {
+          "chapter": "r02-06-tools-skills-action-space",
+          "section": "03"
+        }
+      ],
+      "domain": "action",
+      "aliases": [
+        "能力抽象",
+        "Capability Abstraction"
+      ]
+    },
+    {
+      "id": "programmatic-tool-calling",
+      "label": "Programmatic Tool Calling",
+      "name": "程序化工具调用",
+      "description": "以受控程序组合可确定的工具调用。",
+      "type": "概念",
+      "chapter": "r02-06-tools-skills-action-space",
+      "sources": [
+        {
+          "chapter": "r02-06-tools-skills-action-space",
+          "section": "09"
+        }
+      ],
+      "domain": "action",
+      "aliases": [
+        "程序化工具调用",
+        "Programmatic Tool Calling"
+      ]
+    },
+    {
+      "id": "action-authorization",
+      "label": "Action Authorization",
+      "name": "行动授权",
+      "description": "能力可用、授权及业务可行性共同限制行动。",
+      "type": "概念",
+      "chapter": "r02-06-tools-skills-action-space",
+      "sources": [
+        {
+          "chapter": "r02-06-tools-skills-action-space",
+          "section": "10"
+        }
+      ],
+      "domain": "action",
+      "aliases": [
+        "行动授权",
+        "Action Authorization"
       ]
     }
   ],
@@ -4590,6 +4674,36 @@
         "chapter": "r02-05-memory-state-world-model",
         "section": "12"
       }
+    },
+    {
+      "from": "capability-abstraction",
+      "to": "tools",
+      "type": "governs",
+      "claim": "按稳定依赖及求解开放性设计工具粒度。",
+      "source": {
+        "chapter": "r02-06-tools-skills-action-space",
+        "section": "03"
+      }
+    },
+    {
+      "from": "programmatic-tool-calling",
+      "to": "code-execution",
+      "type": "uses",
+      "claim": "受控程序组织批量调用与计算。",
+      "source": {
+        "chapter": "r02-06-tools-skills-action-space",
+        "section": "09"
+      }
+    },
+    {
+      "from": "action-authorization",
+      "to": "action-space",
+      "type": "governs",
+      "claim": "行动必须同时满足可用、授权与业务可行。",
+      "source": {
+        "chapter": "r02-06-tools-skills-action-space",
+        "section": "10"
+      }
     }
   ],
   "chapterMaps": [
@@ -4941,6 +5055,27 @@
         "evolution",
         "dreaming"
       ]
+    },
+    {
+      "chapter": "r02-06-tools-skills-action-space",
+      "question": "如何以合适能力抽象与可信执行连接智能和真实世界？",
+      "nodes": [
+        "capability-abstraction",
+        "programmatic-tool-calling",
+        "action-authorization",
+        "action-space",
+        "tools",
+        "skill",
+        "aci",
+        "mcp",
+        "discovery",
+        "code-execution",
+        "authorization",
+        "harness",
+        "verification",
+        "business-contract",
+        "progressive-disclosure"
+      ]
     }
   ],
   "topics": [
@@ -5062,7 +5197,10 @@
         "idempotency",
         "autonomy",
         "workflow",
-        "first-principles"
+        "first-principles",
+        "capability-abstraction",
+        "programmatic-tool-calling",
+        "action-authorization"
       ],
       "inquiries": [
         "002-agent-soul-system-prompt",
@@ -5093,7 +5231,10 @@
         "business-contract",
         "authorization",
         "verification",
-        "system-engineering"
+        "system-engineering",
+        "capability-abstraction",
+        "programmatic-tool-calling",
+        "action-authorization"
       ],
       "inquiries": [
         "010-agent-runtime-engineering"
@@ -6530,6 +6671,47 @@
         "r02-world-model",
         "state-transition",
         "observation",
+        "verification"
+      ]
+    },
+    "r02-06-tools-skills-action-space": {
+      "q1": [
+        "action-space",
+        "tools"
+      ],
+      "q2": [
+        "capability-abstraction",
+        "business-contract"
+      ],
+      "q3": [
+        "aci"
+      ],
+      "q4": [
+        "discovery",
+        "progressive-disclosure"
+      ],
+      "q5": [
+        "skill",
+        "tools"
+      ],
+      "q6": [
+        "action-authorization",
+        "authorization"
+      ],
+      "q7": [
+        "capability-abstraction",
+        "business-contract"
+      ],
+      "q8": [
+        "capability-abstraction",
+        "skill",
+        "tools",
+        "code-execution"
+      ],
+      "q9": [
+        "discovery",
+        "action-authorization",
+        "mcp",
         "verification"
       ]
     }

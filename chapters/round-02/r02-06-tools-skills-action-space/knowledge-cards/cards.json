@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "chapter": "06",
+  "title": "工具、Skill 与行动空间",
+  "style": "design-system/v1",
+  "contentProvenance": "实际课堂整理重绘，CI独立PNG",
+  "imageStatus": "designed_source",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "工具、Skill 与行动空间",
+      "subtitle": "从智能的能力边界理解行动体系",
+      "diagram": "Model 相同／理解与决策；行动空间不同／查询、计算、执行；可达目标不同／工具连接真实世界",
+      "takeaway": "工具连接真实世界",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "能力抽象",
+      "subtitle": "能力、工具与接口",
+      "diagram": "Capability／实际业务能力；Tool／面向智能的调用入口；API、MCP、本地函数／可选接入机制",
+      "takeaway": "可选接入机制",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "领域工具",
+      "subtitle": "稳定规则与自主求解",
+      "diagram": "底层接口暴露／模型组织确定性依赖；领域能力封装／工程落实稳定依赖；开放探索／保留必要原子能力",
+      "takeaway": "保留必要原子能力",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "ACI",
+      "subtitle": "面向智能的接口",
+      "diagram": "API 质量／正确、稳定、安全；Agent 接口质量／发现、理解、纠错；语义化结果／数值、单位、期间、口径",
+      "takeaway": "数值、单位、期间、口径",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "Tool 与 Skill",
+      "subtitle": "知行相济",
+      "diagram": "Skill／知道怎样做；Tool／实际可调用能力；知行相济／在专业方法指导下行动",
+      "takeaway": "在专业方法指导下行动",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "专用与通用能力",
+      "subtitle": "开放性与约束",
+      "diagram": "专用工具／明确业务契约；混合体系／权威数据与开放分析；通用执行器／探索、组合与验证",
+      "takeaway": "探索、组合与验证",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "能力发现",
+      "subtitle": "按需披露与授权",
+      "diagram": "Registered／已注册能力；Discoverable + Available／发现、可用及授权；Selected／本次决策所选行动",
+      "takeaway": "本次决策所选行动",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "08",
+      "template": "diagram",
+      "title": "Skill 结构",
+      "subtitle": "渐进披露",
+      "diagram": "Metadata／名称与适用场景；SKILL.md／核心方法与原则；Resources／按需参考、脚本及模板",
+      "takeaway": "按需参考、脚本及模板",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "09",
+      "template": "diagram",
+      "title": "程序化调用",
+      "subtitle": "智能与确定性计算",
+      "diagram": "逐次调用／模型与工具多轮交互；程序化调用／批量取数、筛选、计算；验证／实际结果与执行边界",
+      "takeaway": "实际结果与执行边界",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "10",
+      "template": "diagram",
+      "title": "行动边界",
+      "subtitle": "可用、授权、可行",
+      "diagram": "能力可用／当前可以访问；具有授权／用户及业务权限；业务可行／状态与前置条件",
+      "takeaway": "状态与前置条件",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "11",
+      "template": "diagram",
+      "title": "MCP",
+      "subtitle": "连接与业务契约",
+      "diagram": "业务 Agent／模型与 Skill；MCP／标准化发现与调用；业务系统／语义、权限及真实结果",
+      "takeaway": "语义、权限及真实结果",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "12",
+      "template": "principles",
+      "title": "本章心法",
+      "subtitle": "善假于物，知行有道。",
+      "diagram": "以事定能；器以载道；知行相济；智工分治；按需执器；行有所界；以果验能",
+      "takeaway": "工具工程的最高境界，不是赋予智能无数工具，而是让智能拥有恰当的行动自由，并使每一次行动都能够可靠地作用于世界。",
+      "image": null,
+      "status": "pending_generation"
+    }
+  ]
+}

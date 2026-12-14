@@ -386,3 +386,12 @@
 - 解读：从经验、充分状态和真实反馈理解智能的时间连续性。
 - 关联章节：[记忆、状态与世界模型](../chapters/round-02/r02-05-memory-state-world-model/lesson.md)
 - 课程归档：[章节精要](../chapters/round-02/r02-05-memory-state-world-model/knowledge-cards/post.md)
+
+## 行动自由与可靠边界
+
+> 工具工程的最高境界，不是赋予智能无数工具，而是让智能拥有恰当的行动自由，并使每一次行动都能够可靠地作用于世界。
+
+- 出处：研习篇第六章 · 课堂原创点睛
+- 解读：以任务确定能力，保留智能自治，以工程落实可信执行。
+- 关联章节：[工具、Skill 与行动空间](../chapters/round-02/r02-06-tools-skills-action-space/lesson.md)
+- 课程归档：[章节精要](../chapters/round-02/r02-06-tools-skills-action-space/knowledge-cards/post.md)

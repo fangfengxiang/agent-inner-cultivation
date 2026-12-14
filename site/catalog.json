@@ -424,6 +424,32 @@
       "authorEssayStatus": "deferred",
       "authorEssayTotal": 2,
       "authorEssayAnswered": 0
+    },
+    {
+      "id": "r02-06-tools-skills-action-space",
+      "title": "工具、Skill 与行动空间",
+      "path": "chapters/round-02/r02-06-tools-skills-action-space",
+      "round": 2,
+      "prerequisites": [
+        "04-tools-capabilities"
+      ],
+      "authorScore": {
+        "correct": 7,
+        "total": 7
+      },
+      "authorObjectiveStatus": "graded",
+      "authorChoices": [
+        "D",
+        "B",
+        "A",
+        "C",
+        "D",
+        "A",
+        "C"
+      ],
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 0
     }
   ],
   "planned": [],

@@ -153,3 +153,4 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [实践003 · 企业业务认知工程](practices/003-business-cognition-wiki/practice.md): LLM Wiki、业务词典、认知 Skill、渐进交付与验收（设计方案，未实测）。
 - [研习篇第三章 · 指令与上下文工程](chapters/round-02/r02-03-context-engineering/lesson.md)：历史课程补归档，题目待答。
 - [研习篇第五章 · 记忆、状态与世界模型](chapters/round-02/r02-05-memory-state-world-model/lesson.md)：客观题7/7；主观题待答；记忆、状态及动态世界模型。
+- [研习篇第六章 · 工具、Skill 与行动空间](chapters/round-02/r02-06-tools-skills-action-space/lesson.md)：客观题7/7，主观题阶段性待答。
