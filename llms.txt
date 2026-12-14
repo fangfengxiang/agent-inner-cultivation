@@ -150,3 +150,4 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [实践002 · 企业 Agent 运行架构](practices/002-agent-runtime-architecture/practice.md): 托管、薄封装、自定义内核对比，未实测。
 - [研习篇第四章 · 知识表示与信息检索](chapters/round-02/r02-04-knowledge-retrieval/lesson.md)：已授课、题目待答。第三章尚未正式归档，保留章节编号。
 - [问道011 · 知识工程与持续知识演化](inquiries/011-knowledge-engineering-evolution/discussion.md)：RAG、LLM Wiki、知识分层与可信演化。
+- [实践003 · 企业业务认知工程](practices/003-business-cognition-wiki/practice.md): LLM Wiki、业务词典、认知 Skill、渐进交付与验收（设计方案，未实测）。

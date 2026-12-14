@@ -26,7 +26,7 @@
 
 - [010 · 智能体运行工程：从 Agent Loop、Runtime 到 Harness](010-agent-runtime-engineering/discussion.md)：运行职责、领域自治、企业共性契约及控制权；[关联实践002](../practices/002-agent-runtime-architecture/practice.md)。
 
-- [011 · 知识工程：从知识检索到知识演化](011-knowledge-engineering-evolution/discussion.md)：知识分层、LLM Wiki、RAG、图谱、知识计算时机及可信演化。
+- [011 · 知识工程：从知识检索到知识演化](011-knowledge-engineering-evolution/discussion.md)：知识分层、LLM Wiki、RAG、图谱、知识计算时机及可信演化；[关联实践003](../practices/003-business-cognition-wiki/practice.md)。
 
 具体平台、产品配置、业务实现、存储表结构与实施计划归入独立[实践模块](../practices/README.md)，问道仅保留论证必要的抽象案例与关联入口。
 

@@ -86,6 +86,10 @@ KG/Ontology：显式身份、语义和关系，适合精确关系，不能单独
 
 作为研习篇第四章的跨章深化，关联第五章记忆、第六章能力和第八章进化；不新增正式章节。具体部署、产品及业务实施另行实践，不进入问道主线。
 
+## 关联实践
+
+[实践003 · 企业业务认知工程：LLM Wiki、业务词典与认知 Skill](#practice/003-business-cognition-wiki)：研究知识组织、认知导航、按需供给与渐进式交付；具体实现及验收单独维护。[GitHub 实践原文](https://github.com/fangfengxiang/agent-inner-cultivation/blob/main/practices/003-business-cognition-wiki/practice.md)。
+
 ## 参考资料
 
 - [Karpathy · LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)，2026-04-04：原始 idea file，三层结构、Ingest/Query/Lint、索引与日志、可选检索。已核对原文；个人经验及设计模式，非通用基准结论。
