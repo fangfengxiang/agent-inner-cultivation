@@ -368,3 +368,12 @@
 - 解读：围绕任务选择可信表示与知识供给。
 - 关联章节：[知识表示与信息检索](../chapters/round-02/r02-04-knowledge-retrieval/lesson.md)
 - 课程归档：[章节精要](../chapters/round-02/r02-04-knowledge-retrieval/knowledge-cards/post.md)
+
+## 认知的积累
+
+> 知识工程的进步，不在于让智能每次找到更多资料，而在于让经过验证的认知成为下一次智能的起点。
+
+- 出处：问道011 · 课程原创点睛
+- 解读：以可信知识复用降低重复认知成本，同时保留权威来源和持续验证。
+- 关联章节：[知识表示与信息检索](../chapters/round-02/r02-04-knowledge-retrieval/lesson.md)
+- 课程归档：[问道011](../inquiries/011-knowledge-engineering-evolution/discussion.md)
