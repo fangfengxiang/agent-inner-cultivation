@@ -68,7 +68,11 @@
         "dense-retrieval",
         "agentic-rag",
         "open-world",
-        "precision-recall"
+        "precision-recall",
+        "minimum-sufficient-context",
+        "kv-cache",
+        "context-compaction",
+        "context-trust"
       ]
     },
     {
@@ -2638,6 +2642,82 @@
         "查准率与查全率",
         "Precision & Recall"
       ]
+    },
+    {
+      "id": "minimum-sufficient-context",
+      "label": "Minimum Sufficient Context",
+      "name": "最小充分上下文",
+      "description": "满足目标和约束的必要信息集合。",
+      "type": "概念",
+      "chapter": "r02-03-context-engineering",
+      "sources": [
+        {
+          "chapter": "r02-03-context-engineering",
+          "section": "06"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "最小充分上下文",
+        "Minimum Sufficient Context"
+      ]
+    },
+    {
+      "id": "kv-cache",
+      "label": "KV Cache",
+      "name": "KV 缓存",
+      "description": "复用历史 token 的 Key 与 Value 计算。",
+      "type": "概念",
+      "chapter": "r02-03-context-engineering",
+      "sources": [
+        {
+          "chapter": "r02-03-context-engineering",
+          "section": "07"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "KV 缓存",
+        "KV Cache"
+      ]
+    },
+    {
+      "id": "context-compaction",
+      "label": "Context Compaction",
+      "name": "上下文压缩",
+      "description": "在信息预算下保存继续求解所需的关键状态与证据。",
+      "type": "概念",
+      "chapter": "r02-03-context-engineering",
+      "sources": [
+        {
+          "chapter": "r02-03-context-engineering",
+          "section": "09"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "上下文压缩",
+        "Context Compaction"
+      ]
+    },
+    {
+      "id": "context-trust",
+      "label": "Context Trust Boundary",
+      "name": "上下文信任边界",
+      "description": "区分资料与指令，以可信执行保障授权。",
+      "type": "概念",
+      "chapter": "r02-03-context-engineering",
+      "sources": [
+        {
+          "chapter": "r02-03-context-engineering",
+          "section": "10"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "上下文信任边界",
+        "Context Trust Boundary"
+      ]
     }
   ],
   "edges": [
@@ -4240,6 +4320,46 @@
         "chapter": "r02-04-knowledge-retrieval",
         "section": "13"
       }
+    },
+    {
+      "from": "minimum-sufficient-context",
+      "to": "context",
+      "type": "governs",
+      "claim": "按任务选择充分且可信的信息。",
+      "source": {
+        "chapter": "r02-03-context-engineering",
+        "section": "06"
+      }
+    },
+    {
+      "from": "kv-cache",
+      "to": "attention",
+      "type": "supports",
+      "claim": "复用历史键值计算。",
+      "source": {
+        "chapter": "r02-03-context-engineering",
+        "section": "07"
+      }
+    },
+    {
+      "from": "context-compaction",
+      "to": "state",
+      "type": "uses",
+      "claim": "压缩应保留恢复所需状态。",
+      "source": {
+        "chapter": "r02-03-context-engineering",
+        "section": "09"
+      }
+    },
+    {
+      "from": "context-trust",
+      "to": "authorization",
+      "type": "uses",
+      "claim": "资料不可授予执行权限。",
+      "source": {
+        "chapter": "r02-03-context-engineering",
+        "section": "10"
+      }
     }
   ],
   "chapterMaps": [
@@ -4524,6 +4644,27 @@
       ]
     },
     {
+      "chapter": "r02-03-context-engineering",
+      "question": "如何提供恰当、充分且可信的模型认知条件？",
+      "nodes": [
+        "minimum-sufficient-context",
+        "kv-cache",
+        "context-compaction",
+        "context-trust",
+        "context",
+        "prompt",
+        "context-window",
+        "attention",
+        "progressive-disclosure",
+        "knowledge",
+        "memory",
+        "skill",
+        "state",
+        "harness",
+        "authorization"
+      ]
+    },
+    {
       "chapter": "r02-04-knowledge-retrieval",
       "question": "怎样表示世界、获取正确知识并服务可信求解？",
       "nodes": [
@@ -4580,7 +4721,11 @@
         "progressive-disclosure",
         "context-window",
         "performance",
-        "evidence"
+        "evidence",
+        "minimum-sufficient-context",
+        "kv-cache",
+        "context-compaction",
+        "context-trust"
       ],
       "inquiries": [
         "001-context-memory-knowledge"
@@ -4608,7 +4753,11 @@
         "dense-retrieval",
         "agentic-rag",
         "open-world",
-        "precision-recall"
+        "precision-recall",
+        "minimum-sufficient-context",
+        "kv-cache",
+        "context-compaction",
+        "context-trust"
       ],
       "inquiries": [
         "001-context-memory-knowledge",
@@ -6034,6 +6183,45 @@
         "open-world",
         "precision-recall",
         "evidence"
+      ]
+    },
+    "r02-03-context-engineering": {
+      "q1": [
+        "context",
+        "conditional-probability"
+      ],
+      "q2": [
+        "context-window",
+        "minimum-sufficient-context"
+      ],
+      "q3": [
+        "kv-cache"
+      ],
+      "q4": [
+        "progressive-disclosure",
+        "skill"
+      ],
+      "q5": [
+        "context-compaction",
+        "state"
+      ],
+      "q6": [
+        "context-trust",
+        "authorization"
+      ],
+      "q7": [
+        "minimum-sufficient-context"
+      ],
+      "q8": [
+        "context",
+        "context-window",
+        "context-trust"
+      ],
+      "q9": [
+        "minimum-sufficient-context",
+        "progressive-disclosure",
+        "context-compaction",
+        "authorization"
       ]
     }
   },

@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "chapter": "03",
+  "title": "指令与上下文工程",
+  "style": "design-system/v1",
+  "contentProvenance": "历史课堂整理重绘，CI独立PNG",
+  "imageStatus": "designed_source",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "指令与上下文工程",
+      "subtitle": "从信息供给原理理解认知条件",
+      "diagram": "固定模型／参数不变；上下文变化／问题、口径、数据；条件概率变化／决策依据改变",
+      "takeaway": "决策依据改变",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "Prompt 与 Context",
+      "subtitle": "指令与运行认知视图",
+      "diagram": "Prompt／目标与指令；知识、记忆、Skill／各自生命周期；Context／本次运行的认知视图",
+      "takeaway": "本次运行的认知视图",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "系统提示词",
+      "subtitle": "使命、领域与执行边界",
+      "diagram": "系统提示词／使命、原则；领域知识与 Skill／按需供给；Harness 与业务规则／可信执行约束",
+      "takeaway": "可信执行约束",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "上下文窗口",
+      "subtitle": "容量不等于有效认知",
+      "diagram": "容量／能放多少；可访问性与利用率／能否找到并用对；求解能力／能否正确完成任务",
+      "takeaway": "能否正确完成任务",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "注意力与信息竞争",
+      "subtitle": "信息价值与有效供给",
+      "diagram": "相关项／logit=s；其他 n 项／logit=0；归一化／exp(s)/(exp(s)+n)",
+      "takeaway": "exp(s)/(exp(s)+n)",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "最小充分上下文",
+      "subtitle": "少而充分",
+      "diagram": "相关、可信、完整／必要信息；成本与风险／不必要的内容；最小充分／满足目标及硬约束",
+      "takeaway": "满足目标及硬约束",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "KV Cache",
+      "subtitle": "复用计算而非知识",
+      "diagram": "历史 token／已计算 K、V；新 token／计算 Q、K、V；KV Cache／复用历史计算",
+      "takeaway": "复用历史计算",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "08",
+      "template": "diagram",
+      "title": "渐进式披露",
+      "subtitle": "按需发现与供给",
+      "diagram": "索引／知道有哪些能力；领域入口／定位相关对象；定义与证据／获取必要细节",
+      "takeaway": "获取必要细节",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "09",
+      "template": "diagram",
+      "title": "压缩与连续性",
+      "subtitle": "保留真实进度与证据",
+      "diagram": "历史过程／压缩重复内容；关键状态与证据／可信保存；恢复认知／按需重建上下文",
+      "takeaway": "按需重建上下文",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "10",
+      "template": "diagram",
+      "title": "上下文信任边界",
+      "subtitle": "数据不是授权",
+      "diagram": "可信指令／使命及授权；不可信资料／文档、工具结果；执行约束／校验权限与前置条件",
+      "takeaway": "校验权限与前置条件",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "11",
+      "template": "principles",
+      "title": "本章心法",
+      "subtitle": "知有所择，智有所施。",
+      "diagram": "因事取知；由博返约；知随境变；信有所据；识行有界；以证衡知",
+      "takeaway": "上下文工程的最高价值，不是让智能知道更多，而是让智能在需要的时候，知道它所需要知道的。",
+      "image": null,
+      "status": "pending_generation"
+    }
+  ]
+}

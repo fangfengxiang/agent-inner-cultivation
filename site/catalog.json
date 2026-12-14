@@ -366,6 +366,22 @@
       "authorEssayAnswered": 0
     },
     {
+      "id": "r02-03-context-engineering",
+      "title": "指令与上下文工程",
+      "path": "chapters/round-02/r02-03-context-engineering",
+      "round": 2,
+      "prerequisites": [
+        "02-context-engineering",
+        "07-harness-engineering"
+      ],
+      "authorScore": null,
+      "authorObjectiveStatus": "pending",
+      "authorChoices": [],
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 0
+    },
+    {
       "id": "r02-04-knowledge-retrieval",
       "title": "知识表示与信息检索",
       "path": "chapters/round-02/r02-04-knowledge-retrieval",
