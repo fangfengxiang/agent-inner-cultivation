@@ -60,7 +60,15 @@
         "progressive-disclosure",
         "knowledge-version",
         "semantic-model",
-        "in-context-learning"
+        "in-context-learning",
+        "knowledge-representation",
+        "entity-linking",
+        "ontology",
+        "sparse-retrieval",
+        "dense-retrieval",
+        "agentic-rag",
+        "open-world",
+        "precision-recall"
       ]
     },
     {
@@ -2478,6 +2486,158 @@
         "Greedy Decoding",
         "贪婪解码"
       ]
+    },
+    {
+      "id": "knowledge-representation",
+      "label": "Knowledge Representation",
+      "name": "知识表示",
+      "description": "面向任务对世界进行选择性抽象。",
+      "type": "概念",
+      "chapter": "r02-04-knowledge-retrieval",
+      "sources": [
+        {
+          "chapter": "r02-04-knowledge-retrieval",
+          "section": "01"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "知识表示",
+        "Knowledge Representation"
+      ]
+    },
+    {
+      "id": "entity-linking",
+      "label": "Entity Linking",
+      "name": "实体链接",
+      "description": "将自然语言指称解析到稳定对象身份。",
+      "type": "概念",
+      "chapter": "r02-04-knowledge-retrieval",
+      "sources": [
+        {
+          "chapter": "r02-04-knowledge-retrieval",
+          "section": "03"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "实体链接",
+        "Entity Linking"
+      ]
+    },
+    {
+      "id": "ontology",
+      "label": "Ontology",
+      "name": "本体",
+      "description": "明确领域概念、关系与公理。",
+      "type": "概念",
+      "chapter": "r02-04-knowledge-retrieval",
+      "sources": [
+        {
+          "chapter": "r02-04-knowledge-retrieval",
+          "section": "04"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "本体",
+        "Ontology"
+      ]
+    },
+    {
+      "id": "sparse-retrieval",
+      "label": "Sparse Retrieval",
+      "name": "稀疏检索",
+      "description": "利用词项统计特征匹配信息。",
+      "type": "概念",
+      "chapter": "r02-04-knowledge-retrieval",
+      "sources": [
+        {
+          "chapter": "r02-04-knowledge-retrieval",
+          "section": "08"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "稀疏检索",
+        "Sparse Retrieval"
+      ]
+    },
+    {
+      "id": "dense-retrieval",
+      "label": "Dense Retrieval",
+      "name": "稠密检索",
+      "description": "通过向量表示进行相似度匹配。",
+      "type": "概念",
+      "chapter": "r02-04-knowledge-retrieval",
+      "sources": [
+        {
+          "chapter": "r02-04-knowledge-retrieval",
+          "section": "08"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "稠密检索",
+        "Dense Retrieval"
+      ]
+    },
+    {
+      "id": "agentic-rag",
+      "label": "Agentic RAG",
+      "name": "自主检索增强",
+      "description": "按目标和证据动态决定知识获取策略。",
+      "type": "概念",
+      "chapter": "r02-04-knowledge-retrieval",
+      "sources": [
+        {
+          "chapter": "r02-04-knowledge-retrieval",
+          "section": "11"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "自主检索增强",
+        "Agentic RAG"
+      ]
+    },
+    {
+      "id": "open-world",
+      "label": "Open World Assumption",
+      "name": "开放世界假设",
+      "description": "未记录的事实不能据此判假。",
+      "type": "概念",
+      "chapter": "r02-04-knowledge-retrieval",
+      "sources": [
+        {
+          "chapter": "r02-04-knowledge-retrieval",
+          "section": "12"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "开放世界假设",
+        "Open World Assumption"
+      ]
+    },
+    {
+      "id": "precision-recall",
+      "label": "Precision & Recall",
+      "name": "查准率与查全率",
+      "description": "返回相关项与返回总数、全部相关项的比率。",
+      "type": "概念",
+      "chapter": "r02-04-knowledge-retrieval",
+      "sources": [
+        {
+          "chapter": "r02-04-knowledge-retrieval",
+          "section": "13"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "查准率与查全率",
+        "Precision & Recall"
+      ]
     }
   ],
   "edges": [
@@ -3980,6 +4140,106 @@
         "chapter": "r02-02-model-intelligence",
         "section": "11"
       }
+    },
+    {
+      "from": "knowledge-representation",
+      "to": "knowledge",
+      "type": "provides",
+      "claim": "知识表示使知识可以组织与利用。",
+      "source": {
+        "chapter": "r02-04-knowledge-retrieval",
+        "section": "01"
+      }
+    },
+    {
+      "from": "entity-linking",
+      "to": "semantic-model",
+      "type": "uses",
+      "claim": "解析稳定身份依赖明确业务语义。",
+      "source": {
+        "chapter": "r02-04-knowledge-retrieval",
+        "section": "03"
+      }
+    },
+    {
+      "from": "ontology",
+      "to": "knowledge-representation",
+      "type": "implements",
+      "claim": "本体是显式领域知识表示的一种方式。",
+      "source": {
+        "chapter": "r02-04-knowledge-retrieval",
+        "section": "04"
+      }
+    },
+    {
+      "from": "sparse-retrieval",
+      "to": "retrieval",
+      "type": "implements",
+      "claim": "稀疏匹配是检索机制。",
+      "source": {
+        "chapter": "r02-04-knowledge-retrieval",
+        "section": "08"
+      }
+    },
+    {
+      "from": "dense-retrieval",
+      "to": "retrieval",
+      "type": "implements",
+      "claim": "稠密匹配是检索机制。",
+      "source": {
+        "chapter": "r02-04-knowledge-retrieval",
+        "section": "08"
+      }
+    },
+    {
+      "from": "dense-retrieval",
+      "to": "embedding",
+      "type": "uses",
+      "claim": "向量匹配使用嵌入表示。",
+      "source": {
+        "chapter": "r02-04-knowledge-retrieval",
+        "section": "08"
+      }
+    },
+    {
+      "from": "agentic-rag",
+      "to": "rag",
+      "type": "extends",
+      "claim": "自主检索按证据调整检索过程。",
+      "source": {
+        "chapter": "r02-04-knowledge-retrieval",
+        "section": "11"
+      }
+    },
+    {
+      "from": "agentic-rag",
+      "to": "agent-loop",
+      "type": "uses",
+      "claim": "自主检索利用决策反馈循环。",
+      "source": {
+        "chapter": "r02-04-knowledge-retrieval",
+        "section": "11"
+      }
+    },
+    {
+      "from": "open-world",
+      "to": "knowledge",
+      "type": "governs",
+      "claim": "知识缺失不能直接证明事实为假。",
+      "source": {
+        "chapter": "r02-04-knowledge-retrieval",
+        "section": "12"
+      }
+    },
+    {
+      "from": "precision-recall",
+      "to": "retrieval",
+      "type": "observes",
+      "claim": "查准与查全评价检索相关性。",
+      "source": {
+        "chapter": "r02-04-knowledge-retrieval",
+        "section": "13"
+      }
     }
   ],
   "chapterMaps": [
@@ -4262,6 +4522,30 @@
         "verification",
         "bounded-rationality"
       ]
+    },
+    {
+      "chapter": "r02-04-knowledge-retrieval",
+      "question": "怎样表示世界、获取正确知识并服务可信求解？",
+      "nodes": [
+        "knowledge-representation",
+        "entity-linking",
+        "ontology",
+        "sparse-retrieval",
+        "dense-retrieval",
+        "agentic-rag",
+        "open-world",
+        "precision-recall",
+        "knowledge",
+        "retrieval",
+        "rag",
+        "semantic-model",
+        "knowledge-version",
+        "embedding",
+        "context",
+        "evidence",
+        "verification",
+        "agent-loop"
+      ]
     }
   ],
   "topics": [
@@ -4316,7 +4600,15 @@
         "knowledge-version",
         "governance",
         "memory",
-        "domain-capability"
+        "domain-capability",
+        "knowledge-representation",
+        "entity-linking",
+        "ontology",
+        "sparse-retrieval",
+        "dense-retrieval",
+        "agentic-rag",
+        "open-world",
+        "precision-recall"
       ],
       "inquiries": [
         "001-context-memory-knowledge",
@@ -5695,6 +5987,52 @@
         "verification",
         "temperature",
         "harness"
+      ]
+    },
+    "r02-04-knowledge-retrieval": {
+      "q1": [
+        "knowledge-representation",
+        "knowledge"
+      ],
+      "q2": [
+        "entity-linking",
+        "semantic-model"
+      ],
+      "q3": [
+        "ontology",
+        "knowledge-representation"
+      ],
+      "q4": [
+        "retrieval",
+        "knowledge-version",
+        "semantic-model"
+      ],
+      "q5": [
+        "rag",
+        "context"
+      ],
+      "q6": [
+        "open-world",
+        "knowledge"
+      ],
+      "q7": [
+        "knowledge-representation",
+        "retrieval",
+        "verification"
+      ],
+      "q8": [
+        "entity-linking",
+        "ontology",
+        "semantic-model",
+        "knowledge-version",
+        "verification"
+      ],
+      "q9": [
+        "agentic-rag",
+        "rag",
+        "open-world",
+        "precision-recall",
+        "evidence"
       ]
     }
   },

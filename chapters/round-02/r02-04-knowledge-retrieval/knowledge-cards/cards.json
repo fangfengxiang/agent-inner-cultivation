@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "chapter": "04",
+  "title": "知识表示与信息检索",
+  "style": "design-system/v1",
+  "contentProvenance": "实际课堂整理，独立版式由CI渲染，不冒充原图",
+  "imageStatus": "designed_source",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "知识表示与信息检索",
+      "subtitle": "从认识世界到获取正确知识",
+      "diagram": "真实世界／对象、关系与规律；选择性抽象／文本、结构、图、规则；智能求解／依据任务使用表示",
+      "takeaway": "表示不是世界本身。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "概念与实体",
+      "subtitle": "名称不等于身份",
+      "diagram": "概念／医疗机构；实体／第一分院、第二分院；属性／名称、编码、地区；关系／分院隶属于集团",
+      "takeaway": "优先解决身份与语义消歧。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "语义与本体",
+      "subtitle": "从形式到领域含义",
+      "diagram": "语法／revenue: decimal；语义／指定口径的营业收入；本体／领域概念、关系与公理",
+      "takeaway": "本体、数据模型与知识图谱各有职责。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "知识表示",
+      "subtitle": "按用途选择形式",
+      "diagram": "文本与结构／解释、属性和身份；图与逻辑／关系、依赖和规则；向量与程序／相似匹配和确定性计算",
+      "takeaway": "知识形式不同，权威契约一致。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "三种检索机制",
+      "subtitle": "精确、稀疏与稠密",
+      "diagram": "精确检索／身份与条件；稀疏检索／词项权重；稠密检索／语义向量相似性",
+      "takeaway": "向量数据库不是必选项。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "相似性与正确性",
+      "subtitle": "先校验适用性",
+      "diagram": "旧定义 0.98／已失效；现行定义 0.95／符合期间和范围；实收定义 0.93／不是同一指标；集团规则 0.88／层级不同",
+      "takeaway": "相似分数不是事实真值。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "RAG 与 Agentic RAG",
+      "subtitle": "按需获取外部知识",
+      "diagram": "用户问题／当前信息需求；检索／外部知识与证据；Context + Model／组织信息并求解；回答／验证证据与结论",
+      "takeaway": "增强信息条件不保证正确。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "08",
+      "template": "diagram",
+      "title": "知识治理",
+      "subtitle": "时效、范围与未知",
+      "diagram": "未记录／开放世界：未知；11月／历史分析期间；12月1日／新口径生效；12月5日／录入系统",
+      "takeaway": "未知不等于不存在。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "09",
+      "template": "diagram",
+      "title": "检索评价",
+      "subtitle": "查准、查全与任务价值",
+      "diagram": "Top-5／命中3项：P=60%，R=60%；Top-10／命中5项：P=50%，R=100%；业务评价／正确性、证据与实际求解",
+      "takeaway": "最终检验真实求解效果。",
+      "image": null,
+      "status": "pending_generation"
+    },
+    {
+      "id": "10",
+      "template": "principles",
+      "title": "本章心法",
+      "subtitle": "知有其义，取有其道。",
+      "diagram": "以实立知；因用择形；正名辨义；以义索知；似非即是；知有其界；以证求真",
+      "takeaway": "以真实证据检验认知。",
+      "image": null,
+      "status": "pending_generation"
+    }
+  ]
+}

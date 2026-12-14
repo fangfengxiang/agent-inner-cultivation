@@ -359,3 +359,12 @@
 - 解读：将动态行动选择与可信状态转移分离，依据权威事实恢复运行。
 - 关联章节：[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[交互与长时任务](../chapters/round-01/09-interaction-long-running/lesson.md)
 - 课程归档：[问道009](../inquiries/009-agent-state-engineering/discussion.md)
+
+## 知识的价值
+
+> 知识工程的价值，不在于保存了多少关于世界的信息，而在于智能能够在需要的时候，获得对世界正确而充分的认识。
+
+- 出处：研习篇第四章 · 课堂点睛
+- 解读：围绕任务选择可信表示与知识供给。
+- 关联章节：[知识表示与信息检索](../chapters/round-02/r02-04-knowledge-retrieval/lesson.md)
+- 课程归档：[章节精要](../chapters/round-02/r02-04-knowledge-retrieval/knowledge-cards/post.md)

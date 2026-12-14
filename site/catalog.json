@@ -364,6 +364,22 @@
       "authorEssayStatus": "deferred",
       "authorEssayTotal": 2,
       "authorEssayAnswered": 0
+    },
+    {
+      "id": "r02-04-knowledge-retrieval",
+      "title": "知识表示与信息检索",
+      "path": "chapters/round-02/r02-04-knowledge-retrieval",
+      "round": 2,
+      "prerequisites": [
+        "03-memory-knowledge",
+        "02-context-engineering"
+      ],
+      "authorScore": null,
+      "authorObjectiveStatus": "pending",
+      "authorChoices": [],
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 0
     }
   ],
   "planned": [],
