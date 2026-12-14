@@ -377,3 +377,12 @@
 - 解读：以可信知识复用降低重复认知成本，同时保留权威来源和持续验证。
 - 关联章节：[知识表示与信息检索](../chapters/round-02/r02-04-knowledge-retrieval/lesson.md)
 - 课程归档：[问道011](../inquiries/011-knowledge-engineering-evolution/discussion.md)
+
+## 鉴往知来
+
+> 智能的成长，不在于记住了多少过去，而在于能否以过去的经验认识现在，以现在的证据修正对未来的判断。
+
+- 出处：研习篇第五章 · 课堂原创点睛
+- 解读：从经验、充分状态和真实反馈理解智能的时间连续性。
+- 关联章节：[记忆、状态与世界模型](../chapters/round-02/r02-05-memory-state-world-model/lesson.md)
+- 课程归档：[章节精要](../chapters/round-02/r02-05-memory-state-world-model/knowledge-cards/post.md)

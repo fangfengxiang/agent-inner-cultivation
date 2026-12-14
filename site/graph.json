@@ -39,7 +39,9 @@
         "transformer",
         "pretraining",
         "posttraining",
-        "greedy-decoding"
+        "greedy-decoding",
+        "markov-property",
+        "state-transition"
       ]
     },
     {
@@ -72,7 +74,12 @@
         "minimum-sufficient-context",
         "kv-cache",
         "context-compaction",
-        "context-trust"
+        "context-trust",
+        "episodic-memory",
+        "semantic-memory",
+        "procedural-memory",
+        "memory-consolidation",
+        "memory-governance"
       ]
     },
     {
@@ -428,6 +435,10 @@
         {
           "chapter": "r02-01-agent-fundamentals",
           "section": "06"
+        },
+        {
+          "chapter": "r02-05-memory-state-world-model",
+          "section": "07"
         }
       ],
       "domain": "cognition",
@@ -455,6 +466,10 @@
         {
           "chapter": "12-agent-evolution",
           "section": "05"
+        },
+        {
+          "chapter": "r02-05-memory-state-world-model",
+          "section": "01"
         }
       ],
       "domain": "cognition",
@@ -808,6 +823,10 @@
         {
           "chapter": "r02-01-agent-fundamentals",
           "section": "09"
+        },
+        {
+          "chapter": "r02-05-memory-state-world-model",
+          "section": "13"
         }
       ],
       "domain": "evidence",
@@ -1767,6 +1786,10 @@
         {
           "chapter": "01-agent-fundamentals",
           "section": "04"
+        },
+        {
+          "chapter": "r02-05-memory-state-world-model",
+          "section": "09"
         }
       ],
       "domain": "foundation",
@@ -1949,6 +1972,10 @@
         {
           "chapter": "r02-01-agent-fundamentals",
           "section": "06"
+        },
+        {
+          "chapter": "r02-05-memory-state-world-model",
+          "section": "08"
         }
       ],
       "domain": "foundation",
@@ -2717,6 +2744,139 @@
       "aliases": [
         "上下文信任边界",
         "Context Trust Boundary"
+      ]
+    },
+    {
+      "id": "episodic-memory",
+      "label": "Episodic Memory",
+      "name": "情景记忆",
+      "description": "具体情境、经历与反馈。",
+      "type": "概念",
+      "chapter": "r02-05-memory-state-world-model",
+      "sources": [
+        {
+          "chapter": "r02-05-memory-state-world-model",
+          "section": "03"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "情景记忆",
+        "Episodic Memory"
+      ]
+    },
+    {
+      "id": "semantic-memory",
+      "label": "Semantic Memory",
+      "name": "语义记忆",
+      "description": "可复用的事实与概念。",
+      "type": "概念",
+      "chapter": "r02-05-memory-state-world-model",
+      "sources": [
+        {
+          "chapter": "r02-05-memory-state-world-model",
+          "section": "03"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "语义记忆",
+        "Semantic Memory"
+      ]
+    },
+    {
+      "id": "procedural-memory",
+      "label": "Procedural Memory",
+      "name": "程序性记忆",
+      "description": "可复用的做事方法。",
+      "type": "概念",
+      "chapter": "r02-05-memory-state-world-model",
+      "sources": [
+        {
+          "chapter": "r02-05-memory-state-world-model",
+          "section": "03"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "程序性记忆",
+        "Procedural Memory"
+      ]
+    },
+    {
+      "id": "memory-consolidation",
+      "label": "Memory Consolidation",
+      "name": "记忆巩固",
+      "description": "验证、关联与提炼历史经验。",
+      "type": "概念",
+      "chapter": "r02-05-memory-state-world-model",
+      "sources": [
+        {
+          "chapter": "r02-05-memory-state-world-model",
+          "section": "06"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "记忆巩固",
+        "Memory Consolidation"
+      ]
+    },
+    {
+      "id": "markov-property",
+      "label": "Markov Property",
+      "name": "马尔可夫性质",
+      "description": "给定充分状态与行动后，历史不再提供额外条件信息。",
+      "type": "概念",
+      "chapter": "r02-05-memory-state-world-model",
+      "sources": [
+        {
+          "chapter": "r02-05-memory-state-world-model",
+          "section": "07"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "马尔可夫性质",
+        "Markov Property"
+      ]
+    },
+    {
+      "id": "state-transition",
+      "label": "State Transition",
+      "name": "状态转移",
+      "description": "描述当前状态和行动下的下一状态。",
+      "type": "概念",
+      "chapter": "r02-05-memory-state-world-model",
+      "sources": [
+        {
+          "chapter": "r02-05-memory-state-world-model",
+          "section": "10"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "状态转移",
+        "State Transition"
+      ]
+    },
+    {
+      "id": "memory-governance",
+      "label": "Memory Governance",
+      "name": "记忆治理",
+      "description": "按来源、适用性、时效与权限验证和维护记忆。",
+      "type": "概念",
+      "chapter": "r02-05-memory-state-world-model",
+      "sources": [
+        {
+          "chapter": "r02-05-memory-state-world-model",
+          "section": "12"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "记忆治理",
+        "Memory Governance"
       ]
     }
   ],
@@ -4360,6 +4520,76 @@
         "chapter": "r02-03-context-engineering",
         "section": "10"
       }
+    },
+    {
+      "from": "episodic-memory",
+      "to": "memory",
+      "type": "extends",
+      "claim": "情景记忆记录具体经历。",
+      "source": {
+        "chapter": "r02-05-memory-state-world-model",
+        "section": "03"
+      }
+    },
+    {
+      "from": "semantic-memory",
+      "to": "knowledge",
+      "type": "provides",
+      "claim": "语义记忆保存可复用概念和事实。",
+      "source": {
+        "chapter": "r02-05-memory-state-world-model",
+        "section": "03"
+      }
+    },
+    {
+      "from": "procedural-memory",
+      "to": "skill",
+      "type": "related",
+      "claim": "程序性记忆与可复用方法相关。",
+      "source": {
+        "chapter": "r02-05-memory-state-world-model",
+        "section": "03"
+      }
+    },
+    {
+      "from": "memory-consolidation",
+      "to": "episodic-memory",
+      "type": "uses",
+      "claim": "巩固从具体经历提炼候选经验。",
+      "source": {
+        "chapter": "r02-05-memory-state-world-model",
+        "section": "06"
+      }
+    },
+    {
+      "from": "markov-property",
+      "to": "state",
+      "type": "governs",
+      "claim": "充分状态的条件信息性质。",
+      "source": {
+        "chapter": "r02-05-memory-state-world-model",
+        "section": "07"
+      }
+    },
+    {
+      "from": "state-transition",
+      "to": "r02-world-model",
+      "type": "related",
+      "claim": "动态世界模型可描述状态转移。",
+      "source": {
+        "chapter": "r02-05-memory-state-world-model",
+        "section": "10"
+      }
+    },
+    {
+      "from": "memory-governance",
+      "to": "memory",
+      "type": "governs",
+      "claim": "治理记忆的来源、范围、时效与权限。",
+      "source": {
+        "chapter": "r02-05-memory-state-world-model",
+        "section": "12"
+      }
     }
   ],
   "chapterMaps": [
@@ -4687,6 +4917,30 @@
         "verification",
         "agent-loop"
       ]
+    },
+    {
+      "chapter": "r02-05-memory-state-world-model",
+      "question": "智能如何利用过去、认识现在并推演未来？",
+      "nodes": [
+        "episodic-memory",
+        "semantic-memory",
+        "procedural-memory",
+        "memory-consolidation",
+        "markov-property",
+        "state-transition",
+        "memory-governance",
+        "memory",
+        "state",
+        "belief-state",
+        "r02-world-model",
+        "knowledge",
+        "context",
+        "observation",
+        "feedback",
+        "agent-loop",
+        "evolution",
+        "dreaming"
+      ]
     }
   ],
   "topics": [
@@ -4703,7 +4957,9 @@
         "r02-world-model",
         "action-space",
         "model",
-        "harness"
+        "harness",
+        "markov-property",
+        "state-transition"
       ],
       "inquiries": [
         "007-world-cognition-engineering"
@@ -4757,7 +5013,12 @@
         "minimum-sufficient-context",
         "kv-cache",
         "context-compaction",
-        "context-trust"
+        "context-trust",
+        "episodic-memory",
+        "semantic-memory",
+        "procedural-memory",
+        "memory-consolidation",
+        "memory-governance"
       ],
       "inquiries": [
         "001-context-memory-knowledge",
@@ -4953,7 +5214,9 @@
         "authorization",
         "verification",
         "feedback",
-        "multi-agent"
+        "multi-agent",
+        "markov-property",
+        "state-transition"
       ],
       "inquiries": [
         "009-agent-state-engineering"
@@ -6222,6 +6485,52 @@
         "progressive-disclosure",
         "context-compaction",
         "authorization"
+      ]
+    },
+    "r02-05-memory-state-world-model": {
+      "q1": [
+        "memory",
+        "memory-consolidation"
+      ],
+      "q2": [
+        "memory",
+        "observation",
+        "state"
+      ],
+      "q3": [
+        "markov-property",
+        "state"
+      ],
+      "q4": [
+        "belief-state",
+        "observation"
+      ],
+      "q5": [
+        "r02-world-model",
+        "state-transition"
+      ],
+      "q6": [
+        "memory-consolidation",
+        "memory-governance",
+        "feedback"
+      ],
+      "q7": [
+        "memory-governance",
+        "autonomy"
+      ],
+      "q8": [
+        "memory",
+        "state",
+        "memory-consolidation",
+        "memory-governance",
+        "context"
+      ],
+      "q9": [
+        "belief-state",
+        "r02-world-model",
+        "state-transition",
+        "observation",
+        "verification"
       ]
     }
   },

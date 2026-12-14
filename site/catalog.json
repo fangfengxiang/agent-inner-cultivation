@@ -396,6 +396,34 @@
       "authorEssayStatus": "deferred",
       "authorEssayTotal": 2,
       "authorEssayAnswered": 0
+    },
+    {
+      "id": "r02-05-memory-state-world-model",
+      "title": "记忆、状态与世界模型",
+      "path": "chapters/round-02/r02-05-memory-state-world-model",
+      "round": 2,
+      "prerequisites": [
+        "03-memory-knowledge",
+        "09-interaction-long-running",
+        "12-agent-evolution"
+      ],
+      "authorScore": {
+        "correct": 7,
+        "total": 7
+      },
+      "authorObjectiveStatus": "graded",
+      "authorChoices": [
+        "B",
+        "D",
+        "A",
+        "C",
+        "D",
+        "A",
+        "C"
+      ],
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 0
     }
   ],
   "planned": [],
