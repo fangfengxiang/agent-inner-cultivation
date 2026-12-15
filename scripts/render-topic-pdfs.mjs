@@ -1,5 +1,5 @@
 import {chromium} from 'playwright';
-import {readFileSync,mkdirSync,existsSync} from 'node:fs';
+import {readFileSync,mkdirSync} from 'node:fs';
 import {createServer} from 'node:http';
 import {resolve,extname,dirname} from 'node:path';
 import {spawnSync} from 'node:child_process';
@@ -18,8 +18,10 @@ try{
   await page.evaluate(()=>window.prepareTopicPdf());
   const path=root+'/pdf/'+item.path+'.pdf';mkdirSync(dirname(path),{recursive:true});
   await page.pdf({path,preferCSSPageSize:true,printBackground:true,displayHeaderFooter:false});
-  const out=spawnSync('pdftotext',[path,'-'],{encoding:'utf8'});assert.equal(out.status,0,out.stderr);assert.ok(out.stdout.trim().length>100,'empty PDF '+item.id);assert.ok(!/github\\.io/i.test(out.stdout),'Pages hostname leaked into PDF '+item.id);
-  const urls=spawnSync('pdfinfo',['-url',path],{encoding:'utf8'});assert.equal(urls.status,0,urls.stderr);assert.ok(!/github\\.io|127\\.0\\.0\\.1/i.test(urls.stdout),'internal URL annotation leaked '+item.id);
+  const out=spawnSync('pdftotext',[path,'-'],{encoding:'utf8'});assert.equal(out.status,0,out.stderr);assert.ok(out.stdout.trim().length>100,'empty PDF '+item.id);assert.ok(!/(?:github\.io(?![a-z0-9.-])|127\.0\.0\.1|localhost:\d+)/i.test(out.stdout),'Pages hostname leaked into PDF '+item.id);
+  const urls=spawnSync('pdfinfo',['-url',path],{encoding:'utf8'});assert.equal(urls.status,0,urls.stderr);assert.ok(!/(?:github\.io(?![a-z0-9.-])|127\.0\.0\.1|localhost(?=[:/]))/i.test(urls.stdout),'internal URL annotation leaked '+item.id);
+  const external=item.id==='009-agent-state-engineering'?'https://www.w3.org/TR/scxml/':item.id==='001-agent-state-practice'?'https://github.com/fangfengxiang/agent-inner-cultivation/':null;
+  if(external)assert.ok(urls.stdout.includes(external),'expected external annotation missing '+item.id);
   console.log('Verified PDF '+item.path);
   await page.goto('about:blank');
  }

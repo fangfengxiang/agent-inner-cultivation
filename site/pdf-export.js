@@ -4,7 +4,13 @@ export function pagesPath(value,base){
  return null;
 }
 export function stripPagesText(value){
- return value.replace(/https?:\/\/(?:[a-z0-9-]+\.)+github\.io(?=\/|[?#\s]|$)/gi,'');
+ return value.replace(/(^|[^a-z0-9@._/-])(?:https?:\/\/)?(?:[a-z0-9-]+\.)+github\.io(?=$|[/?#\s)\]〉）》】。，；：、"'<>]|[.,;:](?:\s|$))/gi,'$1');
+}
+export function isInternalPdfLink(value,base){
+ try{
+  const to=new URL(value,base),from=new URL(base);
+  return /^https?:$/.test(to.protocol)&&(to.origin===from.origin||pagesPath(to.href,base)!==null);
+ }catch{return false;}
 }
 export async function preparePdfDocument(title,content){
  const doc=document;
@@ -13,9 +19,8 @@ export async function preparePdfDocument(title,content){
  const body=content.cloneNode(true);
  const first=body.firstElementChild;if(first?.matches('h1,h2')&&first.textContent.trim()===title.trim())first.remove();
  for(const a of body.querySelectorAll('a[href]')){
-  const path=pagesPath(a.getAttribute('href'),location.href);
-  if(path!==null||a.getAttribute('href').startsWith('#')){
-   const span=doc.createElement('span');span.textContent=stripPagesText(a.textContent);a.replaceWith(span);
+  if(isInternalPdfLink(a.getAttribute('href'),location.href)){
+   a.replaceWith(...a.childNodes);
   }else a.href=a.href;
  }
  const walker=doc.createTreeWalker(body,NodeFilter.SHOW_TEXT);while(walker.nextNode())walker.currentNode.nodeValue=stripPagesText(walker.currentNode.nodeValue);
