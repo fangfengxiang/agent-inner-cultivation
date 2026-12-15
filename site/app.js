@@ -1,4 +1,4 @@
-import {printDocument} from './pdf-export.js';
+import {preparePdfDocument} from './pdf-export.js';
 import {mountKnowledgeGraph} from './knowledge-graph.js';
 import {extractCognitionReview,cognitionClass} from './cognition-review.js';
 import {gradeObjective,updateWrongBook} from './assessment.js';
@@ -208,7 +208,8 @@ function principlesView(initial='all'){
  }
  search.oninput=update;update();
 }
-function pdfButton(item,body){const b=button('下载为 PDF',async()=>{b.disabled=true;try{await printDocument(item.title,body)}catch(e){alert('PDF 导出失败，请检查图解加载后重试。')}finally{b.disabled=false}},'secondary');b.title='打开打印窗口，选择另存为 PDF';return b}
+function pdfButton(item,body){const a=link('下载为 PDF','pdf/'+item.path+'.pdf','btn secondary');a.download=item.title+'.pdf';return a}
+window.prepareTopicPdf=async()=>{const title=root.querySelector('.hero h1')?.textContent,body=root.querySelector('.panel .md');if(!title||!body)throw Error('Topic not loaded');await preparePdfDocument(title,body);return title};
 function practiceView(id){
  const items=data.practices||[],item=items.find(x=>x.id===id);
  if(id&&!item){root.append(notice('实践档案不存在。'),link('返回实践','#practice','btn'));return}

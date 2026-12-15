@@ -24,6 +24,12 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends librsvg2-bin fonts-noto-cjk
           node scripts/render-card-png.mjs
+      - name: Generate and verify downloadable topic PDFs
+        run: |
+          npm install --no-save --package-lock=false playwright@1.56.1
+          npx playwright install --with-deps chromium
+          sudo apt-get install -y poppler-utils
+          node scripts/render-topic-pdfs.mjs
       - name: Upload single Pages artifact
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3

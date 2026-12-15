@@ -6,8 +6,8 @@ export function pagesPath(value,base){
 export function stripPagesText(value){
  return value.replace(/https?:\/\/(?:[a-z0-9-]+\.)+github\.io(?=\/|[?#\s]|$)/gi,'');
 }
-export async function printDocument(title,content){
- const doc=document, oldTitle=doc.title;
+export async function preparePdfDocument(title,content){
+ const doc=document;
  const sheet=doc.createElement('article');sheet.className='pdf-document';
  const heading=doc.createElement('h1');heading.textContent=title;
  const body=content.cloneNode(true);
@@ -23,10 +23,7 @@ export async function printDocument(title,content){
  for(const c of body.querySelectorAll('figcaption'))c.textContent=c.textContent.replace(/ · 点击放大$/,'');
  for(const img of body.querySelectorAll('img')){img.loading='eager';img.src=img.src;}
  sheet.append(heading,body);doc.body.append(sheet);
- let cleaned=false;const cleanup=()=>{if(cleaned)return;cleaned=true;sheet.remove();doc.title=oldTitle;doc.body.classList.remove('pdf-printing');window.removeEventListener('afterprint',cleanup)};
- try{
-  await Promise.all([...sheet.querySelectorAll('img')].map(img=>img.decode()));
-  if(doc.fonts)await doc.fonts.ready;
-  doc.title=title;doc.body.classList.add('pdf-printing');window.addEventListener('afterprint',cleanup,{once:true});window.print();
- }catch(e){cleanup();throw e;}
+ await Promise.all([...sheet.querySelectorAll('img')].map(img=>img.decode()));
+ if(doc.fonts)await doc.fonts.ready;
+ doc.title=title;doc.body.classList.add('pdf-printing');return sheet;
 }

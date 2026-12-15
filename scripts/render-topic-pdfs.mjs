@@ -1,0 +1,26 @@
+import {chromium} from 'playwright';
+import {readFileSync,mkdirSync,existsSync} from 'node:fs';
+import {createServer} from 'node:http';
+import {resolve,extname,dirname} from 'node:path';
+import {spawnSync} from 'node:child_process';
+import assert from 'node:assert/strict';
+const root=resolve('dist'),data=JSON.parse(readFileSync(root+'/data.json','utf8'));
+const types={'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json','.svg':'image/svg+xml','.png':'image/png'};
+const server=createServer((req,res)=>{try{const path=resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname));const file=path===root?root+'/index.html':path;if(!file.startsWith(root+'/'))throw Error('invalid path');res.setHeader('Content-Type',types[extname(file)]||'application/octet-stream');res.end(readFileSync(file));}catch{res.statusCode=404;res.end('Not found')}});
+await new Promise(r=>server.listen(0,'127.0.0.1',r));
+let browser;
+try{
+ browser=await chromium.launch({headless:true});
+ const page=await browser.newPage();
+ for(const [kind,items] of [['inquiry',data.inquiries||[]],['practice',data.practices||[]]])for(const item of items){
+  await page.goto('http://127.0.0.1:'+server.address().port+'/#'+kind+'/'+item.id);
+  await page.waitForFunction(title=>document.querySelector('#app .hero h1')?.textContent===title&&!!document.querySelector('#app .panel .md'),item.title);
+  await page.evaluate(()=>window.prepareTopicPdf());
+  const path=root+'/pdf/'+item.path+'.pdf';mkdirSync(dirname(path),{recursive:true});
+  await page.pdf({path,preferCSSPageSize:true,printBackground:true,displayHeaderFooter:false});
+  const out=spawnSync('pdftotext',[path,'-'],{encoding:'utf8'});assert.equal(out.status,0,out.stderr);assert.ok(out.stdout.trim().length>100,'empty PDF '+item.id);assert.ok(!/github\\.io/i.test(out.stdout),'Pages hostname leaked into PDF '+item.id);
+  const urls=spawnSync('pdfinfo',['-url',path],{encoding:'utf8'});assert.equal(urls.status,0,urls.stderr);assert.ok(!/github\\.io|127\\.0\\.0\\.1/i.test(urls.stdout),'internal URL annotation leaked '+item.id);
+  console.log('Verified PDF '+item.path);
+  await page.goto('about:blank');
+ }
+}finally{await browser?.close();server.close()}
