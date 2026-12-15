@@ -22,7 +22,7 @@ assert.equal(chapterIds.size,catalog.chapters.length,'duplicate chapter ID acros
 for(const c of catalog.chapters){assert.ok([1,2,3].includes(c.round),'invalid round: '+c.id);assert.equal(c.path,'chapters/round-'+String(c.round).padStart(2,'0')+'/'+c.id);if(c.round>1)assert.ok(c.id.startsWith('r0'+c.round+'-'),'new round chapter ID must be namespaced');for(const id of c.prerequisites||[]){const prior=catalog.chapters.find(x=>x.id===id);assert.ok(prior&&prior.round<c.round,'invalid prerequisite: '+id)}}
 const roundDocuments={};for(const [n,doc] of Object.entries(catalog.roundDocuments||{})){assert.match(n,/^[123]$/);assert.ok(['review','plan'].includes(doc.kind));assert.equal(doc.path,'rounds/round-0'+n+'-'+doc.kind+'.md');roundDocuments[n]={...doc,body:read(doc.path)}}
 const dist='dist';rmSync(dist,{recursive:true,force:true});mkdirSync(dist,{recursive:true});
-for(const file of ['index.html','style.css','app.js','assessment.js','rounds.js','graph.json','cognition-review.js','knowledge-graph.js'])copyFileSync(join('site',file),join(dist,file));
+for(const file of ['index.html','style.css','app.js','assessment.js','rounds.js','graph.json','cognition-review.js','knowledge-graph.js','pdf-export.js'])copyFileSync(join('site',file),join(dist,file));
 const rev=process.env.GITHUB_SHA??'';
 if(/^[a-f0-9]{40}$/.test(rev)){
  const file=join(dist,'index.html');

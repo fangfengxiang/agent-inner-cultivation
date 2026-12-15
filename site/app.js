@@ -1,3 +1,4 @@
+import {printDocument} from './pdf-export.js';
 import {mountKnowledgeGraph} from './knowledge-graph.js';
 import {extractCognitionReview,cognitionClass} from './cognition-review.js';
 import {gradeObjective,updateWrongBook} from './assessment.js';
@@ -207,16 +208,17 @@ function principlesView(initial='all'){
  }
  search.oninput=update;update();
 }
+function pdfButton(item,body){const b=button('下载为 PDF',async()=>{b.disabled=true;try{await printDocument(item.title,body)}catch(e){alert('PDF 导出失败，请检查图解加载后重试。')}finally{b.disabled=false}},'secondary');b.title='打开打印窗口，选择另存为 PDF';return b}
 function practiceView(id){
  const items=data.practices||[],item=items.find(x=>x.id===id);
  if(id&&!item){root.append(notice('实践档案不存在。'),link('返回实践','#practice','btn'));return}
- if(item){root.append(hero(item.title,item.date+' · '+item.status),bar(link('返回实践','#practice'),link('Markdown 原文',item.path+'/practice.md'),...item.inquiries.map(q=>link('关联问道 '+q.slice(0,3),'#inquiry/'+q))),append(panel('工程实践'),markdown(item.body,item)));return}
+ if(item){const body=markdown(item.body,item);root.append(hero(item.title,item.date+' · '+item.status),bar(pdfButton(item,body),link('返回实践','#practice'),link('Markdown 原文',item.path+'/practice.md'),...item.inquiries.map(q=>link('关联问道 '+q.slice(0,3),'#inquiry/'+q))),append(panel('工程实践'),body));return}
  root.append(hero('实践','知其理，验其事。独立选读的工程案例与实施方案。'));
  const list=panel('实践索引');for(const x of items)list.append(append(el('article',null,'principle-entry'),el('small',x.date+' · '+x.status),el('h3',x.title),el('p',x.summary),bar(link('阅读实践','#practice/'+x.id,'btn'),...x.inquiries.map(q=>link('关联问道 '+q.slice(0,3),'#inquiry/'+q)))));root.append(list);
 }
 function inquiryView(id){
  const item=(data.inquiries||[]).find(x=>x.id===id);if(!item){root.append(notice('问题档案不存在。'),link('返回问道','#principles/inquiries','btn'));return}
- root.append(hero(item.title,item.date+' · '+item.stage),bar(link('返回问道','#principles/inquiries'),link('阅读 Markdown 原文',item.path+'/discussion.md'),...item.chapters.map(id=>link(chapter(id).title,'#chapter/'+id))),append(panel('问题与完整讨论'),markdown(item.body,item)));
+ const body=markdown(item.body,item);root.append(hero(item.title,item.date+' · '+item.stage),bar(pdfButton(item,body),link('返回问道','#principles/inquiries'),link('阅读 Markdown 原文',item.path+'/discussion.md'),...item.chapters.map(id=>link(chapter(id).title,'#chapter/'+id))),append(panel('问题与完整讨论'),body));
 }
 function render(){
  const [view='home',id]=location.hash.slice(1).split('/');root.replaceChildren();

@@ -83,3 +83,23 @@ body.gallery-open{overflow:hidden}.lightbox{box-sizing:border-box;width:min(100v
 /* Precise knowledge-source navigation within an existing lesson or review. */
 [data-knowledge-section]{scroll-margin-top:125px}.knowledge-source-target{border-left:3px solid var(--seal);padding-left:10px;background:#e9eddf}
 @media(max-width:640px){[data-knowledge-section]{scroll-margin-top:16px}}
+
+/* Shared document PDF export: isolate the reading content from application chrome. */
+.pdf-document{position:absolute;left:-100000px;top:0;width:180mm;background:white;color:#213d31}
+@media print{
+ @page{size:A4;margin:17mm 16mm}
+ body.pdf-printing{background:white;color:#213d31;margin:0}
+ body.pdf-printing> :not(.pdf-document){display:none!important}
+ body.pdf-printing>.pdf-document{position:static;width:auto;display:block;font-size:11pt;line-height:1.65;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ .pdf-document h1{font-size:24pt;margin:0 0 8mm;line-height:1.3}
+ .pdf-document .md{font-size:11pt}
+ .pdf-document h2,.pdf-document h3,.pdf-document h4{break-after:avoid;page-break-after:avoid}
+ .pdf-document p,.pdf-document li{orphans:3;widows:3}
+ .pdf-document figure{break-inside:avoid;margin:5mm 0}
+ .pdf-document img{display:block;max-width:100%;max-height:220mm;width:auto;height:auto;margin:auto}
+ .pdf-document .table-wrap{overflow:visible}
+ .pdf-document table{font-size:10pt;table-layout:fixed;overflow-wrap:anywhere}
+ .pdf-document tr{break-inside:avoid}
+ .pdf-document a{color:#234b39;text-decoration:underline;overflow-wrap:anywhere}
+ .pdf-document pre{white-space:pre-wrap;overflow-wrap:anywhere}
+}
