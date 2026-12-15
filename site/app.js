@@ -97,10 +97,11 @@ function cardsView(c,full=false){
  if(full){root.append(bar(link('核心认知','#summary/'+c.id,'btn secondary'),link('本章图谱','#graph/chapters/'+c.id,'btn secondary')));const p=panel('章节教程');if(c.lesson){const article=markdown(c.lesson,c),toc=el('div',null,'lesson-toc');toc.append(el('h3','本章目录'));article.querySelectorAll('h3').forEach(h=>toc.append(button(h.textContent,()=>h.scrollIntoView({behavior:'smooth',block:'start'}),'secondary')));p.append(toc,article,bar(link('阅读 Markdown 原文',c.path+'/lesson.md'),link('GitHub 源文件','https://github.com/fangfengxiang/agent-inner-cultivation/blob/main/'+c.path+'/lesson.md')))}else p.append(notice('正式教程尚未归档，不能用章节精要代替。'));root.append(p,chapterReferences(c),bar(link('卡片','#cards/'+c.id),link('开始答题','#quiz/'+c.id,'btn'),link('公开学习复盘','#review/'+c.id)));return}
  const postPanel=panel('章节精要');postPanel.classList.add('chapter-digest');
  if(c.post&&c.post.trim()){
-  postPanel.append(markdown(c.post));
   const status=el('span','','meta');status.setAttribute('role','status');
-  const copy=button('复制章节精要',async()=>{try{await navigator.clipboard.writeText(c.post.replace(/^# /gm,'').replace(/\*\*/g,''));status.textContent='已复制'}catch(e){status.textContent='无法自动复制，请长按选择正文或打开原文。'}});
-  postPanel.append(bar(copy,link('查看 Markdown 原文',c.path+'/knowledge-cards/post.md'),status));
+  const copyText=(label,value)=>button(label,async()=>{try{await navigator.clipboard.writeText(value);status.textContent='已复制'}catch(e){status.textContent='无法自动复制，请长按选择文本或打开原文。'}});
+  const titleText=c.cardTitle||c.title,subtitle=c.cardSubtitle||c.title,body=c.cardPostBody||c.post.replace(/^\s*#\s+[^\r\n]+\r?\n/,'').trim();
+  postPanel.append(el('h3',titleText),el('p',subtitle,'meta'),bar(copyText('复制标题',titleText),copyText('复制小标题',subtitle),link('标题原文',c.path+'/knowledge-cards/title.md')),markdown(body));
+  postPanel.append(bar(copyText('复制正文',body.replace(/\*\*/g,'')),link('正文 Markdown',c.path+'/knowledge-cards/post.md'),status));
  }else postPanel.append(notice('本章精要尚未归档。'));
  root.append(bar(button('直达章节精要 ↓',()=>postPanel.scrollIntoView({behavior:'smooth',block:'start'}),'secondary')));
  const images=c.cards.cards.filter(x=>x.image);const originals=images.filter(x=>x.status==='approved'&&!x.image.endsWith('.svg')).length,svgCount=images.filter(x=>x.image.endsWith('.svg')).length,pngCount=images.filter(x=>x.status==='png_rendered').length;

@@ -81,6 +81,15 @@ const chapters=catalog.chapters.map(c=>{
   return {...card,status:'approved',image:dst};
  });
  const post=read(join(root,'knowledge-cards/post.md')),review=read(join(root,'review.md')),lesson=read(join(root,'lesson.md'));
+ const cardTitle=read(join(root,'knowledge-cards/title.md')).trim();
+ assert.ok(post.trim(),'missing chapter digest: '+c.id);
+ const cardTitleLines=cardTitle.split(/\r?\n/).map(x=>x.replace(/^#\s+/,'').trim()).filter(Boolean);
+ const chapterNumber=c.id.match(/^(?:r\d{2}-)?(\d{2})-/)?.[1];
+ assert.ok(chapterNumber&&cardTitleLines.length===2&&cardTitleLines[0]==='Agent 内功心法 · '+catalog.rounds[c.round-1]+chapterNumber&&cardTitleLines[1].length>0,'missing or invalid independent title/subtitle: '+c.id);
+ const cardPostBody=post.replace(/^\s*#\s+[^\r\n]+\r?\n/,'').trim();
+ assert.ok(cardPostBody,'empty publication body: '+c.id);
+ assert.ok(read(join(root,'knowledge-cards/README.md')).trim(),'missing card asset documentation: '+c.id);
+
  assert.ok(lesson.trim(),'lesson.md is mandatory');
  if(c.round>1){for(const name of ['本章心法','本章点睛'])assert.ok(lesson.includes('## '+name+'\n'),'missing chapter section '+name+': '+c.id);}
  const summary=read(join(root,'summary.md'));assert.ok(summary.trim(),'summary.md is mandatory: '+c.id);
@@ -93,7 +102,7 @@ const chapters=catalog.chapters.map(c=>{
  const referencePath=join(root,'references.md'),references=existsSync(referencePath)?read(referencePath):'';
  if(c.round>1){assert.ok(references.trim(),'chapter references are mandatory: '+c.id);assert.ok(/\]\(https?:\/\//.test(references),'chapter reference source URL required: '+c.id);assert.ok(/\]\(references\.md\)/.test(lesson),'lesson must link chapter references: '+c.id);}
  assert.ok(cards.cards.every(x=>x.image&&existsSync(join(dist,x.image))),'missing display image: '+c.id);
- return {...c,cards,quiz,post,review,lesson,summary,lessonDiagrams,references};
+ return {...c,cards,quiz,post,cardTitle:cardTitleLines[0],cardSubtitle:cardTitleLines[1],cardPostBody,review,lesson,summary,lessonDiagrams,references};
 });
 
 const principles=loadPrinciples(chapters),inquiries=loadInquiries(chapters),practices=loadPractices(inquiries);
@@ -113,7 +122,7 @@ writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters,princip
  writeFileSync(join(dist,'practices.json'),JSON.stringify(practices,null,2));
  for(const item of inquiries){publish(item.path+'/discussion.md');for(const d of item.lessonDiagrams)publish(item.path+'/'+d)}
  copyFileSync('site/catalog.json',join(dist,'catalog.json'));
- for(const c of chapters){for(const name of ['knowledge-cards/post.md','knowledge-cards/cards.json','quiz.json','review.md','lesson.md','summary.md','references.md']){const p=join(c.path,name);if(existsSync(p))publish(p)}}
+ for(const c of chapters){for(const name of ['knowledge-cards/title.md','knowledge-cards/README.md','knowledge-cards/post.md','knowledge-cards/cards.json','quiz.json','review.md','lesson.md','summary.md','references.md']){const p=join(c.path,name);if(existsSync(p))publish(p)}}
  const llm=read('llms.txt');for(const match of llm.matchAll(/\]\(([^)]+)\)/g)){const p=match[1];if(!/^https?:\/\//.test(p))assert.ok(existsSync(join(dist,p)),'missing LLM resource: '+p)}
  assert.ok(!existsSync(join(dist,'curriculum-notes')),'curriculum discussions must not be published');
  for(const c of chapters)assert.ok(!existsSync(join(dist,c.path,'essay-reference.md')),'essay references must not be published: '+c.id);

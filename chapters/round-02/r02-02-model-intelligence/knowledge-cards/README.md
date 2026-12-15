@@ -1,15 +1,11 @@
-# 独立知识卡片与微信贴图号资源
+# 模型智能与推理原理 · 知识卡片
 
-11 张独立竖图，3:4（1056×1408）；首封面，尾心法。按统一米白墨绿设计系统，版式保存在 design-system/study-card-layouts.json 与 card-principle-notes.json，CI 生成独立 SVG 后渲染 PNG，发布站点每张可保存。PNG 为发布产物，不冒充人工验收原图；源码可重复生成。标题与正文分别见 title.md、post.md。
+- [独立标题与小标题](title.md)
+- [章节精要与发布正文](post.md)
+- [卡片内容契约](cards.json)
+- [在线高清图集](https://fangfengxiang.github.io/agent-inner-cultivation/#cards/r02-02-model-intelligence)
+- [统一视觉设计规范](../../../../design-system/README.md)
 
-- 01 模型智能与推理原理
-- 02 Token 与 Embedding
-- 03 条件概率与自回归
-- 04 Temperature
-- 05 Attention
-- 06 Transformer
-- 07 预训练与后训练
-- 08 上下文学习
-- 09 推理时计算
-- 10 模型与工程边界
-- 11 本章心法
+首图封面、尾图心法，各卡片独立 3:4 竖版 PNG。筑基篇每章八张；研习篇依据章节实际内容确定数量。原始图如存在且校验通过则保留；其他卡片由统一独立版式生成，CI 渲染为 PNG 并逐文件验证格式、比例及存在性。生成版不冒充历史原图。
+
+已核验的发布基线：2026-12-15（UTC+8），[构建及部署 49342565556](https://github.com/fangfengxiang/agent-inner-cultivation/actions/runs/49342565556)，20章共176张 PNG 验证通过。该记录仅证明该次发布的文件完整性；后续版本以对应 CI 结果为准。尚未逐张进行人工视觉验收，不标记为已确认原图，也不代表已实际发布公众号。

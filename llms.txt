@@ -154,3 +154,5 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [研习篇第三章 · 指令与上下文工程](chapters/round-02/r02-03-context-engineering/lesson.md)：历史课程补归档，题目待答。
 - [研习篇第五章 · 记忆、状态与世界模型](chapters/round-02/r02-05-memory-state-world-model/lesson.md)：客观题7/7；主观题待答；记忆、状态及动态世界模型。
 - [研习篇第六章 · 工具、Skill 与行动空间](chapters/round-02/r02-06-tools-skills-action-space/lesson.md)：客观题7/7，主观题阶段性待答。
+
+知识卡片发布资源：各已授课章节的 knowledge-cards/title.md 为独立标题与小标题，post.md 为正文源，cards.json 为独立卡片内容契约。站点卡片页可分别复制标题、小标题、正文并保存 PNG；生成版及视觉验收状态需区分。
