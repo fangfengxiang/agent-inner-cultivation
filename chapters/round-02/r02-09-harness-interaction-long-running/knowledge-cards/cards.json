@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "chapter": "09",
+  "title": "Harness、交互与长时任务",
+  "style": "classroom-visual/09",
+  "contentProvenance": "课堂图解视觉基准；独立竖版重新策划，待视觉核对",
+  "imageStatus": "pending_png",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "Harness、交互与长时任务",
+      "subtitle": "连接智能与真实世界",
+      "diagram": "智能／运行／现实",
+      "takeaway": "以器载智，以制护行",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/01.svg"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "运行边界",
+      "subtitle": "区分 Loop、Runtime 与 Harness",
+      "diagram": "Model／Loop／Runtime／Harness",
+      "takeaway": "统一基础机制，不统一领域求解",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/02.svg"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "双域交互",
+      "subtitle": "智能与环境",
+      "diagram": "认知与决策／工具与执行",
+      "takeaway": "行动与反馈连接两侧",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/03.svg"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "任务生命周期",
+      "subtitle": "连接不是任务",
+      "diagram": "创建／执行／挂起／恢复／完成",
+      "takeaway": "任务应独立于单次连接",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/04.svg"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "检查点与幂等",
+      "subtitle": "恢复与真实状态",
+      "diagram": "检查点／幂等／权威状态",
+      "takeaway": "三种机制不可相互替代",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/05.svg"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "人在回路",
+      "subtitle": "必要时移交控制权",
+      "diagram": "批准／修改／拒绝",
+      "takeaway": "授权与恢复协同",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/06.svg"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "运行能力",
+      "subtitle": "统一契约、领域自治",
+      "diagram": "交互／控制／求解／执行／状态",
+      "takeaway": "复用平台能力，按需补齐",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/07.svg"
+    },
+    {
+      "id": "08",
+      "template": "principles",
+      "title": "本章心法",
+      "subtitle": "以器载智，以制护行",
+      "diagram": "运行有迹／中断可续／行有所界／事有所验",
+      "takeaway": "使智能可靠地作用于世界",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/08.svg"
+    }
+  ]
+}

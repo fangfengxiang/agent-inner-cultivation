@@ -5117,6 +5117,29 @@
         "harness",
         "dreaming"
       ]
+    },
+    {
+      "chapter": "r02-09-harness-interaction-long-running",
+      "question": "如何让智能在真实环境中受控、连续、可靠地运行？",
+      "nodes": [
+        "harness",
+        "environment-harness",
+        "authorization",
+        "agent-loop",
+        "control-plane",
+        "sse",
+        "run",
+        "event-log",
+        "idempotency",
+        "checkpoint",
+        "outcome",
+        "state",
+        "workspace",
+        "hitl",
+        "autonomy",
+        "observability",
+        "session"
+      ]
     }
   ],
   "topics": [
@@ -6838,6 +6861,55 @@
         "evolution-governance",
         "regression",
         "dreaming"
+      ]
+    },
+    "r02-09-harness-interaction-long-running": {
+      "q1": [
+        "harness",
+        "environment-harness",
+        "authorization"
+      ],
+      "q2": [
+        "harness",
+        "agent-loop",
+        "control-plane"
+      ],
+      "q3": [
+        "sse",
+        "run",
+        "event-log"
+      ],
+      "q4": [
+        "idempotency",
+        "checkpoint",
+        "outcome"
+      ],
+      "q5": [
+        "state",
+        "checkpoint",
+        "workspace"
+      ],
+      "q6": [
+        "hitl",
+        "authorization"
+      ],
+      "q7": [
+        "harness",
+        "autonomy",
+        "observability"
+      ],
+      "q8": [
+        "harness",
+        "agent-loop",
+        "environment-harness"
+      ],
+      "q9": [
+        "session",
+        "run",
+        "event-log",
+        "checkpoint",
+        "idempotency",
+        "hitl"
       ]
     }
   },

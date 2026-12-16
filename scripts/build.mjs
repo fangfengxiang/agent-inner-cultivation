@@ -114,6 +114,7 @@ writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters,princip
  // AI-readable publication: explicit allowlist; no local user state or secrets.
  const publish=p=>{const target=join(dist,p);mkdirSync(resolve(target,'..'),{recursive:true});copyFileSync(p,target)};
  for(const p of ['AGENTS.md','llms.txt','design-system/README.md','design-system/tokens.json','principles/README.md','principles/engineering.md','principles/classics.md','principles/insights.md'])publish(p);
+ for(const name of ['README.md','01-harness-cover.svg','02-layered-architecture.svg','03-two-perspectives.svg','04-controlled-autonomy.svg','05-async-timeline.svg'])publish('design-system/classroom-visual/'+name);
  publish('resources/reading-library.md');publish('resources/extended-reading.md');
  publish('resources/course-design.md');for(const d of courseDesignDiagrams)publish('resources/'+d);
  for(const doc of Object.values(roundDocuments))publish(doc.path);

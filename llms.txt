@@ -156,3 +156,8 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [研习篇第六章 · 工具、Skill 与行动空间](chapters/round-02/r02-06-tools-skills-action-space/lesson.md)：客观题7/7，主观题阶段性待答。
 
 知识卡片发布资源：各已授课章节的 knowledge-cards/title.md 为独立标题与小标题，post.md 为正文源，cards.json 为独立卡片内容契约。站点卡片页可分别复制标题、小标题、正文并保存 PNG；生成版及视觉验收状态需区分。
+
+- [研习篇第七章 · 推理、规划与 Agent Loop](chapters/round-02/r02-07-reasoning-planning-agent-loop/lesson.md)：已授课，题目待答。
+- [研习篇第八章 · 反思、学习与持续进化](chapters/round-02/r02-08-reflection-learning-evolution/lesson.md)：已授课，题目待答。
+- [研习篇第九章 · Harness、交互与长时任务](chapters/round-02/r02-09-harness-interaction-long-running/lesson.md)：已授课，题目待答。
+- [第九章课堂视觉基准](design-system/classroom-visual/README.md)：经用户确认的色彩及构图参考。

@@ -484,6 +484,23 @@
       "authorEssayStatus": "deferred",
       "authorEssayTotal": 2,
       "authorEssayAnswered": 0
+    },
+    {
+      "id": "r02-09-harness-interaction-long-running",
+      "title": "Harness、交互与长时任务",
+      "path": "chapters/round-02/r02-09-harness-interaction-long-running",
+      "round": 2,
+      "prerequisites": [
+        "07-harness-engineering",
+        "09-interaction-long-running",
+        "14-agent-system-engineering"
+      ],
+      "authorScore": null,
+      "authorObjectiveStatus": "pending",
+      "authorChoices": [],
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 0
     }
   ],
   "planned": [],
