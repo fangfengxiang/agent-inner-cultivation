@@ -95,7 +95,7 @@ function openGallery(images,index){
 function cardsView(c,full=false){
  root.append(hero(c.title,roundLabel(c.round)+' · '+(full?'章节教程 · 正文与课堂图解':'卡片 · 高清图集')));
  root.append(chapterSelect(c,full?'chapter':'cards'));if(c.prerequisites?.length)root.append(bar(...c.prerequisites.map(id=>link('回看 · '+chapter(id).title,'#chapter/'+id))));
- if(full){root.append(bar(link('核心认知','#summary/'+c.id,'btn secondary'),link('本章图谱','#graph/chapters/'+c.id,'btn secondary')));const p=panel('章节教程');if(c.lesson){const article=markdown(c.lesson,c),toc=el('div',null,'lesson-toc');toc.append(el('h3','本章目录'));article.querySelectorAll('h3').forEach(h=>toc.append(button(h.textContent,()=>h.scrollIntoView({behavior:'smooth',block:'start'}),'secondary')));p.append(toc,article,bar(link('阅读 Markdown 原文',c.path+'/lesson.md'),link('GitHub 源文件','https://github.com/fangfengxiang/agent-inner-cultivation/blob/main/'+c.path+'/lesson.md')))}else p.append(notice('正式教程尚未归档，不能用章节精要代替。'));root.append(p,chapterReferences(c),bar(link('卡片','#cards/'+c.id),link('开始答题','#quiz/'+c.id,'btn'),link('公开学习复盘','#review/'+c.id)));return}
+ if(full){root.append(bar(...(c.lesson?[pdfButton(c)]:[]),link('核心认知','#summary/'+c.id,'btn secondary'),link('本章图谱','#graph/chapters/'+c.id,'btn secondary')));const p=panel('章节教程');if(c.lesson){const article=markdown(c.lesson,c),toc=el('div',null,'lesson-toc');toc.append(el('h3','本章目录'));article.querySelectorAll('h3').forEach(h=>toc.append(button(h.textContent,()=>h.scrollIntoView({behavior:'smooth',block:'start'}),'secondary')));p.append(toc,article,bar(link('阅读 Markdown 原文',c.path+'/lesson.md'),link('GitHub 源文件','https://github.com/fangfengxiang/agent-inner-cultivation/blob/main/'+c.path+'/lesson.md')))}else p.append(notice('正式教程尚未归档，不能用章节精要代替。'));root.append(p,chapterReferences(c),bar(link('卡片','#cards/'+c.id),link('开始答题','#quiz/'+c.id,'btn'),link('公开学习复盘','#review/'+c.id)));return}
  const postPanel=panel('章节精要');postPanel.classList.add('chapter-digest');
  if(c.post&&c.post.trim()){
   const status=el('span','','meta');status.setAttribute('role','status');
@@ -209,7 +209,7 @@ function principlesView(initial='all'){
  search.oninput=update;update();
 }
 function pdfButton(item,body){const a=link('下载为 PDF','pdf/'+item.path+'.pdf','btn secondary');a.download=item.title+'.pdf';return a}
-window.prepareTopicPdf=async()=>{const title=root.querySelector('.hero h1')?.textContent,body=root.querySelector('.panel .md');if(!title||!body)throw Error('Topic not loaded');await preparePdfDocument(title,body);return title};
+window.prepareTopicPdf=async()=>{const title=root.querySelector('.hero h1')?.textContent,body=root.querySelector('.panel .md');if(!title||!body)throw Error('Document not loaded');const [view,id]=location.hash.slice(1).split('/');if(view==='chapter'){const c=data.chapters.find(x=>x.id===id);if(!c?.lesson)throw Error('Chapter not loaded');const content=markdown(c.lesson,c);if(c.references?.trim()){content.append(el('h2','本章参考资料'),markdown(c.references,c))}await preparePdfDocument(c.title,content);return c.title}await preparePdfDocument(title,body);return title};
 function practiceView(id){
  const items=data.practices||[],item=items.find(x=>x.id===id);
  if(id&&!item){root.append(notice('实践档案不存在。'),link('返回实践','#practice','btn'));return}

@@ -12,10 +12,10 @@ let browser;
 try{
  browser=await chromium.launch({headless:true});
  const page=await browser.newPage();
- for(const [kind,items] of [['inquiry',data.inquiries||[]],['practice',data.practices||[]]])for(const item of items){
+ for(const [kind,items] of [['inquiry',data.inquiries||[]],['practice',data.practices||[]],['chapter',data.chapters.filter(c=>c.lesson?.trim())]])for(const item of items){
   await page.goto('http://127.0.0.1:'+server.address().port+'/#'+kind+'/'+item.id);
-  await page.waitForFunction(title=>document.querySelector('#app .hero h1')?.textContent===title&&!!document.querySelector('#app .panel .md'),item.title);
-  await page.evaluate(()=>window.prepareTopicPdf());
+  await page.waitForFunction(title=>document.querySelector('#app .hero h1')?.textContent?.includes(title)&&!!document.querySelector('#app .panel .md'),item.title);
+  const download=page.locator('a[download]').filter({hasText:'下载为 PDF'});assert.equal(await download.count(),1,'missing PDF button '+item.id);assert.equal(await download.getAttribute('download'),item.title+'.pdf');await page.evaluate(()=>window.prepareTopicPdf());
   const path=root+'/pdf/'+item.path+'.pdf';mkdirSync(dirname(path),{recursive:true});
   await page.pdf({path,preferCSSPageSize:true,printBackground:true,displayHeaderFooter:false});
   const out=spawnSync('pdftotext',[path,'-'],{encoding:'utf8'});assert.equal(out.status,0,out.stderr);assert.ok(out.stdout.trim().length>100,'empty PDF '+item.id);assert.ok(!/(?:github\.io(?![a-z0-9.-])|127\.0\.0\.1|localhost:\d+)/i.test(out.stdout),'Pages hostname leaked into PDF '+item.id);
