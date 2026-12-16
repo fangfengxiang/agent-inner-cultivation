@@ -5076,6 +5076,47 @@
         "business-contract",
         "progressive-disclosure"
       ]
+    },
+    {
+      "chapter": "r02-07-reasoning-planning-agent-loop",
+      "question": "如何在有限资源与不确定性下完成目标？",
+      "nodes": [
+        "agent-loop",
+        "feedback",
+        "planning",
+        "autonomy",
+        "dag",
+        "orchestration",
+        "observation",
+        "harness",
+        "business-contract",
+        "evaluation",
+        "evidence",
+        "state-transition",
+        "belief-state"
+      ]
+    },
+    {
+      "chapter": "r02-08-reflection-learning-evolution",
+      "question": "怎样把经验转化为经过验证的长期能力？",
+      "nodes": [
+        "correction",
+        "memory",
+        "reflection",
+        "feedback",
+        "evidence",
+        "evolution",
+        "skill",
+        "model-training",
+        "system-engineering",
+        "experience-distillation",
+        "regression",
+        "stability-plasticity",
+        "evolution-governance",
+        "evaluation",
+        "harness",
+        "dreaming"
+      ]
     }
   ],
   "topics": [
@@ -6713,6 +6754,90 @@
         "action-authorization",
         "mcp",
         "verification"
+      ]
+    },
+    "r02-07-reasoning-planning-agent-loop": {
+      "q1": [
+        "agent-loop",
+        "feedback"
+      ],
+      "q2": [
+        "planning",
+        "autonomy"
+      ],
+      "q3": [
+        "dag",
+        "orchestration"
+      ],
+      "q4": [
+        "planning",
+        "observation"
+      ],
+      "q5": [
+        "harness",
+        "business-contract"
+      ],
+      "q6": [
+        "evaluation",
+        "evidence"
+      ],
+      "q7": [
+        "agent-loop",
+        "harness"
+      ],
+      "q8": [
+        "state-transition",
+        "agent-loop",
+        "belief-state"
+      ],
+      "q9": [
+        "harness",
+        "business-contract",
+        "autonomy"
+      ]
+    },
+    "r02-08-reflection-learning-evolution": {
+      "q1": [
+        "correction",
+        "memory"
+      ],
+      "q2": [
+        "reflection",
+        "feedback",
+        "evidence"
+      ],
+      "q3": [
+        "evolution",
+        "skill",
+        "model-training"
+      ],
+      "q4": [
+        "reflection",
+        "system-engineering"
+      ],
+      "q5": [
+        "experience-distillation",
+        "skill"
+      ],
+      "q6": [
+        "regression",
+        "stability-plasticity"
+      ],
+      "q7": [
+        "evolution-governance",
+        "evaluation"
+      ],
+      "q8": [
+        "model-training",
+        "memory",
+        "evolution",
+        "harness"
+      ],
+      "q9": [
+        "experience-distillation",
+        "evolution-governance",
+        "regression",
+        "dreaming"
       ]
     }
   },

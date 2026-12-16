@@ -458,8 +458,25 @@
       "round": 2,
       "prerequisites": [
         "05-planning-orchestration",
-        "r02-05-memory-state-world-model",
-        "r02-06-tools-skills-action-space"
+        "03-memory-knowledge",
+        "04-tools-capabilities"
+      ],
+      "authorScore": null,
+      "authorObjectiveStatus": "pending",
+      "authorChoices": [],
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 0
+    },
+    {
+      "id": "r02-08-reflection-learning-evolution",
+      "title": "反思、学习与持续进化",
+      "path": "chapters/round-02/r02-08-reflection-learning-evolution",
+      "round": 2,
+      "prerequisites": [
+        "06-reflection-correction",
+        "12-agent-evolution",
+        "10-evaluation-engineering"
       ],
       "authorScore": null,
       "authorObjectiveStatus": "pending",

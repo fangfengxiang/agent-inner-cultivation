@@ -14,7 +14,8 @@
       "diagram": "目标—观察—决策—行动—反馈",
       "takeaway": "以目标为始，以证据为终",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/01.svg"
     },
     {
       "id": "02",
@@ -24,7 +25,8 @@
       "diagram": "信息不完备需要观察，目标与现状的差距需要决策，多步任务需要执行，不确定结果需要反馈，有限资源需要停止。一次确定性行动足够时无需自主循环。",
       "takeaway": "信息不完备需要观察，目标与现状的差距需要决策，多步任务需要执行，不确定结果需要反馈，有限资源需要停止",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/02.svg"
     },
     {
       "id": "03",
@@ -34,7 +36,8 @@
       "diagram": "推理理解事实和关系；规划构造未来行动路径；决策选择下一步；行动获取信息或改变环境；反馈修正假设。规划不是执行承诺。",
       "takeaway": "推理理解事实和关系；规划构造未来行动路径；决策选择下一步；行动获取信息或改变环境；反馈修正假设",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/03.svg"
     },
     {
       "id": "04",
@@ -44,7 +47,8 @@
       "diagram": "目标 G、约束 C、真实状态 s、观测 o、认知状态 b、行动 a、策略 π。a_t=π(b_t,G,C)，s_(t+1)~P(·|s_t,a_t)，b_(t+1)=U(b_t,a_t,o_(t+1))。这是教学抽象，不要求显式概率模型。认知不等于现实，闭环不保证收敛。",
       "takeaway": "目标 G、约束 C、真实状态 s、观测 o、认知状态 b、行动 a、策略 π",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/04.svg"
     },
     {
       "id": "05",
@@ -54,7 +58,8 @@
       "diagram": "每步五种行动、十步完整序列有 5^10=9765625 种。启发式、剪枝与分解减少搜索。无显式规划、预先规划、滚动规划、分层规划是不同策略而非智能等级。缺少日志时提前拟定二十步排障方案可能浪费资源。",
       "takeaway": "每步五种行动、十步完整序列有 5^10=9765625 种",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/05.svg"
     },
     {
       "id": "06",
@@ -64,7 +69,8 @@
       "diagram": "核心区分是路径主要由谁、何时、依据何种信息决定，而非确定性与随机性。工作流可含动态分支，Agent 可用确定性搜索。自主性应匹配任务不确定性。",
       "takeaway": "核心区分是路径主要由谁、何时、依据何种信息决定，而非确定性与随机性",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/06.svg"
     },
     {
       "id": "07",
@@ -74,7 +80,8 @@
       "diagram": "Yao 等在 ICLR 2023 发表 ReAct，将语言推理与外部行动结合，在知识问答与交互环境中验证。其价值是外部证据参与决策，而非强制每次生成三段文字；并行工具、批量执行、异常重规划均可合理。",
       "takeaway": "Yao 等在 ICLR 2023 发表 ReAct，将语言推理与外部行动结合，在知识问答与交互环境中验证",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/07.svg"
     },
     {
       "id": "08",
@@ -84,7 +91,8 @@
       "diagram": "分析分院利润下降：业务认知→指标依赖→取数计划→独立收入、成本、费用并行取数→确定性计算→归因与证据校验→补数或交付。依赖而非文字顺序决定调度。缺少关键成本数据，即使工具成功也不能宣告完成。此为假设案例，非生产验证。",
       "takeaway": "分析分院利润下降：业务认知→指标依赖→取数计划→独立收入、成本、费用并行取数→确定性计算→归因与证据校验→补数或交付",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/08.svg"
     },
     {
       "id": "09",
@@ -94,7 +102,8 @@
       "diagram": "因目标而谋，因反馈而变。规划是对未来的假设；行动是认识或改变世界的手段；循环不是智能本身；自主是在约束中寻找解。以目标为始，以证据为终。",
       "takeaway": "因目标而谋，因反馈而变",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/09.svg"
     }
   ]
 }

@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "chapter": "08",
+  "title": "反思、学习与持续进化",
+  "style": "design-system/v1",
+  "contentProvenance": "2026-12-16 课堂复盘；独立设计源，CI 转 PNG",
+  "imageStatus": "pending_png",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "反思、学习与持续进化",
+      "subtitle": "因事而悟，因证而进",
+      "diagram": "经验／反馈／学习／进化",
+      "takeaway": "从一次做对到持续做得更好",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/01.svg"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "第一性原理：为什么需要学习？",
+      "subtitle": "研习篇 · 第08章",
+      "diagram": "设计者认知有限，环境变化，模型知识有限，真实任务提供新信息。经验、反馈、归因、更新、验证组成学习闭环。经历不等于经验，经验不等于知识，知识不等于能力。",
+      "takeaway": "设计者认知有限，环境变化，模型知识有限，真实任务提供新信息",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/02.svg"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "反思、纠错、学习与进化",
+      "subtitle": "研习篇 · 第08章",
+      "diagram": "反思审视求解，纠错修正当前任务，学习改善后续行为，进化持续改善系统。以 Coding Agent 为例：发现空指针、修复并测试、提炼条件明确的防御规则、更新 Skill 并验证陌生任务。学习不限于反思，也可来自监督、示范与探索。",
+      "takeaway": "反思审视求解，纠错修正当前任务，学习改善后续行为，进化持续改善系统",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/03.svg"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "反思：二阶认知",
+      "subtitle": "研习篇 · 第08章",
+      "diagram": "一阶认知解决问题，二阶认知审视假设、证据、方法及遗漏变量。例如分院利润下降，反思须检查数据是否支撑归因及是否有其他解释。模型自我评价并不等于发现真实错误。",
+      "takeaway": "一阶认知解决问题，二阶认知审视假设、证据、方法及遗漏变量",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/04.svg"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "自我纠错的边界",
+      "subtitle": "研习篇 · 第08章",
+      "diagram": "Self-Refine 展示模型自我反馈迭代改善；Large Language Models Cannot Self-Correct Reasoning Yet 揭示缺少外部反馈的推理任务可能退化。自评、独立模型评价、确定性验证、环境反馈、专家反馈各有局限。测试只证明覆盖条件。改善反馈信息而非盲目增加反思次数。",
+      "takeaway": "Self-Refine 展示模型自我反馈迭代改善；Large Language Models Cannot Self-Correct Reasoning Yet 揭示缺少外部反馈的推理任务可能退化",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/05.svg"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "系统学习与参数学习",
+      "subtitle": "研习篇 · 第08章",
+      "diagram": "a_t=π_θ(o_t,M_t,K_t,H_t)，θ 为参数，M 为经验记忆，K 为知识与 Skill，H 为 Harness。改变可影响未来行为的资产并验证效果，可能形成系统学习。上下文调整只影响当前上下文，记忆和 Skill 可跨任务，参数训练是另一机制；写记忆不等于训练。",
+      "takeaway": "a_t=π_θ(o_t,M_t,K_t,H_t)，θ 为参数，M 为经验记忆，K 为知识与 Skill，H 为 Harness",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/06.svg"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "三个真实研究案例",
+      "subtitle": "研习篇 · 第08章",
+      "diagram": "Self-Refine（2023）研究任务内生成、反馈、修订；Reflexion（NeurIPS 2023）以语言反思及经验记忆指导后续尝试，无需参数更新；Voyager（2023/2024）在 Minecraft 持续探索并保存可复用程序技能。分别对应当前结果改善、经验复用、能力沉淀。",
+      "takeaway": "Self-Refine（2023）研究任务内生成、反馈、修订；Reflexion（NeurIPS 2023）以语言反思及经验记忆指导后续尝试，无需参数更新；Voyager（2023/2024）在 Minecraft 持续探索并保存可复用程序技能",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/07.svg"
+    },
+    {
+      "id": "08",
+      "template": "diagram",
+      "title": "经验演化体系",
+      "subtitle": "从经验到能力",
+      "diagram": "真实工程实践→冥想盆暂存→反思归因→候选规则→独立评估→版本化发布→新任务反馈。无净收益则拒绝或修订。冥想盆仅承担经验暂存与显式反思，长期资产由 Skill 仓库管理，Runtime 提供能力并收集反馈。",
+      "takeaway": "以独立验证控制演化",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/08.svg"
+    },
+    {
+      "id": "09",
+      "template": "principles",
+      "title": "本章心法",
+      "subtitle": "因事而悟，因证而进",
+      "diagram": "历事而察；反思有证；得法而验；积累有舍",
+      "takeaway": "真正成长在于未来做得更好",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/09.svg"
+    }
+  ]
+}
