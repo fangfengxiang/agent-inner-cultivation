@@ -5140,6 +5140,28 @@
         "observability",
         "session"
       ]
+    },
+    {
+      "chapter": "r02-10-multi-agent-collaboration",
+      "question": "如何以有效分工、信息互补和受控协调形成整体智能？",
+      "nodes": [
+        "multi-agent",
+        "skill",
+        "subagent",
+        "dag",
+        "orchestration",
+        "context",
+        "context-window",
+        "collaboration-topology",
+        "coordination-cost",
+        "tools",
+        "verification",
+        "evaluation",
+        "task-contract",
+        "autonomy",
+        "harness",
+        "experiment"
+      ]
     }
   ],
   "topics": [
@@ -6910,6 +6932,54 @@
         "checkpoint",
         "idempotency",
         "hitl"
+      ]
+    },
+    "r02-10-multi-agent-collaboration": {
+      "q1": [
+        "multi-agent",
+        "skill",
+        "subagent"
+      ],
+      "q2": [
+        "dag",
+        "orchestration",
+        "subagent"
+      ],
+      "q3": [
+        "context",
+        "context-window",
+        "subagent"
+      ],
+      "q4": [
+        "collaboration-topology",
+        "coordination-cost"
+      ],
+      "q5": [
+        "tools",
+        "orchestration",
+        "skill"
+      ],
+      "q6": [
+        "verification",
+        "evaluation",
+        "task-contract"
+      ],
+      "q7": [
+        "autonomy",
+        "multi-agent",
+        "coordination-cost"
+      ],
+      "q8": [
+        "multi-agent",
+        "coordination-cost",
+        "verification"
+      ],
+      "q9": [
+        "skill",
+        "subagent",
+        "multi-agent",
+        "harness",
+        "experiment"
       ]
     }
   },

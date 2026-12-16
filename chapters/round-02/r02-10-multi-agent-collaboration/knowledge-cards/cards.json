@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "chapter": "10",
+  "title": "多 Agent 与智能协作",
+  "style": "classroom-visual/09",
+  "contentProvenance": "全章复盘独立策划；青简书卷风；待视觉核对",
+  "imageStatus": "pending_png",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "多 Agent 与智能协作",
+      "subtitle": "分而有界，合而有序",
+      "diagram": "理解／探索／执行／验证",
+      "takeaway": "共同目标决定协作价值",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/01.svg"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "协作的边界",
+      "subtitle": "专业化不必然需要多个 Agent",
+      "diagram": "Skill／工具／子 Agent／独立 Agent",
+      "takeaway": "以决策边界区分主体",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/02.svg"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "分解与重组",
+      "subtitle": "局部正确不等于全局正确",
+      "diagram": "P₁／P₂／P₃",
+      "takeaway": "依赖与整合决定全局解",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/03.svg"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "协作的成本",
+      "subtitle": "数量不等于能力",
+      "diagram": "全连接／星型",
+      "takeaway": "协调成本必须进入决策",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/04.svg"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "认知空间",
+      "subtitle": "局部探索，证据汇总",
+      "diagram": "资料 A／资料 B／资料 C",
+      "takeaway": "共享必要事实，隔离局部认知",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/05.svg"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "任务契约",
+      "subtitle": "委托目标与边界",
+      "diagram": "目标／输入／授权／成果／验收",
+      "takeaway": "给出边界，而非固定全部路径",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/06.svg"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "结构性协作",
+      "subtitle": "模型增强后的取舍",
+      "diagram": "补偿性／结构性",
+      "takeaway": "保留真实净收益",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/07.svg"
+    },
+    {
+      "id": "08",
+      "template": "principles",
+      "title": "本章心法",
+      "subtitle": "分而有界，合而有序",
+      "diagram": "因事而分／知有所享／虑有所隔／以证相合",
+      "takeaway": "有限智能，共成整体",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/08.svg"
+    }
+  ]
+}

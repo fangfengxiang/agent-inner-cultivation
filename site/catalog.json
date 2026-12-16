@@ -501,6 +501,23 @@
       "authorEssayStatus": "deferred",
       "authorEssayTotal": 2,
       "authorEssayAnswered": 0
+    },
+    {
+      "id": "r02-10-multi-agent-collaboration",
+      "title": "多 Agent 与智能协作",
+      "path": "chapters/round-02/r02-10-multi-agent-collaboration",
+      "round": 2,
+      "prerequisites": [
+        "13-multi-agent-collaboration",
+        "05-planning-orchestration",
+        "14-agent-system-engineering"
+      ],
+      "authorScore": null,
+      "authorObjectiveStatus": "pending",
+      "authorChoices": [],
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 0
     }
   ],
   "planned": [],
