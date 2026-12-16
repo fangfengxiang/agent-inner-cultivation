@@ -3,8 +3,8 @@
   "chapter": "03",
   "title": "指令与上下文工程",
   "style": "design-system/v1",
-  "contentProvenance": "历史课堂整理重绘，CI独立PNG",
-  "imageStatus": "designed_source",
+  "contentProvenance": "实际课堂整理；独立 PNG 重绘",
+  "imageStatus": "editorial_v2",
   "cards": [
     {
       "id": "01",
@@ -14,7 +14,14 @@
       "diagram": "固定模型／参数不变；上下文变化／问题、口径、数据；条件概率变化／决策依据改变",
       "takeaway": "决策依据改变",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-01-d8de4630d9.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "d8de4630d91a08e520651fda244ba848c13fac89913276cec7b32152fd1bd8b7"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "02",
@@ -24,7 +31,14 @@
       "diagram": "Prompt／目标与指令；知识、记忆、Skill／各自生命周期；Context／本次运行的认知视图",
       "takeaway": "本次运行的认知视图",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-02-72c900715a.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "72c900715a2af2e543aadd249d5a2bf5aa2b4cfcb4223b8865d181c8600c2079"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "03",
@@ -34,7 +48,14 @@
       "diagram": "系统提示词／使命、原则；领域知识与 Skill／按需供给；Harness 与业务规则／可信执行约束",
       "takeaway": "可信执行约束",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-03-401c59d411.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "401c59d4116acb3f700bb2c6047788032d0017b2735a18a2021b860dfddaefe8"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "04",
@@ -44,7 +65,14 @@
       "diagram": "容量／能放多少；可访问性与利用率／能否找到并用对；求解能力／能否正确完成任务",
       "takeaway": "能否正确完成任务",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-04-8fa99b1dd1.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "8fa99b1dd13d69ef4e66c264d5eb5814b50720ebbfb5c8103fb04e1d20c68759"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "05",
@@ -54,7 +82,14 @@
       "diagram": "相关项／logit=s；其他 n 项／logit=0；归一化／exp(s)/(exp(s)+n)",
       "takeaway": "exp(s)/(exp(s)+n)",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-05-15b24c4269.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "15b24c4269d9dd2e904d580fa7aed56ad504fdafa7039907cb16575286a756f1"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "06",
@@ -64,7 +99,14 @@
       "diagram": "相关、可信、完整／必要信息；成本与风险／不必要的内容；最小充分／满足目标及硬约束",
       "takeaway": "满足目标及硬约束",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-06-0f283d4a92.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "0f283d4a926c80f3713dcb63f12f618c46f4ec62a4f68da3beef2abdd37e421e"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "07",
@@ -74,7 +116,14 @@
       "diagram": "历史 token／已计算 K、V；新 token／计算 Q、K、V；KV Cache／复用历史计算",
       "takeaway": "复用历史计算",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-07-c75e5e8fe3.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "c75e5e8fe392e9fb07b3b83c3c6bb315b66ec2d9491e330c8fa3746e864ea635"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "08",
@@ -84,7 +133,14 @@
       "diagram": "索引／知道有哪些能力；领域入口／定位相关对象；定义与证据／获取必要细节",
       "takeaway": "获取必要细节",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-08-88bba8392c.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "88bba8392c599dd420c20c2059ead84cd1c5a3b895946917ebddbc18e1c0130a"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "09",
@@ -94,7 +150,14 @@
       "diagram": "历史过程／压缩重复内容；关键状态与证据／可信保存；恢复认知／按需重建上下文",
       "takeaway": "按需重建上下文",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-09-d7d923fe48.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "d7d923fe48d91bc1de62fbdcd97f248ef16692500a918fe84d11f825a330f71f"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "10",
@@ -104,7 +167,14 @@
       "diagram": "可信指令／使命及授权；不可信资料／文档、工具结果；执行约束／校验权限与前置条件",
       "takeaway": "校验权限与前置条件",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-10-ed51dc5af2.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "ed51dc5af2f98d853faa245bda63e7f24034364acfb3b13a24ba330914738396"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "11",
@@ -114,7 +184,14 @@
       "diagram": "因事取知；由博返约；知随境变；信有所据；识行有界；以证衡知",
       "takeaway": "上下文工程的最高价值，不是让智能知道更多，而是让智能在需要的时候，知道它所需要知道的。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-11-23e7266eef.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "23e7266eef38281ee307937a0b4990007512a097bee955c79b3b995db580bb54"
+      },
+      "preferredEdition": "editorial_v2"
     }
   ]
 }

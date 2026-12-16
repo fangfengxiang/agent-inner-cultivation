@@ -3,8 +3,8 @@
   "chapter": "06",
   "title": "工具、Skill 与行动空间",
   "style": "design-system/v1",
-  "contentProvenance": "实际课堂整理重绘，CI独立PNG",
-  "imageStatus": "designed_source",
+  "contentProvenance": "实际课堂整理；独立 PNG 重绘",
+  "imageStatus": "editorial_v2",
   "cards": [
     {
       "id": "01",
@@ -14,7 +14,14 @@
       "diagram": "Model 相同／理解与决策；行动空间不同／查询、计算、执行；可达目标不同／工具连接真实世界",
       "takeaway": "工具连接真实世界",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-01-fdaa67eb4d.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "fdaa67eb4d7a3d227019f3f11375cc02b8d99c1b55e0bad2b9ec2f14cb448195"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "02",
@@ -24,7 +31,14 @@
       "diagram": "Capability／实际业务能力；Tool／面向智能的调用入口；API、MCP、本地函数／可选接入机制",
       "takeaway": "可选接入机制",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-02-84a37c1b2c.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "84a37c1b2cef80760e06676ce8e8967381989b24af5283cf473c5589e32ace7c"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "03",
@@ -34,7 +48,14 @@
       "diagram": "底层接口暴露／模型组织确定性依赖；领域能力封装／工程落实稳定依赖；开放探索／保留必要原子能力",
       "takeaway": "保留必要原子能力",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-03-57687dfad5.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "57687dfad5e44c410b7a2f1577e62f8f64a4a4922b7daf13c35f76d22b3209fb"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "04",
@@ -44,7 +65,14 @@
       "diagram": "API 质量／正确、稳定、安全；Agent 接口质量／发现、理解、纠错；语义化结果／数值、单位、期间、口径",
       "takeaway": "数值、单位、期间、口径",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-04-71a3239f93.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "71a3239f93ea653b6c674cf74b4a7891cd9eeeeb54f039cd7ecea75b376ee4b4"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "05",
@@ -54,7 +82,14 @@
       "diagram": "Skill／知道怎样做；Tool／实际可调用能力；知行相济／在专业方法指导下行动",
       "takeaway": "在专业方法指导下行动",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-05-948c4906ae.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "948c4906aed90dd9227806bddbf9508efb2139017cc2e950dcd0de0dab629fae"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "06",
@@ -64,7 +99,14 @@
       "diagram": "专用工具／明确业务契约；混合体系／权威数据与开放分析；通用执行器／探索、组合与验证",
       "takeaway": "探索、组合与验证",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-06-a226f4266e.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "a226f4266e6a518223914c2851c0b5b2c40fd8797aadc01445cc4eefb03420d3"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "07",
@@ -74,7 +116,14 @@
       "diagram": "Registered／已注册能力；Discoverable + Available／发现、可用及授权；Selected／本次决策所选行动",
       "takeaway": "本次决策所选行动",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-07-be2c72adc0.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "be2c72adc03f6fe6ec88a301a4a2a92498f910a11d8ccfbe1d70cce20d9b619e"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "08",
@@ -84,7 +133,14 @@
       "diagram": "Metadata／名称与适用场景；SKILL.md／核心方法与原则；Resources／按需参考、脚本及模板",
       "takeaway": "按需参考、脚本及模板",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-08-58cc5a73e7.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "58cc5a73e7ebe2926b0fd146ce3528f487c9349e224af0e02ee0eff693716178"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "09",
@@ -94,7 +150,14 @@
       "diagram": "逐次调用／模型与工具多轮交互；程序化调用／批量取数、筛选、计算；验证／实际结果与执行边界",
       "takeaway": "实际结果与执行边界",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-09-471423874d.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "471423874da1fe5b2feb730ab7f24b2926e87a929bf83699db285ed58951b4b2"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "10",
@@ -104,7 +167,14 @@
       "diagram": "能力可用／当前可以访问；具有授权／用户及业务权限；业务可行／状态与前置条件",
       "takeaway": "状态与前置条件",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-10-ebfe8a697e.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "ebfe8a697ef4b93d4982f1ddf18900733c48737425d42e709158d1fd38232755"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "11",
@@ -114,7 +184,14 @@
       "diagram": "业务 Agent／模型与 Skill；MCP／标准化发现与调用；业务系统／语义、权限及真实结果",
       "takeaway": "语义、权限及真实结果",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-11-515ea4bba8.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "515ea4bba848c25668f6065b53defd659a10d1d5169a507dd6e91a68cd0d7be9"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "12",
@@ -124,7 +201,14 @@
       "diagram": "以事定能；器以载道；知行相济；智工分治；按需执器；行有所界；以果验能",
       "takeaway": "工具工程的最高境界，不是赋予智能无数工具，而是让智能拥有恰当的行动自由，并使每一次行动都能够可靠地作用于世界。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-12-8a22bcb714.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "8a22bcb714a7874511266b61e55b548fc9bda9ceb9fed9743d0dc4b6cf69907c"
+      },
+      "preferredEdition": "editorial_v2"
     }
   ]
 }

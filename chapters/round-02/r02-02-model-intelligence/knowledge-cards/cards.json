@@ -3,8 +3,8 @@
   "chapter": "02",
   "title": "模型智能与推理原理",
   "style": "design-system/v1",
-  "contentProvenance": "实际课堂整理；独立设计版式经 CI 渲染为 PNG，不冒充历史原图",
-  "imageStatus": "designed_source",
+  "contentProvenance": "实际课堂整理；独立 PNG 重绘",
+  "imageStatus": "editorial_v2",
   "cards": [
     {
       "id": "01",
@@ -14,7 +14,14 @@
       "diagram": "语言与代码／训练材料；概率预测／形成内部表示；推理计算／在上下文中求解；真实任务／以独立证据验证",
       "takeaway": "能力形成不等于能力兑现。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-01-b3738fc027.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "b3738fc027c5dc670eb10a7186efec7b3e5aef98d35b261bb9dde8783222be9f"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "02",
@@ -24,7 +31,14 @@
       "diagram": "文本／自然语言与代码；Tokenizer／切分为词元 ID；Embedding／映射连续向量；动态表示／随上下文计算",
       "takeaway": "词元编号不等于语义距离。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-02-20b76ced75.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "20b76ced750a923f5e71b3b0f0a73c1e81ab8b4238ce73e1e79c58d721e0cb65"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "03",
@@ -34,7 +48,14 @@
       "diagram": "已有序列／Agent 能够；预测词元／感知；更新序列／Agent 能够感知；继续生成／环境",
       "takeaway": "早期错误可能改变后续路径。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-03-d56bb24e79.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "d56bb24e79cbbe91f1e3b93ff60ce3d461d91d73f937dbfb18b7f4f9a42a067f"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "04",
@@ -44,7 +65,14 @@
       "diagram": "低温／概率集中，贪婪选择是极限情形；高温／分布平坦，增加其他候选机会",
       "takeaway": "稳定输出不等于事实正确。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-04-9204f90821.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "9204f908218dfbaa462450dd6a224df448fd9c4a44a8b401e7b3ab35295f594b"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "05",
@@ -54,7 +82,14 @@
       "diagram": "Query／匹配需求；Key／匹配特征；Value／待聚合信息；输出／打分、Softmax、加权聚合",
       "takeaway": "注意力权重不是事实可信度。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-05-3b39a47114.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "3b39a47114bcf944b2ab97e12ceb765d8de1572ba8fdb70c1dfff62e360b746c"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "06",
@@ -64,7 +99,14 @@
       "diagram": "词元与位置／初始表示；Self-Attention／跨位置交互；MLP／非线性变换与残差；Logits 与解码／输出下一词元",
       "takeaway": "能力来自网络整体，不是单一组件。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-06-f4223136bb.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "f4223136bbf1394fa8dab1d0446b407826ba7e12565668cdf26459348ab6a901"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "07",
@@ -74,7 +116,14 @@
       "diagram": "预训练／学习语言与一般能力；SFT／指令与示范；偏好与奖励／调整行为和求解",
       "takeaway": "参数规模不是唯一价值因素。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-07-0c725e4ed9.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "0c725e4ed97ff452c91e8daa57c03ec8129034043ec5720a12a9bbd30479139f"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "08",
@@ -84,7 +133,14 @@
       "diagram": "参数学习／更新模型权重；外部资产／更新知识与 Skill；上下文学习／以示例改变当次行为",
       "takeaway": "行为改变不等于永久学习。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-08-d911e1716b.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "d911e1716bea9237154246cd405946ae90a2280099401ba103f5937ac7531140"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "09",
@@ -94,7 +150,14 @@
       "diagram": "直接回答／路径短，但难以检查中间步骤；分步求解／生成中间条件，仍需验证",
       "takeaway": "深思须有所得，步骤多不保证正确。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-09-3cf26ac30c.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "3cf26ac30c86409645f68165c8cc13732a836648610057221b4716c5b6a65243"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "10",
@@ -104,7 +167,14 @@
       "diagram": "私有知识／语义、词典、上下文；实时事实／权威取数工具；精确计算／SQL 或计算器；行动约束／授权与可信执行",
       "takeaway": "以真实任务验证每项改进。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-10-275635c49c.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "275635c49c28e2acbb83bccabf5bc440a6fff9ed6cb6a8008ed038ea9e428b19"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "11",
@@ -114,7 +184,14 @@
       "diagram": "知其所学；辨其所知；因境施智；智有其度；智工相济；以证验智",
       "takeaway": "以证据检验智能，而非语言表象。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-11-470b5dd8ef.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "470b5dd8ef76aa25a61a1aebde5e9b152588dccb5a98b849bcee2cef9a131501"
+      },
+      "preferredEdition": "editorial_v2"
     }
   ]
 }
