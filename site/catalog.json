@@ -450,6 +450,23 @@
       "authorEssayStatus": "deferred",
       "authorEssayTotal": 2,
       "authorEssayAnswered": 0
+    },
+    {
+      "id": "r02-07-reasoning-planning-agent-loop",
+      "title": "推理、规划与 Agent Loop",
+      "path": "chapters/round-02/r02-07-reasoning-planning-agent-loop",
+      "round": 2,
+      "prerequisites": [
+        "05-planning-orchestration",
+        "r02-05-memory-state-world-model",
+        "r02-06-tools-skills-action-space"
+      ],
+      "authorScore": null,
+      "authorObjectiveStatus": "pending",
+      "authorChoices": [],
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 0
     }
   ],
   "planned": [],
