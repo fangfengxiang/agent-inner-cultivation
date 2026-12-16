@@ -3,18 +3,25 @@
   "chapter": "05",
   "title": "记忆、状态与世界模型",
   "style": "design-system/v1",
-  "contentProvenance": "实际课堂整理重绘，CI独立PNG",
-  "imageStatus": "designed_source",
+  "contentProvenance": "实际课堂整理；独立 PNG 重绘",
+  "imageStatus": "editorial_v2",
   "cards": [
     {
       "id": "01",
       "template": "cover",
       "title": "记忆、状态与世界模型",
-      "subtitle": "从时间连续性到世界认知",
-      "diagram": "无跨任务记忆／每次重新探索；可信经验记忆／复用有效认知；新的任务／继续探索和验证",
-      "takeaway": "继续探索和验证",
+      "subtitle": "过去可借，当下可核，未来可推演。",
+      "diagram": "记忆：借用已验证的经验；状态：确认此刻进度；世界模型：推演行动的后果。",
+      "takeaway": "旧记录不是当下事实，推演也不是验证。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-01-5e9b0952fa.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "5e9b0952fa2e027f2eabeb1e5bf5b5c853edf29e09ac63a833ee385206e212c5"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "02",
@@ -24,7 +31,14 @@
       "diagram": "Memory + Knowledge／过去经验与可复用知识；State + World Model／当前情况与变化规律；Context／当前任务的信息视图",
       "takeaway": "当前任务的信息视图",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-02-85286d3832.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "85286d3832c31f47f70ecdf8b246b7fe074afe4c271d66b58d9b7c90b9d03c91"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "03",
@@ -34,7 +48,14 @@
       "diagram": "情景记忆／具体经历与纠正；语义记忆／经核实的概念与事实；程序性记忆／可复用方法",
       "takeaway": "可复用方法",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-03-71efa7d197.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "71efa7d197dce94986396392c6696324611d4fe2014ac1b8e48ae89aebb19ed0"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "04",
@@ -44,7 +65,14 @@
       "diagram": "经历与反馈／真实任务；选择与编码／价值、来源、范围；巩固与提取／验证并按需复用",
       "takeaway": "验证并按需复用",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-04-2b8604f1e6.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "2b8604f1e6f790040c0e3b96d03500edc733c79160c4e2f8f97f77b05b0dd766"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "05",
@@ -54,7 +82,14 @@
       "diagram": "工作上下文／当前必要信息；活跃与长期记忆／近期任务、稳定经验；历史证据／原始交互及产物",
       "takeaway": "原始交互及产物",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-05-a561129876.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "a561129876bbe28e95662d6cf405f1b9907a89f8afad4af06778fef7d98e7ef9"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "06",
@@ -64,7 +99,14 @@
       "diagram": "历史／保留有效影响；充分状态 S_t／当前条件；行动 A_t／下一状态分布",
       "takeaway": "下一状态分布",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-06-7f960421cc.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "7f960421cc7e88cbd0992552f5e59fc906a761a3ddf12236acd1c4a9afb6fa7a"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "07",
@@ -74,7 +116,14 @@
       "diagram": "World State／权威真实情况；Observation／受限观测与工具证据；Belief State／依据观测更新判断",
       "takeaway": "依据观测更新判断",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-07-5da884c5d8.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "5da884c5d8bea3b9be9741e83336dca3455e4f458c48625b7cc84eceb5665c8a"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "08",
@@ -84,7 +133,14 @@
       "diagram": "结构认知／有什么与关系；状态认知／现在怎样；动态认知／如何变化与行动后果",
       "takeaway": "如何变化与行动后果",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-08-7b2cba3dcd.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "7b2cba3dcd0157a1b1b7a4ef75852626573f82448b9b260ca1657c1fd2ae1919"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "09",
@@ -94,7 +150,14 @@
       "diagram": "当前／1000×500=50万元；情景／1100×475=52.25万元；边界／情景计算不是因果证明",
       "takeaway": "情景计算不是因果证明",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-09-a5bfd2d1c0.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "a5bfd2d1c00851175180ed9a6b4498e18f0f71816703c2d20e632de926a14a61"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "10",
@@ -104,7 +167,14 @@
       "diagram": "候选记忆／来源、时间及范围；验证治理／证据、授权与冲突；使用或失效／更新、退出、按需删除",
       "takeaway": "更新、退出、按需删除",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-10-2b658892e7.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "2b658892e75be97230894ff6ef2698938087743ebceec8baac975d7dd5c47cfc"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "11",
@@ -114,7 +184,14 @@
       "diagram": "记以致用；择要而存；以验成知；以态续行；知实有别；推演有界；随证而变",
       "takeaway": "智能的成长，不在于记住了多少过去，而在于能否以过去的经验认识现在，以现在的证据修正对未来的判断。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-11-5f44e1356b.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "5f44e1356b8edc41f20bd7e22933d7614fc404ded92428cf96ec5a3fcd9ff385"
+      },
+      "preferredEdition": "editorial_v2"
     }
   ]
 }

@@ -3,8 +3,8 @@
   "chapter": "01",
   "title": "Agent 的本质与智能边界",
   "style": "design-system/v1",
-  "contentProvenance": "全章实际课堂及研讨提炼；正式独立原图待制作验收",
-  "imageStatus": "pending_generation",
+  "contentProvenance": "实际课堂整理；独立 PNG 重绘",
+  "imageStatus": "editorial_v2",
   "cards": [
     {
       "id": "01",
@@ -14,7 +14,14 @@
       "diagram": "智能体与环境：观测、决策、行动、反馈",
       "takeaway": "智能存在于与世界的关系之中。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-01-0e22567921.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "0e225679213f0fd32373aa21dfeaa0ed2b6aeb4f76421c5b241c31b3b579fe0b"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "02",
@@ -24,7 +31,14 @@
       "diagram": "规则、搜索、策略网络、LLM 均可实现智能体",
       "takeaway": "智能是一种能力，智能体是一种系统角色。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-02-6f81cd14db.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "6f81cd14dbed770b8c40c4368c4534a977008d00dadbdaaa3cd2b306eddac31d"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "03",
@@ -34,7 +48,14 @@
       "diagram": "评价标准、环境、执行器、感知器",
       "takeaway": "先定义问题，再推导能力。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-03-471977cf68.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "471977cf68851780df73070ffb8f32b1434457ff08a1cd31a5a915ac81b43576"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "04",
@@ -44,7 +65,14 @@
       "diagram": "路线概率、决策与结果、资源预算",
       "takeaway": "不能以一次结果代替决策评价。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-04-1a47a5b175.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "1a47a5b17524f5b755e69997ca777360ac74fec281a44cb92af762afaa84c4b8"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "05",
@@ -54,7 +82,14 @@
       "diagram": "不同状态产生相同观测；增加证据",
       "takeaway": "推理不能替代事实。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-05-bd2baf0d94.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "bd2baf0d94ba2881c7521bb2734eaa174267fa67667ab5791297141eb5fe12bf"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "06",
@@ -64,7 +99,14 @@
       "diagram": "发现、授权、执行、验证；任务内与跨任务反馈",
       "takeaway": "行动有契，反馈有证。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-06-121ec699b3.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "121ec699b373afcd0f5d4deb1db35ce75c26cfa449adcba83adecc1e122cfaab"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "07",
@@ -74,7 +116,14 @@
       "diagram": "世界表征、世界模型、决策、运行与环境",
       "takeaway": "职责必要不等于组件必要。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-07-9bc923c341.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "9bc923c3413bba04a86a1af2c33c8554bc21faf87a920637328cbb3022606ef9"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "08",
@@ -84,7 +133,14 @@
       "diagram": "信息增益、感知处理成本、时效差、强制约束",
       "takeaway": "因目标而求知，以充分而止知。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-08-9b28f453f6.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "9b28f453f68920251819149c2830d82aab0453119c88a9474feeada4cdf8061c"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "09",
@@ -94,7 +150,14 @@
       "diagram": "以境立智；以知定行；以证求真；以约束自治；智工相济；知有所止。",
       "takeaway": "智能有界，认知有据，行动有契。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-09-2156c81480.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "2156c81480c3038ae9a08a86aaf738aabacde2c329f0276cdff7688c86f01560"
+      },
+      "preferredEdition": "editorial_v2"
     }
   ]
 }

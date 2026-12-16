@@ -3,8 +3,8 @@
   "chapter": "04",
   "title": "知识表示与信息检索",
   "style": "design-system/v1",
-  "contentProvenance": "实际课堂整理，独立版式由CI渲染，不冒充原图",
-  "imageStatus": "designed_source",
+  "contentProvenance": "实际课堂整理；独立 PNG 重绘",
+  "imageStatus": "editorial_v2",
   "cards": [
     {
       "id": "01",
@@ -14,7 +14,14 @@
       "diagram": "真实世界／对象、关系与规律；选择性抽象／文本、结构、图、规则；智能求解／依据任务使用表示",
       "takeaway": "表示不是世界本身。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-01-7b40a2ba84.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "7b40a2ba84760ca97a63c13176dd980e0dae5274b859cec6a607bca038a3e3bf"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "02",
@@ -24,7 +31,14 @@
       "diagram": "概念／医疗机构；实体／第一分院、第二分院；属性／名称、编码、地区；关系／分院隶属于集团",
       "takeaway": "优先解决身份与语义消歧。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-02-dbb84b14f7.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "dbb84b14f7fa555cb33e7b4fddf1befdaa75259b04a0e2405f0d20c33af8ea99"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "03",
@@ -34,7 +48,14 @@
       "diagram": "语法／revenue: decimal；语义／指定口径的营业收入；本体／领域概念、关系与公理",
       "takeaway": "本体、数据模型与知识图谱各有职责。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-03-5cb6a0d784.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "5cb6a0d784096c17650b6de19496b1e6a2db6696ebd120e8e689e7529a68294d"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "04",
@@ -44,7 +65,14 @@
       "diagram": "文本与结构／解释、属性和身份；图与逻辑／关系、依赖和规则；向量与程序／相似匹配和确定性计算",
       "takeaway": "知识形式不同，权威契约一致。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-04-a98cb7b3f4.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "a98cb7b3f49982cbe842b792f85b47c2f7d32111457fbf70595e3d82dd02bce2"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "05",
@@ -54,7 +82,14 @@
       "diagram": "精确检索／身份与条件；稀疏检索／词项权重；稠密检索／语义向量相似性",
       "takeaway": "向量数据库不是必选项。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-05-c5b6517fa7.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "c5b6517fa7fddf78f29523d745d7150ebdca470428ec5ae0a775633f63532e39"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "06",
@@ -64,7 +99,14 @@
       "diagram": "旧定义 0.98／已失效；现行定义 0.95／符合期间和范围；实收定义 0.93／不是同一指标；集团规则 0.88／层级不同",
       "takeaway": "相似分数不是事实真值。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-06-c1eb45948c.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "c1eb45948c1bff372e40f7b6e50bcceeae95a8075dd3571c7ba11665b58910d3"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "07",
@@ -74,7 +116,14 @@
       "diagram": "用户问题／当前信息需求；检索／外部知识与证据；Context + Model／组织信息并求解；回答／验证证据与结论",
       "takeaway": "增强信息条件不保证正确。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-07-780c1fc407.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "780c1fc407e7fc924f7bdcab5339cf1a99e48e1bb91315f7180a0661b9258c83"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "08",
@@ -84,7 +133,14 @@
       "diagram": "未记录／开放世界：未知；11月／历史分析期间；12月1日／新口径生效；12月5日／录入系统",
       "takeaway": "未知不等于不存在。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-08-29262372f9.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "29262372f97bbcf27387825f43efd6627245ff29a9008730d1d7a79d8ec6e311"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "09",
@@ -94,7 +150,14 @@
       "diagram": "Top-5／命中3项：P=60%，R=60%；Top-10／命中5项：P=50%，R=100%；业务评价／正确性、证据与实际求解",
       "takeaway": "最终检验真实求解效果。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-09-78416ce294.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "78416ce294b337835c9f67580c13c4f52ca35b621cd8f82a71ff002ff88d7563"
+      },
+      "preferredEdition": "editorial_v2"
     },
     {
       "id": "10",
@@ -104,7 +167,14 @@
       "diagram": "以实立知；因用择形；正名辨义；以义索知；似非即是；知有其界；以证求真",
       "takeaway": "以真实证据检验认知。",
       "image": null,
-      "status": "pending_generation"
+      "status": "pending_generation",
+      "pngEdition": {
+        "file": "cards/editorial-v2-10-aa83e03559.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "aa83e035594b9815b3469c0a2ff33d31da8988227be84351361cb95b185034e9"
+      },
+      "preferredEdition": "editorial_v2"
     }
   ]
 }
