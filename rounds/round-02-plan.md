@@ -107,3 +107,8 @@
 ### 学习效果验收（非预先评分）
 
 能够独立解释核心概念及存在理由，理解机制并推演条件变化，辨析相邻概念及职责边界，阅读陌生 Agent 实现，通过反例检验假设，设计基本对照验证，随模型演进重新判断架构，并完成重要历史认知缺口的独立复测。实际答题、复测和实验分别记录；不以完成篇幅、图数或课程交付代替掌握。课程研发方法遵循 curriculum-notes/course-development-methodology.md；公开理念沿用 resources/course-design.md 及现有页脚入口，不重复创建入口。
+
+
+### 长期智能与记忆工程（问道012—015）
+
+[做梦之道](../inquiries/012-dreaming-learning/discussion.md)、[冥想之道](../inquiries/013-pensieve-reflection/discussion.md)、[遗忘之道](../inquiries/014-forgetting/discussion.md) 保持独立，[记忆工程](../inquiries/015-memory-engineering/discussion.md) 综合研究认知资产、领域契约、认知选择、协同制衡、迁移和学习策略。关联研习篇05、08、11、12章；不新增正式章节或改变学习成绩。

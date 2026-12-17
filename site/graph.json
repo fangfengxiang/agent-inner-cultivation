@@ -5554,6 +5554,42 @@
       "inquiries": [
         "014-forgetting"
       ]
+    },
+    {
+      "id": "long-term-intelligence",
+      "title": "记忆工程与长期智能演化",
+      "question": "如何使记忆、冥想、做梦、遗忘协同制衡，保持事实与有效能力，并使学习策略持续改善？",
+      "nodes": [
+        "mission",
+        "memory",
+        "memory-governance",
+        "episodic-memory",
+        "semantic-memory",
+        "procedural-memory",
+        "memory-consolidation",
+        "context",
+        "knowledge",
+        "belief-state",
+        "reflection",
+        "evolution",
+        "evolution-governance",
+        "skill",
+        "agent-loop",
+        "harness",
+        "evaluation",
+        "experiment",
+        "evidence",
+        "feedback",
+        "authorization",
+        "verification",
+        "validation"
+      ],
+      "inquiries": [
+        "012-dreaming-learning",
+        "013-pensieve-reflection",
+        "014-forgetting",
+        "015-memory-engineering"
+      ]
     }
   ],
   "prerequisites": [
