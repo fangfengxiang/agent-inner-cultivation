@@ -3,8 +3,8 @@
   "chapter": "08",
   "title": "反思、学习与持续进化",
   "style": "design-system/v1",
-  "contentProvenance": "2026-12-16 课堂复盘；独立设计源，CI 转 PNG",
-  "imageStatus": "pending_png",
+  "contentProvenance": "依据已归档独立 SVG 卡片源原样栅格化；非历史原图恢复，未完成逐张人工视觉验收。",
+  "imageStatus": "png_archived",
   "cards": [
     {
       "id": "01",
@@ -14,8 +14,17 @@
       "diagram": "经验／反馈／学习／进化",
       "takeaway": "从一次做对到持续做得更好",
       "image": null,
-      "status": "pending_generation",
-      "vectorArtwork": "artwork/01.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/01.svg",
+      "pngEdition": {
+        "file": "cards/archived-01-3fec29479483.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "45ca9795c4694e18484b0bf58b17a7a4ff02497fe17834a8f6dbf9de697bb82c",
+        "sourceSha256": "3fec294794832e402e0a36eb477e862239ad4d3af0a61c5fc37ce4b40d8abe70",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "02",
@@ -25,8 +34,17 @@
       "diagram": "设计者认知有限，环境变化，模型知识有限，真实任务提供新信息。经验、反馈、归因、更新、验证组成学习闭环。经历不等于经验，经验不等于知识，知识不等于能力。",
       "takeaway": "设计者认知有限，环境变化，模型知识有限，真实任务提供新信息",
       "image": null,
-      "status": "pending_generation",
-      "vectorArtwork": "artwork/02.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/02.svg",
+      "pngEdition": {
+        "file": "cards/archived-02-69f41556a0c0.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "b4746308483c271dd837a2e0081372a44855ce1750c470ebde00910565ac456d",
+        "sourceSha256": "69f41556a0c039758c02489c693ee20f1a3ae4435f29930370672b0f469dd420",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "03",
@@ -36,8 +54,17 @@
       "diagram": "反思审视求解，纠错修正当前任务，学习改善后续行为，进化持续改善系统。以 Coding Agent 为例：发现空指针、修复并测试、提炼条件明确的防御规则、更新 Skill 并验证陌生任务。学习不限于反思，也可来自监督、示范与探索。",
       "takeaway": "反思审视求解，纠错修正当前任务，学习改善后续行为，进化持续改善系统",
       "image": null,
-      "status": "pending_generation",
-      "vectorArtwork": "artwork/03.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/03.svg",
+      "pngEdition": {
+        "file": "cards/archived-03-2b1bb8b6a002.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "c12a233ed1407cfe134a46a48419a663c89632d45ab33f88a5578e8f28dc348f",
+        "sourceSha256": "2b1bb8b6a002109d8050510dfd7b385ea678a98d7058327bfd0d83d4f6a35335",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "04",
@@ -47,8 +74,17 @@
       "diagram": "一阶认知解决问题，二阶认知审视假设、证据、方法及遗漏变量。例如分院利润下降，反思须检查数据是否支撑归因及是否有其他解释。模型自我评价并不等于发现真实错误。",
       "takeaway": "一阶认知解决问题，二阶认知审视假设、证据、方法及遗漏变量",
       "image": null,
-      "status": "pending_generation",
-      "vectorArtwork": "artwork/04.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/04.svg",
+      "pngEdition": {
+        "file": "cards/archived-04-95ee6d2aa2fa.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "5b7537f07a8c1f925c0a258a4fb067e564755bb6e2e80bbd668cb8237c3b3247",
+        "sourceSha256": "95ee6d2aa2fa67600fcffb6051d2cdcf870396f1f6c5649e4c5db76ff2d57234",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "05",
@@ -58,8 +94,17 @@
       "diagram": "Self-Refine 展示模型自我反馈迭代改善；Large Language Models Cannot Self-Correct Reasoning Yet 揭示缺少外部反馈的推理任务可能退化。自评、独立模型评价、确定性验证、环境反馈、专家反馈各有局限。测试只证明覆盖条件。改善反馈信息而非盲目增加反思次数。",
       "takeaway": "Self-Refine 展示模型自我反馈迭代改善；Large Language Models Cannot Self-Correct Reasoning Yet 揭示缺少外部反馈的推理任务可能退化",
       "image": null,
-      "status": "pending_generation",
-      "vectorArtwork": "artwork/05.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/05.svg",
+      "pngEdition": {
+        "file": "cards/archived-05-5dc73e251364.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "c713511301991a52467abb87a94858fe0af0d7f7334935afbbea70710995be4b",
+        "sourceSha256": "5dc73e251364b9cce22bf1d95e6aa4f3b0ab4e835ecf815e89d9a7b189a86ffc",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "06",
@@ -69,8 +114,17 @@
       "diagram": "a_t=π_θ(o_t,M_t,K_t,H_t)，θ 为参数，M 为经验记忆，K 为知识与 Skill，H 为 Harness。改变可影响未来行为的资产并验证效果，可能形成系统学习。上下文调整只影响当前上下文，记忆和 Skill 可跨任务，参数训练是另一机制；写记忆不等于训练。",
       "takeaway": "a_t=π_θ(o_t,M_t,K_t,H_t)，θ 为参数，M 为经验记忆，K 为知识与 Skill，H 为 Harness",
       "image": null,
-      "status": "pending_generation",
-      "vectorArtwork": "artwork/06.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/06.svg",
+      "pngEdition": {
+        "file": "cards/archived-06-ee63c129d36e.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "253f2d20d447495c7f32b22806b73db0d6895d0cb1fd48b3e77c04cfb418cf16",
+        "sourceSha256": "ee63c129d36eed675e929945fa38a1d8c8278701e65f12962948e66ed445910b",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "07",
@@ -80,8 +134,17 @@
       "diagram": "Self-Refine（2023）研究任务内生成、反馈、修订；Reflexion（NeurIPS 2023）以语言反思及经验记忆指导后续尝试，无需参数更新；Voyager（2023/2024）在 Minecraft 持续探索并保存可复用程序技能。分别对应当前结果改善、经验复用、能力沉淀。",
       "takeaway": "Self-Refine（2023）研究任务内生成、反馈、修订；Reflexion（NeurIPS 2023）以语言反思及经验记忆指导后续尝试，无需参数更新；Voyager（2023/2024）在 Minecraft 持续探索并保存可复用程序技能",
       "image": null,
-      "status": "pending_generation",
-      "vectorArtwork": "artwork/07.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/07.svg",
+      "pngEdition": {
+        "file": "cards/archived-07-a9c5857941b3.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "119fccf5def5d96635fb3c4000427a2c38a5cecc688319d9b8bad54b949cba70",
+        "sourceSha256": "a9c5857941b3ff0d471cd2c4827d133a50003e50cfb707d92f7958c7ccdab8b5",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "08",
@@ -91,8 +154,17 @@
       "diagram": "真实工程实践→冥想盆暂存→反思归因→候选规则→独立评估→版本化发布→新任务反馈。无净收益则拒绝或修订。冥想盆仅承担经验暂存与显式反思，长期资产由 Skill 仓库管理，Runtime 提供能力并收集反馈。",
       "takeaway": "以独立验证控制演化",
       "image": null,
-      "status": "pending_generation",
-      "vectorArtwork": "artwork/08.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/08.svg",
+      "pngEdition": {
+        "file": "cards/archived-08-a26b04892bf6.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "9716315041f912a281e20b6be8e93e689465576ff124fabdddcea03a28b51df8",
+        "sourceSha256": "a26b04892bf62d1469a6ff6125c7d3024d67fd415f1a7a6817fbc33e6b95dfbb",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "09",
@@ -102,8 +174,17 @@
       "diagram": "历事而察；反思有证；得法而验；积累有舍",
       "takeaway": "真正成长在于未来做得更好",
       "image": null,
-      "status": "pending_generation",
-      "vectorArtwork": "artwork/09.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/09.svg",
+      "pngEdition": {
+        "file": "cards/archived-09-b40df90ef73a.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "20ede4ea219af7a08a7c2675a78d266ccfca77bab5193db8fb5b681450cc13bf",
+        "sourceSha256": "b40df90ef73abe5123dee50a8ffcd5793acdc8a0c3aa84d7d72e11c6497bd032",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     }
   ]
 }

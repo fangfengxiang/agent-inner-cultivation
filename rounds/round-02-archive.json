@@ -1,0 +1,1004 @@
+{
+  "round": 2,
+  "chapters": 12,
+  "cards": 114,
+  "visualReview": "not_verified",
+  "entries": [
+    {
+      "id": "r02-01-agent-fundamentals",
+      "title": "Agent 的本质与智能边界",
+      "path": "chapters/round-02/r02-01-agent-fundamentals",
+      "cards": [
+        {
+          "id": "01",
+          "file": "cards/editorial-v2-01-0e22567921.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "0e225679213f0fd32373aa21dfeaa0ed2b6aeb4f76421c5b241c31b3b579fe0b",
+          "sourceSha256": null
+        },
+        {
+          "id": "02",
+          "file": "cards/editorial-v2-02-6f81cd14db.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "6f81cd14dbed770b8c40c4368c4534a977008d00dadbdaaa3cd2b306eddac31d",
+          "sourceSha256": null
+        },
+        {
+          "id": "03",
+          "file": "cards/editorial-v2-03-471977cf68.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "471977cf68851780df73070ffb8f32b1434457ff08a1cd31a5a915ac81b43576",
+          "sourceSha256": null
+        },
+        {
+          "id": "04",
+          "file": "cards/editorial-v2-04-1a47a5b175.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "1a47a5b17524f5b755e69997ca777360ac74fec281a44cb92af762afaa84c4b8",
+          "sourceSha256": null
+        },
+        {
+          "id": "05",
+          "file": "cards/editorial-v2-05-bd2baf0d94.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "bd2baf0d94ba2881c7521bb2734eaa174267fa67667ab5791297141eb5fe12bf",
+          "sourceSha256": null
+        },
+        {
+          "id": "06",
+          "file": "cards/editorial-v2-06-121ec699b3.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "121ec699b373afcd0f5d4deb1db35ce75c26cfa449adcba83adecc1e122cfaab",
+          "sourceSha256": null
+        },
+        {
+          "id": "07",
+          "file": "cards/editorial-v2-07-9bc923c341.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "9bc923c3413bba04a86a1af2c33c8554bc21faf87a920637328cbb3022606ef9",
+          "sourceSha256": null
+        },
+        {
+          "id": "08",
+          "file": "cards/editorial-v2-08-9b28f453f6.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "9b28f453f68920251819149c2830d82aab0453119c88a9474feeada4cdf8061c",
+          "sourceSha256": null
+        },
+        {
+          "id": "09",
+          "file": "cards/editorial-v2-09-2156c81480.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "2156c81480c3038ae9a08a86aaf738aabacde2c329f0276cdff7688c86f01560",
+          "sourceSha256": null
+        }
+      ]
+    },
+    {
+      "id": "r02-02-model-intelligence",
+      "title": "模型智能与推理原理",
+      "path": "chapters/round-02/r02-02-model-intelligence",
+      "cards": [
+        {
+          "id": "01",
+          "file": "cards/editorial-v2-01-b3738fc027.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "b3738fc027c5dc670eb10a7186efec7b3e5aef98d35b261bb9dde8783222be9f",
+          "sourceSha256": null
+        },
+        {
+          "id": "02",
+          "file": "cards/editorial-v2-02-20b76ced75.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "20b76ced750a923f5e71b3b0f0a73c1e81ab8b4238ce73e1e79c58d721e0cb65",
+          "sourceSha256": null
+        },
+        {
+          "id": "03",
+          "file": "cards/editorial-v2-03-d56bb24e79.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "d56bb24e79cbbe91f1e3b93ff60ce3d461d91d73f937dbfb18b7f4f9a42a067f",
+          "sourceSha256": null
+        },
+        {
+          "id": "04",
+          "file": "cards/editorial-v2-04-9204f90821.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "9204f908218dfbaa462450dd6a224df448fd9c4a44a8b401e7b3ab35295f594b",
+          "sourceSha256": null
+        },
+        {
+          "id": "05",
+          "file": "cards/editorial-v2-05-3b39a47114.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "3b39a47114bcf944b2ab97e12ceb765d8de1572ba8fdb70c1dfff62e360b746c",
+          "sourceSha256": null
+        },
+        {
+          "id": "06",
+          "file": "cards/editorial-v2-06-f4223136bb.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "f4223136bbf1394fa8dab1d0446b407826ba7e12565668cdf26459348ab6a901",
+          "sourceSha256": null
+        },
+        {
+          "id": "07",
+          "file": "cards/editorial-v2-07-0c725e4ed9.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "0c725e4ed97ff452c91e8daa57c03ec8129034043ec5720a12a9bbd30479139f",
+          "sourceSha256": null
+        },
+        {
+          "id": "08",
+          "file": "cards/editorial-v2-08-d911e1716b.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "d911e1716bea9237154246cd405946ae90a2280099401ba103f5937ac7531140",
+          "sourceSha256": null
+        },
+        {
+          "id": "09",
+          "file": "cards/editorial-v2-09-3cf26ac30c.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "3cf26ac30c86409645f68165c8cc13732a836648610057221b4716c5b6a65243",
+          "sourceSha256": null
+        },
+        {
+          "id": "10",
+          "file": "cards/editorial-v2-10-275635c49c.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "275635c49c28e2acbb83bccabf5bc440a6fff9ed6cb6a8008ed038ea9e428b19",
+          "sourceSha256": null
+        },
+        {
+          "id": "11",
+          "file": "cards/editorial-v2-11-470b5dd8ef.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "470b5dd8ef76aa25a61a1aebde5e9b152588dccb5a98b849bcee2cef9a131501",
+          "sourceSha256": null
+        }
+      ]
+    },
+    {
+      "id": "r02-03-context-engineering",
+      "title": "指令与上下文工程",
+      "path": "chapters/round-02/r02-03-context-engineering",
+      "cards": [
+        {
+          "id": "01",
+          "file": "cards/editorial-v2-01-d8de4630d9.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "d8de4630d91a08e520651fda244ba848c13fac89913276cec7b32152fd1bd8b7",
+          "sourceSha256": null
+        },
+        {
+          "id": "02",
+          "file": "cards/editorial-v2-02-72c900715a.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "72c900715a2af2e543aadd249d5a2bf5aa2b4cfcb4223b8865d181c8600c2079",
+          "sourceSha256": null
+        },
+        {
+          "id": "03",
+          "file": "cards/editorial-v2-03-401c59d411.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "401c59d4116acb3f700bb2c6047788032d0017b2735a18a2021b860dfddaefe8",
+          "sourceSha256": null
+        },
+        {
+          "id": "04",
+          "file": "cards/editorial-v2-04-8fa99b1dd1.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "8fa99b1dd13d69ef4e66c264d5eb5814b50720ebbfb5c8103fb04e1d20c68759",
+          "sourceSha256": null
+        },
+        {
+          "id": "05",
+          "file": "cards/editorial-v2-05-15b24c4269.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "15b24c4269d9dd2e904d580fa7aed56ad504fdafa7039907cb16575286a756f1",
+          "sourceSha256": null
+        },
+        {
+          "id": "06",
+          "file": "cards/editorial-v2-06-0f283d4a92.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "0f283d4a926c80f3713dcb63f12f618c46f4ec62a4f68da3beef2abdd37e421e",
+          "sourceSha256": null
+        },
+        {
+          "id": "07",
+          "file": "cards/editorial-v2-07-c75e5e8fe3.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "c75e5e8fe392e9fb07b3b83c3c6bb315b66ec2d9491e330c8fa3746e864ea635",
+          "sourceSha256": null
+        },
+        {
+          "id": "08",
+          "file": "cards/editorial-v2-08-88bba8392c.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "88bba8392c599dd420c20c2059ead84cd1c5a3b895946917ebddbc18e1c0130a",
+          "sourceSha256": null
+        },
+        {
+          "id": "09",
+          "file": "cards/editorial-v2-09-d7d923fe48.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "d7d923fe48d91bc1de62fbdcd97f248ef16692500a918fe84d11f825a330f71f",
+          "sourceSha256": null
+        },
+        {
+          "id": "10",
+          "file": "cards/editorial-v2-10-ed51dc5af2.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "ed51dc5af2f98d853faa245bda63e7f24034364acfb3b13a24ba330914738396",
+          "sourceSha256": null
+        },
+        {
+          "id": "11",
+          "file": "cards/editorial-v2-11-23e7266eef.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "23e7266eef38281ee307937a0b4990007512a097bee955c79b3b995db580bb54",
+          "sourceSha256": null
+        }
+      ]
+    },
+    {
+      "id": "r02-04-knowledge-retrieval",
+      "title": "知识表示与信息检索",
+      "path": "chapters/round-02/r02-04-knowledge-retrieval",
+      "cards": [
+        {
+          "id": "01",
+          "file": "cards/editorial-v2-01-7b40a2ba84.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "7b40a2ba84760ca97a63c13176dd980e0dae5274b859cec6a607bca038a3e3bf",
+          "sourceSha256": null
+        },
+        {
+          "id": "02",
+          "file": "cards/editorial-v2-02-dbb84b14f7.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "dbb84b14f7fa555cb33e7b4fddf1befdaa75259b04a0e2405f0d20c33af8ea99",
+          "sourceSha256": null
+        },
+        {
+          "id": "03",
+          "file": "cards/editorial-v2-03-5cb6a0d784.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "5cb6a0d784096c17650b6de19496b1e6a2db6696ebd120e8e689e7529a68294d",
+          "sourceSha256": null
+        },
+        {
+          "id": "04",
+          "file": "cards/editorial-v2-04-a98cb7b3f4.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "a98cb7b3f49982cbe842b792f85b47c2f7d32111457fbf70595e3d82dd02bce2",
+          "sourceSha256": null
+        },
+        {
+          "id": "05",
+          "file": "cards/editorial-v2-05-c5b6517fa7.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "c5b6517fa7fddf78f29523d745d7150ebdca470428ec5ae0a775633f63532e39",
+          "sourceSha256": null
+        },
+        {
+          "id": "06",
+          "file": "cards/editorial-v2-06-c1eb45948c.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "c1eb45948c1bff372e40f7b6e50bcceeae95a8075dd3571c7ba11665b58910d3",
+          "sourceSha256": null
+        },
+        {
+          "id": "07",
+          "file": "cards/editorial-v2-07-780c1fc407.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "780c1fc407e7fc924f7bdcab5339cf1a99e48e1bb91315f7180a0661b9258c83",
+          "sourceSha256": null
+        },
+        {
+          "id": "08",
+          "file": "cards/editorial-v2-08-29262372f9.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "29262372f97bbcf27387825f43efd6627245ff29a9008730d1d7a79d8ec6e311",
+          "sourceSha256": null
+        },
+        {
+          "id": "09",
+          "file": "cards/editorial-v2-09-78416ce294.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "78416ce294b337835c9f67580c13c4f52ca35b621cd8f82a71ff002ff88d7563",
+          "sourceSha256": null
+        },
+        {
+          "id": "10",
+          "file": "cards/editorial-v2-10-aa83e03559.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "aa83e035594b9815b3469c0a2ff33d31da8988227be84351361cb95b185034e9",
+          "sourceSha256": null
+        }
+      ]
+    },
+    {
+      "id": "r02-05-memory-state-world-model",
+      "title": "记忆、状态与世界模型",
+      "path": "chapters/round-02/r02-05-memory-state-world-model",
+      "cards": [
+        {
+          "id": "01",
+          "file": "cards/editorial-v2-01-5e9b0952fa.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "5e9b0952fa2e027f2eabeb1e5bf5b5c853edf29e09ac63a833ee385206e212c5",
+          "sourceSha256": null
+        },
+        {
+          "id": "02",
+          "file": "cards/editorial-v2-02-85286d3832.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "85286d3832c31f47f70ecdf8b246b7fe074afe4c271d66b58d9b7c90b9d03c91",
+          "sourceSha256": null
+        },
+        {
+          "id": "03",
+          "file": "cards/editorial-v2-03-71efa7d197.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "71efa7d197dce94986396392c6696324611d4fe2014ac1b8e48ae89aebb19ed0",
+          "sourceSha256": null
+        },
+        {
+          "id": "04",
+          "file": "cards/editorial-v2-04-2b8604f1e6.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "2b8604f1e6f790040c0e3b96d03500edc733c79160c4e2f8f97f77b05b0dd766",
+          "sourceSha256": null
+        },
+        {
+          "id": "05",
+          "file": "cards/editorial-v2-05-a561129876.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "a561129876bbe28e95662d6cf405f1b9907a89f8afad4af06778fef7d98e7ef9",
+          "sourceSha256": null
+        },
+        {
+          "id": "06",
+          "file": "cards/editorial-v2-06-7f960421cc.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "7f960421cc7e88cbd0992552f5e59fc906a761a3ddf12236acd1c4a9afb6fa7a",
+          "sourceSha256": null
+        },
+        {
+          "id": "07",
+          "file": "cards/editorial-v2-07-5da884c5d8.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "5da884c5d8bea3b9be9741e83336dca3455e4f458c48625b7cc84eceb5665c8a",
+          "sourceSha256": null
+        },
+        {
+          "id": "08",
+          "file": "cards/editorial-v2-08-7b2cba3dcd.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "7b2cba3dcd0157a1b1b7a4ef75852626573f82448b9b260ca1657c1fd2ae1919",
+          "sourceSha256": null
+        },
+        {
+          "id": "09",
+          "file": "cards/editorial-v2-09-a5bfd2d1c0.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "a5bfd2d1c00851175180ed9a6b4498e18f0f71816703c2d20e632de926a14a61",
+          "sourceSha256": null
+        },
+        {
+          "id": "10",
+          "file": "cards/editorial-v2-10-2b658892e7.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "2b658892e75be97230894ff6ef2698938087743ebceec8baac975d7dd5c47cfc",
+          "sourceSha256": null
+        },
+        {
+          "id": "11",
+          "file": "cards/editorial-v2-11-5f44e1356b.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "5f44e1356b8edc41f20bd7e22933d7614fc404ded92428cf96ec5a3fcd9ff385",
+          "sourceSha256": null
+        }
+      ]
+    },
+    {
+      "id": "r02-06-tools-skills-action-space",
+      "title": "工具、Skill 与行动空间",
+      "path": "chapters/round-02/r02-06-tools-skills-action-space",
+      "cards": [
+        {
+          "id": "01",
+          "file": "cards/editorial-v2-01-fdaa67eb4d.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "fdaa67eb4d7a3d227019f3f11375cc02b8d99c1b55e0bad2b9ec2f14cb448195",
+          "sourceSha256": null
+        },
+        {
+          "id": "02",
+          "file": "cards/editorial-v2-02-84a37c1b2c.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "84a37c1b2cef80760e06676ce8e8967381989b24af5283cf473c5589e32ace7c",
+          "sourceSha256": null
+        },
+        {
+          "id": "03",
+          "file": "cards/editorial-v2-03-57687dfad5.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "57687dfad5e44c410b7a2f1577e62f8f64a4a4922b7daf13c35f76d22b3209fb",
+          "sourceSha256": null
+        },
+        {
+          "id": "04",
+          "file": "cards/editorial-v2-04-71a3239f93.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "71a3239f93ea653b6c674cf74b4a7891cd9eeeeb54f039cd7ecea75b376ee4b4",
+          "sourceSha256": null
+        },
+        {
+          "id": "05",
+          "file": "cards/editorial-v2-05-948c4906ae.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "948c4906aed90dd9227806bddbf9508efb2139017cc2e950dcd0de0dab629fae",
+          "sourceSha256": null
+        },
+        {
+          "id": "06",
+          "file": "cards/editorial-v2-06-a226f4266e.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "a226f4266e6a518223914c2851c0b5b2c40fd8797aadc01445cc4eefb03420d3",
+          "sourceSha256": null
+        },
+        {
+          "id": "07",
+          "file": "cards/editorial-v2-07-be2c72adc0.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "be2c72adc03f6fe6ec88a301a4a2a92498f910a11d8ccfbe1d70cce20d9b619e",
+          "sourceSha256": null
+        },
+        {
+          "id": "08",
+          "file": "cards/editorial-v2-08-58cc5a73e7.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "58cc5a73e7ebe2926b0fd146ce3528f487c9349e224af0e02ee0eff693716178",
+          "sourceSha256": null
+        },
+        {
+          "id": "09",
+          "file": "cards/editorial-v2-09-471423874d.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "471423874da1fe5b2feb730ab7f24b2926e87a929bf83699db285ed58951b4b2",
+          "sourceSha256": null
+        },
+        {
+          "id": "10",
+          "file": "cards/editorial-v2-10-ebfe8a697e.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "ebfe8a697ef4b93d4982f1ddf18900733c48737425d42e709158d1fd38232755",
+          "sourceSha256": null
+        },
+        {
+          "id": "11",
+          "file": "cards/editorial-v2-11-515ea4bba8.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "515ea4bba848c25668f6065b53defd659a10d1d5169a507dd6e91a68cd0d7be9",
+          "sourceSha256": null
+        },
+        {
+          "id": "12",
+          "file": "cards/editorial-v2-12-8a22bcb714.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "8a22bcb714a7874511266b61e55b548fc9bda9ceb9fed9743d0dc4b6cf69907c",
+          "sourceSha256": null
+        }
+      ]
+    },
+    {
+      "id": "r02-07-reasoning-planning-agent-loop",
+      "title": "推理、规划与 Agent Loop",
+      "path": "chapters/round-02/r02-07-reasoning-planning-agent-loop",
+      "cards": [
+        {
+          "id": "01",
+          "file": "cards/archived-01-d2fb050bec5e.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "5292a0c4307c842b0c6639fd1678970fc52cfafb20d82083d8f6d0968fa1d51f",
+          "sourceSha256": "d2fb050bec5ee1aada114f39eac3cb93eaba577f6a73b5a71fa3f0501a731f1e"
+        },
+        {
+          "id": "02",
+          "file": "cards/archived-02-b9455cd0ce92.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "ae536d08c94a94c6d792b268400b0a594c7a6522ad315a65af08a29e1c67449d",
+          "sourceSha256": "b9455cd0ce92ac4d32eb1584b54d1d7860b5bd1769d37179af6899a0e3358703"
+        },
+        {
+          "id": "03",
+          "file": "cards/archived-03-7d171ffe8688.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "5e12c35cde996cc4b436c868bc0b0583cf59371737383d93b5696e376bbc2edd",
+          "sourceSha256": "7d171ffe8688bc66d41598a1c82b14026e7ea7911e55a75ea108ed78829084b1"
+        },
+        {
+          "id": "04",
+          "file": "cards/archived-04-554b7f945901.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "17ce1a9a74de3e20b6b4c1aa4b8d10860f815bb679dcdfeec2896b02b1a0ec88",
+          "sourceSha256": "554b7f945901b2c0c0f3621457c14e10ece81d03992485d8fa8ba1577d341b4e"
+        },
+        {
+          "id": "05",
+          "file": "cards/archived-05-997dd8816995.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "31eb9bc55cdae0ceb155d86f8c77d62ae8263a725e60920a5148f847fd1827e7",
+          "sourceSha256": "997dd8816995dd0045b14a294c4202ebf61b5f678de91fdfdf837fae5e93245e"
+        },
+        {
+          "id": "06",
+          "file": "cards/archived-06-b9924cc1b3e4.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "ed5016640aa0d6f641f94a186cc1b2cb64b57c692e39e3455d5255a7cebbaefd",
+          "sourceSha256": "b9924cc1b3e42e352a9bdb573a0cb88688bf5becd3a5b33ea02dd7c392f902c9"
+        },
+        {
+          "id": "07",
+          "file": "cards/archived-07-e009afdb2787.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "de3e955fdacb866a9619f238a6adac85e83df7c7ff37c14f0407f521e6a62668",
+          "sourceSha256": "e009afdb278723a04e95367f2edff6f341ca8c1f6c5a6219cbd5d65fbcefb43f"
+        },
+        {
+          "id": "08",
+          "file": "cards/archived-08-a25f8d5391a1.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "2a6d872788c53b9c08343ef4dcedfb97403fd09ee0dd9418950cbdb5d06dbb68",
+          "sourceSha256": "a25f8d5391a18d3b081133d153a980c86e3600afb4d61250d636de3bc360ce4f"
+        },
+        {
+          "id": "09",
+          "file": "cards/archived-09-a89531f4146b.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "0c0d1f5570889c1e98b6bf959df665fbab4f955fdde3cea7b5f0ad0a566b670f",
+          "sourceSha256": "a89531f4146bd83d5979dbe535637a1e91fca4f14d91527cd6a8f733b9f75bc1"
+        }
+      ]
+    },
+    {
+      "id": "r02-08-reflection-learning-evolution",
+      "title": "反思、学习与持续进化",
+      "path": "chapters/round-02/r02-08-reflection-learning-evolution",
+      "cards": [
+        {
+          "id": "01",
+          "file": "cards/archived-01-3fec29479483.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "45ca9795c4694e18484b0bf58b17a7a4ff02497fe17834a8f6dbf9de697bb82c",
+          "sourceSha256": "3fec294794832e402e0a36eb477e862239ad4d3af0a61c5fc37ce4b40d8abe70"
+        },
+        {
+          "id": "02",
+          "file": "cards/archived-02-69f41556a0c0.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "b4746308483c271dd837a2e0081372a44855ce1750c470ebde00910565ac456d",
+          "sourceSha256": "69f41556a0c039758c02489c693ee20f1a3ae4435f29930370672b0f469dd420"
+        },
+        {
+          "id": "03",
+          "file": "cards/archived-03-2b1bb8b6a002.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "c12a233ed1407cfe134a46a48419a663c89632d45ab33f88a5578e8f28dc348f",
+          "sourceSha256": "2b1bb8b6a002109d8050510dfd7b385ea678a98d7058327bfd0d83d4f6a35335"
+        },
+        {
+          "id": "04",
+          "file": "cards/archived-04-95ee6d2aa2fa.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "5b7537f07a8c1f925c0a258a4fb067e564755bb6e2e80bbd668cb8237c3b3247",
+          "sourceSha256": "95ee6d2aa2fa67600fcffb6051d2cdcf870396f1f6c5649e4c5db76ff2d57234"
+        },
+        {
+          "id": "05",
+          "file": "cards/archived-05-5dc73e251364.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "c713511301991a52467abb87a94858fe0af0d7f7334935afbbea70710995be4b",
+          "sourceSha256": "5dc73e251364b9cce22bf1d95e6aa4f3b0ab4e835ecf815e89d9a7b189a86ffc"
+        },
+        {
+          "id": "06",
+          "file": "cards/archived-06-ee63c129d36e.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "253f2d20d447495c7f32b22806b73db0d6895d0cb1fd48b3e77c04cfb418cf16",
+          "sourceSha256": "ee63c129d36eed675e929945fa38a1d8c8278701e65f12962948e66ed445910b"
+        },
+        {
+          "id": "07",
+          "file": "cards/archived-07-a9c5857941b3.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "119fccf5def5d96635fb3c4000427a2c38a5cecc688319d9b8bad54b949cba70",
+          "sourceSha256": "a9c5857941b3ff0d471cd2c4827d133a50003e50cfb707d92f7958c7ccdab8b5"
+        },
+        {
+          "id": "08",
+          "file": "cards/archived-08-a26b04892bf6.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "9716315041f912a281e20b6be8e93e689465576ff124fabdddcea03a28b51df8",
+          "sourceSha256": "a26b04892bf62d1469a6ff6125c7d3024d67fd415f1a7a6817fbc33e6b95dfbb"
+        },
+        {
+          "id": "09",
+          "file": "cards/archived-09-b40df90ef73a.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "20ede4ea219af7a08a7c2675a78d266ccfca77bab5193db8fb5b681450cc13bf",
+          "sourceSha256": "b40df90ef73abe5123dee50a8ffcd5793acdc8a0c3aa84d7d72e11c6497bd032"
+        }
+      ]
+    },
+    {
+      "id": "r02-09-harness-interaction-long-running",
+      "title": "Harness、交互与长时任务",
+      "path": "chapters/round-02/r02-09-harness-interaction-long-running",
+      "cards": [
+        {
+          "id": "01",
+          "file": "cards/archived-01-d84938d24ff0.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "959014d03274030f8b137e60c6686119159fa166f594150c49c5c5f89813083c",
+          "sourceSha256": "d84938d24ff0cfec3d5c2ba6bf671e1a26fae2e245f28f5593799d4bf24e9b6d"
+        },
+        {
+          "id": "02",
+          "file": "cards/archived-02-90b222f5691a.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "7db4d8e917f757679936f051b4cd504f0e8a3245293062db29e5f42167c75058",
+          "sourceSha256": "90b222f5691a36e560bf6232461635541b952768cefaf249163090e2826b0f48"
+        },
+        {
+          "id": "03",
+          "file": "cards/archived-03-c788f2922cb3.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "23f63d3c9c7321c014fe2050111a38c2c6b8ea30d9288c6a5f11fbaab04541fe",
+          "sourceSha256": "c788f2922cb3a48e09dd2094c74465763103c68ca85132da735b0ed713edd709"
+        },
+        {
+          "id": "04",
+          "file": "cards/archived-04-93a69d766ec8.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "42ba8fdbee3c09da545d5c38348f175d0d8e4e3d5846fcace37e23c9b0e9575a",
+          "sourceSha256": "93a69d766ec82a790dceaeab152b713f8b2ab7ee3bc63fc68c52994d2587d0a9"
+        },
+        {
+          "id": "05",
+          "file": "cards/archived-05-4d08460ed606.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "f151b9e1a949650979c1a8c4019a3d50b18e3621dd34166fa977c2f21cbfa4ca",
+          "sourceSha256": "4d08460ed606b07f3bef66d795fa1fea088a8091bf830a2a91745bc29f43b71a"
+        },
+        {
+          "id": "06",
+          "file": "cards/archived-06-6770b91ed5eb.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "70f0644d509c5cbae1149c6b12442b474e5b803d75ddfaa8903ba2fb39a57833",
+          "sourceSha256": "6770b91ed5eb19e207e8a018978e382ea61283638fc58e1eae970b5053485b5b"
+        },
+        {
+          "id": "07",
+          "file": "cards/archived-07-443a93bc9a34.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "a045887011530ab1cd73aa6943a8ac7ec7658b7d0a2cef4a794f17bfa42e45f9",
+          "sourceSha256": "443a93bc9a345896a17a22454929c3fe291eb374e45fc443765c6975c67dabff"
+        },
+        {
+          "id": "08",
+          "file": "cards/archived-08-141870a4d4a5.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "2698ae7c536def7c4b83cf23fc1d22d12cdba9d87d28c8e7eb69ffa09afcfdec",
+          "sourceSha256": "141870a4d4a531b0485ed86a588a8352b9dde3058c2453fb8a2fb5a87575744e"
+        }
+      ]
+    },
+    {
+      "id": "r02-10-multi-agent-collaboration",
+      "title": "多 Agent 与智能协作",
+      "path": "chapters/round-02/r02-10-multi-agent-collaboration",
+      "cards": [
+        {
+          "id": "01",
+          "file": "cards/archived-01-1ab415f7dd79.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "ad26a3267f3620b9e1bdeef79edb99f261872095c03afba6cb829fb941bf473a",
+          "sourceSha256": "1ab415f7dd790ddf6bd52aa1a4978a2bc9789296c864f006aefb850f03f62485"
+        },
+        {
+          "id": "02",
+          "file": "cards/archived-02-a08fc610fa8d.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "78970430c536a338d0273e059343b3ad81c2078436e663571590320c521d52bc",
+          "sourceSha256": "a08fc610fa8df626290a6ceb5e78c54937448eb702448bafb3ac68b51d49fc0f"
+        },
+        {
+          "id": "03",
+          "file": "cards/archived-03-80af33e4904d.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "b7aacad5ee87840e33f9ed983ac3179912978b6019b60e9dccf89c6e5f8fc998",
+          "sourceSha256": "80af33e4904d8be039e2a81632c6fcb9d5b9089b4e56d665e5292c5d156a6b5f"
+        },
+        {
+          "id": "04",
+          "file": "cards/archived-04-93bfc4b9534b.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "efd6e036aab403d4eb25e81a1284d94015024ef41a13b23a6ad325cd9fbeba86",
+          "sourceSha256": "93bfc4b9534b827205bb01f6fb120fcde6f78aa71647f844eb5228d384baa2dd"
+        },
+        {
+          "id": "05",
+          "file": "cards/archived-05-060200ba16cc.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "74fa9de383cf9cae9c59c7b151b7b0aba759a50e39e1a3965bfc6566eca86fb9",
+          "sourceSha256": "060200ba16cc5d1764416282d9eaa6659591ea979eff064ca403e553570f0d5c"
+        },
+        {
+          "id": "06",
+          "file": "cards/archived-06-1606eaa70998.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "2f1b35a1da11a900985e61e7a8bca463f913da334c38bbfca0229a4a8e963e5f",
+          "sourceSha256": "1606eaa70998c21572a1e267643aef0bd9844aa7e5560396f7351382208f1565"
+        },
+        {
+          "id": "07",
+          "file": "cards/archived-07-4753e9943027.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "66a5d233cd57412542c6b88071c15236e44939438440bde4a47144f0c136ff9d",
+          "sourceSha256": "4753e99430270faf2562ae584981df0ab4617bf512388bd2a124e47148c3d873"
+        },
+        {
+          "id": "08",
+          "file": "cards/archived-08-aec6746fc741.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "dc5adfd0fc8d9a7f9f24209ec6f6dc2422e166b36d829305c2175553621dde54",
+          "sourceSha256": "aec6746fc7413475eba1a1ac13bc31a69279265439c41340f4eb7bac8a3f4d35"
+        }
+      ]
+    },
+    {
+      "id": "r02-11-evaluation-evidence-experiment",
+      "title": "评估、证据与实验原理",
+      "path": "chapters/round-02/r02-11-evaluation-evidence-experiment",
+      "cards": [
+        {
+          "id": "01",
+          "file": "cards/archived-01-cf38c7099fc3.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "f5235515d7d92e39ab27143d8b1f824d9a8578e0f117a770fa0a18c051f14e5f",
+          "sourceSha256": "cf38c7099fc36e95adc48da9cae8e1328820f581dd8eaa118b35abd5cf567fb0"
+        },
+        {
+          "id": "02",
+          "file": "cards/archived-02-60c11d8172e1.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "cea5d751eea7ee90cdbe6bd8c9deb028f605139a99bc8d94369ab2a1f084f488",
+          "sourceSha256": "60c11d8172e1fec31af2c65d854578ae74451d155e4647c93c312de5bed2fcb3"
+        },
+        {
+          "id": "03",
+          "file": "cards/archived-03-a20324a42952.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "69f4ac02058d316085401b8ca5e308192438d6ab9977ec193a8bb5550d6f7d34",
+          "sourceSha256": "a20324a429524a5ed009a1eb663df3f86a04553a3707ec33f635d0ffff46911b"
+        },
+        {
+          "id": "04",
+          "file": "cards/archived-04-32a13e27c40a.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "5c47cf869506d82db29edcab3627211cc8757ad5f1634d47abde515ed7e583f4",
+          "sourceSha256": "32a13e27c40aab9f842f436ab6dca6493fe0c110fdae3855ab6de42d1cd327da"
+        },
+        {
+          "id": "05",
+          "file": "cards/archived-05-9ac478bb70bf.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "aef0f09ca2941225810c86392594b8d583bb03e4124ad5bc9eb61ea619202b57",
+          "sourceSha256": "9ac478bb70bfea9a41ac436f9f4493bc6811194b1631a41ed0469583885bdf90"
+        },
+        {
+          "id": "06",
+          "file": "cards/archived-06-c068228fe60e.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "803445aec570ecc1124615286b77604ea94e7b92b40b8948959dcd35877a38a8",
+          "sourceSha256": "c068228fe60e806d1a60cfc3ddae1da5471c2ed77e718565673f1a377e09518e"
+        },
+        {
+          "id": "07",
+          "file": "cards/archived-07-e21cc7595c4e.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "da9176c65b3751a2f84e2475b9c87e7a4e53417b25c118d46bf1ec8785145b72",
+          "sourceSha256": "e21cc7595c4ee6cb738cef38117fbbc405b60c8d3efd59f84012d99148b00944"
+        },
+        {
+          "id": "08",
+          "file": "cards/archived-08-0f123c04b68f.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "d2310298b3bd4a905f3ffd97c9a7c9d56759727d1d0810211dc68e90f3c43251",
+          "sourceSha256": "0f123c04b68f0ecd30f6200e6fb65e99e75bece5bd4707bd0391d5787e0af9e0"
+        }
+      ]
+    },
+    {
+      "id": "r02-12-reliability-agent-engineering",
+      "title": "可靠性与 Agent 工程原理",
+      "path": "chapters/round-02/r02-12-reliability-agent-engineering",
+      "cards": [
+        {
+          "id": "01",
+          "file": "cards/archived-01-0c9f2dbf76bc.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "37699df24b5ca939f50459f1fcdc900bfaaf49d9a634994ee468846788f38f68",
+          "sourceSha256": "0c9f2dbf76bcc013c9ab3faf3e95a9120d4e7463981a9da950f4e543ec368932"
+        },
+        {
+          "id": "02",
+          "file": "cards/archived-02-fec341dea3b3.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "501bde5ef7f7169b23f45577483346749930e24416e848af86e39255145d92b5",
+          "sourceSha256": "fec341dea3b3aedfd6f053026c7d6d7e18004d3b68cbc3299eccf7bd88fac27c"
+        },
+        {
+          "id": "03",
+          "file": "cards/archived-03-6183e4c2379c.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "bf0fcc79b4e3b0825cce991907dcee100c190d0558a08ef92caad360f3b739a2",
+          "sourceSha256": "6183e4c2379c5516c4f1a3b8192e2cca78713246b4aa7166140d6a2b282533cb"
+        },
+        {
+          "id": "04",
+          "file": "cards/archived-04-aacb18664b2a.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "df5f8aaa1aba51882c4198bde030eb513af9bb81a6a02ae1d19f1004d96d5a17",
+          "sourceSha256": "aacb18664b2ad85de72c17b57542cd0fc305623af31c955a1a2ad4d2ca78f443"
+        },
+        {
+          "id": "05",
+          "file": "cards/archived-05-76a84a27442b.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "21761e4626f1c2dfdfb76f5a1c1ef8ed81752509ddcdbaef31e456626b929c07",
+          "sourceSha256": "76a84a27442bef8638d034e7f28a4311adb7f3ec773d0014093a461af5752200"
+        },
+        {
+          "id": "06",
+          "file": "cards/archived-06-89d1510914c6.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "00391008f1233b6a0461ea67d7c32037712a1d690bf5a851b264bad3f57de32c",
+          "sourceSha256": "89d1510914c68c46b47a00617d139f620701446734adfbe5c7eea7da728ca3e1"
+        },
+        {
+          "id": "07",
+          "file": "cards/archived-07-80b67cf9ec81.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "b95730df50580b32273924a8108ff4f87dcce8df1b97925bed96fb6ed85300e0",
+          "sourceSha256": "80b67cf9ec81838148b8f47d67fa2320d74588489ec8427a366d14aed5c54c07"
+        },
+        {
+          "id": "08",
+          "file": "cards/archived-08-3d94ebca8a21.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "297d2a05ed3f545a1c3bf6324ebe48cc963e2b17f27ff66fee49f2446447a5a0",
+          "sourceSha256": "3d94ebca8a21810517841a335ff961b81a712f39920f173c4bd4b1085d9ea71c"
+        }
+      ]
+    }
+  ]
+}

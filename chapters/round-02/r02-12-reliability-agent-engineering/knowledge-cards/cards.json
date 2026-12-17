@@ -3,8 +3,8 @@
   "chapter": "12",
   "title": "可靠性与 Agent 工程原理",
   "style": "classroom-visual/09",
-  "contentProvenance": "全章复盘独立策划，待视觉核对",
-  "imageStatus": "pending_png",
+  "contentProvenance": "依据已归档独立 SVG 卡片源原样栅格化；非历史原图恢复，未完成逐张人工视觉验收。",
+  "imageStatus": "png_archived",
   "cards": [
     {
       "id": "01",
@@ -14,8 +14,17 @@
       "diagram": "认知／行动／反馈／约束",
       "takeaway": "可信智能",
       "image": null,
-      "status": "pending_generation",
-      "vectorArtwork": "artwork/01.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/01.svg",
+      "pngEdition": {
+        "file": "cards/archived-01-0c9f2dbf76bc.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "37699df24b5ca939f50459f1fcdc900bfaaf49d9a634994ee468846788f38f68",
+        "sourceSha256": "0c9f2dbf76bcc013c9ab3faf3e95a9120d4e7463981a9da950f4e543ec368932",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "02",
@@ -25,8 +34,17 @@
       "diagram": "智能性／可靠性",
       "takeaway": "聪明不等于可靠",
       "image": null,
-      "status": "pending_generation",
-      "vectorArtwork": "artwork/02.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/02.svg",
+      "pngEdition": {
+        "file": "cards/archived-02-fec341dea3b3.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "501bde5ef7f7169b23f45577483346749930e24416e848af86e39255145d92b5",
+        "sourceSha256": "fec341dea3b3aedfd6f053026c7d6d7e18004d3b68cbc3299eccf7bd88fac27c",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "03",
@@ -36,8 +54,17 @@
       "diagram": "超时／重试／负载／失败",
       "takeaway": "限制故障传播",
       "image": null,
-      "status": "pending_generation",
-      "vectorArtwork": "artwork/03.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/03.svg",
+      "pngEdition": {
+        "file": "cards/archived-03-6183e4c2379c.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "bf0fcc79b4e3b0825cce991907dcee100c190d0558a08ef92caad360f3b739a2",
+        "sourceSha256": "6183e4c2379c5516c4f1a3b8192e2cca78713246b4aa7166140d6a2b282533cb",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "04",
@@ -47,8 +74,17 @@
       "diagram": "理解规划／授权校验／确定性执行",
       "takeaway": "让工程守住业务边界",
       "image": null,
-      "status": "pending_generation",
-      "vectorArtwork": "artwork/04.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/04.svg",
+      "pngEdition": {
+        "file": "cards/archived-04-aacb18664b2a.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "df5f8aaa1aba51882c4198bde030eb513af9bb81a6a02ae1d19f1004d96d5a17",
+        "sourceSha256": "aacb18664b2ad85de72c17b57542cd0fc305623af31c955a1a2ad4d2ca78f443",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "05",
@@ -58,8 +94,17 @@
       "diagram": "预防／检测／隔离／恢复",
       "takeaway": "风险决定控制强度",
       "image": null,
-      "status": "pending_generation",
-      "vectorArtwork": "artwork/05.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/05.svg",
+      "pngEdition": {
+        "file": "cards/archived-05-76a84a27442b.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "21761e4626f1c2dfdfb76f5a1c1ef8ed81752509ddcdbaef31e456626b929c07",
+        "sourceSha256": "76a84a27442bef8638d034e7f28a4311adb7f3ec773d0014093a461af5752200",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "06",
@@ -69,8 +114,17 @@
       "diagram": "98%／90.39%",
       "takeaway": "局部优秀不等于整体优秀",
       "image": null,
-      "status": "pending_generation",
-      "vectorArtwork": "artwork/06.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/06.svg",
+      "pngEdition": {
+        "file": "cards/archived-06-89d1510914c6.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "00391008f1233b6a0461ea67d7c32037712a1d690bf5a851b264bad3f57de32c",
+        "sourceSha256": "89d1510914c68c46b47a00617d139f620701446734adfbe5c7eea7da728ca3e1",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "07",
@@ -80,8 +134,17 @@
       "diagram": "目标／认知／求解／执行／证据",
       "takeaway": "以真实结果验收",
       "image": null,
-      "status": "pending_generation",
-      "vectorArtwork": "artwork/07.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/07.svg",
+      "pngEdition": {
+        "file": "cards/archived-07-80b67cf9ec81.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "b95730df50580b32273924a8108ff4f87dcce8df1b97925bed96fb6ed85300e0",
+        "sourceSha256": "80b67cf9ec81838148b8f47d67fa2320d74588489ec8427a366d14aed5c54c07",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "08",
@@ -91,8 +154,17 @@
       "diagram": "行有所界／以反馈纠偏／未乱而治／既乱能复",
       "takeaway": "以证据建立长久之信",
       "image": null,
-      "status": "pending_generation",
-      "vectorArtwork": "artwork/08.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/08.svg",
+      "pngEdition": {
+        "file": "cards/archived-08-3d94ebca8a21.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "297d2a05ed3f545a1c3bf6324ebe48cc963e2b17f27ff66fee49f2446447a5a0",
+        "sourceSha256": "3d94ebca8a21810517841a335ff961b81a712f39920f173c4bd4b1085d9ea71c",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     }
   ]
 }

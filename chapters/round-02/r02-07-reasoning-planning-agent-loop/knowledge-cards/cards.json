@@ -3,8 +3,8 @@
   "chapter": "07",
   "title": "推理、规划与 Agent Loop",
   "style": "design-system/v1",
-  "contentProvenance": "课堂整理，正式 PNG 待生成",
-  "imageStatus": "pending_generation",
+  "contentProvenance": "依据已归档独立 SVG 卡片源原样栅格化；非历史原图恢复，未完成逐张人工视觉验收。",
+  "imageStatus": "png_archived",
   "cards": [
     {
       "id": "01",
@@ -14,8 +14,17 @@
       "diagram": "目标—观察—决策—行动—反馈",
       "takeaway": "以目标为始，以证据为终",
       "image": null,
-      "status": "pending_generation",
-      "vectorArtwork": "artwork/01.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/01.svg",
+      "pngEdition": {
+        "file": "cards/archived-01-d2fb050bec5e.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "5292a0c4307c842b0c6639fd1678970fc52cfafb20d82083d8f6d0968fa1d51f",
+        "sourceSha256": "d2fb050bec5ee1aada114f39eac3cb93eaba577f6a73b5a71fa3f0501a731f1e",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "02",
@@ -25,8 +34,17 @@
       "diagram": "信息不完备需要观察，目标与现状的差距需要决策，多步任务需要执行，不确定结果需要反馈，有限资源需要停止。一次确定性行动足够时无需自主循环。",
       "takeaway": "信息不完备需要观察，目标与现状的差距需要决策，多步任务需要执行，不确定结果需要反馈，有限资源需要停止",
       "image": null,
-      "status": "pending_generation",
-      "vectorArtwork": "artwork/02.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/02.svg",
+      "pngEdition": {
+        "file": "cards/archived-02-b9455cd0ce92.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "ae536d08c94a94c6d792b268400b0a594c7a6522ad315a65af08a29e1c67449d",
+        "sourceSha256": "b9455cd0ce92ac4d32eb1584b54d1d7860b5bd1769d37179af6899a0e3358703",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "03",
@@ -36,8 +54,17 @@
       "diagram": "推理理解事实和关系；规划构造未来行动路径；决策选择下一步；行动获取信息或改变环境；反馈修正假设。规划不是执行承诺。",
       "takeaway": "推理理解事实和关系；规划构造未来行动路径；决策选择下一步；行动获取信息或改变环境；反馈修正假设",
       "image": null,
-      "status": "pending_generation",
-      "vectorArtwork": "artwork/03.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/03.svg",
+      "pngEdition": {
+        "file": "cards/archived-03-7d171ffe8688.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "5e12c35cde996cc4b436c868bc0b0583cf59371737383d93b5696e376bbc2edd",
+        "sourceSha256": "7d171ffe8688bc66d41598a1c82b14026e7ea7911e55a75ea108ed78829084b1",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "04",
@@ -47,8 +74,17 @@
       "diagram": "目标 G、约束 C、真实状态 s、观测 o、认知状态 b、行动 a、策略 π。a_t=π(b_t,G,C)，s_(t+1)~P(·|s_t,a_t)，b_(t+1)=U(b_t,a_t,o_(t+1))。这是教学抽象，不要求显式概率模型。认知不等于现实，闭环不保证收敛。",
       "takeaway": "目标 G、约束 C、真实状态 s、观测 o、认知状态 b、行动 a、策略 π",
       "image": null,
-      "status": "pending_generation",
-      "vectorArtwork": "artwork/04.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/04.svg",
+      "pngEdition": {
+        "file": "cards/archived-04-554b7f945901.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "17ce1a9a74de3e20b6b4c1aa4b8d10860f815bb679dcdfeec2896b02b1a0ec88",
+        "sourceSha256": "554b7f945901b2c0c0f3621457c14e10ece81d03992485d8fa8ba1577d341b4e",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "05",
@@ -58,8 +94,17 @@
       "diagram": "每步五种行动、十步完整序列有 5^10=9765625 种。启发式、剪枝与分解减少搜索。无显式规划、预先规划、滚动规划、分层规划是不同策略而非智能等级。缺少日志时提前拟定二十步排障方案可能浪费资源。",
       "takeaway": "每步五种行动、十步完整序列有 5^10=9765625 种",
       "image": null,
-      "status": "pending_generation",
-      "vectorArtwork": "artwork/05.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/05.svg",
+      "pngEdition": {
+        "file": "cards/archived-05-997dd8816995.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "31eb9bc55cdae0ceb155d86f8c77d62ae8263a725e60920a5148f847fd1827e7",
+        "sourceSha256": "997dd8816995dd0045b14a294c4202ebf61b5f678de91fdfdf837fae5e93245e",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "06",
@@ -69,8 +114,17 @@
       "diagram": "核心区分是路径主要由谁、何时、依据何种信息决定，而非确定性与随机性。工作流可含动态分支，Agent 可用确定性搜索。自主性应匹配任务不确定性。",
       "takeaway": "核心区分是路径主要由谁、何时、依据何种信息决定，而非确定性与随机性",
       "image": null,
-      "status": "pending_generation",
-      "vectorArtwork": "artwork/06.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/06.svg",
+      "pngEdition": {
+        "file": "cards/archived-06-b9924cc1b3e4.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "ed5016640aa0d6f641f94a186cc1b2cb64b57c692e39e3455d5255a7cebbaefd",
+        "sourceSha256": "b9924cc1b3e42e352a9bdb573a0cb88688bf5becd3a5b33ea02dd7c392f902c9",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "07",
@@ -80,8 +134,17 @@
       "diagram": "Yao 等在 ICLR 2023 发表 ReAct，将语言推理与外部行动结合，在知识问答与交互环境中验证。其价值是外部证据参与决策，而非强制每次生成三段文字；并行工具、批量执行、异常重规划均可合理。",
       "takeaway": "Yao 等在 ICLR 2023 发表 ReAct，将语言推理与外部行动结合，在知识问答与交互环境中验证",
       "image": null,
-      "status": "pending_generation",
-      "vectorArtwork": "artwork/07.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/07.svg",
+      "pngEdition": {
+        "file": "cards/archived-07-e009afdb2787.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "de3e955fdacb866a9619f238a6adac85e83df7c7ff37c14f0407f521e6a62668",
+        "sourceSha256": "e009afdb278723a04e95367f2edff6f341ca8c1f6c5a6219cbd5d65fbcefb43f",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "08",
@@ -91,8 +154,17 @@
       "diagram": "分析分院利润下降：业务认知→指标依赖→取数计划→独立收入、成本、费用并行取数→确定性计算→归因与证据校验→补数或交付。依赖而非文字顺序决定调度。缺少关键成本数据，即使工具成功也不能宣告完成。此为假设案例，非生产验证。",
       "takeaway": "分析分院利润下降：业务认知→指标依赖→取数计划→独立收入、成本、费用并行取数→确定性计算→归因与证据校验→补数或交付",
       "image": null,
-      "status": "pending_generation",
-      "vectorArtwork": "artwork/08.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/08.svg",
+      "pngEdition": {
+        "file": "cards/archived-08-a25f8d5391a1.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "2a6d872788c53b9c08343ef4dcedfb97403fd09ee0dd9418950cbdb5d06dbb68",
+        "sourceSha256": "a25f8d5391a18d3b081133d153a980c86e3600afb4d61250d636de3bc360ce4f",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "09",
@@ -102,8 +174,17 @@
       "diagram": "因目标而谋，因反馈而变。规划是对未来的假设；行动是认识或改变世界的手段；循环不是智能本身；自主是在约束中寻找解。以目标为始，以证据为终。",
       "takeaway": "因目标而谋，因反馈而变",
       "image": null,
-      "status": "pending_generation",
-      "vectorArtwork": "artwork/09.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/09.svg",
+      "pngEdition": {
+        "file": "cards/archived-09-a89531f4146b.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "0c0d1f5570889c1e98b6bf959df665fbab4f955fdde3cea7b5f0ad0a566b670f",
+        "sourceSha256": "a89531f4146bd83d5979dbe535637a1e91fca4f14d91527cd6a8f733b9f75bc1",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     }
   ]
 }
