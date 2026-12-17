@@ -86,10 +86,9 @@ function home(){
  root.append(hero('Agent 内功心法','从概念到原理，从原理到系统性工程。'));
  const list=currentChapters();
  const doc=data.roundDocuments?.[activeRound];
- if(doc){const overview=el('section',null,'round-plan-entry');overview.append(el('div',doc.kind==='review'?'阶段总复盘':'教学与课程设计','number'),el('h2',doc.title),el('p',activeRound===3?'从智能本质到系统工程：教学理念、古今思想、十二章课程地图与前两章试学验收。':'本篇的教学目标、学习路径与阶段研习安排。'),bar(link(doc.kind==='review'?'阅读总复盘':'阅读教学与课程设计','#round-doc/round-'+activeRound,'btn'),link('阅读原文',doc.path,'btn secondary')));root.append(overview)}
  const g=el('div',null,'grid');list.forEach((c,i)=>{const s=read('score:'+c.id,null);g.append(append(el('article',null,'card'),el('div',roundLabel(c.round)+' · 第'+(c.id.match(/^r\d{2}-(\d{2})-/)?.[1]||String(i+1).padStart(2,'0'))+'章','number'),el('h3',c.title),el('p',c.cards.cards[0].subtitle),el('p','作者客观题：'+(c.authorScore?c.authorScore.correct+'/'+c.authorScore.total:'待答')+(c.authorEssayTotal?' · 作者主观题：'+c.authorEssayAnswered+'/'+c.authorEssayTotal+(c.authorEssayStatus==='deferred'?'（待补答）':''):'')+' · '+(s?'你的成绩：'+s.correct+'/'+s.total:'尚未提交本地答题'),'meta'),bar(link('章节学习','#chapter/'+c.id,'btn'),link('核心认知','#summary/'+c.id,'btn secondary'),link('题目','#quiz/'+c.id),link('章节图谱','#graph/chapters/'+c.id),link('学习复盘','#review/'+c.id))))});
  const planned=data.planned.filter(c=>c.round===activeRound);planned.forEach(c=>g.append(append(el('article',null,'card'),el('h3',c.title),el('p','待建设 · 尚未归档'))));if(list.length||planned.length)root.append(g);else root.append(notice('本篇尚未授课。学习规划与已授课资源保持区分。'));
- root.append(append(el('div',null,'round-document-link'),bar(link('教材与理论文献库','#reading-library'),link('全课程设计理念','#course-design'))));
+ root.append(append(el('div',null,'round-document-link'),bar(...(doc?[link(doc.kind==='review'?'本篇总复盘':'本篇课程设计','#round-doc/round-'+activeRound)]:[]),link('教材与理论文献库','#reading-library'),link('全课程设计理念','#course-design'))));
 }
 function openGallery(images,index){
  const dialog=el('dialog',null,'lightbox');dialog.setAttribute('aria-label','卡片大图浏览');
