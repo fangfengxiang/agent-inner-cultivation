@@ -121,7 +121,7 @@ writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters,princip
  publish('inquiries/README.md');
  publish('practices/README.md');for(const item of practices){publish(item.path+'/practice.md');for(const d of [...item.lessonDiagrams,...item.assets])publish(item.path+'/'+d)}
  writeFileSync(join(dist,'practices.json'),JSON.stringify(practices,null,2));
- for(const item of inquiries){publish(item.path+'/discussion.md');for(const d of item.lessonDiagrams)publish(item.path+'/'+d)}
+ for(const item of inquiries){publish(item.path+'/discussion.md');for(const d of item.lessonDiagrams)publish(item.path+'/'+d);if(item.experiment){publish(item.path+'/experiment.json');for(const lens of item.experiment.lenses)publish(item.path+'/'+lens.image)}if(existsSync(join(item.path,'source-lock.json')))publish(item.path+'/source-lock.json')}
  copyFileSync('site/catalog.json',join(dist,'catalog.json'));
  for(const c of chapters){for(const name of ['knowledge-cards/title.md','knowledge-cards/README.md','knowledge-cards/post.md','knowledge-cards/cards.json','quiz.json','review.md','lesson.md','summary.md','references.md']){const p=join(c.path,name);if(existsSync(p))publish(p)}}
  const llm=read('llms.txt');for(const match of llm.matchAll(/\]\(([^)]+)\)/g)){const p=match[1];if(!/^https?:\/\//.test(p))assert.ok(existsSync(join(dist,p)),'missing LLM resource: '+p)}

@@ -5506,6 +5506,30 @@
       "inquiries": [
         "012-dreaming-learning"
       ]
+    },
+    {
+      "id": "pensieve-reflection",
+      "title": "冥想与认知再创造",
+      "question": "同一份记忆如何借不同思想、观察尺度和证据探索产生新的理解？",
+      "nodes": [
+        "memory",
+        "episodic-memory",
+        "semantic-memory",
+        "reflection",
+        "context",
+        "knowledge",
+        "skill",
+        "evidence",
+        "evaluation",
+        "experiment",
+        "feedback",
+        "evolution",
+        "evolution-governance",
+        "memory-governance"
+      ],
+      "inquiries": [
+        "013-pensieve-reflection"
+      ]
     }
   ],
   "prerequisites": [

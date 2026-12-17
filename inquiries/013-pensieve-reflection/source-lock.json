@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "approvalDate": "2026-12-17",
+  "status": "learner-confirmed-locked",
+  "source": "最后一版课堂图文，按原SVG参数转写；非客户端原始二进制导出",
+  "mainDiagrams": 14,
+  "interactiveStates": 6,
+  "files": [
+    {
+      "path": "discussion.md",
+      "gitBlobSha": "cd371af039183d2cd9241529fb4c578afd64d4ce",
+      "bytes": 16235
+    },
+    {
+      "path": "experiment.json",
+      "gitBlobSha": "0f84e63039c04619142fb4f4a28453e8928562ee",
+      "bytes": 3535
+    },
+    {
+      "path": "diagrams/01-cover.svg",
+      "gitBlobSha": "57fae512d2a14222d51d2067c485505d9105fbfa",
+      "bytes": 2549
+    },
+    {
+      "path": "diagrams/02-cognitive-breakthrough.svg",
+      "gitBlobSha": "5a70c7a25efd6b96a8a12abb7fdaf07fb4c81724",
+      "bytes": 2086
+    },
+    {
+      "path": "diagrams/03-cognitive-landscape.svg",
+      "gitBlobSha": "c67a65f9a4454e7f4f46d74d2537c1ac702bb78c",
+      "bytes": 2842
+    },
+    {
+      "path": "diagrams/04-fusion-of-horizons.svg",
+      "gitBlobSha": "858535f92a3e03d7685211fda8eb8e71786b676a",
+      "bytes": 1770
+    },
+    {
+      "path": "diagrams/05-cognitive-lenses.svg",
+      "gitBlobSha": "f6e140021ad30dede04dc5c40f6402c2264680e2",
+      "bytes": 2964
+    },
+    {
+      "path": "diagrams/06-cognitive-space.svg",
+      "gitBlobSha": "f97432351bc6a6d35a3617a1ff701bfd93fef2a9",
+      "bytes": 2053
+    },
+    {
+      "path": "diagrams/07-experiment-2.svg",
+      "gitBlobSha": "86915ff9f4aa9179d4e6e09ed42eddcbefba6941",
+      "bytes": 2433
+    },
+    {
+      "path": "diagrams/07-experiment-3.svg",
+      "gitBlobSha": "580e2f3f1129ce53317aa0826401432e4554b802",
+      "bytes": 2433
+    },
+    {
+      "path": "diagrams/07-experiment-4.svg",
+      "gitBlobSha": "db398d547e5dc2a1cf7a3f1b0b92de6ab1a33cb2",
+      "bytes": 2433
+    },
+    {
+      "path": "diagrams/07-experiment-5.svg",
+      "gitBlobSha": "7693cfc688c24c94b37e6cee7933007639be9dec",
+      "bytes": 2433
+    },
+    {
+      "path": "diagrams/07-experiment-6.svg",
+      "gitBlobSha": "e39d06e4bffa4091052b74bc7166385d1d3d8962",
+      "bytes": 2433
+    },
+    {
+      "path": "diagrams/07-experiment.svg",
+      "gitBlobSha": "2fc50b8a1f7660d46884c8e245053458b8d55cd9",
+      "bytes": 2433
+    },
+    {
+      "path": "diagrams/08-synthesis.svg",
+      "gitBlobSha": "d2bd61ae24b2728e2df510e14b0a3fb7033ea027",
+      "bytes": 1452
+    },
+    {
+      "path": "diagrams/09-epistemic-boundaries.svg",
+      "gitBlobSha": "13eeae48ded29da82c1bb1c5906bd0a6005be47d",
+      "bytes": 2402
+    },
+    {
+      "path": "diagrams/10-pensieve-space.svg",
+      "gitBlobSha": "e330ad713dfb89e075b7d61bca747062dcd28448",
+      "bytes": 3384
+    },
+    {
+      "path": "diagrams/11-reflection-branches.svg",
+      "gitBlobSha": "d327ee45f869e87ef606f0599e0c37aa58f5f8db",
+      "bytes": 1481
+    },
+    {
+      "path": "diagrams/12-insight-quality.svg",
+      "gitBlobSha": "c724023f6bb9258f07077fde2ade7b3defb65889",
+      "bytes": 1903
+    },
+    {
+      "path": "diagrams/13-five-realms.svg",
+      "gitBlobSha": "80c86af8713828f65d1d73ca6121a92c95eb47e5",
+      "bytes": 1563
+    },
+    {
+      "path": "diagrams/14-principles.svg",
+      "gitBlobSha": "9bc702ad260199b546b4f8ad58f3b7637ac4af50",
+      "bytes": 1360
+    }
+  ]
+}

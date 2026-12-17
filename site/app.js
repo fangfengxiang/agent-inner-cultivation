@@ -30,10 +30,23 @@ function inlineMarkdown(node,value,chapter=null){
   if(url){const a=el('a',m[1]);a.href=url;node.append(a)}else node.append(document.createTextNode(m[0]));pos=m.index+m[0].length;
  }node.append(document.createTextNode(text.slice(pos)));return node
 }
+function inquiryExperiment(chapter){
+ const spec=chapter.experiment,box=el('section',null,'pensieve-experiment');
+ const pic=el('img',null,'pensieve-experiment-image'),ctrl=el('div',null,'pensieve-experiment-controls'),result=el('div',null,'pensieve-experiment-result');
+ const paper=el('div',null,'pensieve-experiment-paper');paper.append(pic);
+ box.append(el('h3',spec.title),el('p',spec.caption,'meta'),paper,ctrl,result);
+ const fields=['question','focus','detail','hypothesis','test'];
+ const buttons=spec.lenses.map((lens,i)=>button(lens.name,()=>draw(i),'pensieve-lens'));
+ ctrl.append(...buttons);
+ function fill(target,lens){for(let j=0;j<fields.length;j++){target.append(el('small',spec.labels[j],'pensieve-experiment-label'));target.append(el(j===0||j===3?'strong':'p',lens[fields[j]]));}}
+ function draw(index){const lens=spec.lenses[index];pic.src=chapter.path+'/'+lens.image;pic.alt=spec.title+' · '+lens.name;buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));result.replaceChildren();fill(result,lens);}
+ const print=el('div',null,'pensieve-experiment-print');for(const lens of spec.lenses){const b=el('section');b.append(el('h4',lens.name));const img=el('img');img.src=chapter.path+'/'+lens.image;img.alt=lens.name;b.append(img);fill(b,lens);print.append(b);}box.append(print);draw(0);return box;
+}
 function markdown(src,chapter=null){
  const out=el('div',null,'md'),lines=src.split('\n');let i=0;
  while(i<lines.length){const s=lines[i++];if(!s.trim())continue;
  const fig=s.match(/^!\[([^\]]*)\]\((diagrams\/[A-Za-z0-9._-]+\.svg)\)$/);
+ if(fig&&chapter?.experiment&&fig[2]===chapter.experiment.lenses[0].image){out.append(inquiryExperiment(chapter));continue}
  if(fig&&chapter&&chapter.lessonDiagrams?.includes(fig[2])){const url=chapter.path+'/'+fig[2],img=el('img',null,'lesson-diagram');img.src=url;img.alt=fig[1];img.loading='lazy';const b=button('',()=>openGallery([{image:url,title:fig[1]}],0),'lesson-figure-trigger');b.setAttribute('aria-label','放大图解：'+fig[1]);b.append(img);out.append(append(el('figure',null,'lesson-figure'),b,el('figcaption',fig[1]+' · 点击放大')));continue}
  if(s.startsWith('|')){const rows=[s];while(i<lines.length&&lines[i].startsWith('|'))rows.push(lines[i++]);const t=el('table');rows.filter(x=>!/^\|[\s:|-]+\|$/.test(x)).forEach((r,j)=>{const tr=el('tr');r.split('|').slice(1,-1).forEach(c=>tr.append(inlineMarkdown(el(j===0?'th':'td'),c.trim(),chapter)));t.append(tr)});out.append(append(el('div',null,'table-wrap'),t));continue}
  if(s.startsWith('>')){const a=[s.replace(/^>\s?/,'')];while(i<lines.length&&lines[i].startsWith('>'))a.push(lines[i++].replace(/^>\s?/,''));out.append(inlineMarkdown(el('blockquote'),a.join('\n'),chapter));continue}

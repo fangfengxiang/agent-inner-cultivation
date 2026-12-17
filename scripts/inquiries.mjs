@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
 import {readFileSync,readdirSync,existsSync} from 'node:fs';
 import {join} from 'node:path';
 export function loadInquiries(chapters,root='.'){
@@ -13,6 +14,12 @@ export function loadInquiries(chapters,root='.'){
   const lessonDiagrams=[...new Set([...body.matchAll(/!\[[^\]]*\]\((diagrams\/[A-Za-z0-9._-]+\.svg)\)/g)].map(m=>m[1]))];
   assert.ok(lessonDiagrams.length,'missing inquiry diagrams: '+id);
   for(const file of lessonDiagrams)assert.ok(existsSync(join(root,path,file)),'missing '+file);
-  return {id,path,title,question,date:field('日期'),stage:field('阶段'),revisit:field('回顾阶段'),status:field('状态'),summary:field('摘要'),chapters:related,lessonDiagrams,body};
+  const experimentPath=join(root,path,'experiment.json');
+  const experiment=existsSync(experimentPath)?JSON.parse(readFileSync(experimentPath,'utf8')):null;
+  if(experiment){assert.ok(Array.isArray(experiment.lenses)&&experiment.lenses.length===6,'missing six lens states: '+id);for(const lens of experiment.lenses){assert.match(lens.image,/^diagrams\/[A-Za-z0-9._-]+\.svg$/);assert.ok(existsSync(join(root,path,lens.image)),'missing interactive SVG: '+lens.image);for(const k of ['name','short','question','focus','detail','hypothesis','test'])assert.ok(typeof lens[k]==='string'&&lens[k].trim(),'empty lens '+k)}}
+  const lockPath=join(root,path,'source-lock.json');
+  if(id==='013-pensieve-reflection'){assert.ok(existsSync(lockPath),'confirmed inquiry requires source lock');assert.ok(experiment,'confirmed inquiry requires the original interactive experiment')}
+  if(existsSync(lockPath)){const lock=JSON.parse(readFileSync(lockPath,'utf8'));const expected=new Set(['discussion.md','experiment.json',...lessonDiagrams,...(experiment?.lenses.map(l=>l.image)||[])]);assert.equal(expected.size,21,'confirmed archive asset count');assert.equal(lock.files.length,expected.size,'confirmed lock entry count');for(const item of lock.files){assert.ok(expected.delete(item.path),'unexpected/duplicate confirmed asset '+item.path);const bytes=readFileSync(join(root,path,item.path));const sha=createHash('sha1').update('blob '+bytes.length+String.fromCharCode(0)).update(bytes).digest('hex');assert.equal(bytes.length,item.bytes,'confirmed inquiry source size changed: '+item.path);assert.equal(sha,item.gitBlobSha,'confirmed inquiry source changed: '+item.path)}assert.equal(expected.size,0,'missing locked assets');assert.equal(lessonDiagrams.length,14,'confirmed archive requires all original diagrams')}
+  return {id,path,title,question,experiment,date:field('日期'),stage:field('阶段'),revisit:field('回顾阶段'),status:field('状态'),summary:field('摘要'),chapters:related,lessonDiagrams,body};
  });
 }
