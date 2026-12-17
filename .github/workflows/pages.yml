@@ -30,6 +30,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends librsvg2-bin fonts-noto-cjk
+          node --check scripts/archive-study-png.mjs
           node scripts/archive-study-png.mjs --apply
           node scripts/archive-study-png.mjs
           npm test

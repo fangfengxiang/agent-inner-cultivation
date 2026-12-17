@@ -28,7 +28,7 @@ for(const c of chapters){
    const source=safe(root,card.vectorArtwork);
    const svg=readFileSync(source);
    assert.ok(source.endsWith('.svg'),'independent SVG source required');
-   const svgText=Array.from(svg.toString('utf8').matchAll(/<text\\b[^>]*>([\\s\\S]*?)<\\/text>/gi),m=>m[1].replace(/<[^>]*>/g,'').replace(/\\s+/g,''));
+   const svgText=Array.from(svg.toString('utf8').matchAll(/<text\b[^>]*>([\s\S]*?)<\/text>/gi),m=>m[1].replace(/<[^>]*>/g,'').replace(/\s+/g,''));
    assert.ok(!svgText.some(t=>t.includes('点睛')),'boilerplate in card '+source);
    const sourceSha=sha(svg),file='cards/archived-'+card.id+'-'+sourceSha.slice(0,12)+'.png',dest=safe(root,file);
    mkdirSync(dirname(dest),{recursive:true});
@@ -54,7 +54,7 @@ for(const c of chapters){
   const p=join(root,'README.md');const previous=readFileSync(p,'utf8');
   if(!previous.includes('## PNG 成品归档'))writeFileSync(p,previous.trimEnd()+'\n\n## PNG 成品归档\n\n独立 SVG 源完整保留；1056 × 1408 PNG 成品写入 cards/，cards.json 记录 SHA-256、尺寸及对应 SVG 源哈希。站点优先使用已归档 PNG。自动格式与完整性验收不等于人工美学验收。\n');
  }
- entries.push({id:c.id,title:c.title,path:c.path,cards,objectiveStatus:c.authorObjectiveStatus,essayStatus:c.authorEssayStatus,objectiveAnswered:c.authorChoices.length,essayAnswered:c.authorEssayAnswered??null});
+ entries.push({id:c.id,title:c.title,path:c.path,cards});
 }
 const report={round:2,chapters:entries.length,cards:verified,visualReview:'not_verified',entries};
 const reportPath='rounds/round-02-archive.json';
