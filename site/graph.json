@@ -5483,6 +5483,29 @@
       "inquiries": [
         "009-agent-state-engineering"
       ]
+    },
+    {
+      "id": "dreaming-learning",
+      "title": "做梦与离线认知学习",
+      "question": "经历如何经重放、抽象和独立验证转化为未来求解能力？",
+      "nodes": [
+        "memory",
+        "episodic-memory",
+        "semantic-memory",
+        "procedural-memory",
+        "memory-consolidation",
+        "reflection",
+        "evolution",
+        "evolution-governance",
+        "skill",
+        "evaluation",
+        "experiment",
+        "evidence",
+        "feedback"
+      ],
+      "inquiries": [
+        "012-dreaming-learning"
+      ]
     }
   ],
   "prerequisites": [

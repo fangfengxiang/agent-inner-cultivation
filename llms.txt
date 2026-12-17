@@ -167,3 +167,5 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [研习篇第十一章 · 评估、证据与实验原理](chapters/round-02/r02-11-evaluation-evidence-experiment/lesson.md)：已授课，题目待答。
 
 - [研习篇第十二章 · 可靠性与 Agent 工程原理](chapters/round-02/r02-12-reliability-agent-engineering/lesson.md)：终章已授课，题目待答。
+
+- [问道012 · 做梦之道](inquiries/012-dreaming-learning/discussion.md)：离线学习与认知演化。
