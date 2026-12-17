@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "chapter": "11",
+  "title": "评估、证据与实验原理",
+  "style": "classroom-visual/09",
+  "contentProvenance": "完整课堂复盘独立策划；青简书卷风；待视觉核对",
+  "imageStatus": "pending_png",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "评估、证据与实验原理",
+      "subtitle": "以事实立论，以实验求真",
+      "diagram": "假设／实验／证据／判断",
+      "takeaway": "评估检验能力假设",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/01.svg"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "评估的三个对象",
+      "subtitle": "说了什么，怎样做到，实际发生什么",
+      "diagram": "Output／Trajectory／Outcome",
+      "takeaway": "权威结果与关键过程共同验证",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/02.svg"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "可信评分",
+      "subtitle": "以问题性质选择评价机制",
+      "diagram": "程序／模型／专家",
+      "takeaway": "客观事实优先于主观判断",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/03.svg"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "评估数据集",
+      "subtitle": "覆盖真实任务空间",
+      "diagram": "代表性／覆盖性／独立性／时效性",
+      "takeaway": "满分不等于全局能力",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/04.svg"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "能力与可靠性",
+      "subtitle": "独立尝试 p=80%，k=5",
+      "diagram": "99.968%／32.768%",
+      "takeaway": "至少一次成功不同于每次成功",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/05.svg"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "科学实验",
+      "subtitle": "对照、消融、统计证据",
+      "diagram": "基线 A／候选 B",
+      "takeaway": "控制变量，验证净收益",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/06.svg"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "评估闭环",
+      "subtitle": "从设计到生产再演化",
+      "diagram": "设计／开发／发布／生产／演化",
+      "takeaway": "真实目标与证据驱动研发",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/07.svg"
+    },
+    {
+      "id": "08",
+      "template": "principles",
+      "title": "本章心法",
+      "subtitle": "以事实立论，以实验求真",
+      "diagram": "测有所据／验有所界／不以偶成为常能／不以高分代真知",
+      "takeaway": "因证而改，因验而进",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/08.svg"
+    }
+  ]
+}

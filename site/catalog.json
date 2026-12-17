@@ -518,6 +518,23 @@
       "authorEssayStatus": "deferred",
       "authorEssayTotal": 2,
       "authorEssayAnswered": 0
+    },
+    {
+      "id": "r02-11-evaluation-evidence-experiment",
+      "title": "评估、证据与实验原理",
+      "path": "chapters/round-02/r02-11-evaluation-evidence-experiment",
+      "round": 2,
+      "prerequisites": [
+        "10-evaluation-engineering",
+        "12-agent-evolution",
+        "14-agent-system-engineering"
+      ],
+      "authorScore": null,
+      "authorObjectiveStatus": "pending",
+      "authorChoices": [],
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 0
     }
   ],
   "planned": [],

@@ -5162,6 +5162,23 @@
         "harness",
         "experiment"
       ]
+    },
+    {
+      "chapter": "r02-11-evaluation-evidence-experiment",
+      "question": "如何用可信证据与科学实验认识智能系统的真实能力？",
+      "nodes": [
+        "evaluation",
+        "performance",
+        "evidence",
+        "outcome",
+        "verification",
+        "grader",
+        "experiment",
+        "dataset",
+        "regression",
+        "eval-harness",
+        "observability"
+      ]
     }
   ],
   "topics": [
@@ -6980,6 +6997,54 @@
         "multi-agent",
         "harness",
         "experiment"
+      ]
+    },
+    "r02-11-evaluation-evidence-experiment": {
+      "q1": [
+        "evaluation",
+        "performance",
+        "evidence"
+      ],
+      "q2": [
+        "outcome",
+        "verification"
+      ],
+      "q3": [
+        "grader",
+        "evaluation"
+      ],
+      "q4": [
+        "experiment",
+        "performance"
+      ],
+      "q5": [
+        "experiment",
+        "evidence"
+      ],
+      "q6": [
+        "dataset",
+        "evaluation"
+      ],
+      "q7": [
+        "regression",
+        "experiment",
+        "evidence"
+      ],
+      "q8": [
+        "evaluation",
+        "grader",
+        "dataset",
+        "regression",
+        "evidence"
+      ],
+      "q9": [
+        "eval-harness",
+        "outcome",
+        "grader",
+        "dataset",
+        "experiment",
+        "observability",
+        "regression"
       ]
     }
   },
