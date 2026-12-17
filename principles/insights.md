@@ -395,3 +395,11 @@
 - 解读：以任务确定能力，保留智能自治，以工程落实可信执行。
 - 关联章节：[工具、Skill 与行动空间](../chapters/round-02/r02-06-tools-skills-action-space/lesson.md)
 - 课程归档：[章节精要](../chapters/round-02/r02-06-tools-skills-action-space/knowledge-cards/post.md)
+
+## 智非独生
+
+> 智非独生，能因境成。善用智能者，使智尽其能；善构系统者，使万物尽其用。
+
+- 出处：会通篇第一章 · 课程原创结语
+- 解读：主体、能力、环境、证据与边界共同决定任务表现。
+- 关联章节：[智能的本质与系统边界](../chapters/round-03/r03-01-intelligence-system-boundaries/lesson.md)

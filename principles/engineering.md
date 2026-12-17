@@ -151,3 +151,10 @@
 - 原则：以共同目标决定分工，分以降低局部复杂，合以创造整体价值；协作增益须超过协调损耗，逻辑分离不等于物理拆分。
 - 实践：从单 Agent 与能力组合起步，需要独立认知、任务或跨系统互操作才增加主体；以任务契约、独立证据及端到端测评检验整体收益。
 - 关联章节：[多 Agent 协作](../chapters/round-01/13-multi-agent-collaboration/lesson.md)、[Agent 系统工程](../chapters/round-01/14-agent-system-engineering/lesson.md)
+
+## 善假与化境
+
+- 分类：智能系统设计
+- 原则：增强主体、扩展外部能力与重构求解环境均可创造任务价值；区分结构性职责与补偿性机制，以证据决定实现及复杂度。
+- 实践：稳定业务语义降低取数推断成本；用对照与消融检查实际收益。
+- 关联章节：[智能的本质与系统边界](../chapters/round-03/r03-01-intelligence-system-boundaries/lesson.md)

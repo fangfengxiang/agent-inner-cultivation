@@ -552,6 +552,24 @@
       "authorEssayStatus": "deferred",
       "authorEssayTotal": 2,
       "authorEssayAnswered": 0
+    },
+    {
+      "id": "r03-01-intelligence-system-boundaries",
+      "title": "智能的本质与系统边界",
+      "path": "chapters/round-03/r03-01-intelligence-system-boundaries",
+      "round": 3,
+      "prerequisites": [
+        "r02-01-agent-fundamentals",
+        "r02-06-tools-skills-action-space",
+        "r02-11-evaluation-evidence-experiment",
+        "r02-12-reliability-agent-engineering"
+      ],
+      "authorScore": null,
+      "authorObjectiveStatus": "pending",
+      "authorChoices": [],
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 0
     }
   ],
   "planned": [],
@@ -570,6 +588,11 @@
       "kind": "plan",
       "title": "研习篇 · 课程设计",
       "path": "rounds/round-02-plan.md"
+    },
+    "3": {
+      "kind": "plan",
+      "title": "会通篇 · 课程设计（试学）",
+      "path": "rounds/round-03-plan.md"
     }
   },
   "roundSubtitles": [

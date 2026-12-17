@@ -242,3 +242,21 @@
 - 解读：知识供给与求解能力相互配合，作为思想类比而非模型机制等同。
 - 关联章节：[模型智能与推理原理](../chapters/round-02/r02-02-model-intelligence/lesson.md)
 - 课程归档：[章节精要](../chapters/round-02/r02-02-model-intelligence/knowledge-cards/post.md)
+
+
+## 善假于物
+
+> 君子生非异也，善假于物也。假舆马者，非利足也，而致千里。
+
+- 出处：《荀子·劝学》两处原句节引。
+- 解读：借助外部条件拓展实际能力，作为工程思想类比。
+- 关联章节：[智能的本质与系统边界](../chapters/round-03/r03-01-intelligence-system-boundaries/lesson.md)
+
+
+## 少则得
+
+> 少则得，多则惑。
+
+- 出处：《道德经》第二十二章。
+- 解读：复杂度应证明自身价值，不将哲学类比当作技术定律。
+- 关联章节：[智能的本质与系统边界](../chapters/round-03/r03-01-intelligence-system-boundaries/lesson.md)

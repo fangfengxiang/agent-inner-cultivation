@@ -210,6 +210,10 @@
         {
           "chapter": "r02-01-agent-fundamentals",
           "section": "01"
+        },
+        {
+          "chapter": "r03-01-intelligence-system-boundaries",
+          "section": "03"
         }
       ],
       "domain": "foundation",
@@ -240,6 +244,10 @@
         },
         {
           "chapter": "r02-02-model-intelligence",
+          "section": "01"
+        },
+        {
+          "chapter": "r03-01-intelligence-system-boundaries",
           "section": "01"
         }
       ],
@@ -276,6 +284,10 @@
         {
           "chapter": "r02-02-model-intelligence",
           "section": "11"
+        },
+        {
+          "chapter": "r03-01-intelligence-system-boundaries",
+          "section": "03"
         }
       ],
       "domain": "runtime",
@@ -704,6 +716,10 @@
         {
           "chapter": "r02-01-agent-fundamentals",
           "section": "08"
+        },
+        {
+          "chapter": "r03-01-intelligence-system-boundaries",
+          "section": "07"
         }
       ],
       "domain": "runtime",
@@ -765,6 +781,10 @@
         {
           "chapter": "10-evaluation-engineering",
           "section": "01"
+        },
+        {
+          "chapter": "r03-01-intelligence-system-boundaries",
+          "section": "08"
         }
       ],
       "domain": "runtime",
@@ -877,6 +897,10 @@
         {
           "chapter": "r02-02-model-intelligence",
           "section": "11"
+        },
+        {
+          "chapter": "r03-01-intelligence-system-boundaries",
+          "section": "07"
         }
       ],
       "domain": "evidence",
@@ -1128,6 +1152,10 @@
         {
           "chapter": "08-coding-general-agents",
           "section": "11"
+        },
+        {
+          "chapter": "r03-01-intelligence-system-boundaries",
+          "section": "05"
         }
       ],
       "domain": "action",
@@ -1671,6 +1699,10 @@
         {
           "chapter": "14-agent-system-engineering",
           "section": "01"
+        },
+        {
+          "chapter": "r03-01-intelligence-system-boundaries",
+          "section": "10"
         }
       ],
       "domain": "systems",
@@ -1786,6 +1818,10 @@
         {
           "chapter": "r02-01-agent-fundamentals",
           "section": "06"
+        },
+        {
+          "chapter": "r03-01-intelligence-system-boundaries",
+          "section": "09"
         }
       ],
       "domain": "foundation",
@@ -1833,6 +1869,10 @@
           "chapter": "r02-01-agent-fundamentals",
           "section": "信息价值与停止条件",
           "resource": "review"
+        },
+        {
+          "chapter": "r03-01-intelligence-system-boundaries",
+          "section": "06"
         }
       ],
       "domain": "foundation",
@@ -1857,6 +1897,10 @@
         {
           "chapter": "01-agent-fundamentals",
           "section": "04"
+        },
+        {
+          "chapter": "r03-01-intelligence-system-boundaries",
+          "section": "02"
         }
       ],
       "domain": "foundation",
@@ -1884,6 +1928,10 @@
         {
           "chapter": "04-tools-capabilities",
           "section": "07"
+        },
+        {
+          "chapter": "r03-01-intelligence-system-boundaries",
+          "section": "09"
         }
       ],
       "domain": "foundation",
@@ -1934,6 +1982,10 @@
         {
           "chapter": "r02-01-agent-fundamentals",
           "section": "03"
+        },
+        {
+          "chapter": "r03-01-intelligence-system-boundaries",
+          "section": "01"
         }
       ],
       "domain": "foundation",
@@ -1961,6 +2013,10 @@
         {
           "chapter": "r02-02-model-intelligence",
           "section": "10"
+        },
+        {
+          "chapter": "r03-01-intelligence-system-boundaries",
+          "section": "06"
         }
       ],
       "domain": "foundation",
@@ -2110,6 +2166,10 @@
         {
           "chapter": "14-agent-system-engineering",
           "section": "05"
+        },
+        {
+          "chapter": "r03-01-intelligence-system-boundaries",
+          "section": "05"
         }
       ],
       "domain": "cognition",
@@ -2137,6 +2197,10 @@
         {
           "chapter": "r02-01-agent-fundamentals",
           "section": "07"
+        },
+        {
+          "chapter": "r03-01-intelligence-system-boundaries",
+          "section": "09"
         }
       ],
       "domain": "action",
@@ -2233,6 +2297,10 @@
         {
           "chapter": "r02-01-agent-fundamentals",
           "section": "09"
+        },
+        {
+          "chapter": "r03-01-intelligence-system-boundaries",
+          "section": "09"
         }
       ],
       "domain": "evidence",
@@ -2271,6 +2339,10 @@
         {
           "chapter": "10-evaluation-engineering",
           "section": "05"
+        },
+        {
+          "chapter": "r03-01-intelligence-system-boundaries",
+          "section": "06"
         }
       ],
       "domain": "evidence",
@@ -2917,6 +2989,10 @@
         {
           "chapter": "r02-06-tools-skills-action-space",
           "section": "03"
+        },
+        {
+          "chapter": "r03-01-intelligence-system-boundaries",
+          "section": "09"
         }
       ],
       "domain": "action",
@@ -4704,6 +4780,46 @@
         "chapter": "r02-06-tools-skills-action-space",
         "section": "10"
       }
+    },
+    {
+      "from": "environment",
+      "to": "performance",
+      "type": "informs",
+      "claim": "任务表现须结合环境条件解释，不能仅由模型能力推断。",
+      "source": {
+        "chapter": "r03-01-intelligence-system-boundaries",
+        "section": "02"
+      }
+    },
+    {
+      "from": "semantic-model",
+      "to": "environment",
+      "type": "supports",
+      "claim": "稳定领域语义可重构求解条件，降低临时推断负担。",
+      "source": {
+        "chapter": "r03-01-intelligence-system-boundaries",
+        "section": "05"
+      }
+    },
+    {
+      "from": "r02-partial-observability",
+      "to": "performance",
+      "type": "governs",
+      "claim": "无法区分的观测限制状态识别的理论上限。",
+      "source": {
+        "chapter": "r03-01-intelligence-system-boundaries",
+        "section": "09"
+      }
+    },
+    {
+      "from": "evaluation",
+      "to": "capability-abstraction",
+      "type": "informs",
+      "claim": "评估证据决定能力是否需要独立机制或可内化。",
+      "source": {
+        "chapter": "r03-01-intelligence-system-boundaries",
+        "section": "08"
+      }
     }
   ],
   "chapterMaps": [
@@ -5196,6 +5312,31 @@
         "outcome",
         "evolution",
         "evolution-governance"
+      ]
+    },
+    {
+      "chapter": "r03-01-intelligence-system-boundaries",
+      "question": "智能从何而来，如何通过系统结构扩展其能力并守住边界？",
+      "nodes": [
+        "agent",
+        "model",
+        "harness",
+        "environment",
+        "performance",
+        "bounded-rationality",
+        "r02-partial-observability",
+        "r02-voi",
+        "observation",
+        "semantic-model",
+        "domain-capability",
+        "capability-abstraction",
+        "evaluation",
+        "experiment",
+        "evidence",
+        "system-engineering",
+        "authorization",
+        "verification",
+        "planning"
       ]
     }
   ],
@@ -7218,6 +7359,53 @@
         "evaluation",
         "evolution-governance",
         "autonomy"
+      ]
+    },
+    "r03-01-intelligence-system-boundaries": {
+      "q1": [
+        "model",
+        "semantic-model",
+        "evidence"
+      ],
+      "q2": [
+        "environment",
+        "performance"
+      ],
+      "q3": [
+        "planning",
+        "harness",
+        "capability-abstraction"
+      ],
+      "q4": [
+        "r02-partial-observability",
+        "observation"
+      ],
+      "q5": [
+        "evaluation",
+        "r02-voi",
+        "system-engineering"
+      ],
+      "q6": [
+        "semantic-model",
+        "domain-capability",
+        "environment"
+      ],
+      "q7": [
+        "harness",
+        "authorization",
+        "system-engineering"
+      ],
+      "q8": [
+        "bounded-rationality",
+        "harness",
+        "authorization",
+        "verification"
+      ],
+      "q9": [
+        "experiment",
+        "environment",
+        "performance",
+        "evaluation"
       ]
     }
   },

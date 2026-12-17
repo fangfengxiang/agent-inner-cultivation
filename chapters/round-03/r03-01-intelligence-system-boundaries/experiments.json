@@ -1,0 +1,60 @@
+{
+  "provenance": "课堂教学模拟，非实测",
+  "voi": {
+    "formula": "G*(1-exp(-n/3))-c*n",
+    "inputs": {
+      "n": {
+        "min": 0,
+        "max": 20,
+        "step": 1,
+        "default": 3
+      },
+      "c": {
+        "min": 1,
+        "max": 12,
+        "step": 1,
+        "default": 3
+      },
+      "G": {
+        "min": 20,
+        "max": 80,
+        "step": 5,
+        "default": 45
+      }
+    },
+    "argmax": "遍历0–20整数净收益",
+    "states": [
+      {
+        "n": 3,
+        "c": 3,
+        "G": 45
+      },
+      {
+        "n": 3,
+        "c": 10,
+        "G": 45
+      },
+      {
+        "n": 8,
+        "c": 3,
+        "G": 75
+      }
+    ]
+  },
+  "observation": {
+    "prior": [
+      0.5,
+      0.5
+    ],
+    "states": [
+      {
+        "evidence": "相同超时观测",
+        "maxAccuracy": 0.5
+      },
+      {
+        "evidence": "可靠且可区分的权威证据",
+        "maxAccuracy": 1
+      }
+    ]
+  }
+}

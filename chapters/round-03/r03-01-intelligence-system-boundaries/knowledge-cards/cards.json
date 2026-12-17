@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "chapter": "01",
+  "title": "智能的本质与系统边界",
+  "style": "classroom-visual 2026-12-16；独立书卷风策展",
+  "contentProvenance": "整章复盘后独立设计，SVG 为站点展示稿，非正式 PNG",
+  "imageStatus": "vector_draft_pending_png_and_visual_review",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "智能的本质与系统边界",
+      "subtitle": "智非独生，能因境成",
+      "diagram": "模型、环境、行动与认知",
+      "takeaway": "智非独生，能因境成。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/01.svg"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "模型能力与任务能力",
+      "subtitle": "聪明不等于有能力",
+      "diagram": "三个系统的任务条件",
+      "takeaway": "以真实任务检验系统能力。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/02.svg"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "西蒙的蚂蚁",
+      "subtitle": "行为与环境相互作用",
+      "diagram": "两种环境的行动轨迹",
+      "takeaway": "改变环境也可以改变表现。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/03.svg"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "能力生成",
+      "subtitle": "内生 · 外延 · 重构",
+      "diagram": "三条优化路径",
+      "takeaway": "提升智能与降低求解难度同样重要。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/04.svg"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "有限理性",
+      "subtitle": "信息、时间、计算与行动",
+      "diagram": "四种约束",
+      "takeaway": "最大认知量不等于最大任务价值。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/05.svg"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "职责与实现",
+      "subtitle": "补偿性 · 结构性",
+      "diagram": "职责来源及演进",
+      "takeaway": "职责必要不等于组件必要。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/06.svg"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "认识与证据",
+      "subtitle": "推理不能创造事实",
+      "diagram": "不可区分的观测",
+      "takeaway": "推理的极限也取决于证据。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/07.svg"
+    },
+    {
+      "id": "08",
+      "template": "principles",
+      "title": "本章心法",
+      "subtitle": "智、器、境、证、界",
+      "diagram": "观全／善假／化境／知限／守简／应变／求证",
+      "takeaway": "善构系统者，使万物尽其用。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/08.svg"
+    }
+  ]
+}
