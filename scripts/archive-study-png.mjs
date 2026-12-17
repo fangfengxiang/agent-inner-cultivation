@@ -43,6 +43,7 @@ for(const c of chapters){
    dirty=true;created++;
   }
   const e=card.pngEdition;
+  if(/^r02-(07|08|09|10|11|12)-/.test(c.id)){assert.equal(card.preferredEdition,'editorial_archive','rejected artwork must not be published: '+c.id+'/'+card.id);assert.ok(!e.sourceSha256,'old vector raster is not editorial art');}
   const p=safe(root,e.file);const actual=png(p,e);
   if(e.sourceSha256){assert.equal(sha(readFileSync(safe(root,card.vectorArtwork))),e.sourceSha256,'archived SVG source changed '+c.id+'/'+card.id)}
   cards.push({id:card.id,file:e.file,...actual,sourceSha256:e.sourceSha256??null});verified++;
