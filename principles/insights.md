@@ -403,3 +403,4 @@
 - 出处：会通篇第一章 · 课程原创结语
 - 解读：主体、能力、环境、证据与边界共同决定任务表现。
 - 关联章节：[智能的本质与系统边界](../chapters/round-03/r03-01-intelligence-system-boundaries/lesson.md)
+- 课程归档：[章节精要](../chapters/round-03/r03-01-intelligence-system-boundaries/knowledge-cards/post.md)

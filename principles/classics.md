@@ -92,11 +92,11 @@
 
 ## 善假于物
 
-> 君子生非异也，善假于物也。
+> 君子生非异也，善假于物也。假舆马者，非利足也，而致千里。
 
 - 出处：《荀子·劝学》
 - 解读：借助外部工具与计算资源拓展能力。
-- 关联章节：[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)
+- 关联章节：[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)、[智能的本质与系统边界](../chapters/round-03/r03-01-intelligence-system-boundaries/lesson.md)
 - 课程归档：[章节精要](../chapters/round-01/08-coding-general-agents/knowledge-cards/post.md)
 
 ## 大道泛兮
@@ -231,7 +231,7 @@
 
 - 出处：《庄子·养生主》
 - 解读：有限资源与无穷知识之间的张力；课程借用以说明认知应随任务目标与信息价值取舍，不等同于现代有限理性理论。
-- 关联章节：[Agent 的本质与智能边界](../chapters/round-02/r02-01-agent-fundamentals/lesson.md)
+- 关联章节：[Agent 的本质与智能边界](../chapters/round-02/r02-01-agent-fundamentals/lesson.md)、[智能的本质与系统边界](../chapters/round-03/r03-01-intelligence-system-boundaries/lesson.md)
 - 课程归档：[章节精要](../chapters/round-02/r02-01-agent-fundamentals/knowledge-cards/post.md)
 
 ## 学思相济
@@ -244,15 +244,6 @@
 - 课程归档：[章节精要](../chapters/round-02/r02-02-model-intelligence/knowledge-cards/post.md)
 
 
-## 善假于物
-
-> 君子生非异也，善假于物也。假舆马者，非利足也，而致千里。
-
-- 出处：《荀子·劝学》两处原句节引。
-- 解读：借助外部条件拓展实际能力，作为工程思想类比。
-- 关联章节：[智能的本质与系统边界](../chapters/round-03/r03-01-intelligence-system-boundaries/lesson.md)
-
-
 ## 少则得
 
 > 少则得，多则惑。
@@ -260,3 +251,4 @@
 - 出处：《道德经》第二十二章。
 - 解读：复杂度应证明自身价值，不将哲学类比当作技术定律。
 - 关联章节：[智能的本质与系统边界](../chapters/round-03/r03-01-intelligence-system-boundaries/lesson.md)
+- 课程归档：[章节精要](../chapters/round-03/r03-01-intelligence-system-boundaries/knowledge-cards/post.md)
