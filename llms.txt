@@ -165,3 +165,5 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [研习篇第十章 · 多 Agent 与智能协作](chapters/round-02/r02-10-multi-agent-collaboration/lesson.md)：已授课，题目待答。
 
 - [研习篇第十一章 · 评估、证据与实验原理](chapters/round-02/r02-11-evaluation-evidence-experiment/lesson.md)：已授课，题目待答。
+
+- [研习篇第十二章 · 可靠性与 Agent 工程原理](chapters/round-02/r02-12-reliability-agent-engineering/lesson.md)：终章已授课，题目待答。

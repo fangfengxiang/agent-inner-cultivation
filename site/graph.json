@@ -5179,6 +5179,24 @@
         "eval-harness",
         "observability"
       ]
+    },
+    {
+      "chapter": "r02-12-reliability-agent-engineering",
+      "question": "如何以工程确定性承载智能的不确定性？",
+      "nodes": [
+        "harness",
+        "authorization",
+        "system-engineering",
+        "feedback",
+        "control-plane",
+        "autonomy",
+        "verification",
+        "evaluation",
+        "observability",
+        "outcome",
+        "evolution",
+        "evolution-governance"
+      ]
     }
   ],
   "topics": [
@@ -7045,6 +7063,54 @@
         "experiment",
         "observability",
         "regression"
+      ]
+    },
+    "r02-12-reliability-agent-engineering": {
+      "q1": [
+        "harness",
+        "authorization",
+        "system-engineering"
+      ],
+      "q2": [
+        "feedback",
+        "control-plane",
+        "system-engineering"
+      ],
+      "q3": [
+        "authorization",
+        "autonomy",
+        "verification"
+      ],
+      "q4": [
+        "system-engineering",
+        "evaluation"
+      ],
+      "q5": [
+        "harness",
+        "verification",
+        "observability"
+      ],
+      "q6": [
+        "outcome",
+        "evaluation"
+      ],
+      "q7": [
+        "system-engineering",
+        "evolution",
+        "evaluation"
+      ],
+      "q8": [
+        "feedback",
+        "authorization",
+        "harness",
+        "system-engineering"
+      ],
+      "q9": [
+        "system-engineering",
+        "harness",
+        "evaluation",
+        "evolution-governance",
+        "autonomy"
       ]
     }
   },

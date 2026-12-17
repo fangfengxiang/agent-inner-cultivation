@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "chapter": "12",
+  "title": "可靠性与 Agent 工程原理",
+  "style": "classroom-visual/09",
+  "contentProvenance": "全章复盘独立策划，待视觉核对",
+  "imageStatus": "pending_png",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "可靠性与 Agent 工程原理",
+      "subtitle": "以智求变，以制守常",
+      "diagram": "认知／行动／反馈／约束",
+      "takeaway": "可信智能",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/01.svg"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "智能与工程",
+      "subtitle": "两种能力共同决定可信程度",
+      "diagram": "智能性／可靠性",
+      "takeaway": "聪明不等于可靠",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/02.svg"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "反馈与控制",
+      "subtitle": "正反馈可能放大错误",
+      "diagram": "超时／重试／负载／失败",
+      "takeaway": "限制故障传播",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/03.svg"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "确定性契约",
+      "subtitle": "将智能与业务不变量分工",
+      "diagram": "理解规划／授权校验／确定性执行",
+      "takeaway": "让工程守住业务边界",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/04.svg"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "风险与纵深防御",
+      "subtitle": "按影响和可逆性控制",
+      "diagram": "预防／检测／隔离／恢复",
+      "takeaway": "风险决定控制强度",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/05.svg"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "整体可靠性",
+      "subtitle": "五个98%必要独立环节",
+      "diagram": "98%／90.39%",
+      "takeaway": "局部优秀不等于整体优秀",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/06.svg"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "企业可靠性闭环",
+      "subtitle": "认知、求解、执行、评估",
+      "diagram": "目标／认知／求解／执行／证据",
+      "takeaway": "以真实结果验收",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/07.svg"
+    },
+    {
+      "id": "08",
+      "template": "principles",
+      "title": "本章心法",
+      "subtitle": "以智求变，以制守常",
+      "diagram": "行有所界／以反馈纠偏／未乱而治／既乱能复",
+      "takeaway": "以证据建立长久之信",
+      "image": null,
+      "status": "pending_generation",
+      "vectorArtwork": "artwork/08.svg"
+    }
+  ]
+}
