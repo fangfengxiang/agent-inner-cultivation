@@ -50,6 +50,8 @@ jobs:
   build:
     needs: archive
     if: always() && (needs.archive.result == 'success' || needs.archive.result == 'skipped')
+    outputs:
+      data_sha256: ${{ steps.release-manifest.outputs.data_sha256 }}
     # Playwright 1.56.1 supports this runner's Chromium dependencies.
     runs-on: ubuntu-24.04
     steps:
@@ -73,6 +75,9 @@ jobs:
           npx playwright install --with-deps chromium
           sudo apt-get install -y poppler-utils
           node scripts/render-topic-pdfs.mjs
+      - name: Record published course data checksum
+        id: release-manifest
+        run: echo "data_sha256=$(sha256sum dist/data.json | cut -d ' ' -f1)" >> "$GITHUB_OUTPUT"
       - name: Upload single Pages artifact
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
@@ -94,3 +99,25 @@ jobs:
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Verify publicly served course data
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+          EXPECTED_SHA: ${{ needs.build.outputs.data_sha256 }}
+        run: |
+          set -eu
+          test -n "$PAGE_URL"
+          test -n "$EXPECTED_SHA"
+          for i in $(seq 1 15); do
+            if curl --fail --silent --show-error --location --max-time 20 -H 'Cache-Control: no-cache' "${PAGE_URL%/}/data.json?release=${GITHUB_SHA}-${i}" -o /tmp/public-course.json; then
+              actual="$(sha256sum /tmp/public-course.json | cut -d ' ' -f1)"
+              if [ "$actual" = "$EXPECTED_SHA" ]; then
+                echo "Public course data matches the deployed build: $actual"
+                exit 0
+              fi
+              echo "Public data still differs from build: $actual"
+            fi
+            sleep 8
+          done
+          echo "::error::Public course data could not be verified against the deployed artifact"
+          exit 1
+
