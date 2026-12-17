@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "chapter": "10",
   "title": "多 Agent 与智能协作",
-  "style": "classroom-visual/09",
-  "contentProvenance": "依据已归档独立 SVG 卡片源原样栅格化；非历史原图恢复，未完成逐张人工视觉验收。",
-  "imageStatus": "png_archived",
+  "style": "design-system/editorial-archive",
+  "contentProvenance": "整章复盘独立 PNG 绘制；第06章实际 PNG 为参照；旧矢量图保留历史",
+  "imageStatus": "editorial_png_pending_visual_review",
   "cards": [
     {
       "id": "01",
@@ -15,16 +15,14 @@
       "takeaway": "共同目标决定协作价值",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/01.svg",
       "pngEdition": {
-        "file": "cards/archived-01-1ab415f7dd79.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "ad26a3267f3620b9e1bdeef79edb99f261872095c03afba6cb829fb941bf473a",
-        "sourceSha256": "1ab415f7dd790ddf6bd52aa1a4978a2bc9789296c864f006aefb850f03f62485",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-01.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "5f6e9ac78cc8a0cbe86d050e485b088ea162aa880984218362ec2b4794ec77ab"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/01.svg"
     },
     {
       "id": "02",
@@ -35,16 +33,14 @@
       "takeaway": "以决策边界区分主体",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/02.svg",
       "pngEdition": {
-        "file": "cards/archived-02-a08fc610fa8d.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "78970430c536a338d0273e059343b3ad81c2078436e663571590320c521d52bc",
-        "sourceSha256": "a08fc610fa8df626290a6ceb5e78c54937448eb702448bafb3ac68b51d49fc0f",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-02.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "742b11a8adeb22f8ba8a4d3cb6bd2161ba71a2ec4f67962fd3d556684461e693"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/02.svg"
     },
     {
       "id": "03",
@@ -55,16 +51,14 @@
       "takeaway": "依赖与整合决定全局解",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/03.svg",
       "pngEdition": {
-        "file": "cards/archived-03-80af33e4904d.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "b7aacad5ee87840e33f9ed983ac3179912978b6019b60e9dccf89c6e5f8fc998",
-        "sourceSha256": "80af33e4904d8be039e2a81632c6fcb9d5b9089b4e56d665e5292c5d156a6b5f",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-03.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "c50ed6bd03b7e2c2b6f1ce9d0a6ee9d9872eefe8e3ab0b2c246e635b78baec4b"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/03.svg"
     },
     {
       "id": "04",
@@ -75,16 +69,14 @@
       "takeaway": "协调成本必须进入决策",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/04.svg",
       "pngEdition": {
-        "file": "cards/archived-04-93bfc4b9534b.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "efd6e036aab403d4eb25e81a1284d94015024ef41a13b23a6ad325cd9fbeba86",
-        "sourceSha256": "93bfc4b9534b827205bb01f6fb120fcde6f78aa71647f844eb5228d384baa2dd",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-04.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "e6d9c1089ee715cc46182013c53d27fa8d980dd88b95ad1ba90e775356c710a5"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/04.svg"
     },
     {
       "id": "05",
@@ -95,16 +87,14 @@
       "takeaway": "共享必要事实，隔离局部认知",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/05.svg",
       "pngEdition": {
-        "file": "cards/archived-05-060200ba16cc.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "74fa9de383cf9cae9c59c7b151b7b0aba759a50e39e1a3965bfc6566eca86fb9",
-        "sourceSha256": "060200ba16cc5d1764416282d9eaa6659591ea979eff064ca403e553570f0d5c",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-05.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "acb2ef94d77b4a7d94d612b74c38749886a2236d92063d0fce620d2fa5ad2605"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/05.svg"
     },
     {
       "id": "06",
@@ -115,16 +105,14 @@
       "takeaway": "给出边界，而非固定全部路径",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/06.svg",
       "pngEdition": {
-        "file": "cards/archived-06-1606eaa70998.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "2f1b35a1da11a900985e61e7a8bca463f913da334c38bbfca0229a4a8e963e5f",
-        "sourceSha256": "1606eaa70998c21572a1e267643aef0bd9844aa7e5560396f7351382208f1565",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-06.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "ee754821f4722a8509281f74a49fc7bc320e912c1a4f6dc0051831e25bd37688"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/06.svg"
     },
     {
       "id": "07",
@@ -135,16 +123,14 @@
       "takeaway": "保留真实净收益",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/07.svg",
       "pngEdition": {
-        "file": "cards/archived-07-4753e9943027.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "66a5d233cd57412542c6b88071c15236e44939438440bde4a47144f0c136ff9d",
-        "sourceSha256": "4753e99430270faf2562ae584981df0ab4617bf512388bd2a124e47148c3d873",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-07.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "c72665f38f1f8aae2cb692d2d85ec1825112b4ee594c1f8ce7120228b5e3cb81"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/07.svg"
     },
     {
       "id": "08",
@@ -155,16 +141,14 @@
       "takeaway": "有限智能，共成整体",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/08.svg",
       "pngEdition": {
-        "file": "cards/archived-08-aec6746fc741.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "dc5adfd0fc8d9a7f9f24209ec6f6dc2422e166b36d829305c2175553621dde54",
-        "sourceSha256": "aec6746fc7413475eba1a1ac13bc31a69279265439c41340f4eb7bac8a3f4d35",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-08.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "31eceac44bd42353146a87a4317bf4eb8f683eec9cb9687b141fec87daf83e69"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/08.svg"
     }
   ]
 }

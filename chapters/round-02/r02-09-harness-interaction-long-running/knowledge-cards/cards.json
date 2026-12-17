@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "chapter": "09",
   "title": "Harness、交互与长时任务",
-  "style": "classroom-visual/09",
-  "contentProvenance": "依据已归档独立 SVG 卡片源原样栅格化；非历史原图恢复，未完成逐张人工视觉验收。",
-  "imageStatus": "png_archived",
+  "style": "design-system/editorial-archive",
+  "contentProvenance": "整章复盘独立 PNG 绘制；第06章实际 PNG 为参照；旧矢量图保留历史",
+  "imageStatus": "editorial_png_pending_visual_review",
   "cards": [
     {
       "id": "01",
@@ -15,16 +15,14 @@
       "takeaway": "以器载智，以制护行",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/01.svg",
       "pngEdition": {
-        "file": "cards/archived-01-d84938d24ff0.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "959014d03274030f8b137e60c6686119159fa166f594150c49c5c5f89813083c",
-        "sourceSha256": "d84938d24ff0cfec3d5c2ba6bf671e1a26fae2e245f28f5593799d4bf24e9b6d",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-01.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "d3af46389c56a99647a4f5dcd93b48e754e8809a756963159e79d4781802f9bf"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/01.svg"
     },
     {
       "id": "02",
@@ -35,16 +33,14 @@
       "takeaway": "统一基础机制，不统一领域求解",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/02.svg",
       "pngEdition": {
-        "file": "cards/archived-02-90b222f5691a.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "7db4d8e917f757679936f051b4cd504f0e8a3245293062db29e5f42167c75058",
-        "sourceSha256": "90b222f5691a36e560bf6232461635541b952768cefaf249163090e2826b0f48",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-02.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "7fa71b46dfa966401391f1c3919a29c9bc7c217ce94d9ba0394a96b2196d6a1a"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/02.svg"
     },
     {
       "id": "03",
@@ -55,16 +51,14 @@
       "takeaway": "行动与反馈连接两侧",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/03.svg",
       "pngEdition": {
-        "file": "cards/archived-03-c788f2922cb3.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "23f63d3c9c7321c014fe2050111a38c2c6b8ea30d9288c6a5f11fbaab04541fe",
-        "sourceSha256": "c788f2922cb3a48e09dd2094c74465763103c68ca85132da735b0ed713edd709",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-03.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "1da26bfbfc4820d78bf5526a70b31ae8b987455f4d4c1082cd15d3e5cad66567"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/03.svg"
     },
     {
       "id": "04",
@@ -75,16 +69,14 @@
       "takeaway": "任务应独立于单次连接",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/04.svg",
       "pngEdition": {
-        "file": "cards/archived-04-93a69d766ec8.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "42ba8fdbee3c09da545d5c38348f175d0d8e4e3d5846fcace37e23c9b0e9575a",
-        "sourceSha256": "93a69d766ec82a790dceaeab152b713f8b2ab7ee3bc63fc68c52994d2587d0a9",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-04.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "723d0f61422e1a30cd48db98730520c031c8ae67a642775b161bd76467063962"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/04.svg"
     },
     {
       "id": "05",
@@ -95,16 +87,14 @@
       "takeaway": "三种机制不可相互替代",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/05.svg",
       "pngEdition": {
-        "file": "cards/archived-05-4d08460ed606.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "f151b9e1a949650979c1a8c4019a3d50b18e3621dd34166fa977c2f21cbfa4ca",
-        "sourceSha256": "4d08460ed606b07f3bef66d795fa1fea088a8091bf830a2a91745bc29f43b71a",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-05.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "84e4b01838ea33c36b02a0d57e79a243d157c66bdf3bdb54fc9eaabdcac3ef88"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/05.svg"
     },
     {
       "id": "06",
@@ -115,16 +105,14 @@
       "takeaway": "授权与恢复协同",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/06.svg",
       "pngEdition": {
-        "file": "cards/archived-06-6770b91ed5eb.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "70f0644d509c5cbae1149c6b12442b474e5b803d75ddfaa8903ba2fb39a57833",
-        "sourceSha256": "6770b91ed5eb19e207e8a018978e382ea61283638fc58e1eae970b5053485b5b",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-06.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "bdd6fde8b11b015fa104085865da4c020cccc32280c04c1fe9267a5356561936"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/06.svg"
     },
     {
       "id": "07",
@@ -135,16 +123,14 @@
       "takeaway": "复用平台能力，按需补齐",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/07.svg",
       "pngEdition": {
-        "file": "cards/archived-07-443a93bc9a34.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "a045887011530ab1cd73aa6943a8ac7ec7658b7d0a2cef4a794f17bfa42e45f9",
-        "sourceSha256": "443a93bc9a345896a17a22454929c3fe291eb374e45fc443765c6975c67dabff",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-07.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "bca166192d8d427b39d40c8eb04e2eb3ce645b2f2bb3c74001ed72e402d697de"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/07.svg"
     },
     {
       "id": "08",
@@ -155,16 +141,14 @@
       "takeaway": "使智能可靠地作用于世界",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/08.svg",
       "pngEdition": {
-        "file": "cards/archived-08-141870a4d4a5.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "2698ae7c536def7c4b83cf23fc1d22d12cdba9d87d28c8e7eb69ffa09afcfdec",
-        "sourceSha256": "141870a4d4a531b0485ed86a588a8352b9dde3058c2453fb8a2fb5a87575744e",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-08.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "efbd333acd46f755c57cad0812459b38d71e684ed501795c8828120c507368be"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/08.svg"
     }
   ]
 }

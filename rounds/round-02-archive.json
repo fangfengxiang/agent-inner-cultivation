@@ -565,75 +565,75 @@
       "cards": [
         {
           "id": "01",
-          "file": "cards/archived-01-d2fb050bec5e.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "5292a0c4307c842b0c6639fd1678970fc52cfafb20d82083d8f6d0968fa1d51f",
-          "sourceSha256": "d2fb050bec5ee1aada114f39eac3cb93eaba577f6a73b5a71fa3f0501a731f1e"
+          "file": "cards/editorial-archive-01.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "22768b8aed3e43f6d3917964bcaea19e0e7796413461ad8828efbeb4ffbbbcaa",
+          "sourceSha256": null
         },
         {
           "id": "02",
-          "file": "cards/archived-02-b9455cd0ce92.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "ae536d08c94a94c6d792b268400b0a594c7a6522ad315a65af08a29e1c67449d",
-          "sourceSha256": "b9455cd0ce92ac4d32eb1584b54d1d7860b5bd1769d37179af6899a0e3358703"
+          "file": "cards/editorial-archive-02.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "d21732bb2bece8dd03b7fc2c6e4d29cbb96a2b52b513c8a6072b0f1b3831bc76",
+          "sourceSha256": null
         },
         {
           "id": "03",
-          "file": "cards/archived-03-7d171ffe8688.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "5e12c35cde996cc4b436c868bc0b0583cf59371737383d93b5696e376bbc2edd",
-          "sourceSha256": "7d171ffe8688bc66d41598a1c82b14026e7ea7911e55a75ea108ed78829084b1"
+          "file": "cards/editorial-archive-03.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "89a4906bdfc509c76e8f295d327237e0b904ce0f267473df951f761026119075",
+          "sourceSha256": null
         },
         {
           "id": "04",
-          "file": "cards/archived-04-554b7f945901.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "17ce1a9a74de3e20b6b4c1aa4b8d10860f815bb679dcdfeec2896b02b1a0ec88",
-          "sourceSha256": "554b7f945901b2c0c0f3621457c14e10ece81d03992485d8fa8ba1577d341b4e"
+          "file": "cards/editorial-archive-04.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "3438e7a886d93fa5d2817276fc1bd30edc8e040321ba62f979af916a3dfa99d2",
+          "sourceSha256": null
         },
         {
           "id": "05",
-          "file": "cards/archived-05-997dd8816995.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "31eb9bc55cdae0ceb155d86f8c77d62ae8263a725e60920a5148f847fd1827e7",
-          "sourceSha256": "997dd8816995dd0045b14a294c4202ebf61b5f678de91fdfdf837fae5e93245e"
+          "file": "cards/editorial-archive-05.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "69c1f9d230a98fb46141f05f059dc5e78abd4ea36bd88f771f9421a97802213c",
+          "sourceSha256": null
         },
         {
           "id": "06",
-          "file": "cards/archived-06-b9924cc1b3e4.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "ed5016640aa0d6f641f94a186cc1b2cb64b57c692e39e3455d5255a7cebbaefd",
-          "sourceSha256": "b9924cc1b3e42e352a9bdb573a0cb88688bf5becd3a5b33ea02dd7c392f902c9"
+          "file": "cards/editorial-archive-06.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "8de0f3b8db560583e9d37acdaa7befa25393c0ab4c0238f127ca92902284c544",
+          "sourceSha256": null
         },
         {
           "id": "07",
-          "file": "cards/archived-07-e009afdb2787.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "de3e955fdacb866a9619f238a6adac85e83df7c7ff37c14f0407f521e6a62668",
-          "sourceSha256": "e009afdb278723a04e95367f2edff6f341ca8c1f6c5a6219cbd5d65fbcefb43f"
+          "file": "cards/editorial-archive-07.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "aa5360d5cfe4b6eb87687e2029f802f1c316d9c08bef4f5ac5a458af60d9de86",
+          "sourceSha256": null
         },
         {
           "id": "08",
-          "file": "cards/archived-08-a25f8d5391a1.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "2a6d872788c53b9c08343ef4dcedfb97403fd09ee0dd9418950cbdb5d06dbb68",
-          "sourceSha256": "a25f8d5391a18d3b081133d153a980c86e3600afb4d61250d636de3bc360ce4f"
+          "file": "cards/editorial-archive-08.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "5a1ef5e09d635e1aa37b912cf9dfc109fc88e8358e37f97cbf6268491698e224",
+          "sourceSha256": null
         },
         {
           "id": "09",
-          "file": "cards/archived-09-a89531f4146b.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "0c0d1f5570889c1e98b6bf959df665fbab4f955fdde3cea7b5f0ad0a566b670f",
-          "sourceSha256": "a89531f4146bd83d5979dbe535637a1e91fca4f14d91527cd6a8f733b9f75bc1"
+          "file": "cards/editorial-archive-09.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "42c3295658d53ce8bfd3293166ac8634813466fad9ecaee1ec558433d0792de3",
+          "sourceSha256": null
         }
       ]
     },
@@ -644,75 +644,75 @@
       "cards": [
         {
           "id": "01",
-          "file": "cards/archived-01-3fec29479483.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "45ca9795c4694e18484b0bf58b17a7a4ff02497fe17834a8f6dbf9de697bb82c",
-          "sourceSha256": "3fec294794832e402e0a36eb477e862239ad4d3af0a61c5fc37ce4b40d8abe70"
+          "file": "cards/editorial-archive-01.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "b32a11915451ab635da1f62bc8576559fd73f8ad6d85a664d131288fff7608e6",
+          "sourceSha256": null
         },
         {
           "id": "02",
-          "file": "cards/archived-02-69f41556a0c0.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "b4746308483c271dd837a2e0081372a44855ce1750c470ebde00910565ac456d",
-          "sourceSha256": "69f41556a0c039758c02489c693ee20f1a3ae4435f29930370672b0f469dd420"
+          "file": "cards/editorial-archive-02.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "4738ad72910e51aaf5b79e7ea13aef372d0b42b7dd781e35d6eda7b4447e2bbb",
+          "sourceSha256": null
         },
         {
           "id": "03",
-          "file": "cards/archived-03-2b1bb8b6a002.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "c12a233ed1407cfe134a46a48419a663c89632d45ab33f88a5578e8f28dc348f",
-          "sourceSha256": "2b1bb8b6a002109d8050510dfd7b385ea678a98d7058327bfd0d83d4f6a35335"
+          "file": "cards/editorial-archive-03.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "11a46ddff2e4f24e7342ffcfcd04e65327c8a7a867f18dfe14ea0c7dd2c68afd",
+          "sourceSha256": null
         },
         {
           "id": "04",
-          "file": "cards/archived-04-95ee6d2aa2fa.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "5b7537f07a8c1f925c0a258a4fb067e564755bb6e2e80bbd668cb8237c3b3247",
-          "sourceSha256": "95ee6d2aa2fa67600fcffb6051d2cdcf870396f1f6c5649e4c5db76ff2d57234"
+          "file": "cards/editorial-archive-04.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "478216bbe655aaa393f6348869d77154874f82cbea4c68a446394727ad50f4f0",
+          "sourceSha256": null
         },
         {
           "id": "05",
-          "file": "cards/archived-05-5dc73e251364.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "c713511301991a52467abb87a94858fe0af0d7f7334935afbbea70710995be4b",
-          "sourceSha256": "5dc73e251364b9cce22bf1d95e6aa4f3b0ab4e835ecf815e89d9a7b189a86ffc"
+          "file": "cards/editorial-archive-05.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "ebbc2c8115ec73ecf5bfe4d115bd2022dbb68f0e8468ece7ff67028a33f77e45",
+          "sourceSha256": null
         },
         {
           "id": "06",
-          "file": "cards/archived-06-ee63c129d36e.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "253f2d20d447495c7f32b22806b73db0d6895d0cb1fd48b3e77c04cfb418cf16",
-          "sourceSha256": "ee63c129d36eed675e929945fa38a1d8c8278701e65f12962948e66ed445910b"
+          "file": "cards/editorial-archive-06.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "af66bf270ca358999df8fa1e6f4af11da5b6458a947c7ecf709a20f125fe6a65",
+          "sourceSha256": null
         },
         {
           "id": "07",
-          "file": "cards/archived-07-a9c5857941b3.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "119fccf5def5d96635fb3c4000427a2c38a5cecc688319d9b8bad54b949cba70",
-          "sourceSha256": "a9c5857941b3ff0d471cd2c4827d133a50003e50cfb707d92f7958c7ccdab8b5"
+          "file": "cards/editorial-archive-07.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "29ad070cd5d9a0198cafe307119ec82da5946774e104f05dbf6b715c18dceeb0",
+          "sourceSha256": null
         },
         {
           "id": "08",
-          "file": "cards/archived-08-a26b04892bf6.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "9716315041f912a281e20b6be8e93e689465576ff124fabdddcea03a28b51df8",
-          "sourceSha256": "a26b04892bf62d1469a6ff6125c7d3024d67fd415f1a7a6817fbc33e6b95dfbb"
+          "file": "cards/editorial-archive-08.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "f7d281a175ee706ebb483a9efbd6dff35eb59071a2353c8d7f28f7d3362cf8a1",
+          "sourceSha256": null
         },
         {
           "id": "09",
-          "file": "cards/archived-09-b40df90ef73a.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "20ede4ea219af7a08a7c2675a78d266ccfca77bab5193db8fb5b681450cc13bf",
-          "sourceSha256": "b40df90ef73abe5123dee50a8ffcd5793acdc8a0c3aa84d7d72e11c6497bd032"
+          "file": "cards/editorial-archive-09.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "2510139542a8175837d812b7feada478b21172eed0c716f0966b8211d9fecd30",
+          "sourceSha256": null
         }
       ]
     },
@@ -723,67 +723,67 @@
       "cards": [
         {
           "id": "01",
-          "file": "cards/archived-01-d84938d24ff0.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "959014d03274030f8b137e60c6686119159fa166f594150c49c5c5f89813083c",
-          "sourceSha256": "d84938d24ff0cfec3d5c2ba6bf671e1a26fae2e245f28f5593799d4bf24e9b6d"
+          "file": "cards/editorial-archive-01.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "d3af46389c56a99647a4f5dcd93b48e754e8809a756963159e79d4781802f9bf",
+          "sourceSha256": null
         },
         {
           "id": "02",
-          "file": "cards/archived-02-90b222f5691a.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "7db4d8e917f757679936f051b4cd504f0e8a3245293062db29e5f42167c75058",
-          "sourceSha256": "90b222f5691a36e560bf6232461635541b952768cefaf249163090e2826b0f48"
+          "file": "cards/editorial-archive-02.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "7fa71b46dfa966401391f1c3919a29c9bc7c217ce94d9ba0394a96b2196d6a1a",
+          "sourceSha256": null
         },
         {
           "id": "03",
-          "file": "cards/archived-03-c788f2922cb3.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "23f63d3c9c7321c014fe2050111a38c2c6b8ea30d9288c6a5f11fbaab04541fe",
-          "sourceSha256": "c788f2922cb3a48e09dd2094c74465763103c68ca85132da735b0ed713edd709"
+          "file": "cards/editorial-archive-03.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "1da26bfbfc4820d78bf5526a70b31ae8b987455f4d4c1082cd15d3e5cad66567",
+          "sourceSha256": null
         },
         {
           "id": "04",
-          "file": "cards/archived-04-93a69d766ec8.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "42ba8fdbee3c09da545d5c38348f175d0d8e4e3d5846fcace37e23c9b0e9575a",
-          "sourceSha256": "93a69d766ec82a790dceaeab152b713f8b2ab7ee3bc63fc68c52994d2587d0a9"
+          "file": "cards/editorial-archive-04.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "723d0f61422e1a30cd48db98730520c031c8ae67a642775b161bd76467063962",
+          "sourceSha256": null
         },
         {
           "id": "05",
-          "file": "cards/archived-05-4d08460ed606.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "f151b9e1a949650979c1a8c4019a3d50b18e3621dd34166fa977c2f21cbfa4ca",
-          "sourceSha256": "4d08460ed606b07f3bef66d795fa1fea088a8091bf830a2a91745bc29f43b71a"
+          "file": "cards/editorial-archive-05.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "84e4b01838ea33c36b02a0d57e79a243d157c66bdf3bdb54fc9eaabdcac3ef88",
+          "sourceSha256": null
         },
         {
           "id": "06",
-          "file": "cards/archived-06-6770b91ed5eb.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "70f0644d509c5cbae1149c6b12442b474e5b803d75ddfaa8903ba2fb39a57833",
-          "sourceSha256": "6770b91ed5eb19e207e8a018978e382ea61283638fc58e1eae970b5053485b5b"
+          "file": "cards/editorial-archive-06.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "bdd6fde8b11b015fa104085865da4c020cccc32280c04c1fe9267a5356561936",
+          "sourceSha256": null
         },
         {
           "id": "07",
-          "file": "cards/archived-07-443a93bc9a34.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "a045887011530ab1cd73aa6943a8ac7ec7658b7d0a2cef4a794f17bfa42e45f9",
-          "sourceSha256": "443a93bc9a345896a17a22454929c3fe291eb374e45fc443765c6975c67dabff"
+          "file": "cards/editorial-archive-07.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "bca166192d8d427b39d40c8eb04e2eb3ce645b2f2bb3c74001ed72e402d697de",
+          "sourceSha256": null
         },
         {
           "id": "08",
-          "file": "cards/archived-08-141870a4d4a5.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "2698ae7c536def7c4b83cf23fc1d22d12cdba9d87d28c8e7eb69ffa09afcfdec",
-          "sourceSha256": "141870a4d4a531b0485ed86a588a8352b9dde3058c2453fb8a2fb5a87575744e"
+          "file": "cards/editorial-archive-08.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "efbd333acd46f755c57cad0812459b38d71e684ed501795c8828120c507368be",
+          "sourceSha256": null
         }
       ]
     },
@@ -794,67 +794,67 @@
       "cards": [
         {
           "id": "01",
-          "file": "cards/archived-01-1ab415f7dd79.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "ad26a3267f3620b9e1bdeef79edb99f261872095c03afba6cb829fb941bf473a",
-          "sourceSha256": "1ab415f7dd790ddf6bd52aa1a4978a2bc9789296c864f006aefb850f03f62485"
+          "file": "cards/editorial-archive-01.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "5f6e9ac78cc8a0cbe86d050e485b088ea162aa880984218362ec2b4794ec77ab",
+          "sourceSha256": null
         },
         {
           "id": "02",
-          "file": "cards/archived-02-a08fc610fa8d.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "78970430c536a338d0273e059343b3ad81c2078436e663571590320c521d52bc",
-          "sourceSha256": "a08fc610fa8df626290a6ceb5e78c54937448eb702448bafb3ac68b51d49fc0f"
+          "file": "cards/editorial-archive-02.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "742b11a8adeb22f8ba8a4d3cb6bd2161ba71a2ec4f67962fd3d556684461e693",
+          "sourceSha256": null
         },
         {
           "id": "03",
-          "file": "cards/archived-03-80af33e4904d.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "b7aacad5ee87840e33f9ed983ac3179912978b6019b60e9dccf89c6e5f8fc998",
-          "sourceSha256": "80af33e4904d8be039e2a81632c6fcb9d5b9089b4e56d665e5292c5d156a6b5f"
+          "file": "cards/editorial-archive-03.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "c50ed6bd03b7e2c2b6f1ce9d0a6ee9d9872eefe8e3ab0b2c246e635b78baec4b",
+          "sourceSha256": null
         },
         {
           "id": "04",
-          "file": "cards/archived-04-93bfc4b9534b.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "efd6e036aab403d4eb25e81a1284d94015024ef41a13b23a6ad325cd9fbeba86",
-          "sourceSha256": "93bfc4b9534b827205bb01f6fb120fcde6f78aa71647f844eb5228d384baa2dd"
+          "file": "cards/editorial-archive-04.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "e6d9c1089ee715cc46182013c53d27fa8d980dd88b95ad1ba90e775356c710a5",
+          "sourceSha256": null
         },
         {
           "id": "05",
-          "file": "cards/archived-05-060200ba16cc.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "74fa9de383cf9cae9c59c7b151b7b0aba759a50e39e1a3965bfc6566eca86fb9",
-          "sourceSha256": "060200ba16cc5d1764416282d9eaa6659591ea979eff064ca403e553570f0d5c"
+          "file": "cards/editorial-archive-05.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "acb2ef94d77b4a7d94d612b74c38749886a2236d92063d0fce620d2fa5ad2605",
+          "sourceSha256": null
         },
         {
           "id": "06",
-          "file": "cards/archived-06-1606eaa70998.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "2f1b35a1da11a900985e61e7a8bca463f913da334c38bbfca0229a4a8e963e5f",
-          "sourceSha256": "1606eaa70998c21572a1e267643aef0bd9844aa7e5560396f7351382208f1565"
+          "file": "cards/editorial-archive-06.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "ee754821f4722a8509281f74a49fc7bc320e912c1a4f6dc0051831e25bd37688",
+          "sourceSha256": null
         },
         {
           "id": "07",
-          "file": "cards/archived-07-4753e9943027.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "66a5d233cd57412542c6b88071c15236e44939438440bde4a47144f0c136ff9d",
-          "sourceSha256": "4753e99430270faf2562ae584981df0ab4617bf512388bd2a124e47148c3d873"
+          "file": "cards/editorial-archive-07.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "c72665f38f1f8aae2cb692d2d85ec1825112b4ee594c1f8ce7120228b5e3cb81",
+          "sourceSha256": null
         },
         {
           "id": "08",
-          "file": "cards/archived-08-aec6746fc741.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "dc5adfd0fc8d9a7f9f24209ec6f6dc2422e166b36d829305c2175553621dde54",
-          "sourceSha256": "aec6746fc7413475eba1a1ac13bc31a69279265439c41340f4eb7bac8a3f4d35"
+          "file": "cards/editorial-archive-08.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "31eceac44bd42353146a87a4317bf4eb8f683eec9cb9687b141fec87daf83e69",
+          "sourceSha256": null
         }
       ]
     },
@@ -865,67 +865,67 @@
       "cards": [
         {
           "id": "01",
-          "file": "cards/archived-01-cf38c7099fc3.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "f5235515d7d92e39ab27143d8b1f824d9a8578e0f117a770fa0a18c051f14e5f",
-          "sourceSha256": "cf38c7099fc36e95adc48da9cae8e1328820f581dd8eaa118b35abd5cf567fb0"
+          "file": "cards/editorial-archive-01.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "d295b185980f76152fb7de07080c246ad58a60b0c24c3b6c20c73db798a32497",
+          "sourceSha256": null
         },
         {
           "id": "02",
-          "file": "cards/archived-02-60c11d8172e1.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "cea5d751eea7ee90cdbe6bd8c9deb028f605139a99bc8d94369ab2a1f084f488",
-          "sourceSha256": "60c11d8172e1fec31af2c65d854578ae74451d155e4647c93c312de5bed2fcb3"
+          "file": "cards/editorial-archive-02.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "269983867a46dd037c93eae3b93bd833ad4955429325be0b94bed5bc558c591a",
+          "sourceSha256": null
         },
         {
           "id": "03",
-          "file": "cards/archived-03-a20324a42952.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "69f4ac02058d316085401b8ca5e308192438d6ab9977ec193a8bb5550d6f7d34",
-          "sourceSha256": "a20324a429524a5ed009a1eb663df3f86a04553a3707ec33f635d0ffff46911b"
+          "file": "cards/editorial-archive-03.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "386ed043a3866ccae2ce345e62498a9fd09cb738d97a91d809e79bcca5a0a42b",
+          "sourceSha256": null
         },
         {
           "id": "04",
-          "file": "cards/archived-04-32a13e27c40a.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "5c47cf869506d82db29edcab3627211cc8757ad5f1634d47abde515ed7e583f4",
-          "sourceSha256": "32a13e27c40aab9f842f436ab6dca6493fe0c110fdae3855ab6de42d1cd327da"
+          "file": "cards/editorial-archive-04.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "190b8d3d7c0093b0d3983c530c6c6ab2e953727606c34ba194ee9e3b80fb43ba",
+          "sourceSha256": null
         },
         {
           "id": "05",
-          "file": "cards/archived-05-9ac478bb70bf.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "aef0f09ca2941225810c86392594b8d583bb03e4124ad5bc9eb61ea619202b57",
-          "sourceSha256": "9ac478bb70bfea9a41ac436f9f4493bc6811194b1631a41ed0469583885bdf90"
+          "file": "cards/editorial-archive-05.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "2ea501ba2e2b60b128d92f65ae13b773571c48127423b32ff5e5165999632443",
+          "sourceSha256": null
         },
         {
           "id": "06",
-          "file": "cards/archived-06-c068228fe60e.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "803445aec570ecc1124615286b77604ea94e7b92b40b8948959dcd35877a38a8",
-          "sourceSha256": "c068228fe60e806d1a60cfc3ddae1da5471c2ed77e718565673f1a377e09518e"
+          "file": "cards/editorial-archive-06.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "9475ba621dae86ac238eeac25d0351a7400e12d5535a5d921113ef6d674baf85",
+          "sourceSha256": null
         },
         {
           "id": "07",
-          "file": "cards/archived-07-e21cc7595c4e.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "da9176c65b3751a2f84e2475b9c87e7a4e53417b25c118d46bf1ec8785145b72",
-          "sourceSha256": "e21cc7595c4ee6cb738cef38117fbbc405b60c8d3efd59f84012d99148b00944"
+          "file": "cards/editorial-archive-07.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "378c1136916fde081e3a05b841652f51793623d4fe5af36136f7d44891cd2780",
+          "sourceSha256": null
         },
         {
           "id": "08",
-          "file": "cards/archived-08-0f123c04b68f.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "d2310298b3bd4a905f3ffd97c9a7c9d56759727d1d0810211dc68e90f3c43251",
-          "sourceSha256": "0f123c04b68f0ecd30f6200e6fb65e99e75bece5bd4707bd0391d5787e0af9e0"
+          "file": "cards/editorial-archive-08.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "44d88ed8a3c61113b85c0697bf623c4ac4a840217803c3f57b37cf8b49789bcd",
+          "sourceSha256": null
         }
       ]
     },
@@ -936,67 +936,67 @@
       "cards": [
         {
           "id": "01",
-          "file": "cards/archived-01-0c9f2dbf76bc.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "37699df24b5ca939f50459f1fcdc900bfaaf49d9a634994ee468846788f38f68",
-          "sourceSha256": "0c9f2dbf76bcc013c9ab3faf3e95a9120d4e7463981a9da950f4e543ec368932"
+          "file": "cards/editorial-archive-01.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "4694cbd001d785c93a888a235da02a7de5c851d4b95839350c9b6e315e55c5ab",
+          "sourceSha256": null
         },
         {
           "id": "02",
-          "file": "cards/archived-02-fec341dea3b3.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "501bde5ef7f7169b23f45577483346749930e24416e848af86e39255145d92b5",
-          "sourceSha256": "fec341dea3b3aedfd6f053026c7d6d7e18004d3b68cbc3299eccf7bd88fac27c"
+          "file": "cards/editorial-archive-02.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "0a663f5849a3339c6c34e70f71c174473e4ef8bb21d5d8c488f02e2a5e60a92c",
+          "sourceSha256": null
         },
         {
           "id": "03",
-          "file": "cards/archived-03-6183e4c2379c.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "bf0fcc79b4e3b0825cce991907dcee100c190d0558a08ef92caad360f3b739a2",
-          "sourceSha256": "6183e4c2379c5516c4f1a3b8192e2cca78713246b4aa7166140d6a2b282533cb"
+          "file": "cards/editorial-archive-03.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "9f079d6b9c7396297938abe41431b24c9a12395f8599d957c7ec51f13c8cc6fa",
+          "sourceSha256": null
         },
         {
           "id": "04",
-          "file": "cards/archived-04-aacb18664b2a.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "df5f8aaa1aba51882c4198bde030eb513af9bb81a6a02ae1d19f1004d96d5a17",
-          "sourceSha256": "aacb18664b2ad85de72c17b57542cd0fc305623af31c955a1a2ad4d2ca78f443"
+          "file": "cards/editorial-archive-04.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "a3db12acea51e359897e80748f6c319db0eb393db171d41d989be2d63033497b",
+          "sourceSha256": null
         },
         {
           "id": "05",
-          "file": "cards/archived-05-76a84a27442b.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "21761e4626f1c2dfdfb76f5a1c1ef8ed81752509ddcdbaef31e456626b929c07",
-          "sourceSha256": "76a84a27442bef8638d034e7f28a4311adb7f3ec773d0014093a461af5752200"
+          "file": "cards/editorial-archive-05.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "88dc3bcb50a7366b545b8d5a1591c781de3a463e27612fc93cd5c76212f6c2d5",
+          "sourceSha256": null
         },
         {
           "id": "06",
-          "file": "cards/archived-06-89d1510914c6.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "00391008f1233b6a0461ea67d7c32037712a1d690bf5a851b264bad3f57de32c",
-          "sourceSha256": "89d1510914c68c46b47a00617d139f620701446734adfbe5c7eea7da728ca3e1"
+          "file": "cards/editorial-archive-06.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "310f9ac488c829aa7b9b383720998bb39c0c1d69aac57c9a8739253ebbd93613",
+          "sourceSha256": null
         },
         {
           "id": "07",
-          "file": "cards/archived-07-80b67cf9ec81.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "b95730df50580b32273924a8108ff4f87dcce8df1b97925bed96fb6ed85300e0",
-          "sourceSha256": "80b67cf9ec81838148b8f47d67fa2320d74588489ec8427a366d14aed5c54c07"
+          "file": "cards/editorial-archive-07.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "82a262be90e19705c6766781e9100ca8820daace51e524f9182640734ecb460d",
+          "sourceSha256": null
         },
         {
           "id": "08",
-          "file": "cards/archived-08-3d94ebca8a21.png",
-          "width": 1056,
-          "height": 1408,
-          "sha256": "297d2a05ed3f545a1c3bf6324ebe48cc963e2b17f27ff66fee49f2446447a5a0",
-          "sourceSha256": "3d94ebca8a21810517841a335ff961b81a712f39920f173c4bd4b1085d9ea71c"
+          "file": "cards/editorial-archive-08.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "2904e9389f4e00032c18bb806fe4544993ae1209dee97ba11eeb4c1eb29ade32",
+          "sourceSha256": null
         }
       ]
     }

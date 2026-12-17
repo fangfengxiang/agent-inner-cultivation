@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "chapter": "11",
   "title": "评估、证据与实验原理",
-  "style": "classroom-visual/09",
-  "contentProvenance": "依据已归档独立 SVG 卡片源原样栅格化；非历史原图恢复，未完成逐张人工视觉验收。",
-  "imageStatus": "png_archived",
+  "style": "design-system/editorial-archive",
+  "contentProvenance": "整章复盘独立 PNG 绘制；第06章实际 PNG 为参照；旧矢量图保留历史",
+  "imageStatus": "editorial_png_pending_visual_review",
   "cards": [
     {
       "id": "01",
@@ -15,16 +15,14 @@
       "takeaway": "评估检验能力假设",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/01.svg",
       "pngEdition": {
-        "file": "cards/archived-01-cf38c7099fc3.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "f5235515d7d92e39ab27143d8b1f824d9a8578e0f117a770fa0a18c051f14e5f",
-        "sourceSha256": "cf38c7099fc36e95adc48da9cae8e1328820f581dd8eaa118b35abd5cf567fb0",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-01.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "d295b185980f76152fb7de07080c246ad58a60b0c24c3b6c20c73db798a32497"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/01.svg"
     },
     {
       "id": "02",
@@ -35,16 +33,14 @@
       "takeaway": "权威结果与关键过程共同验证",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/02.svg",
       "pngEdition": {
-        "file": "cards/archived-02-60c11d8172e1.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "cea5d751eea7ee90cdbe6bd8c9deb028f605139a99bc8d94369ab2a1f084f488",
-        "sourceSha256": "60c11d8172e1fec31af2c65d854578ae74451d155e4647c93c312de5bed2fcb3",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-02.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "269983867a46dd037c93eae3b93bd833ad4955429325be0b94bed5bc558c591a"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/02.svg"
     },
     {
       "id": "03",
@@ -55,16 +51,14 @@
       "takeaway": "客观事实优先于主观判断",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/03.svg",
       "pngEdition": {
-        "file": "cards/archived-03-a20324a42952.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "69f4ac02058d316085401b8ca5e308192438d6ab9977ec193a8bb5550d6f7d34",
-        "sourceSha256": "a20324a429524a5ed009a1eb663df3f86a04553a3707ec33f635d0ffff46911b",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-03.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "386ed043a3866ccae2ce345e62498a9fd09cb738d97a91d809e79bcca5a0a42b"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/03.svg"
     },
     {
       "id": "04",
@@ -75,16 +69,14 @@
       "takeaway": "满分不等于全局能力",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/04.svg",
       "pngEdition": {
-        "file": "cards/archived-04-32a13e27c40a.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "5c47cf869506d82db29edcab3627211cc8757ad5f1634d47abde515ed7e583f4",
-        "sourceSha256": "32a13e27c40aab9f842f436ab6dca6493fe0c110fdae3855ab6de42d1cd327da",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-04.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "190b8d3d7c0093b0d3983c530c6c6ab2e953727606c34ba194ee9e3b80fb43ba"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/04.svg"
     },
     {
       "id": "05",
@@ -95,16 +87,14 @@
       "takeaway": "至少一次成功不同于每次成功",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/05.svg",
       "pngEdition": {
-        "file": "cards/archived-05-9ac478bb70bf.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "aef0f09ca2941225810c86392594b8d583bb03e4124ad5bc9eb61ea619202b57",
-        "sourceSha256": "9ac478bb70bfea9a41ac436f9f4493bc6811194b1631a41ed0469583885bdf90",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-05.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "2ea501ba2e2b60b128d92f65ae13b773571c48127423b32ff5e5165999632443"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/05.svg"
     },
     {
       "id": "06",
@@ -115,16 +105,14 @@
       "takeaway": "控制变量，验证净收益",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/06.svg",
       "pngEdition": {
-        "file": "cards/archived-06-c068228fe60e.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "803445aec570ecc1124615286b77604ea94e7b92b40b8948959dcd35877a38a8",
-        "sourceSha256": "c068228fe60e806d1a60cfc3ddae1da5471c2ed77e718565673f1a377e09518e",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-06.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "9475ba621dae86ac238eeac25d0351a7400e12d5535a5d921113ef6d674baf85"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/06.svg"
     },
     {
       "id": "07",
@@ -135,16 +123,14 @@
       "takeaway": "真实目标与证据驱动研发",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/07.svg",
       "pngEdition": {
-        "file": "cards/archived-07-e21cc7595c4e.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "da9176c65b3751a2f84e2475b9c87e7a4e53417b25c118d46bf1ec8785145b72",
-        "sourceSha256": "e21cc7595c4ee6cb738cef38117fbbc405b60c8d3efd59f84012d99148b00944",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-07.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "378c1136916fde081e3a05b841652f51793623d4fe5af36136f7d44891cd2780"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/07.svg"
     },
     {
       "id": "08",
@@ -155,16 +141,14 @@
       "takeaway": "因证而改，因验而进",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/08.svg",
       "pngEdition": {
-        "file": "cards/archived-08-0f123c04b68f.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "d2310298b3bd4a905f3ffd97c9a7c9d56759727d1d0810211dc68e90f3c43251",
-        "sourceSha256": "0f123c04b68f0ecd30f6200e6fb65e99e75bece5bd4707bd0391d5787e0af9e0",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-08.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "44d88ed8a3c61113b85c0697bf623c4ac4a840217803c3f57b37cf8b49789bcd"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/08.svg"
     }
   ]
 }

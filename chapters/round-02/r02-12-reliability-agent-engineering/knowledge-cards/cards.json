@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "chapter": "12",
   "title": "可靠性与 Agent 工程原理",
-  "style": "classroom-visual/09",
-  "contentProvenance": "依据已归档独立 SVG 卡片源原样栅格化；非历史原图恢复，未完成逐张人工视觉验收。",
-  "imageStatus": "png_archived",
+  "style": "design-system/editorial-archive",
+  "contentProvenance": "整章复盘独立 PNG 绘制；第06章实际 PNG 为参照；旧矢量图保留历史",
+  "imageStatus": "editorial_png_pending_visual_review",
   "cards": [
     {
       "id": "01",
@@ -15,16 +15,14 @@
       "takeaway": "可信智能",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/01.svg",
       "pngEdition": {
-        "file": "cards/archived-01-0c9f2dbf76bc.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "37699df24b5ca939f50459f1fcdc900bfaaf49d9a634994ee468846788f38f68",
-        "sourceSha256": "0c9f2dbf76bcc013c9ab3faf3e95a9120d4e7463981a9da950f4e543ec368932",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-01.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "4694cbd001d785c93a888a235da02a7de5c851d4b95839350c9b6e315e55c5ab"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/01.svg"
     },
     {
       "id": "02",
@@ -35,16 +33,14 @@
       "takeaway": "聪明不等于可靠",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/02.svg",
       "pngEdition": {
-        "file": "cards/archived-02-fec341dea3b3.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "501bde5ef7f7169b23f45577483346749930e24416e848af86e39255145d92b5",
-        "sourceSha256": "fec341dea3b3aedfd6f053026c7d6d7e18004d3b68cbc3299eccf7bd88fac27c",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-02.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "0a663f5849a3339c6c34e70f71c174473e4ef8bb21d5d8c488f02e2a5e60a92c"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/02.svg"
     },
     {
       "id": "03",
@@ -55,16 +51,14 @@
       "takeaway": "限制故障传播",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/03.svg",
       "pngEdition": {
-        "file": "cards/archived-03-6183e4c2379c.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "bf0fcc79b4e3b0825cce991907dcee100c190d0558a08ef92caad360f3b739a2",
-        "sourceSha256": "6183e4c2379c5516c4f1a3b8192e2cca78713246b4aa7166140d6a2b282533cb",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-03.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "9f079d6b9c7396297938abe41431b24c9a12395f8599d957c7ec51f13c8cc6fa"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/03.svg"
     },
     {
       "id": "04",
@@ -75,16 +69,14 @@
       "takeaway": "让工程守住业务边界",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/04.svg",
       "pngEdition": {
-        "file": "cards/archived-04-aacb18664b2a.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "df5f8aaa1aba51882c4198bde030eb513af9bb81a6a02ae1d19f1004d96d5a17",
-        "sourceSha256": "aacb18664b2ad85de72c17b57542cd0fc305623af31c955a1a2ad4d2ca78f443",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-04.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "a3db12acea51e359897e80748f6c319db0eb393db171d41d989be2d63033497b"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/04.svg"
     },
     {
       "id": "05",
@@ -95,16 +87,14 @@
       "takeaway": "风险决定控制强度",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/05.svg",
       "pngEdition": {
-        "file": "cards/archived-05-76a84a27442b.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "21761e4626f1c2dfdfb76f5a1c1ef8ed81752509ddcdbaef31e456626b929c07",
-        "sourceSha256": "76a84a27442bef8638d034e7f28a4311adb7f3ec773d0014093a461af5752200",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-05.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "88dc3bcb50a7366b545b8d5a1591c781de3a463e27612fc93cd5c76212f6c2d5"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/05.svg"
     },
     {
       "id": "06",
@@ -115,16 +105,14 @@
       "takeaway": "局部优秀不等于整体优秀",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/06.svg",
       "pngEdition": {
-        "file": "cards/archived-06-89d1510914c6.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "00391008f1233b6a0461ea67d7c32037712a1d690bf5a851b264bad3f57de32c",
-        "sourceSha256": "89d1510914c68c46b47a00617d139f620701446734adfbe5c7eea7da728ca3e1",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-06.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "310f9ac488c829aa7b9b383720998bb39c0c1d69aac57c9a8739253ebbd93613"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/06.svg"
     },
     {
       "id": "07",
@@ -135,16 +123,14 @@
       "takeaway": "以真实结果验收",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/07.svg",
       "pngEdition": {
-        "file": "cards/archived-07-80b67cf9ec81.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "b95730df50580b32273924a8108ff4f87dcce8df1b97925bed96fb6ed85300e0",
-        "sourceSha256": "80b67cf9ec81838148b8f47d67fa2320d74588489ec8427a366d14aed5c54c07",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-07.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "82a262be90e19705c6766781e9100ca8820daace51e524f9182640734ecb460d"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/07.svg"
     },
     {
       "id": "08",
@@ -155,16 +141,14 @@
       "takeaway": "以证据建立长久之信",
       "image": null,
       "status": "png_rendered",
-      "vectorArtwork": "artwork/08.svg",
       "pngEdition": {
-        "file": "cards/archived-08-3d94ebca8a21.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "297d2a05ed3f545a1c3bf6324ebe48cc963e2b17f27ff66fee49f2446447a5a0",
-        "sourceSha256": "3d94ebca8a21810517841a335ff961b81a712f39920f173c4bd4b1085d9ea71c",
-        "sourceFormat": "svg"
+        "file": "cards/editorial-archive-08.png",
+        "width": 1086,
+        "height": 1448,
+        "sha256": "2904e9389f4e00032c18bb806fe4544993ae1209dee97ba11eeb4c1eb29ade32"
       },
-      "preferredEdition": "archived_svg_raster"
+      "preferredEdition": "editorial_archive",
+      "legacyVectorArtwork": "artwork/08.svg"
     }
   ]
 }
