@@ -11,15 +11,55 @@ concurrency:
   group: pages-${{ github.ref }}
   cancel-in-progress: true
 jobs:
+  archive:
+    # Only an explicitly authorized main-branch archival commit may write PNGs back.
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[archive-study-png]')
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    outputs:
+      commit: ${{ steps.persist.outputs.commit }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Render and verify archived study PNGs
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends librsvg2-bin fonts-noto-cjk
+          node scripts/archive-study-png.mjs --apply
+          node scripts/archive-study-png.mjs
+          npm test
+          node scripts/render-card-png.mjs
+      - name: Persist only study archive assets
+        id: persist
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add chapters/round-02/ rounds/round-02-archive.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Archive verified study card PNGs and inventory"
+            git push origin HEAD:main
+          fi
+          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
   build:
+    needs: archive
+    if: always() && (needs.archive.result == 'success' || needs.archive.result == 'skipped')
     # Playwright 1.56.1 supports this runner's Chromium dependencies.
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.archive.outputs.commit || github.sha }}
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - run: npm test
+      - name: Verify persisted study archive
+        run: node scripts/archive-study-png.mjs
       - name: Render independent knowledge-card PNGs
         run: |
           sudo apt-get update -qq
