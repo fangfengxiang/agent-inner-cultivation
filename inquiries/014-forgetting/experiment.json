@@ -1,0 +1,64 @@
+{
+  "kind": "forgetting",
+  "title": "遗忘实验室 · 认知舍取",
+  "caption": "选择不同记忆，观察遗忘策略为何不同。",
+  "footer": "示例性的治理决策，实际操作仍需遵循授权、风险与保留政策。",
+  "labels": [
+    "记忆情境",
+    "认知舍取原则"
+  ],
+  "fields": [
+    "detail",
+    "reason"
+  ],
+  "lenses": [
+    {
+      "name": "过时业务规则",
+      "detail": "旧利润口径已被正式替换，但仍用于历史审计。",
+      "action": "失效 + 历史归档",
+      "reason": "停止用于当前任务，保留历史适用范围。",
+      "c": "#EDE5D1",
+      "image": "diagrams/15-experiment.svg"
+    },
+    {
+      "name": "重大故障经验",
+      "detail": "极少使用，但保存了重大生产事故的根因及防御原则。",
+      "action": "保留 + 按需提取",
+      "reason": "低频不等于低价值，关键证据不可替代。",
+      "c": "#CCDDC3",
+      "image": "diagrams/15-experiment-2.svg"
+    },
+    {
+      "name": "重复任务记录",
+      "detail": "大量相似记录具有相同机制，且允许进行摘要。",
+      "action": "选择性压缩",
+      "reason": "提取共性，保留必要例外及合法证据引用。",
+      "c": "#D8E5D0",
+      "image": "diagrams/15-experiment-3.svg"
+    },
+    {
+      "name": "错误认知原则",
+      "detail": "原有原则已被反例及独立验证推翻。",
+      "action": "撤回信念 + 依赖修订",
+      "reason": "废弃错误判断，而不是抹去发生错误的历史。",
+      "c": "#EDE5D1",
+      "image": "diagrams/15-experiment-4.svg"
+    },
+    {
+      "name": "熟悉的成功方案",
+      "detail": "历史方案仍然有效，但可能妨碍对替代方案的探索。",
+      "action": "暂时悬置",
+      "reason": "不否定原有知识，暂时解除其对新研究的影响。",
+      "c": "#D8E5D0",
+      "image": "diagrams/15-experiment-5.svg"
+    },
+    {
+      "name": "用户要求删除",
+      "detail": "用户明确要求删除其个人记忆，且不存在必须保留的依据。",
+      "action": "授权删除与派生清理",
+      "reason": "仅降权或屏蔽检索不足以满足实际删除要求。",
+      "c": "#EDE5D1",
+      "image": "diagrams/15-experiment-6.svg"
+    }
+  ]
+}

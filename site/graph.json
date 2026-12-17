@@ -5530,6 +5530,30 @@
       "inquiries": [
         "013-pensieve-reflection"
       ]
+    },
+    {
+      "id": "selective-forgetting",
+      "title": "遗忘与认知自由",
+      "question": "如何有选择地解除过去对当前认知的约束，又保护事实和有效能力？",
+      "nodes": [
+        "memory",
+        "memory-governance",
+        "episodic-memory",
+        "semantic-memory",
+        "context",
+        "knowledge",
+        "reflection",
+        "evolution",
+        "evolution-governance",
+        "evidence",
+        "evaluation",
+        "experiment",
+        "feedback",
+        "belief-state"
+      ],
+      "inquiries": [
+        "014-forgetting"
+      ]
     }
   ],
   "prerequisites": [

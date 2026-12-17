@@ -35,12 +35,12 @@ function inquiryExperiment(chapter){
  const pic=el('img',null,'pensieve-experiment-image'),ctrl=el('div',null,'pensieve-experiment-controls'),result=el('div',null,'pensieve-experiment-result');
  const paper=el('div',null,'pensieve-experiment-paper');paper.append(pic);
  box.append(el('h3',spec.title),el('p',spec.caption,'meta'),paper,ctrl,result);
- const fields=['question','focus','detail','hypothesis','test'];
+ const fields=spec.kind==='forgetting'?['detail','reason']:['question','focus','detail','hypothesis','test'];
  const buttons=spec.lenses.map((lens,i)=>button(lens.name,()=>draw(i),'pensieve-lens'));
  ctrl.append(...buttons);
- function fill(target,lens){for(let j=0;j<fields.length;j++){target.append(el('small',spec.labels[j],'pensieve-experiment-label'));target.append(el(j===0||j===3?'strong':'p',lens[fields[j]]));}}
+ function fill(target,lens){for(let j=0;j<fields.length;j++){target.append(el('small',spec.labels[j],'pensieve-experiment-label'));target.append(el((spec.kind==='forgetting'?j===1:j===0||j===3)?'strong':'p',lens[fields[j]]));}}
  function draw(index){const lens=spec.lenses[index];pic.src=chapter.path+'/'+lens.image;pic.alt=spec.title+' · '+lens.name;buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));result.replaceChildren();fill(result,lens);}
- const print=el('div',null,'pensieve-experiment-print');for(const lens of spec.lenses){const b=el('section');b.append(el('h4',lens.name));const img=el('img');img.src=chapter.path+'/'+lens.image;img.alt=lens.name;b.append(img);fill(b,lens);print.append(b);}box.append(print);draw(0);return box;
+ const print=el('div',null,'pensieve-experiment-print');for(const lens of spec.lenses){const b=el('section');b.append(el('h4',lens.name));const img=el('img');img.src=chapter.path+'/'+lens.image;img.alt=lens.name;b.append(img);fill(b,lens);print.append(b);}box.append(print);if(spec.footer)box.append(el('p',spec.footer,'meta'));draw(0);return box;
 }
 function markdown(src,chapter=null){
  const out=el('div',null,'md'),lines=src.split('\n');let i=0;

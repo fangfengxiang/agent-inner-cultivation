@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "approvalDate": "2026-12-17",
+  "status": "learner-confirmed-locked",
+  "source": "确认合并稿原SVG参数转写；非原客户端二进制导出",
+  "mainDiagrams": 23,
+  "interactiveStates": 6,
+  "files": [
+    {
+      "path": "discussion.md",
+      "gitBlobSha": "99a303af960e2a6bb872d3d0a8154b82d3d32d6d",
+      "bytes": 25120
+    },
+    {
+      "path": "experiment.json",
+      "gitBlobSha": "27390af9897503687ef002ac6f5b3b6ee5b0176a",
+      "bytes": 2299
+    },
+    {
+      "path": "diagrams/01-cover.svg",
+      "gitBlobSha": "18f50c74997da5a7ab9e45fbf36cb721e89e98e4",
+      "bytes": 2264
+    },
+    {
+      "path": "diagrams/02-persistence-transience.svg",
+      "gitBlobSha": "e3c6aa53d1f876a9e1ca8374dd8196b1937c1d89",
+      "bytes": 1943
+    },
+    {
+      "path": "diagrams/03-active-forgetting.svg",
+      "gitBlobSha": "0f7e7b5ac6fe2c8d5e1d8f8673475e694b60775e",
+      "bytes": 2378
+    },
+    {
+      "path": "diagrams/04-einstellung.svg",
+      "gitBlobSha": "e465c1a1c78e69a988119f1f987f21316d3a1e0b",
+      "bytes": 3029
+    },
+    {
+      "path": "diagrams/05-success-paradox.svg",
+      "gitBlobSha": "b0853d22d9423dbadc2280fc94f1365ad0d490f5",
+      "bytes": 1610
+    },
+    {
+      "path": "diagrams/06-relearning.svg",
+      "gitBlobSha": "0f15c28fcb4a164ef05518e19304e680f9d16c35",
+      "bytes": 2374
+    },
+    {
+      "path": "diagrams/07-bracketing.svg",
+      "gitBlobSha": "51923e36b23e9f511fc6a18e32fe803e1d3f8121",
+      "bytes": 2192
+    },
+    {
+      "path": "diagrams/08-abstraction.svg",
+      "gitBlobSha": "2a8e5d24ab9021888b7ed9fbc64e4a753e94d48b",
+      "bytes": 4055
+    },
+    {
+      "path": "diagrams/09-selection-gates.svg",
+      "gitBlobSha": "f6bc20956549f3b326dcf4d4c297e2090a6460f5",
+      "bytes": 2024
+    },
+    {
+      "path": "diagrams/10-belief-revision.svg",
+      "gitBlobSha": "24be948afec521ba3ebbca53e55db64869fb69b3",
+      "bytes": 2449
+    },
+    {
+      "path": "diagrams/11-retain-lessons.svg",
+      "gitBlobSha": "75e6adce6cac932670a0dfbfd7679d1c9cde2811",
+      "bytes": 1842
+    },
+    {
+      "path": "diagrams/12-three-levels.svg",
+      "gitBlobSha": "8391bf2f01f5910a9d96148aa855a6f27ef1c1d7",
+      "bytes": 1329
+    },
+    {
+      "path": "diagrams/13-seven-mechanisms.svg",
+      "gitBlobSha": "9612c45dccddd942190dd9df3db00e08c597fbe6",
+      "bytes": 3944
+    },
+    {
+      "path": "diagrams/14-memory-value.svg",
+      "gitBlobSha": "38de89d2e2ae3357fc17aa0bdef77b02c28f2711",
+      "bytes": 2061
+    },
+    {
+      "path": "diagrams/15-experiment-2.svg",
+      "gitBlobSha": "37aaf8409be26f10be92f18486b1bcf8e6960595",
+      "bytes": 923
+    },
+    {
+      "path": "diagrams/15-experiment-3.svg",
+      "gitBlobSha": "0d7c3070564be50bf25943619c93c61d607f293e",
+      "bytes": 917
+    },
+    {
+      "path": "diagrams/15-experiment-4.svg",
+      "gitBlobSha": "866840891bf1f5d33f3950632c49995cb47d7283",
+      "bytes": 929
+    },
+    {
+      "path": "diagrams/15-experiment-5.svg",
+      "gitBlobSha": "dd3163c31d69a1ac748575cffbd74dbea2824f49",
+      "bytes": 917
+    },
+    {
+      "path": "diagrams/15-experiment-6.svg",
+      "gitBlobSha": "03c2948152b09caa54ae2c6872093a71417380cb",
+      "bytes": 929
+    },
+    {
+      "path": "diagrams/15-experiment.svg",
+      "gitBlobSha": "570874cb1f78c424d4d1999288a3357164439bce",
+      "bytes": 923
+    },
+    {
+      "path": "diagrams/16-temporal-validity.svg",
+      "gitBlobSha": "5b7a0c99b559e47fe8edd5536f03f4ba63d1ad63",
+      "bytes": 1938
+    },
+    {
+      "path": "diagrams/17-dependency-invalidation.svg",
+      "gitBlobSha": "0de7466324d841371606607a64d6cd714083f1f5",
+      "bytes": 1941
+    },
+    {
+      "path": "diagrams/18-stability-plasticity.svg",
+      "gitBlobSha": "17e2e553a89b85334acac4e34f3208d37ff9ae73",
+      "bytes": 1595
+    },
+    {
+      "path": "diagrams/19-evaluation.svg",
+      "gitBlobSha": "d26d1c69894e1cb5626950f8e9d3946460631f2b",
+      "bytes": 2728
+    },
+    {
+      "path": "diagrams/20-philosophy.svg",
+      "gitBlobSha": "46127d786e6f978e643eba62a7260178098c8cf5",
+      "bytes": 2417
+    },
+    {
+      "path": "diagrams/21-cognitive-freedom.svg",
+      "gitBlobSha": "75fe28481485db8883ceb94fe9339d75881ba322",
+      "bytes": 2122
+    },
+    {
+      "path": "diagrams/22-five-realms.svg",
+      "gitBlobSha": "73fecbc093c5e644884e2a7f242f1bcd82c7c8a6",
+      "bytes": 1572
+    },
+    {
+      "path": "diagrams/23-principles.svg",
+      "gitBlobSha": "a177a5de8fa3c1648764cc4901c22c4ef22d8e7a",
+      "bytes": 1677
+    }
+  ]
+}

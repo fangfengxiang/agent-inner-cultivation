@@ -171,3 +171,5 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [问道012 · 做梦之道](inquiries/012-dreaming-learning/discussion.md)：离线学习与认知演化。
 
 - [问道013 · 冥想之道](inquiries/013-pensieve-reflection/discussion.md)：记忆的再认识与认知创造。
+
+- [问道014 · 遗忘之道](inquiries/014-forgetting/discussion.md)：认知的舍取与智能的自由。

@@ -28,9 +28,13 @@
 
 - [011 · 知识工程：从知识检索到知识演化](011-knowledge-engineering-evolution/discussion.md)：知识分层、LLM Wiki、RAG、图谱、知识计算时机及可信演化；[关联实践003](../practices/003-business-cognition-wiki/practice.md)。
 
-- [012 · 做梦之道：智能的离线学习与认知演化](012-dreaming-learning/discussion.md)：脑科学重放、快慢学习、SkillOpt-Sleep、验证门控与双循环；013冥想、014遗忘、015记忆工程为后续独立专题规划，未提前发布。
+- [012 · 做梦之道：智能的离线学习与认知演化](012-dreaming-learning/discussion.md)：脑科学重放、快慢学习、SkillOpt-Sleep、验证门控与双循环。
 
 - [013 · 冥想之道——记忆的再认识与认知创造](013-pensieve-reflection/discussion.md)：认知透镜、开放式冥想空间、多维探索与认识论边界；学习者确认图文锁定。
+
+- [014 · 遗忘之道——认知的舍取与智能的自由](014-forgetting/discussion.md)：适应性遗忘、认知定势、重新学习、悬置、信念修正与七机制；学习者确认合并稿。
+
+015 · 记忆工程：会通方向已明确，[研究备忘](../research-notes/015-memory-synthesis.md)，尚未发布正式专题。
 
 具体平台、产品配置、业务实现、存储表结构与实施计划归入独立[实践模块](../practices/README.md)，问道仅保留论证必要的抽象案例与关联入口。
 
