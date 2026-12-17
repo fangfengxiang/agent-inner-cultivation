@@ -168,7 +168,7 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 
 - [研习篇第十二章 · 可靠性与 Agent 工程原理](chapters/round-02/r02-12-reliability-agent-engineering/lesson.md)：终章已授课，题目待答。
 
-- [问道012 · 做梦之道](inquiries/012-dreaming-learning/discussion.md)：离线学习与认知演化。
+- [问道012 · 做梦之道](inquiries/012-dreaming-learning/discussion.md)：脑科学重放、经验学习、真实公开实验、验证门控与认知演化。
 
 - [问道013 · 冥想之道](inquiries/013-pensieve-reflection/discussion.md)：记忆的再认识与认知创造。
 

@@ -28,7 +28,7 @@
 
 - [011 · 知识工程：从知识检索到知识演化](011-knowledge-engineering-evolution/discussion.md)：知识分层、LLM Wiki、RAG、图谱、知识计算时机及可信演化；[关联实践003](../practices/003-business-cognition-wiki/practice.md)。
 
-- [012 · 做梦之道：智能的离线学习与认知演化](012-dreaming-learning/discussion.md)：脑科学重放、快慢学习、SkillOpt-Sleep、验证门控与双循环。
+- [012 · 做梦之道——智能的离线学习与认知演化](012-dreaming-learning/discussion.md)：脑科学重放、快慢学习、SkillOpt-Sleep、公开实验曲线、三类离线认知路线、认知投资与双循环；深化研究稿。
 
 - [013 · 冥想之道——记忆的再认识与认知创造](013-pensieve-reflection/discussion.md)：认知透镜、开放式冥想空间、多维探索与认识论边界；学习者确认图文锁定。
 

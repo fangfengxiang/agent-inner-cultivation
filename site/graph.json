@@ -5486,8 +5486,8 @@
     },
     {
       "id": "dreaming-learning",
-      "title": "做梦与离线认知学习",
-      "question": "经历如何经重放、抽象和独立验证转化为未来求解能力？",
+      "title": "做梦与离线认知演化",
+      "question": "经历如何通过离线重放、联想、变体、抽象与独立验证，转化为未来求解能力，并避免认知退化？",
       "nodes": [
         "memory",
         "episodic-memory",
