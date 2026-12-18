@@ -251,6 +251,64 @@ function inquiryView(id){
  const item=(data.inquiries||[]).find(x=>x.id===id);if(!item){root.append(notice('问题档案不存在。'),link('返回问道','#principles/inquiries','btn'));return}
  const body=markdown(item.body,item);root.append(hero(item.title,item.date+' · '+item.stage),bar(pdfButton(item,body),link('返回问道','#principles/inquiries'),link('阅读 Markdown 原文',item.path+'/discussion.md'),...item.chapters.map(id=>link(chapter(id).title,'#chapter/'+id))),append(panel('问题与完整讨论'),body));
 }
+
+const studySource='https://github.com/andrewyng/openworker/blob/5cc16c23c8dd9f196f26d341b825fac956fc9e7a/';
+const studyModules=[
+ ['01','系统全景','从应用接入到 Rust 引擎：产品体验与运行机制如何分离？','harness/README.md'],
+ ['02','最小 Agent','从 Harness、Agent、Session 到 Run 的公开契约。','harness/typescript-sdk/README.md'],
+ ['03','执行之心','沿运行入口追踪循环、停止条件与反馈。','harness/runtime/src/runtime.rs'],
+ ['04','模型之桥','不同模型协议如何适配为内部执行契约？','harness/runtime/src/provider_adapters.rs'],
+ ['05','行动之手','工具调用、参数、执行与观察如何衔接？','harness/runtime/src/execution.rs'],
+ ['06','上下文之流','长会话如何裁剪、压缩与保留信息？','harness/runtime/src/compaction.rs'],
+ ['07','状态与记忆','会话恢复与跨会话记忆的区别。','harness/runtime/src/memory.rs'],
+ ['08','信任与边界','审批、权限、沙箱的职责与局限。','harness/runtime/src/permissions.rs'],
+ ['09','分工与协作','子 Agent、团队通信及任务委派。','harness/runtime/src/agent_team.rs'],
+ ['10','可靠性工程','预算、取消、失败与恢复的真实语义。','harness/runtime/src/budget.rs'],
+ ['11','运行与观测','追踪、部署及运行时证据。','harness/runtime/src/runtime_observers.rs'],
+ ['12','架构重建','比较设计取舍，独立重建最小 Harness。','harness/runtime/README.md']
+];
+function studyLink(label,path){const a=link(label,studySource+path,'btn secondary');a.target='_blank';a.rel='noopener noreferrer';return a}
+function studyArchitecture(){
+ const figure=el('figure',null,'study-architecture'),layers=[
+ ['业务应用','UI · 认证 · 会话归属 · 模型及工具策略'],
+ ['接入契约','TypeScript SDK（子进程） / Rust SDK（进程内）'],
+ ['Rust Harness','模型调用 · Agent Loop · 审批 · 持久化会话'],
+ ['执行边界','云端 / 本地模型 · 应用回调工具 · 可配置 OpenShell 隔离']
+ ];
+ layers.forEach((x,i)=>{if(i)figure.append(el('div','↓','study-arrow'));figure.append(append(el('div',null,'study-layer'+(i===2?' study-core':'')),el('strong',x[0]),el('span',x[1])))});figure.append(el('figcaption','依据固定版本官方 README 绘制的逻辑架构；不是 crate 依赖图。应用回调保有应用自身权限。'));return figure;
+}
+function studyFlow(){
+ const p=panel('一次任务的三种观察方式');p.classList.add('study-flow');
+ const paths={
+  '业务流':[['提出目标','整理示例文件，移动前需确认'],['扫描与分类','取得目录信息，拟定整理方案'],['确认与执行','用户批准后实施移动'],['验证交付','核对结果与失败项']],
+  '数据流':[['输入消息','用户目标、约束与历史'],['模型上下文','指令、工具定义与观察结果'],['行动与观察','结构化参数、工具结果或错误'],['状态与输出','更新会话，并形成结果']],
+  '控制流':[['发起 Run','由应用发起执行'],['模型建议行动','模型输出工具调用建议'],['策略判断','允许、等待批准或拒绝'],['执行与反馈','执行获准行动并回到循环']]
+ };
+ let mode='业务流',step=0;const tabbar=bar(),track=el('div',null,'study-track'),detail=el('p',null,'study-detail'),controls=bar(),note=el('p','教学模拟：非 OpenWorker 运行日志，未调用真实模型或文件系统。','meta');
+ const tabs=Object.keys(paths).map(n=>button(n,()=>{mode=n;step=0;draw()},'secondary'));
+ tabbar.append(...tabs);const prev=button('上一步',()=>{step--;draw()},'secondary'),next=button('下一步',()=>{step++;draw()}),reset=button('重置',()=>{step=0;draw()},'secondary');controls.append(prev,next,reset);
+ function draw(){const steps=paths[mode];tabs.forEach((b,i)=>b.setAttribute('aria-pressed',String(Object.keys(paths)[i]===mode)));track.replaceChildren();steps.forEach((x,i)=>{const b=button(String(i+1).padStart(2,'0')+' · '+x[0],()=>{step=i;draw()},'study-step');b.setAttribute('aria-current',i===step?'step':'false');track.append(b)});detail.textContent=steps[step][1];prev.disabled=step===0;next.disabled=step===steps.length-1}
+ p.append(tabbar,track,detail,controls,note);draw();return p;
+}
+function engineeringStudyView(id){
+ if(!id){root.append(hero('工程研读','以源码为经，以原理为纬。从真实系统中习得工程之道。'));const card=el('article',null,'panel study-cover');const intro=append(el('div'),el('small','研读 001 · 架构与原理'),el('h2','解剖一个 Agent'),el('h3','OpenWorker Harness'),el('p','从一个模型调用出发，循着源码、数据流与控制流，理解完整的 Agent 运行体系。'),bar(...['架构','关键代码','运行流','实验'].map(x=>el('span',x,'tag'))),bar(link('进入专题','#engineering-studies/openworker','btn'),studyLink('原始仓库 · SDK','harness/README.md')));card.append(intro,studyArchitecture());root.append(card,el('p','独立跨篇研读，不计入正式课程进度。首个专题正在建设，已核对资料与待研读内容分开呈现。','meta'));return}
+ if(id!=='openworker'){root.append(notice('研读专题不存在。'),link('返回工程研读','#engineering-studies'));return}
+ root.append(hero('解剖一个 Agent','OpenWorker Harness · 从执行循环到完整运行体系'),bar(link('返回工程研读','#engineering-studies'),studyLink('固定版本 SDK 文档','harness/README.md'),link('吴恩达官方课程','https://www.deeplearning.ai/courses/agent-harness-engineering')));
+ const layout=el('div',null,'study-workspace'),side=el('aside',null,'panel study-sidebar'),body=el('div',null,'study-body');
+ side.append(el('h2','研读目录'));studyModules.forEach((m,i)=>{const a=link(m[0]+' · '+m[1],'#engineering-studies/openworker/'+m[0],'study-chapter');a.setAttribute('aria-current',String(i===0));side.append(a)});layout.append(side,body);root.append(layout);
+ const selected=location.hash.split('/')[2]||'01',m=studyModules.find(x=>x[0]===selected)||studyModules[0];
+ [...side.querySelectorAll('a')].forEach((a,i)=>a.setAttribute('aria-current',String(studyModules[i][0]===m[0])));
+ body.append(append(panel(m[0]+' · '+m[1]),el('p',m[2]),el('p','源码基线：5cc16c23c8dd9f196f26d341b825fac956fc9e7a','meta'),bar(studyLink('打开原始资料 / 源码',m[3]))));
+ if(m[0]==='01'||m[0]==='02'){
+ body.append(append(panel('系统架构'),studyArchitecture()));
+ const code=el('code',"const session = await agent.newSession();\nconst result = await session.run('Suggest three names for a file-organizing app.');\nif (result.status !== 'completed') throw new Error(\x60Run ended: \x24{result.status}\x60);\nconsole.log(result.finalOutput);");
+ body.append(append(panel('关键代码 · SDK 执行入口'),el('p','官方 README 中的 TypeScript 示例节选：前置 Harness 和 Agent 初始化从略。这里展示公开接口，并非 Rust 内部循环。'),append(el('pre',null,'study-code'),code),bar(studyLink('查看原始示例','harness/README.md')),el('p','观察点：Session 是交互载体；run 返回执行结果，调用者必须检查状态。下一步需要沿 SDK 和运行时源码追踪。','meta')),studyFlow());
+ }else{
+ body.append(append(panel('本章研究问题'),el('p',m[2]),el('p','本章尚未完成源码调用链分析及实验验证。当前仅提供已定位的源码入口，不冒充正式研读结论。','meta'),bar(studyLink('从源码开始研读',m[3]))));
+ }
+ const p=panel('证据与进度');p.append(el('p','已核对：官方 SDK README、Rust 与 TypeScript 接入方式及仓库目录。待完成：课程完整视频/字幕、逐函数调用链、实际运行追踪、故障及消融实验。'),el('p','后续每章区分源码事实、教学模型、实际实验与架构推演，避免将概念示意当成真实实现。','meta'));body.append(p);
+}
+
 function render(){
  const [view='home',id]=location.hash.slice(1).split('/');root.replaceChildren();
  const scoped=['home','chapter','cards','quiz','review','summary','settings','mistakes','round-doc'].includes(view);
@@ -258,7 +316,7 @@ function render(){
  const c=resolved.chapter;
  const navView=view==='settings'?'quiz':view==='chapter'||view==='review'||view==='summary'||view==='round-doc'||view==='reading-library'||view==='course-design'?'home':view==='knowledge'||view==='inquiry'?'principles':view||'home';
  document.querySelectorAll('nav a').forEach(a=>{const key=a.dataset.view||a.getAttribute('href').slice(1).split('/')[0];a.dataset.view=key;a.href=['home','cards','quiz','mistakes'].includes(key)?roundRoute(key,activeRound):'#'+key;if(key===navView)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
- if(view==='graph')graphView(id,location.hash.slice(1).split('/')[2]);else if(view==='principles'||view==='knowledge')principlesView(id);else if(view==='inquiry')inquiryView(id);else if(view==='practice')practiceView(id);else if(view==='round-doc')roundDocView();else if(view==='reading-library')readingLibraryView();else if(view==='extended-reading')extendedReadingView();else if(view==='course-design')courseDesignView();else if(view==='mistakes')mistakes();else if(['cards','chapter','quiz','review','summary','settings'].includes(view)){
+ if(view==='graph')graphView(id,location.hash.slice(1).split('/')[2]);else if(view==='principles'||view==='knowledge')principlesView(id);else if(view==='inquiry')inquiryView(id);else if(view==='practice')practiceView(id);else if(view==='engineering-studies')engineeringStudyView(id);else if(view==='round-doc')roundDocView();else if(view==='reading-library')readingLibraryView();else if(view==='extended-reading')extendedReadingView();else if(view==='course-design')courseDesignView();else if(view==='mistakes')mistakes();else if(['cards','chapter','quiz','review','summary','settings'].includes(view)){
   if(!c){root.append(hero(roundLabel(activeRound),'本篇学习资源'));if(id&&!parseRound(id))root.append(notice('指定章节不存在。'));emptyRound(view)}
   else if(view==='cards')cardsView(c);else if(view==='chapter')cardsView(c,true);else if(view==='quiz')quizView(c);else if(view==='review')reviewView(c);else if(view==='summary')summaryView(c);else settingsView(c);
  }else home();
