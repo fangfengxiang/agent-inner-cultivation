@@ -3,8 +3,8 @@
   "chapter": "03",
   "title": "目标、价值与自主性",
   "style": "研习篇第09章课堂视觉基准；独立竖版书卷风",
-  "contentProvenance": "整章复盘后独立策展，非课堂缩印",
-  "imageStatus": "vector_draft_pending_png_and_visual_review",
+  "contentProvenance": "依据已归档独立 SVG 卡片源原样栅格化；非历史原图恢复，未完成逐张人工视觉验收。",
+  "imageStatus": "png_archived",
   "cards": [
     {
       "id": "01",
@@ -14,8 +14,17 @@
       "diagram": "本章全局",
       "takeaway": "智有所归，方成其用。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/01.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/01.svg",
+      "pngEdition": {
+        "file": "cards/archived-01-ac414c8470ea.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "763927f2e8dd887701526cb9db4fb4f475b81bd8d45d43c8e507c22eec83e33c",
+        "sourceSha256": "ac414c8470eaa243d70d083396a1f7d52123dcea96199d7293571887ce25183c",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "02",
@@ -25,8 +34,17 @@
       "diagram": "五层目标与手段",
       "takeaway": "不以局部成功代替真实交付。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/02.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/02.svg",
+      "pngEdition": {
+        "file": "cards/archived-02-4ef03e84b32f.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "deb28c67e62686d61617bcdfaccca5b63eef6ee48f2e33f9a93bd63f6a8c494c",
+        "sourceSha256": "4ef03e84b32f9d4c57218622fd223c89fe50c8832538060974fd8654869760d1",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "03",
@@ -36,8 +54,17 @@
       "diagram": "代理与真实价值曲线",
       "takeaway": "指标最优未必价值最优。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/03.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/03.svg",
+      "pngEdition": {
+        "file": "cards/archived-03-fd1e8979df8f.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "573b2aef3f3278e7a0a8d75135e5a25ce0c4122c9001ffd54b701f2221c498d2",
+        "sourceSha256": "fd1e8979df8f312b4d6a6c16b244dad650174429f97840e55cf3a51ed0f48654",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "04",
@@ -47,8 +74,17 @@
       "diagram": "两种错位机制",
       "takeaway": "用新情境检验真实目标。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/04.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/04.svg",
+      "pngEdition": {
+        "file": "cards/archived-04-d77d3fef0345.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "1b7f0133a1b9046fb32ea80ead0886594a84323f8e23b2b2b77e7f6b33df5efd",
+        "sourceSha256": "d77d3fef03450c274ee586402c1a786fccbfe8a3b1da38ce2a99210f0614db65",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "05",
@@ -58,8 +94,17 @@
       "diagram": "候选偏好与确认",
       "takeaway": "自主智能懂得何时需要人。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/05.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/05.svg",
+      "pngEdition": {
+        "file": "cards/archived-05-bbc846228eb5.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "b11ca7cd0522e1524d107233e4fad64a82fa7e9bdfee9e0f6b254088a6c0a8ee",
+        "sourceSha256": "bbc846228eb5b5ec2ebbac35b2d85309dbdff55e34ecfc36d256442582c000c0",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "06",
@@ -69,8 +114,17 @@
       "diagram": "自主性和授权矩阵",
       "takeaway": "求解自由不等于执行权限。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/06.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/06.svg",
+      "pngEdition": {
+        "file": "cards/archived-06-4cdc7dd7e986.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "426dae802978a605dd9767d592ad4ffc25bca90206d4f5c5a18bf442e34bb82b",
+        "sourceSha256": "4cdc7dd7e9863f7511c06201181adfccf8a0a5cb9d4bf8a7fd802c8032c4a17d",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "07",
@@ -80,8 +134,17 @@
       "diagram": "目标契约与独立角色",
       "takeaway": "执行者不可自行定义成功。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/07.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/07.svg",
+      "pngEdition": {
+        "file": "cards/archived-07-fa6516589f00.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "37f28088fe9f93d57b0b4c872203c027b1c1ab0095c29aa8041efb81d93ead60",
+        "sourceSha256": "fa6516589f009f1f66c2bd1b1b02730dcb95d863fc0878dfdf8776e4355d933a",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "08",
@@ -91,8 +154,17 @@
       "diagram": "七项目标治理原则",
       "takeaway": "智有所归，方成其用。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/08.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/08.svg",
+      "pngEdition": {
+        "file": "cards/archived-08-321b1321c38f.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "d3043d0e1d62947276d7d6fce826b605232375c0d4038aab4f5638c221edcbd7",
+        "sourceSha256": "321b1321c38f73761e2e5c69bc221720dedd47f6a54af35d1b1efe252fbb443b",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     }
   ]
 }

@@ -3,8 +3,8 @@
   "chapter": "02",
   "title": "世界、语言与认知",
   "style": "研习篇第09章课堂视觉基准；独立竖版书卷风",
-  "contentProvenance": "整章复盘后独立策展，非课堂缩印",
-  "imageStatus": "vector_draft_pending_png_and_visual_review",
+  "contentProvenance": "依据已归档独立 SVG 卡片源原样栅格化；非历史原图恢复，未完成逐张人工视觉验收。",
+  "imageStatus": "png_archived",
   "cards": [
     {
       "id": "01",
@@ -14,8 +14,17 @@
       "diagram": "本章全局",
       "takeaway": "以世界为师，以求真为道。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/01.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/01.svg",
+      "pngEdition": {
+        "file": "cards/archived-01-49f7495fa3f3.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "859a93d577911bc9a2bae7c86739b027206bd172d8b10539bc51c9753d00acd7",
+        "sourceSha256": "49f7495fa3f30ba979b5a9ae1c3a67934d53cc7ac41eee3284097f8827fe3966",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "02",
@@ -25,8 +34,17 @@
       "diagram": "事件与四种命题",
       "takeaway": "真值属于具有明确条件的命题。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/02.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/02.svg",
+      "pngEdition": {
+        "file": "cards/archived-02-c8f528483b61.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "11bb0936ad1f1481f3163b4a6bfc50392e260819332d29c10d0c1c869e639629",
+        "sourceSha256": "c8f528483b6152ad5363977d1595b54682b568d4e55a69d0e7a4b2b13dc16d35",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "03",
@@ -36,8 +54,17 @@
       "diagram": "事件与制度共同确定业务含义",
       "takeaway": "观察不能单独决定制度权威。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/03.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/03.svg",
+      "pngEdition": {
+        "file": "cards/archived-03-8b8a0065c201.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "1eff6a8fe0981e49971c2635344eaf56add6c633e1533200af57dbae003ceb68",
+        "sourceSha256": "8b8a0065c2010d024c252af6f8202f766a03ec7883cfb5c88ee470ce3684a760",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "04",
@@ -47,8 +74,17 @@
       "diagram": "实现背后的存在假设",
       "takeaway": "为尚未确定的世界保留表达空间。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/04.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/04.svg",
+      "pngEdition": {
+        "file": "cards/archived-04-cc9bae49c399.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "bf28b37f73ad0c6779ed3f3c3a65916a70340b0845a60a0eb63f60915733d2c1",
+        "sourceSha256": "cc9bae49c3997a762104631afcce00a7cfe9b53756f2bef65859a83be42f539b",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "05",
@@ -58,8 +94,17 @@
       "diagram": "多对一表示造成信息损失",
       "takeaway": "信息无法凭空恢复。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/05.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/05.svg",
+      "pngEdition": {
+        "file": "cards/archived-05-fe9c0362974e.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "8b9c2f491fd54a6712532f63942d0f0a6c44ab223b591d9b38148f0b8bc96931",
+        "sourceSha256": "fe9c0362974ef2786ee42dbce5499f2bb117878bf9a262c22a694cc2248afa38",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "06",
@@ -69,8 +114,17 @@
       "diagram": "两个结构因果模型",
       "takeaway": "寻找区分竞争性解释的证据。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/06.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/06.svg",
+      "pngEdition": {
+        "file": "cards/archived-06-1e9045692163.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "4db71e18caccf40da6d55bafef13e2715ef4a8ef4f2e25a93c172c3ad783688d",
+        "sourceSha256": "1e90456921635512d537868c57b87e53044d20d762099f324c626241c7669326",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "07",
@@ -80,8 +134,17 @@
       "diagram": "求知循环",
       "takeaway": "以行求知，以知导行。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/07.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/07.svg",
+      "pngEdition": {
+        "file": "cards/archived-07-a2ac8bb15a21.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "9056430b736e0fd36461a1f1d13f162df1eadd8cca080e8a1692e76b92634f6d",
+        "sourceSha256": "a2ac8bb15a2157dc3fa01ad4837ff0986ed07512a69d62654e43e765907856e9",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "08",
@@ -91,8 +154,17 @@
       "diagram": "七项认识原则",
       "takeaway": "以世界为师，以求真为道。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/08.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/08.svg",
+      "pngEdition": {
+        "file": "cards/archived-08-044f8e92ee4f.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "d3a524b8c0b53855f916289add4abd2e70fb187bbcfd09b7a2903ea56c5adaaf",
+        "sourceSha256": "044f8e92ee4fb67783105e586a18ff2e7a930a5893baec0bf79042c2d8de75ce",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     }
   ]
 }

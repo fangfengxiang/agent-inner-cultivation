@@ -3,8 +3,8 @@
   "chapter": "01",
   "title": "智能的本质与系统边界",
   "style": "classroom-visual 2026-12-16；独立书卷风策展",
-  "contentProvenance": "整章复盘后独立设计，SVG 为站点展示稿，非正式 PNG",
-  "imageStatus": "vector_draft_pending_png_and_visual_review",
+  "contentProvenance": "依据已归档独立 SVG 卡片源原样栅格化；非历史原图恢复，未完成逐张人工视觉验收。",
+  "imageStatus": "png_archived",
   "cards": [
     {
       "id": "01",
@@ -14,8 +14,17 @@
       "diagram": "模型、环境、行动与认知",
       "takeaway": "智非独生，能因境成。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/01.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/01.svg",
+      "pngEdition": {
+        "file": "cards/archived-01-8057802cb522.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "396fcfde9420c40633fbf400c6514ec8ad305d512d02f5e2ec5714cff4643d0f",
+        "sourceSha256": "8057802cb522c776cde5e8854bb191d6dd30534fa5dd3c2a13307344f20f88aa",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "02",
@@ -25,8 +34,17 @@
       "diagram": "三个系统的任务条件",
       "takeaway": "以真实任务检验系统能力。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/02.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/02.svg",
+      "pngEdition": {
+        "file": "cards/archived-02-ea7aead552c6.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "edf7c02415cf29779774641d5c3551219810d931dcc042f381f245bb7b6b2ca6",
+        "sourceSha256": "ea7aead552c6d87fc912bdd78f01f49cf89c619ef4baeac4409c6809ced0f77e",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "03",
@@ -36,8 +54,17 @@
       "diagram": "两种环境的行动轨迹",
       "takeaway": "改变环境也可以改变表现。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/03.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/03.svg",
+      "pngEdition": {
+        "file": "cards/archived-03-aa449913f657.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "9e6cdbf89d44249eee67364b0e7693d1088907c793578aa9efb7485738c5b137",
+        "sourceSha256": "aa449913f657688b2ac4285a0a600a838eff6340af54fb3eaed7fadf83e76695",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "04",
@@ -47,8 +74,17 @@
       "diagram": "三条优化路径",
       "takeaway": "提升智能与降低求解难度同样重要。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/04.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/04.svg",
+      "pngEdition": {
+        "file": "cards/archived-04-c7276668a734.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "d999f3da64789c092ecb5fbac6d275fc468c84b0af839bcd3a53efd086468676",
+        "sourceSha256": "c7276668a734e2f4d4417d76eb6b6b75eb78c88f10360aa68a49d47cab194b17",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "05",
@@ -58,8 +94,17 @@
       "diagram": "四种约束",
       "takeaway": "最大认知量不等于最大任务价值。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/05.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/05.svg",
+      "pngEdition": {
+        "file": "cards/archived-05-ad3446e42745.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "e5c2cf9683cf2696c9c3fb647dd909e30aa4527266880a4a6df3f5d72039be7f",
+        "sourceSha256": "ad3446e42745b4f87bcb310ceb5c8621b322120da19419228d2537883a93bfbe",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "06",
@@ -69,8 +114,17 @@
       "diagram": "职责来源及演进",
       "takeaway": "职责必要不等于组件必要。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/06.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/06.svg",
+      "pngEdition": {
+        "file": "cards/archived-06-dfee096e9321.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "c14f28ce574800ad7e10f1ea94d6140f5034205d5e5056a91dda6daafa6b3129",
+        "sourceSha256": "dfee096e932193300d9ea0fc9680de51a052d73bbaa97299d0ea9be138461f7a",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "07",
@@ -80,8 +134,17 @@
       "diagram": "不可区分的观测",
       "takeaway": "推理的极限也取决于证据。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/07.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/07.svg",
+      "pngEdition": {
+        "file": "cards/archived-07-2d7ab78dedee.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "955b69d28c74b18e0d113f41e694bb35b92f59c8ff0446466e22888283449185",
+        "sourceSha256": "2d7ab78dedeead4c0f1a896cd036ec8305d1d06f1e528bdde500342b5974687d",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "08",
@@ -91,8 +154,17 @@
       "diagram": "观全／善假／化境／知限／守简／应变／求证",
       "takeaway": "善构系统者，使万物尽其用。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/08.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/08.svg",
+      "pngEdition": {
+        "file": "cards/archived-08-dcde8cfbb621.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "7191c460fb5ac896b68b6c085270fac81179eec7337a6f24411207da62a69c3a",
+        "sourceSha256": "dcde8cfbb6214f01b744664c84265c31f8b37a03bc0e3fe5dbf4b5f97cde7265",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     }
   ]
 }

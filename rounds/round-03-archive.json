@@ -1,0 +1,221 @@
+{
+  "round": 3,
+  "chapters": 3,
+  "cards": 24,
+  "visualReview": "not_verified",
+  "entries": [
+    {
+      "id": "r03-01-intelligence-system-boundaries",
+      "title": "智能的本质与系统边界",
+      "path": "chapters/round-03/r03-01-intelligence-system-boundaries",
+      "cards": [
+        {
+          "id": "01",
+          "file": "cards/archived-01-8057802cb522.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "396fcfde9420c40633fbf400c6514ec8ad305d512d02f5e2ec5714cff4643d0f",
+          "sourceSha256": "8057802cb522c776cde5e8854bb191d6dd30534fa5dd3c2a13307344f20f88aa"
+        },
+        {
+          "id": "02",
+          "file": "cards/archived-02-ea7aead552c6.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "edf7c02415cf29779774641d5c3551219810d931dcc042f381f245bb7b6b2ca6",
+          "sourceSha256": "ea7aead552c6d87fc912bdd78f01f49cf89c619ef4baeac4409c6809ced0f77e"
+        },
+        {
+          "id": "03",
+          "file": "cards/archived-03-aa449913f657.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "9e6cdbf89d44249eee67364b0e7693d1088907c793578aa9efb7485738c5b137",
+          "sourceSha256": "aa449913f657688b2ac4285a0a600a838eff6340af54fb3eaed7fadf83e76695"
+        },
+        {
+          "id": "04",
+          "file": "cards/archived-04-c7276668a734.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "d999f3da64789c092ecb5fbac6d275fc468c84b0af839bcd3a53efd086468676",
+          "sourceSha256": "c7276668a734e2f4d4417d76eb6b6b75eb78c88f10360aa68a49d47cab194b17"
+        },
+        {
+          "id": "05",
+          "file": "cards/archived-05-ad3446e42745.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "e5c2cf9683cf2696c9c3fb647dd909e30aa4527266880a4a6df3f5d72039be7f",
+          "sourceSha256": "ad3446e42745b4f87bcb310ceb5c8621b322120da19419228d2537883a93bfbe"
+        },
+        {
+          "id": "06",
+          "file": "cards/archived-06-dfee096e9321.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "c14f28ce574800ad7e10f1ea94d6140f5034205d5e5056a91dda6daafa6b3129",
+          "sourceSha256": "dfee096e932193300d9ea0fc9680de51a052d73bbaa97299d0ea9be138461f7a"
+        },
+        {
+          "id": "07",
+          "file": "cards/archived-07-2d7ab78dedee.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "955b69d28c74b18e0d113f41e694bb35b92f59c8ff0446466e22888283449185",
+          "sourceSha256": "2d7ab78dedeead4c0f1a896cd036ec8305d1d06f1e528bdde500342b5974687d"
+        },
+        {
+          "id": "08",
+          "file": "cards/archived-08-dcde8cfbb621.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "7191c460fb5ac896b68b6c085270fac81179eec7337a6f24411207da62a69c3a",
+          "sourceSha256": "dcde8cfbb6214f01b744664c84265c31f8b37a03bc0e3fe5dbf4b5f97cde7265"
+        }
+      ]
+    },
+    {
+      "id": "r03-02-world-language-cognition",
+      "title": "世界、语言与认知",
+      "path": "chapters/round-03/r03-02-world-language-cognition",
+      "cards": [
+        {
+          "id": "01",
+          "file": "cards/archived-01-49f7495fa3f3.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "859a93d577911bc9a2bae7c86739b027206bd172d8b10539bc51c9753d00acd7",
+          "sourceSha256": "49f7495fa3f30ba979b5a9ae1c3a67934d53cc7ac41eee3284097f8827fe3966"
+        },
+        {
+          "id": "02",
+          "file": "cards/archived-02-c8f528483b61.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "11bb0936ad1f1481f3163b4a6bfc50392e260819332d29c10d0c1c869e639629",
+          "sourceSha256": "c8f528483b6152ad5363977d1595b54682b568d4e55a69d0e7a4b2b13dc16d35"
+        },
+        {
+          "id": "03",
+          "file": "cards/archived-03-8b8a0065c201.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "1eff6a8fe0981e49971c2635344eaf56add6c633e1533200af57dbae003ceb68",
+          "sourceSha256": "8b8a0065c2010d024c252af6f8202f766a03ec7883cfb5c88ee470ce3684a760"
+        },
+        {
+          "id": "04",
+          "file": "cards/archived-04-cc9bae49c399.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "bf28b37f73ad0c6779ed3f3c3a65916a70340b0845a60a0eb63f60915733d2c1",
+          "sourceSha256": "cc9bae49c3997a762104631afcce00a7cfe9b53756f2bef65859a83be42f539b"
+        },
+        {
+          "id": "05",
+          "file": "cards/archived-05-fe9c0362974e.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "8b9c2f491fd54a6712532f63942d0f0a6c44ab223b591d9b38148f0b8bc96931",
+          "sourceSha256": "fe9c0362974ef2786ee42dbce5499f2bb117878bf9a262c22a694cc2248afa38"
+        },
+        {
+          "id": "06",
+          "file": "cards/archived-06-1e9045692163.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "4db71e18caccf40da6d55bafef13e2715ef4a8ef4f2e25a93c172c3ad783688d",
+          "sourceSha256": "1e90456921635512d537868c57b87e53044d20d762099f324c626241c7669326"
+        },
+        {
+          "id": "07",
+          "file": "cards/archived-07-a2ac8bb15a21.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "9056430b736e0fd36461a1f1d13f162df1eadd8cca080e8a1692e76b92634f6d",
+          "sourceSha256": "a2ac8bb15a2157dc3fa01ad4837ff0986ed07512a69d62654e43e765907856e9"
+        },
+        {
+          "id": "08",
+          "file": "cards/archived-08-044f8e92ee4f.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "d3a524b8c0b53855f916289add4abd2e70fb187bbcfd09b7a2903ea56c5adaaf",
+          "sourceSha256": "044f8e92ee4fb67783105e586a18ff2e7a930a5893baec0bf79042c2d8de75ce"
+        }
+      ]
+    },
+    {
+      "id": "r03-03-goals-value-autonomy",
+      "title": "目标、价值与自主性",
+      "path": "chapters/round-03/r03-03-goals-value-autonomy",
+      "cards": [
+        {
+          "id": "01",
+          "file": "cards/archived-01-ac414c8470ea.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "763927f2e8dd887701526cb9db4fb4f475b81bd8d45d43c8e507c22eec83e33c",
+          "sourceSha256": "ac414c8470eaa243d70d083396a1f7d52123dcea96199d7293571887ce25183c"
+        },
+        {
+          "id": "02",
+          "file": "cards/archived-02-4ef03e84b32f.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "deb28c67e62686d61617bcdfaccca5b63eef6ee48f2e33f9a93bd63f6a8c494c",
+          "sourceSha256": "4ef03e84b32f9d4c57218622fd223c89fe50c8832538060974fd8654869760d1"
+        },
+        {
+          "id": "03",
+          "file": "cards/archived-03-fd1e8979df8f.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "573b2aef3f3278e7a0a8d75135e5a25ce0c4122c9001ffd54b701f2221c498d2",
+          "sourceSha256": "fd1e8979df8f312b4d6a6c16b244dad650174429f97840e55cf3a51ed0f48654"
+        },
+        {
+          "id": "04",
+          "file": "cards/archived-04-d77d3fef0345.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "1b7f0133a1b9046fb32ea80ead0886594a84323f8e23b2b2b77e7f6b33df5efd",
+          "sourceSha256": "d77d3fef03450c274ee586402c1a786fccbfe8a3b1da38ce2a99210f0614db65"
+        },
+        {
+          "id": "05",
+          "file": "cards/archived-05-bbc846228eb5.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "b11ca7cd0522e1524d107233e4fad64a82fa7e9bdfee9e0f6b254088a6c0a8ee",
+          "sourceSha256": "bbc846228eb5b5ec2ebbac35b2d85309dbdff55e34ecfc36d256442582c000c0"
+        },
+        {
+          "id": "06",
+          "file": "cards/archived-06-4cdc7dd7e986.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "426dae802978a605dd9767d592ad4ffc25bca90206d4f5c5a18bf442e34bb82b",
+          "sourceSha256": "4cdc7dd7e9863f7511c06201181adfccf8a0a5cb9d4bf8a7fd802c8032c4a17d"
+        },
+        {
+          "id": "07",
+          "file": "cards/archived-07-fa6516589f00.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "37f28088fe9f93d57b0b4c872203c027b1c1ab0095c29aa8041efb81d93ead60",
+          "sourceSha256": "fa6516589f009f1f66c2bd1b1b02730dcb95d863fc0878dfdf8776e4355d933a"
+        },
+        {
+          "id": "08",
+          "file": "cards/archived-08-321b1321c38f.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "d3043d0e1d62947276d7d6fce826b605232375c0d4038aab4f5638c221edcbd7",
+          "sourceSha256": "321b1321c38f73761e2e5c69bc221720dedd47f6a54af35d1b1efe252fbb443b"
+        }
+      ]
+    }
+  ]
+}
