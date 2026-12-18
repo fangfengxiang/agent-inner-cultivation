@@ -1,0 +1,39 @@
+import {chromium} from 'playwright';
+import {readFileSync} from 'node:fs';
+import {createServer} from 'node:http';
+import {resolve,extname} from 'node:path';
+import assert from 'node:assert/strict';
+const root=resolve('dist'),data=JSON.parse(readFileSync(root+'/data.json','utf8'));
+const types={'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json','.svg':'image/svg+xml','.png':'image/png'};
+const server=createServer((req,res)=>{try{const p=resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname));const file=p===root?root+'/index.html':p;if(!file.startsWith(root+'/'))throw Error('invalid path');res.setHeader('Content-Type',types[extname(file)]||'application/octet-stream');res.end(readFileSync(file));}catch{res.statusCode=404;res.end('Not found')}});
+await new Promise(r=>server.listen(0,'127.0.0.1',r));
+let browser;
+try{
+ browser=await chromium.launch({headless:true});
+ const base='http://127.0.0.1:'+server.address().port+'/';
+ for(const width of [390,768,1440]){
+  const page=await browser.newPage({viewport:{width,height:900}}),errors=[];
+  page.on('pageerror',e=>errors.push(e.message));
+  await page.goto(base);await page.locator('.home-volume').first().waitFor();
+  assert.equal(await page.locator('.home-volume').count(),3);
+  assert.equal(await page.locator('.home-space').count(),2);
+  assert.deepEqual(await page.locator('.home-space h2').allTextContents(),['观澜阁','造物轩']);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'home overflow '+width);
+  for(let i=0;i<3;i++){const a=page.locator('.home-volume').nth(i);assert.equal(await a.getAttribute('href'),'#home/round-'+(i+1));}
+  await page.locator('.home-volume').first().click();await page.locator('#app .round-switch').waitFor();assert.ok(await page.locator('#app .grid .card').count());
+  await page.locator('.brand').click();await page.locator('.home-space').first().waitFor();
+  await page.locator('.home-space.guanlan').click();await page.locator('.study-cover').waitFor();assert.ok(await page.locator('#app').innerText().then(t=>t.includes('OpenWorker Harness')));
+  await page.goto(base+'#engineering-studies/openworker');await page.locator('.study-workspace').waitFor();
+  await page.goto(base+'#home');await page.locator('.home-space.zaowu').waitFor();await page.locator('.home-space.zaowu').click();await page.locator('#app .hero h1').filter({hasText:'实践'}).waitFor();
+  await page.goto(base+'#home');await page.locator('.home-volume').first().waitFor();await page.locator('.nav-more summary').click();assert.equal(await page.locator('.nav-more').evaluate(e=>e.open),true);await page.keyboard.press('Escape');assert.equal(await page.locator('.nav-more').evaluate(e=>e.open),false);
+  const chapter=data.chapters[0];await page.goto(base+'#chapter/'+chapter.id);await page.locator('#app .panel .md').first().waitFor();assert.equal(await page.locator('#app .hero h1').innerText(),chapter.title);assert.equal(await page.locator('a[download]').filter({hasText:'下载为 PDF'}).count(),1);
+  await page.goto(base+'#cards/'+chapter.id);await page.locator('#app .card-gallery').waitFor();
+  await page.goto(base+'#quiz/'+chapter.id);await page.locator('#app .question').first().waitFor();
+  await page.goto(base+'#mistakes/round-1');await page.locator('#app .hero h1').filter({hasText:'错题本'}).waitFor();
+  await page.goto(base+'#principles');await page.locator('#app .hero h1').filter({hasText:'心法'}).waitFor();
+  await page.goto(base+'#graph');await page.waitForFunction(()=>document.querySelector('#app').children.length>0&&!document.querySelector('#app').textContent.includes('正在加载课程资产'));
+  await page.goto(base+'#reading-library');await page.locator('#app .hero h1').filter({hasText:'教材与理论文献库'}).waitFor();
+  await page.goto(base+'#extended-reading');await page.locator('#app .hero h1').filter({hasText:'拓展阅读'}).waitFor();
+  assert.deepEqual(errors,[],'runtime errors at '+width);await page.close();console.log('Verified navigation and responsive landing at '+width+'px');
+ }
+}finally{await browser?.close();server.close()}

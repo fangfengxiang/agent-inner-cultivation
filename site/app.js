@@ -98,6 +98,32 @@ function extendedReadingView(){
  search.addEventListener('input',draw);root.append(append(panel('学习资源索引'),el('p',intro),filters,search,bar(link('教材与理论文献库','#reading-library'),link('资源目录原文','resources/extended-reading.md'))),results);draw();
 }
 function chapterReferences(c){const p=panel('本章参考资料');p.append(c.references?.trim()?markdown(c.references,c):notice('本章独立引用明细尚未归档；请查阅教程已有参考入口。'),bar(link('教材与理论文献库','#reading-library','btn'),...(c.references?.trim()?[link('引用明细原文',c.path+'/references.md')]:[])));return p}
+
+function homeLanding(){
+ const cover=hero('Agent 内功心法','从概念到原理，从原理到系统性工程。');
+ cover.classList.add('home-hero');
+ root.append(cover);
+ const volumes=el('section',null,'home-volumes');volumes.setAttribute('aria-label','教材篇章');
+ for(const n of ROUND_NUMBERS){
+  const a=link('',roundRoute('home',n),'home-volume');
+  const count=roundChapters(data.chapters,n).length;
+  a.append(append(el('div',null,'volume-copy'),el('small',String(n).padStart(2,'0'),'volume-number'),el('h2',roundLabel(n)),el('p',data.roundSubtitles?.[n-1]||''),el('span',count?count+' 章已归档':'尚未授课','volume-count')),el('span','→','home-arrow'));
+  volumes.append(a);
+ }
+ root.append(volumes);
+ const spaces=el('section',null,'home-spaces');spaces.setAttribute('aria-label','工程专题空间');
+ for(const [name,kind,description,href,cls,action] of [
+  ['观澜阁','工程研读','观其源流，察其机理。深入研读真实工程，解剖架构与关键实现。','#engineering-studies','guanlan','入阁研读'],
+  ['造物轩','工程实践','从真实问题出发，探讨方案、设计系统、实验求证与经验沉淀。','#practice','zaowu','入轩探索']
+ ]){
+  const entry=link('',href,'home-space '+cls);
+  const art=el('div',null,'space-art');art.setAttribute('aria-hidden','true');
+  entry.append(art,append(el('div',null,'space-copy'),el('small',kind,'space-kind'),el('h2',name),el('p',description)),el('span',action+' →','space-action'));
+  spaces.append(entry);
+ }
+ root.append(spaces);
+}
+
 function home(){
  root.append(hero('Agent 内功心法','从概念到原理，从原理到系统性工程。'));
  const list=currentChapters();
@@ -311,19 +337,23 @@ function engineeringStudyView(id){
 
 function render(){
  const [view='home',id]=location.hash.slice(1).split('/');root.replaceChildren();
+ const landing=(!view||view==='home')&&!id;root.dataset.view=landing?'landing':view||'home';
  const scoped=['home','chapter','cards','quiz','review','summary','settings','mistakes','round-doc'].includes(view);
  const resolved=resolveRoundRoute(data.chapters,id,activeRound);if(scoped)activeRound=resolved.round;
  const c=resolved.chapter;
- const navView=view==='settings'?'quiz':view==='chapter'||view==='review'||view==='summary'||view==='round-doc'||view==='reading-library'||view==='course-design'?'home':view==='knowledge'||view==='inquiry'?'principles':view||'home';
- document.querySelectorAll('nav a').forEach(a=>{const key=a.dataset.view||a.getAttribute('href').slice(1).split('/')[0];a.dataset.view=key;a.href=['home','cards','quiz','mistakes'].includes(key)?roundRoute(key,activeRound):'#'+key;if(key===navView)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ const navView=view==='settings'?'quiz':view==='chapter'||view==='review'||view==='summary'||view==='round-doc'||view==='course-design'?'home':view==='knowledge'||view==='inquiry'?'principles':view||'home';
+ document.querySelectorAll('nav a').forEach(a=>{const key=a.dataset.view||a.getAttribute('href').slice(1).split('/')[0];a.dataset.view=key;a.href=['cards','quiz','mistakes'].includes(key)?roundRoute(key,activeRound):'#'+key;if(key===navView)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
  if(view==='graph')graphView(id,location.hash.slice(1).split('/')[2]);else if(view==='principles'||view==='knowledge')principlesView(id);else if(view==='inquiry')inquiryView(id);else if(view==='practice')practiceView(id);else if(view==='engineering-studies')engineeringStudyView(id);else if(view==='round-doc')roundDocView();else if(view==='reading-library')readingLibraryView();else if(view==='extended-reading')extendedReadingView();else if(view==='course-design')courseDesignView();else if(view==='mistakes')mistakes();else if(['cards','chapter','quiz','review','summary','settings'].includes(view)){
   if(!c){root.append(hero(roundLabel(activeRound),'本篇学习资源'));if(id&&!parseRound(id))root.append(notice('指定章节不存在。'));emptyRound(view)}
   else if(view==='cards')cardsView(c);else if(view==='chapter')cardsView(c,true);else if(view==='quiz')quizView(c);else if(view==='review')reviewView(c);else if(view==='summary')summaryView(c);else settingsView(c);
- }else home();
- if(scoped||!view){const target=['cards','quiz','mistakes'].includes(view)?view:'home';const tabs=roundSwitcher(target);const h=root.querySelector('.hero');if(h)h.after(tabs);else root.prepend(tabs)}
+ }else if(landing)homeLanding();else home();
+ const more=document.querySelector('.nav-more');if(more){more.open=false;more.classList.toggle('has-current',['quiz','mistakes','reading-library','extended-reading'].includes(navView))}
+ if(!landing&&(scoped||!view)){const target=['cards','quiz','mistakes'].includes(view)?view:'home';const tabs=roundSwitcher(target);const h=root.querySelector('.hero');if(h)h.after(tabs);else root.prepend(tabs)}
  const sectionToken=location.hash.slice(1).split('/')[2];
  let section='';if((view==='chapter'||view==='review')&&sectionToken?.startsWith('section-')){try{section=decodeURIComponent(sectionToken.slice(8))}catch{}}
  const heading=section?[...root.querySelectorAll('[data-knowledge-section]')].find(n=>n.dataset.knowledgeSection===section):null;
  if(heading){heading.classList.add('knowledge-source-target');heading.scrollIntoView({block:'start'});}else window.scrollTo(0,0)
 }
+document.addEventListener('keydown',e=>{const menu=document.querySelector('.nav-more');if(e.key==='Escape'&&menu?.open){menu.open=false;menu.querySelector('summary')?.focus()}});
+document.addEventListener('click',e=>{const menu=document.querySelector('.nav-more');if(menu?.open&&!menu.contains(e.target))menu.open=false});
 try{const revision=new URL(import.meta.url).search;const [d,g]=await Promise.all([fetch('./data.json'+revision).then(r=>{if(!r.ok)throw Error('课程资产加载失败');return r.json()}),fetch('./graph.json'+revision).then(r=>{if(!r.ok)throw Error('图谱加载失败');return r.json()})]);data=d;graph=g;window.addEventListener('hashchange',render);render()}catch(e){root.replaceChildren(notice(e.message+'。请从 HTTP/HTTPS 站点打开，或检查部署构建结果。'))}
