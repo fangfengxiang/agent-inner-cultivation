@@ -1,7 +1,7 @@
 {
   "round": 3,
-  "chapters": 3,
-  "cards": 24,
+  "chapters": 4,
+  "cards": 32,
   "visualReview": "not_verified",
   "entries": [
     {
@@ -214,6 +214,77 @@
           "height": 1408,
           "sha256": "d3043d0e1d62947276d7d6fce826b605232375c0d4038aab4f5638c221edcbd7",
           "sourceSha256": "321b1321c38f73761e2e5c69bc221720dedd47f6a54af35d1b1efe252fbb443b"
+        }
+      ]
+    },
+    {
+      "id": "r03-04-systems-thinking-complexity",
+      "title": "系统性思维与复杂性",
+      "path": "chapters/round-03/r03-04-systems-thinking-complexity",
+      "cards": [
+        {
+          "id": "01",
+          "file": "cards/archived-01-ed37675cceee.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "a22e0685e6d2ccae61c45b2be73fc1c7c1bb6508656af1e98033561d85a4e763",
+          "sourceSha256": "ed37675cceeeeeab90fc5fdb5727bcb5fbbf33e25ff804802793e48c988ee524"
+        },
+        {
+          "id": "02",
+          "file": "cards/archived-02-4fec539bc6a3.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "340c6ff458427b9bc945c35040ae7d426d6ad586934a31180ac76125be8cdb20",
+          "sourceSha256": "4fec539bc6a373291b09c1629c2ce1cae3c28ad70003dc327c47f55906d683da"
+        },
+        {
+          "id": "03",
+          "file": "cards/archived-03-70594c7dea74.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "f200aca1b39ec9de0ca76adec96e084abfba9eb85ae6c69951960a187315ff25",
+          "sourceSha256": "70594c7dea747318f19a1e022c2d1c18d177791fa7a2205e3a79e6fa9b6453b0"
+        },
+        {
+          "id": "04",
+          "file": "cards/archived-04-dfae244929f5.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "012d744999c411e60a36e039e68ebb4579133c38b355fd648ee472adf8bd17ee",
+          "sourceSha256": "dfae244929f57e4c11d2531997bcb62918e7a72590ae5a890eef5adc5415d05a"
+        },
+        {
+          "id": "05",
+          "file": "cards/archived-05-51b1648540b9.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "133a2deace0489cee87ba6317f7680ed23405c24f0c4d2f345b5d6335c16fde6",
+          "sourceSha256": "51b1648540b995a2d2a43a936781ec96481390d8bb8be7d6f3a2339bee6ec4d7"
+        },
+        {
+          "id": "06",
+          "file": "cards/archived-06-b1c787faec15.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "2b78f04289e936698a5d40d84f024ad75f6697e536157c9aebb6f01bc1f8a8ce",
+          "sourceSha256": "b1c787faec15d9753995c76ff3cb7c39143861be9d02fc5f4dd585054371533e"
+        },
+        {
+          "id": "07",
+          "file": "cards/archived-07-0288a61c672b.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "8c8986f7152c775b9dfc5170ea6619d3a3f29421b4b63f96720ee071cfda6270",
+          "sourceSha256": "0288a61c672b1a7e63cc14552b8f870bf664ec349b33c580937939b4973896cd"
+        },
+        {
+          "id": "08",
+          "file": "cards/archived-08-d392bd932743.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "9e4aad588d96136c28544bad0b41f8d50b0e59a5aef771ffbf63650c089189c8",
+          "sourceSha256": "d392bd93274388db6b9dbe04ff4de0c24c89b8c132e322531d59b3e1fd98d05e"
         }
       ]
     }

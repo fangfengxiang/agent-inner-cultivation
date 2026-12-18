@@ -3,8 +3,8 @@
   "chapter": "04",
   "title": "系统性思维与复杂性",
   "style": "研习篇第09章课堂视觉基准；独立书卷风 3:4",
-  "contentProvenance": "整章复盘后独立策展，非课堂图缩印",
-  "imageStatus": "vector_draft_pending_png_and_visual_review",
+  "contentProvenance": "依据已归档独立 SVG 卡片源原样栅格化；非历史原图恢复，未完成逐张人工视觉验收。",
+  "imageStatus": "png_archived",
   "cards": [
     {
       "id": "01",
@@ -14,8 +14,17 @@
       "diagram": "整体与关系",
       "takeaway": "万物各得其所，方见整体之功。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/01.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/01.svg",
+      "pngEdition": {
+        "file": "cards/archived-01-ed37675cceee.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "a22e0685e6d2ccae61c45b2be73fc1c7c1bb6508656af1e98033561d85a4e763",
+        "sourceSha256": "ed37675cceeeeeab90fc5fdb5727bcb5fbbf33e25ff804802793e48c988ee524",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "02",
@@ -25,8 +34,17 @@
       "diagram": "相互作用",
       "takeaway": "系统价值不只是部分之和。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/02.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/02.svg",
+      "pngEdition": {
+        "file": "cards/archived-02-4fec539bc6a3.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "340c6ff458427b9bc945c35040ae7d426d6ad586934a31180ac76125be8cdb20",
+        "sourceSha256": "4fec539bc6a373291b09c1629c2ce1cae3c28ad70003dc327c47f55906d683da",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "03",
@@ -36,8 +54,17 @@
       "diagram": "拥塞外部性",
       "takeaway": "局部最优不必然是整体最优。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/03.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/03.svg",
+      "pngEdition": {
+        "file": "cards/archived-03-70594c7dea74.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "f200aca1b39ec9de0ca76adec96e084abfba9eb85ae6c69951960a187315ff25",
+        "sourceSha256": "70594c7dea747318f19a1e022c2d1c18d177791fa7a2205e3a79e6fa9b6453b0",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "04",
@@ -47,8 +74,17 @@
       "diagram": "强化回路",
       "takeaway": "警惕系统自身制造故障。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/04.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/04.svg",
+      "pngEdition": {
+        "file": "cards/archived-04-dfae244929f5.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "012d744999c411e60a36e039e68ebb4579133c38b355fd648ee472adf8bd17ee",
+        "sourceSha256": "dfae244929f57e4c11d2531997bcb62918e7a72590ae5a890eef5adc5415d05a",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "05",
@@ -58,8 +94,17 @@
       "diagram": "关系聚类",
       "takeaway": "边界应顺应事物内在结构。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/05.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/05.svg",
+      "pngEdition": {
+        "file": "cards/archived-05-51b1648540b9.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "133a2deace0489cee87ba6317f7680ed23405c24f0c4d2f345b5d6335c16fde6",
+        "sourceSha256": "51b1648540b995a2d2a43a936781ec96481390d8bb8be7d6f3a2339bee6ec4d7",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "06",
@@ -69,8 +114,17 @@
       "diagram": "Amdahl 教学模型",
       "takeaway": "组织结构应映射问题结构。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/06.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/06.svg",
+      "pngEdition": {
+        "file": "cards/archived-06-b1c787faec15.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "2b78f04289e936698a5d40d84f024ad75f6697e536157c9aebb6f01bc1f8a8ce",
+        "sourceSha256": "b1c787faec15d9753995c76ff3cb7c39143861be9d02fc5f4dd585054371533e",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "07",
@@ -80,8 +134,17 @@
       "diagram": "干预生成机制",
       "takeaway": "先辨根因，再选择干预层次。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/07.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/07.svg",
+      "pngEdition": {
+        "file": "cards/archived-07-0288a61c672b.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "8c8986f7152c775b9dfc5170ea6619d3a3f29421b4b63f96720ee071cfda6270",
+        "sourceSha256": "0288a61c672b1a7e63cc14552b8f870bf664ec349b33c580937939b4973896cd",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "08",
@@ -91,8 +154,17 @@
       "diagram": "七项判断",
       "takeaway": "观其关系，求其整体。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/08.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/08.svg",
+      "pngEdition": {
+        "file": "cards/archived-08-d392bd932743.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "9e4aad588d96136c28544bad0b41f8d50b0e59a5aef771ffbf63650c089189c8",
+        "sourceSha256": "d392bd93274388db6b9dbe04ff4de0c24c89b8c132e322531d59b3e1fd98d05e",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     }
   ]
 }
