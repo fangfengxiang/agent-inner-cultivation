@@ -189,3 +189,7 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [核心认知 · 第03章](chapters/round-03/r03-03-goals-value-autonomy/summary.md)
 - [参考资料 · 第03章](chapters/round-03/r03-03-goals-value-autonomy/references.md)
 - [认知实验契约 · 第03章](chapters/round-03/r03-03-goals-value-autonomy/experiments.json)
+- [会通篇第04章 · 系统性思维与复杂性](chapters/round-03/r03-04-systems-thinking-complexity/lesson.md)
+- [核心认知 · 第04章](chapters/round-03/r03-04-systems-thinking-complexity/summary.md)
+- [参考资料 · 第04章](chapters/round-03/r03-04-systems-thinking-complexity/references.md)
+- [认知实验契约 · 第04章](chapters/round-03/r03-04-systems-thinking-complexity/experiments.json)

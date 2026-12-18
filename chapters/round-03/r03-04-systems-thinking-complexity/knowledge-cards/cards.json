@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "chapter": "04",
+  "title": "系统性思维与复杂性",
+  "style": "研习篇第09章课堂视觉基准；独立书卷风 3:4",
+  "contentProvenance": "整章复盘后独立策展，非课堂图缩印",
+  "imageStatus": "vector_draft_pending_png_and_visual_review",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "系统性思维与复杂性",
+      "subtitle": "从事物的组成，走向关系的智慧",
+      "diagram": "整体与关系",
+      "takeaway": "万物各得其所，方见整体之功。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/01.svg"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "关系也是能力",
+      "subtitle": "要素 · 互补 · 组织",
+      "diagram": "相互作用",
+      "takeaway": "系统价值不只是部分之和。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/02.svg"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "越多路径越好吗？",
+      "subtitle": "布雷斯悖论",
+      "diagram": "拥塞外部性",
+      "takeaway": "局部最优不必然是整体最优。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/03.svg"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "越努力，越失控",
+      "subtitle": "反馈与级联故障",
+      "diagram": "强化回路",
+      "takeaway": "警惕系统自身制造故障。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/04.svg"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "因理而分",
+      "subtitle": "近似可分解性与信息隐藏",
+      "diagram": "关系聚类",
+      "takeaway": "边界应顺应事物内在结构。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/05.svg"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "智能的规模",
+      "subtitle": "并行收益与协调成本",
+      "diagram": "Amdahl 教学模型",
+      "takeaway": "组织结构应映射问题结构。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/06.svg"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "善寻其枢",
+      "subtitle": "系统杠杆点",
+      "diagram": "干预生成机制",
+      "takeaway": "先辨根因，再选择干预层次。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/07.svg"
+    },
+    {
+      "id": "08",
+      "template": "principles",
+      "title": "本章心法",
+      "subtitle": "七条系统性工程原则",
+      "diagram": "七项判断",
+      "takeaway": "观其关系，求其整体。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/08.svg"
+    }
+  ]
+}

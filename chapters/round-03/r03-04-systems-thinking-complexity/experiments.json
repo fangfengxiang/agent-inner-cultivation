@@ -1,0 +1,57 @@
+{
+  "type": "systems-complexity",
+  "braess": {
+    "tasks": 100,
+    "variableCost": "flow/100",
+    "fixedCost": 1,
+    "shortcutCost": 0,
+    "without": 1.5,
+    "with": 2,
+    "assumption": "self-interested equilibrium"
+  },
+  "queue": {
+    "base": {
+      "min": 20,
+      "max": 150,
+      "step": 5,
+      "default": 60
+    },
+    "retry": {
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "default": 25
+    },
+    "capacity": {
+      "min": 50,
+      "max": 200,
+      "step": 5,
+      "default": 100
+    },
+    "minutes": 10,
+    "initial": 0,
+    "formula": "max(0,(base+retry-capacity)*t)"
+  },
+  "scaling": {
+    "parallel": {
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "default": 80
+    },
+    "agents": {
+      "min": 1,
+      "max": 12,
+      "step": 1,
+      "default": 4
+    },
+    "overhead": {
+      "min": 0,
+      "max": 15,
+      "step": 1,
+      "default": 4
+    },
+    "formula": "100-p+p/n+k*(n-1)"
+  },
+  "provenance": "课堂数学假设，非生产实测"
+}

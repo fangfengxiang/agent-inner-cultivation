@@ -139,7 +139,8 @@
         "hitl",
         "workflow",
         "sse",
-        "temporal-goal"
+        "temporal-goal",
+        "reinforcing-feedback"
       ]
     },
     {
@@ -189,7 +190,15 @@
         "first-principles",
         "means-ends",
         "corrigibility",
-        "goal-governance"
+        "goal-governance",
+        "system-interaction",
+        "braess-paradox",
+        "emergence",
+        "near-decomposability",
+        "information-hiding",
+        "amdahl-law",
+        "system-leverage",
+        "complexity-transfer"
       ]
     }
   ],
@@ -783,6 +792,10 @@
         {
           "chapter": "05-planning-orchestration",
           "section": "04"
+        },
+        {
+          "chapter": "r03-04-systems-thinking-complexity",
+          "section": "09"
         }
       ],
       "domain": "runtime",
@@ -814,6 +827,10 @@
         {
           "chapter": "r03-03-goals-value-autonomy",
           "section": "03"
+        },
+        {
+          "chapter": "r03-04-systems-thinking-complexity",
+          "section": "10"
         }
       ],
       "domain": "runtime",
@@ -906,6 +923,10 @@
         },
         {
           "chapter": "r03-03-goals-value-autonomy",
+          "section": "06"
+        },
+        {
+          "chapter": "r03-04-systems-thinking-complexity",
           "section": "06"
         }
       ],
@@ -1631,6 +1652,10 @@
         {
           "chapter": "13-multi-agent-collaboration",
           "section": "01"
+        },
+        {
+          "chapter": "r03-04-systems-thinking-complexity",
+          "section": "09"
         }
       ],
       "domain": "systems",
@@ -1711,6 +1736,10 @@
         {
           "chapter": "13-multi-agent-collaboration",
           "section": "04"
+        },
+        {
+          "chapter": "r03-04-systems-thinking-complexity",
+          "section": "09"
         }
       ],
       "domain": "systems",
@@ -1749,6 +1778,10 @@
         {
           "chapter": "13-multi-agent-collaboration",
           "section": "08"
+        },
+        {
+          "chapter": "r03-04-systems-thinking-complexity",
+          "section": "09"
         }
       ],
       "domain": "systems",
@@ -1772,6 +1805,10 @@
         {
           "chapter": "r03-01-intelligence-system-boundaries",
           "section": "10"
+        },
+        {
+          "chapter": "r03-04-systems-thinking-complexity",
+          "section": "02"
         }
       ],
       "domain": "systems",
@@ -1791,6 +1828,10 @@
         {
           "chapter": "14-agent-system-engineering",
           "section": "05"
+        },
+        {
+          "chapter": "r03-04-systems-thinking-complexity",
+          "section": "08"
         }
       ],
       "domain": "systems",
@@ -1833,6 +1874,10 @@
         {
           "chapter": "14-agent-system-engineering",
           "section": "08"
+        },
+        {
+          "chapter": "r03-04-systems-thinking-complexity",
+          "section": "11"
         }
       ],
       "domain": "systems",
@@ -2021,6 +2066,10 @@
         {
           "chapter": "r03-02-world-language-cognition",
           "section": "08"
+        },
+        {
+          "chapter": "r03-04-systems-thinking-complexity",
+          "section": "06"
         }
       ],
       "domain": "foundation",
@@ -2418,6 +2467,10 @@
         {
           "chapter": "r03-02-world-language-cognition",
           "section": "07"
+        },
+        {
+          "chapter": "r03-04-systems-thinking-complexity",
+          "section": "11"
         }
       ],
       "domain": "evidence",
@@ -2468,6 +2521,10 @@
         {
           "chapter": "r03-03-goals-value-autonomy",
           "section": "04"
+        },
+        {
+          "chapter": "r03-04-systems-thinking-complexity",
+          "section": "09"
         }
       ],
       "domain": "evidence",
@@ -2491,6 +2548,10 @@
         {
           "chapter": "r03-02-world-language-cognition",
           "section": "06"
+        },
+        {
+          "chapter": "r03-04-systems-thinking-complexity",
+          "section": "11"
         }
       ],
       "domain": "systems",
@@ -3328,6 +3389,10 @@
         {
           "chapter": "r03-02-world-language-cognition",
           "section": "10"
+        },
+        {
+          "chapter": "r03-04-systems-thinking-complexity",
+          "section": "08"
         }
       ],
       "domain": "evidence",
@@ -3442,6 +3507,10 @@
         {
           "chapter": "r03-03-goals-value-autonomy",
           "section": "07"
+        },
+        {
+          "chapter": "r03-04-systems-thinking-complexity",
+          "section": "04"
         }
       ],
       "domain": "action",
@@ -3499,12 +3568,187 @@
         {
           "chapter": "r03-03-goals-value-autonomy",
           "section": "10"
+        },
+        {
+          "chapter": "r03-04-systems-thinking-complexity",
+          "section": "10"
         }
       ],
       "domain": "systems",
       "aliases": [
         "目标治理",
         "Goal Governance"
+      ]
+    },
+    {
+      "id": "system-interaction",
+      "name": "系统相互作用",
+      "label": "System Interaction",
+      "description": "要素的组合产生独立价值之外的增益或损耗。",
+      "type": "概念",
+      "chapter": "r03-04-systems-thinking-complexity",
+      "sources": [
+        {
+          "chapter": "r03-04-systems-thinking-complexity",
+          "section": "03"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "系统相互作用",
+        "System Interaction"
+      ]
+    },
+    {
+      "id": "braess-paradox",
+      "name": "布雷斯悖论",
+      "label": "Braess Paradox",
+      "description": "自利路由下新增路径可能通过拥塞外部性损害全局。",
+      "type": "概念",
+      "chapter": "r03-04-systems-thinking-complexity",
+      "sources": [
+        {
+          "chapter": "r03-04-systems-thinking-complexity",
+          "section": "04"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "布雷斯悖论",
+        "Braess Paradox"
+      ]
+    },
+    {
+      "id": "emergence",
+      "name": "涌现",
+      "label": "Emergence",
+      "description": "微观规则、相互作用与时间产生宏观行为。",
+      "type": "概念",
+      "chapter": "r03-04-systems-thinking-complexity",
+      "sources": [
+        {
+          "chapter": "r03-04-systems-thinking-complexity",
+          "section": "05"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "涌现",
+        "Emergence"
+      ]
+    },
+    {
+      "id": "reinforcing-feedback",
+      "name": "强化反馈",
+      "label": "Reinforcing Feedback",
+      "description": "结果反过来强化原因，可能放大积压和故障。",
+      "type": "概念",
+      "chapter": "r03-04-systems-thinking-complexity",
+      "sources": [
+        {
+          "chapter": "r03-04-systems-thinking-complexity",
+          "section": "06"
+        }
+      ],
+      "domain": "runtime",
+      "aliases": [
+        "强化反馈",
+        "Reinforcing Feedback"
+      ]
+    },
+    {
+      "id": "near-decomposability",
+      "name": "近似可分解性",
+      "label": "Near Decomposability",
+      "description": "内部强相互作用与外部弱相互作用使短期行为近似独立。",
+      "type": "概念",
+      "chapter": "r03-04-systems-thinking-complexity",
+      "sources": [
+        {
+          "chapter": "r03-04-systems-thinking-complexity",
+          "section": "07"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "近似可分解性",
+        "Near Decomposability"
+      ]
+    },
+    {
+      "id": "information-hiding",
+      "name": "信息隐藏",
+      "label": "Information Hiding",
+      "description": "封装可独立变化且调用者无需知道的设计决策。",
+      "type": "概念",
+      "chapter": "r03-04-systems-thinking-complexity",
+      "sources": [
+        {
+          "chapter": "r03-04-systems-thinking-complexity",
+          "section": "08"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "信息隐藏",
+        "Information Hiding"
+      ]
+    },
+    {
+      "id": "amdahl-law",
+      "name": "阿姆达尔定律",
+      "label": "Amdahl's Law",
+      "description": "固定工作规模下串行部分限制理想加速。",
+      "type": "概念",
+      "chapter": "r03-04-systems-thinking-complexity",
+      "sources": [
+        {
+          "chapter": "r03-04-systems-thinking-complexity",
+          "section": "09"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "阿姆达尔定律",
+        "Amdahl's Law"
+      ]
+    },
+    {
+      "id": "system-leverage",
+      "name": "系统杠杆点",
+      "label": "Leverage Points",
+      "description": "基于生成机制选择参数、信息、规则、目标等干预。",
+      "type": "概念",
+      "chapter": "r03-04-systems-thinking-complexity",
+      "sources": [
+        {
+          "chapter": "r03-04-systems-thinking-complexity",
+          "section": "10"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "系统杠杆点",
+        "Leverage Points"
+      ]
+    },
+    {
+      "id": "complexity-transfer",
+      "name": "复杂性转移",
+      "label": "Complexity Transfer",
+      "description": "架构变更可能降低局部复杂性但增加其他维度负担。",
+      "type": "概念",
+      "chapter": "r03-04-systems-thinking-complexity",
+      "sources": [
+        {
+          "chapter": "r03-04-systems-thinking-complexity",
+          "section": "11"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "复杂性转移",
+        "Complexity Transfer"
       ]
     }
   ],
@@ -5458,6 +5702,96 @@
         "chapter": "r03-03-goals-value-autonomy",
         "section": "10"
       }
+    },
+    {
+      "from": "system-interaction",
+      "to": "system-engineering",
+      "type": "extends",
+      "claim": "系统评价需要考虑相互作用及整体目标。",
+      "source": {
+        "chapter": "r03-04-systems-thinking-complexity",
+        "section": "03"
+      }
+    },
+    {
+      "from": "braess-paradox",
+      "to": "system-interaction",
+      "type": "informs",
+      "claim": "拥塞外部性是关系损耗的反例。",
+      "source": {
+        "chapter": "r03-04-systems-thinking-complexity",
+        "section": "04"
+      }
+    },
+    {
+      "from": "emergence",
+      "to": "system-interaction",
+      "type": "uses",
+      "claim": "宏观行为由微观相互作用演化产生。",
+      "source": {
+        "chapter": "r03-04-systems-thinking-complexity",
+        "section": "05"
+      }
+    },
+    {
+      "from": "reinforcing-feedback",
+      "to": "feedback",
+      "type": "extends",
+      "claim": "强化反馈可能放大原有偏差。",
+      "source": {
+        "chapter": "r03-04-systems-thinking-complexity",
+        "section": "06"
+      }
+    },
+    {
+      "from": "near-decomposability",
+      "to": "system-engineering",
+      "type": "informs",
+      "claim": "强弱关系与时间尺度为划分系统边界提供依据。",
+      "source": {
+        "chapter": "r03-04-systems-thinking-complexity",
+        "section": "07"
+      }
+    },
+    {
+      "from": "information-hiding",
+      "to": "business-contract",
+      "type": "supports",
+      "claim": "稳定契约隔离可独立变化的设计决策。",
+      "source": {
+        "chapter": "r03-04-systems-thinking-complexity",
+        "section": "08"
+      }
+    },
+    {
+      "from": "amdahl-law",
+      "to": "coordination-cost",
+      "type": "related",
+      "claim": "串行约束与实际协调成本共同限制并行收益。",
+      "source": {
+        "chapter": "r03-04-systems-thinking-complexity",
+        "section": "09"
+      }
+    },
+    {
+      "from": "system-leverage",
+      "to": "goal-governance",
+      "type": "related",
+      "claim": "目标治理是潜在深层干预的一种。",
+      "source": {
+        "chapter": "r03-04-systems-thinking-complexity",
+        "section": "10"
+      }
+    },
+    {
+      "from": "complexity-transfer",
+      "to": "near-decomposability",
+      "type": "related",
+      "claim": "边界调整需要验证复杂性是降低还是转移。",
+      "source": {
+        "chapter": "r03-04-systems-thinking-complexity",
+        "section": "11"
+      }
     }
   ],
   "chapterMaps": [
@@ -6036,6 +6370,37 @@
         "governance",
         "feedback",
         "experiment"
+      ]
+    },
+    {
+      "chapter": "r03-04-systems-thinking-complexity",
+      "question": "如何从相互作用、整体价值、复杂性与反馈推导智能系统的组织结构？",
+      "nodes": [
+        "system-interaction",
+        "braess-paradox",
+        "emergence",
+        "reinforcing-feedback",
+        "near-decomposability",
+        "information-hiding",
+        "amdahl-law",
+        "system-leverage",
+        "complexity-transfer",
+        "system-engineering",
+        "first-principles",
+        "coordination-cost",
+        "multi-agent",
+        "collaboration-topology",
+        "semantic-invariance",
+        "business-contract",
+        "feedback",
+        "slo",
+        "experiment",
+        "evaluation",
+        "goal-governance",
+        "autonomy-authority",
+        "observation",
+        "dag",
+        "evidence"
       ]
     }
   ],
@@ -8201,6 +8566,55 @@
         "constrained-decision",
         "corrigibility",
         "goal-governance"
+      ]
+    },
+    "r03-04-systems-thinking-complexity": {
+      "q1": [
+        "system-interaction",
+        "system-engineering",
+        "evaluation"
+      ],
+      "q2": [
+        "braess-paradox",
+        "autonomy-authority",
+        "system-interaction"
+      ],
+      "q3": [
+        "reinforcing-feedback",
+        "feedback",
+        "observation"
+      ],
+      "q4": [
+        "near-decomposability",
+        "system-engineering"
+      ],
+      "q5": [
+        "amdahl-law",
+        "coordination-cost",
+        "multi-agent"
+      ],
+      "q6": [
+        "information-hiding",
+        "semantic-invariance",
+        "business-contract"
+      ],
+      "q7": [
+        "system-leverage",
+        "goal-governance",
+        "evaluation"
+      ],
+      "q8": [
+        "system-interaction",
+        "reinforcing-feedback",
+        "coordination-cost",
+        "experiment"
+      ],
+      "q9": [
+        "near-decomposability",
+        "information-hiding",
+        "amdahl-law",
+        "system-leverage",
+        "complexity-transfer"
       ]
     }
   },

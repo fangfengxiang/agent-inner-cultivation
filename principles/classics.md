@@ -281,3 +281,21 @@
 - 解读：战略授权与战术自主的类比，并非取消治理。
 - 关联章节：[目标、价值与自主性](../chapters/round-03/r03-03-goals-value-autonomy/lesson.md)
 - 课程归档：[章节精要](../chapters/round-03/r03-03-goals-value-autonomy/knowledge-cards/post.md)
+
+## 有无之用
+
+> 三十辐共一毂，当其无，有车之用。
+
+- 出处：《道德经》第十一章
+- 解读：结构与关系的哲学启发。
+- 关联章节：[系统性思维与复杂性](../chapters/round-03/r03-04-systems-thinking-complexity/lesson.md)
+- 课程归档：[章节精要](../chapters/round-03/r03-04-systems-thinking-complexity/knowledge-cards/post.md)
+
+## 求之于势
+
+> 善战者，求之于势，不责于人。
+
+- 出处：《孙子兵法·势篇》
+- 解读：以环境、组织与规则改善整体行为的思想启发，不等同系统科学。
+- 关联章节：[系统性思维与复杂性](../chapters/round-03/r03-04-systems-thinking-complexity/lesson.md)
+- 课程归档：[章节精要](../chapters/round-03/r03-04-systems-thinking-complexity/knowledge-cards/post.md)

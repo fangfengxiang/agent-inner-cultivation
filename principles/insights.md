@@ -423,3 +423,12 @@
 - 解读：价值统摄智能，授权界定自由，真实结果检验行动。
 - 关联章节：[目标、价值与自主性](../chapters/round-03/r03-03-goals-value-autonomy/lesson.md)
 - 课程归档：[章节精要](../chapters/round-03/r03-03-goals-value-autonomy/knowledge-cards/post.md)
+
+## 万物各得其所
+
+> 善用一智者，能解一事；善合众智者，能成一局。万物各得其所，方见整体之功。
+
+- 出处：会通篇第04章 · 课程原创结语
+- 解读：以问题结构组织智能，以关系、边界、演化与整体价值检验系统。
+- 关联章节：[系统性思维与复杂性](../chapters/round-03/r03-04-systems-thinking-complexity/lesson.md)
+- 课程归档：[章节精要](../chapters/round-03/r03-04-systems-thinking-complexity/knowledge-cards/post.md)
