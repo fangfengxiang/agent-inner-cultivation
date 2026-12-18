@@ -164,3 +164,18 @@ footer{max-width:1164px;margin:auto;padding:26px 20px 36px;border-color:var(--li
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
 }
+
+/* Auxiliary navigation: restrained icon, compact floating menu, generous touch targets. */
+@media screen{
+#nav .nav-more summary{display:flex;align-items:center;justify-content:center;width:44px;height:44px;min-height:44px;padding:0;border-radius:8px;color:var(--ink);line-height:1;transition:background-color .16s}
+#nav .nav-more summary:hover,#nav .nav-more[open] summary{background:#e9ece3}
+#nav .nav-more summary svg{display:block;width:22px;height:22px;flex:none}
+#nav .nav-more summary::marker{content:""}
+#nav .nav-more-links{top:calc(100% + 5px);right:0;width:198px;min-width:0;max-width:calc(100vw - 32px);padding:6px;border-color:#dce0d7;border-radius:9px;background:var(--white);box-shadow:0 6px 22px #263e340d}
+#nav .nav-more-links a{display:flex;align-items:center;min-height:44px;padding:8px 11px!important;line-height:1.5;font-size:14px;font-weight:400;border:0!important;border-radius:5px;color:var(--ink)}
+#nav .nav-more-links a+a{border-top:0!important}
+#nav .nav-more-links a[aria-current]{background:#e9ede4;font-weight:600}
+#nav .nav-more-links a:hover{background:#edf0e8}
+@media(min-width:761px){#nav .nav-more-links .mobile-nav-item{display:none}}
+@media(max-width:760px){#nav .nav-more-links{max-height:70vh;overflow-y:auto}#nav .nav-more-links a:nth-child(4){border-top:1px solid #e3e5dc!important;border-radius:0 0 5px 5px;margin-top:3px;padding-top:10px!important}}
+}
