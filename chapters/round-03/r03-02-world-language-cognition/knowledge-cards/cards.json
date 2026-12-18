@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "chapter": "02",
+  "title": "世界、语言与认知",
+  "style": "研习篇第09章课堂视觉基准；独立竖版书卷风",
+  "contentProvenance": "整章复盘后独立策展，非课堂缩印",
+  "imageStatus": "vector_draft_pending_png_and_visual_review",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "世界、语言与认知",
+      "subtitle": "智能何以认识世界",
+      "diagram": "本章全局",
+      "takeaway": "以世界为师，以求真为道。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/01.svg"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "名实与命题",
+      "subtitle": "同一事实，多种合法表达",
+      "diagram": "事件与四种命题",
+      "takeaway": "真值属于具有明确条件的命题。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/02.svg"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "制度事实",
+      "subtitle": "事实与组织规则",
+      "diagram": "事件与制度共同确定业务含义",
+      "takeaway": "观察不能单独决定制度权威。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/03.svg"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "本体论承诺",
+      "subtitle": "显式审视世界假设",
+      "diagram": "实现背后的存在假设",
+      "takeaway": "为尚未确定的世界保留表达空间。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/04.svg"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "最小充分表示",
+      "subtitle": "由任务决定认识边界",
+      "diagram": "多对一表示造成信息损失",
+      "takeaway": "信息无法凭空恢复。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/05.svg"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "观察与干预",
+      "subtitle": "同分布，不同因果机制",
+      "diagram": "两个结构因果模型",
+      "takeaway": "寻找区分竞争性解释的证据。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/06.svg"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "认识闭环",
+      "subtitle": "溯因 · 演绎 · 检验",
+      "diagram": "求知循环",
+      "takeaway": "以行求知，以知导行。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/07.svg"
+    },
+    {
+      "id": "08",
+      "template": "principles",
+      "title": "本章心法",
+      "subtitle": "七大心法",
+      "diagram": "七项认识原则",
+      "takeaway": "以世界为师，以求真为道。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/08.svg"
+    }
+  ]
+}

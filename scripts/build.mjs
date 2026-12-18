@@ -102,7 +102,8 @@ const chapters=catalog.chapters.map(c=>{
  const referencePath=join(root,'references.md'),references=existsSync(referencePath)?read(referencePath):'';
  if(c.round>1){assert.ok(references.trim(),'chapter references are mandatory: '+c.id);assert.ok(/\]\(https?:\/\//.test(references),'chapter reference source URL required: '+c.id);assert.ok(/\]\(references\.md\)/.test(lesson),'lesson must link chapter references: '+c.id);}
  assert.ok(cards.cards.every(x=>x.image&&existsSync(join(dist,x.image))),'missing display image: '+c.id);
- return {...c,cards,quiz,post,cardTitle:cardTitleLines[0],cardSubtitle:cardTitleLines[1],cardPostBody,review,lesson,summary,lessonDiagrams,references};
+ const experimentPath=join(root,'experiments.json'),experiments=existsSync(experimentPath)?json(experimentPath):null;
+ return {...c,experiments,cards,quiz,post,cardTitle:cardTitleLines[0],cardSubtitle:cardTitleLines[1],cardPostBody,review,lesson,summary,lessonDiagrams,references};
 });
 
 const principles=loadPrinciples(chapters),inquiries=loadInquiries(chapters),practices=loadPractices(inquiries);
@@ -123,9 +124,8 @@ writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters,princip
  writeFileSync(join(dist,'practices.json'),JSON.stringify(practices,null,2));
  for(const item of inquiries){publish(item.path+'/discussion.md');for(const d of item.lessonDiagrams)publish(item.path+'/'+d);if(item.experiment){publish(item.path+'/experiment.json');for(const lens of item.experiment.lenses)publish(item.path+'/'+lens.image)}if(existsSync(join(item.path,'source-lock.json')))publish(item.path+'/source-lock.json')}
  copyFileSync('site/catalog.json',join(dist,'catalog.json'));
- for(const c of chapters){for(const name of ['knowledge-cards/title.md','knowledge-cards/README.md','knowledge-cards/post.md','knowledge-cards/cards.json','quiz.json','review.md','lesson.md','summary.md','references.md']){const p=join(c.path,name);if(existsSync(p))publish(p)}}
+ for(const c of chapters){for(const name of ['knowledge-cards/title.md','knowledge-cards/README.md','knowledge-cards/post.md','knowledge-cards/cards.json','quiz.json','review.md','lesson.md','summary.md','references.md','experiments.json']){const p=join(c.path,name);if(existsSync(p))publish(p)}}
  const llm=read('llms.txt');for(const match of llm.matchAll(/\]\(([^)]+)\)/g)){const p=match[1];if(!/^https?:\/\//.test(p))assert.ok(existsSync(join(dist,p)),'missing LLM resource: '+p)}
  assert.ok(!existsSync(join(dist,'curriculum-notes')),'curriculum discussions must not be published');
  for(const c of chapters)assert.ok(!existsSync(join(dist,c.path,'essay-reference.md')),'essay references must not be published: '+c.id);
  console.log('Validated AI-readable resource index');
-

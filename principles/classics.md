@@ -252,3 +252,32 @@
 - 解读：复杂度应证明自身价值，不将哲学类比当作技术定律。
 - 关联章节：[智能的本质与系统边界](../chapters/round-03/r03-01-intelligence-system-boundaries/lesson.md)
 - 课程归档：[章节精要](../chapters/round-03/r03-01-intelligence-system-boundaries/knowledge-cards/post.md)
+
+## 名与实
+
+> 道可道，非常道。名可名，非常名。
+
+- 出处：《道德经》第一章
+- 解读：语言与模型不能穷尽世界，此为哲学启发。
+- 关联章节：[世界、语言与认知](../chapters/round-03/r03-02-world-language-cognition/lesson.md)
+- 课程归档：[章节精要](../chapters/round-03/r03-02-world-language-cognition/knowledge-cards/post.md)
+
+
+## 知止有定
+
+> 知止而后有定，定而后能静，静而后能安，安而后能虑，虑而后能得。
+
+- 出处：《大学》
+- 解读：明确方向与知止的启发，不等同形式化控制论。
+- 关联章节：[目标、价值与自主性](../chapters/round-03/r03-03-goals-value-autonomy/lesson.md)
+- 课程归档：[章节精要](../chapters/round-03/r03-03-goals-value-autonomy/knowledge-cards/post.md)
+
+
+## 将能而君不御
+
+> 将能而君不御者胜。
+
+- 出处：《孙子兵法·谋攻》
+- 解读：战略授权与战术自主的类比，并非取消治理。
+- 关联章节：[目标、价值与自主性](../chapters/round-03/r03-03-goals-value-autonomy/lesson.md)
+- 课程归档：[章节精要](../chapters/round-03/r03-03-goals-value-autonomy/knowledge-cards/post.md)

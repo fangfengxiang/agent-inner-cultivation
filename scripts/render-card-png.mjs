@@ -8,9 +8,9 @@ import assert from 'node:assert/strict';
 const dist='dist',p=join(dist,'data.json'),data=JSON.parse(readFileSync(p,'utf8'));
 const signature='89504e470d0a1a0a';
 let rendered=0, verified=0, required=0;
-const counts={1:0,2:0};
+const counts={1:0,2:0,3:0};
 for(const ch of data.chapters)for(const card of ch.cards.cards){
- const requiresPng=ch.round===1||ch.round===2;if(requiresPng)required++;
+ const requiresPng=[1,2,3].includes(ch.round);if(requiresPng)required++;
  const artwork=card.status==='designed_svg'||(requiresPng&&card.status==='approved'&&card.image.endsWith('.svg'));
  if(artwork){
   const src=join(dist,card.image),dest=src.replace(/\.svg$/,'.png');
@@ -36,4 +36,4 @@ for(const ch of data.chapters)for(const card of ch.cards.cards){
  }
 }
 assert.equal(verified,required);assert.ok(verified>0,'no publishable cards');
-writeFileSync(p,JSON.stringify(data));console.log('Rendered '+rendered+' independent PNGs; verified '+verified+'/'+required+' PNGs (foundation '+counts[1]+', study '+counts[2]+')');
+writeFileSync(p,JSON.stringify(data));console.log('Rendered '+rendered+' independent PNGs; verified '+verified+'/'+required+' PNGs (foundation '+counts[1]+', study '+counts[2]+', synthesis '+counts[3]+')');

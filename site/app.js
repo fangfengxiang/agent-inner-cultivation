@@ -42,11 +42,27 @@ function inquiryExperiment(chapter){
  function draw(index){const lens=spec.lenses[index];pic.src=chapter.path+'/'+lens.image;pic.alt=spec.title+' · '+lens.name;buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));result.replaceChildren();fill(result,lens);}
  const print=el('div',null,'pensieve-experiment-print');for(const lens of spec.lenses){const b=el('section');b.append(el('h4',lens.name));const img=el('img');img.src=chapter.path+'/'+lens.image;img.alt=lens.name;b.append(img);fill(b,lens);print.append(b);}box.append(print);if(spec.footer)box.append(el('p',spec.footer,'meta'));draw(0);return box;
 }
+
+function chapterLab(ch,k){
+ const e=ch.experiments,p=el('section',null,'chapter-lab');p.append(el('h4','认知实验室 · 交互演示'));const controls=el('div',null,'lab-controls'),result=el('div',null,'lab-results');p.append(controls,result,el('small','教学假设，非生产实测。静态图保留于下方，供回顾和 PDF。'));
+ const select=(name,opts,initial,on)=>{const l=el('label',name),s=el('select');for(const [v,n] of opts){const o=el('option',n);o.value=v;s.append(o)}s.value=initial;l.append(s);controls.append(l);s.onchange=()=>on(s.value);return s};
+ const slider=(name,min,max,step,initial,on)=>{const l=el('label',name),s=el('input');s.type='range';s.min=min;s.max=max;s.step=step;s.value=initial;const v=el('strong',String(initial));l.append(s,v);controls.append(l);s.oninput=()=>{v.textContent=s.value;on(Number(s.value))};return s};
+ const draw=(rows,desc)=>{result.replaceChildren();for(const [name,value] of rows){const row=el('div',null,'lab-row');row.append(el('span',name),el('strong',String(value)));result.append(row)}result.append(el('p',desc))};
+ if(k.includes('representation')&&e.representation){let task='profit',rep='p';const go=()=>{const valid=task==='profit'||(task==='margin'&&rep!=='p')||(task==='price'&&rep==='all');const rows=e.representation.branches.map(b=>[b.name,valid?(task==='profit'?(b.revenue-b.cost)+' 万元':task==='margin'?((b.revenue-b.cost)/b.revenue*100).toFixed(0)+'%':(b.revenue*10000/b.visits).toFixed(0)+' 元'):'无法确定']);draw(rows,valid?'当前表示足以求解所选任务。':'当前表示舍弃必要变量，不能可靠推断。')};select('任务',[['profit','比较利润'],['margin','比较利润率'],['price','比较客单价']],task,v=>{task=v;go()});select('表示',[['p','仅利润'],['rc','收入与成本'],['all','收入、成本、业务量']],rep,v=>{rep=v;go()});go()}
+ else if(k.includes('causal')&&e.causal){const go=v=>{const x=e.causal.states.find(s=>s.id===v);draw([['世界 A',x.A+'%'],['世界 B',x.B+'%']],v==='observe'?'相同观测分布不能区分两个因果模型。':'干预效果取决于真实因果结构。')};select('观测或干预',[['observe','自然观察'],['do1','主动实施'],['do0','主动取消']],'observe',go);go('observe')}
+ else if(k.includes('goodhart')&&e.goodhart){const go=x=>draw([['代理指标',x.toFixed(1)],['真实价值',(2*x-.1*x*x).toFixed(1)]],x===10?'真实价值最优点。':x>10?'代理继续增加，真实价值下降。':'真实价值仍处于增长区间。');slider('优化强度',0,20,1,6,go);go(6)}
+ else if(k.includes('preference')&&e.preference){let p=50,c=10;const go=()=>{const vals=[40,160*p/100-60,40+60*p/100-c],names=['直接 A','直接 B','确认偏好后决策'];draw(vals.map((v,i)=>[names[i],v.toFixed(1)]),'当前最优：'+names.filter((n,i)=>vals[i]===Math.max(...vals)).join(' 或 ')+'。必需授权不能因询问成本而跳过。')};slider('认可概率 %',0,100,5,p,v=>{p=v;go()});slider('询问成本',0,40,1,c,v=>{c=v;go()});go()}
+ else if(k.includes('voi')&&e.voi){let n=3,c=3,G=45;const go=()=>{const value=x=>G*(1-Math.exp(-x/3))-c*x;let opt=0;for(let i=1;i<=20;i++)if(value(i)>value(opt))opt=i;draw([['当前净收益',value(n).toFixed(1)],['最优查询次数',opt]],'信息价值模拟，硬约束不得省略。')};slider('查询次数',0,20,1,n,v=>{n=v;go()});slider('单次成本',1,12,1,c,v=>{c=v;go()});slider('潜在收益',20,80,5,G,v=>{G=v;go()});go()}
+ else if(k.includes('observation')&&e.observation){const go=v=>draw([['理论正确率',v==='no'?'50%':'100%']],v==='no'?'相同超时观测，等先验。':'可靠权威证据可区分真实状态。');select('额外证据',[['no','无额外证据'],['yes','权威账本']],'no',go);go('no')}
+ else return null;return p
+}
+
 function markdown(src,chapter=null){
  const out=el('div',null,'md'),lines=src.split('\n');let i=0;
  while(i<lines.length){const s=lines[i++];if(!s.trim())continue;
  const fig=s.match(/^!\[([^\]]*)\]\((diagrams\/[A-Za-z0-9._-]+\.svg)\)$/);
  if(fig&&chapter?.experiment&&fig[2]===chapter.experiment.lenses[0].image){out.append(inquiryExperiment(chapter));continue}
+ if(fig&&chapter?.experiments){const k=fig[2];if(['diagrams/06-representation-lab.svg','diagrams/09-causal-observe.svg','diagrams/04-goodhart-default.svg','diagrams/07-preference-default.svg','diagrams/09-voi-default.svg','diagrams/16-observation-no.svg'].includes(k)){const lab=chapterLab(chapter,k);if(lab)out.append(lab)}}
  if(fig&&chapter&&chapter.lessonDiagrams?.includes(fig[2])){const url=chapter.path+'/'+fig[2],img=el('img',null,'lesson-diagram');img.src=url;img.alt=fig[1];img.loading='lazy';const b=button('',()=>openGallery([{image:url,title:fig[1]}],0),'lesson-figure-trigger');b.setAttribute('aria-label','放大图解：'+fig[1]);b.append(img);out.append(append(el('figure',null,'lesson-figure'),b,el('figcaption',fig[1]+' · 点击放大')));continue}
  if(s.startsWith('|')){const rows=[s];while(i<lines.length&&lines[i].startsWith('|'))rows.push(lines[i++]);const t=el('table');rows.filter(x=>!/^\|[\s:|-]+\|$/.test(x)).forEach((r,j)=>{const tr=el('tr');r.split('|').slice(1,-1).forEach(c=>tr.append(inlineMarkdown(el(j===0?'th':'td'),c.trim(),chapter)));t.append(tr)});out.append(append(el('div',null,'table-wrap'),t));continue}
  if(s.startsWith('>')){const a=[s.replace(/^>\s?/,'')];while(i<lines.length&&lines[i].startsWith('>'))a.push(lines[i++].replace(/^>\s?/,''));out.append(inlineMarkdown(el('blockquote'),a.join('\n'),chapter));continue}

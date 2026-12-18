@@ -1,0 +1,31 @@
+{
+  "type": "goal-value",
+  "goodhart": {
+    "min": 0,
+    "max": 20,
+    "step": 1,
+    "default": 6,
+    "metric": "x",
+    "value": "2*x-0.1*x*x",
+    "optimum": 10
+  },
+  "preference": {
+    "p": {
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "default": 50
+    },
+    "c": {
+      "min": 0,
+      "max": 40,
+      "step": 1,
+      "default": 10
+    },
+    "A": 40,
+    "B_approved": 100,
+    "B_notApproved": -60,
+    "askFormula": "40+60*p/100-c"
+  },
+  "provenance": "课堂假设，非生产测评"
+}

@@ -119,4 +119,9 @@ Node.js 22，无第三方 npm 依赖。执行 `npm test` 进行语法与数据�
 
 ## 会通篇
 
-[课程设计（试学）](rounds/round-03-plan.md) · [第一章 智能的本质与系统边界](chapters/round-03/r03-01-intelligence-system-boundaries/lesson.md) 已授课；七道客观题待答、两道主观题答前参考基线已归档，未评分。课堂 SVG 为保真重建，正式 PNG 传播卡片及视觉验收待完成。
+[课程设计（试学）](rounds/round-03-plan.md) · [第一章 智能的本质与系统边界](chapters/round-03/r03-01-intelligence-system-boundaries/lesson.md) 已授课；七道客观题待答、两道主观题答前参考基线已归档，未评分。课堂 SVG 为保真重建，正式 PNG 由专项归档任务生成，人工视觉验收独立记录。
+
+- [会通篇第02章 · 世界、语言与认知](chapters/round-03/r03-02-world-language-cognition/lesson.md)：已授课，答题待完成。
+- [会通篇第03章 · 目标、价值与自主性](chapters/round-03/r03-03-goals-value-autonomy/lesson.md)：已授课，答题待完成。
+
+前三章完整教材及题库独立归档，答题状态保持真实；会通篇 PNG 清单由专项流程生成。

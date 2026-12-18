@@ -13,7 +13,7 @@ concurrency:
 jobs:
   archive:
     # Only an explicitly authorized main-branch archival commit may write PNGs back.
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[archive-study-png]')
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && (contains(github.event.head_commit.message, '[archive-study-png]') || contains(github.event.head_commit.message, '[archive-synthesis-png]'))
     runs-on: ubuntu-24.04
     permissions:
       contents: write
@@ -27,6 +27,7 @@ jobs:
         with:
           node-version: '22'
       - name: Render and verify archived study PNGs
+        if: contains(github.event.head_commit.message, '[archive-study-png]')
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends librsvg2-bin fonts-noto-cjk python3-pil
@@ -36,14 +37,24 @@ jobs:
           node scripts/archive-study-png.mjs
           npm test
           node scripts/render-card-png.mjs
-      - name: Persist only study archive assets
+      - name: Render and verify archived synthesis PNGs
+        if: contains(github.event.head_commit.message, '[archive-synthesis-png]')
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends librsvg2-bin fonts-noto-cjk
+          node --check scripts/archive-synthesis-png.mjs
+          node scripts/archive-synthesis-png.mjs --apply
+          node scripts/archive-synthesis-png.mjs
+          npm test
+      - name: Persist only authorized archive assets
         id: persist
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add chapters/round-02/ rounds/round-02-archive.json
+          if [ -f rounds/round-03-archive.json ]; then git add chapters/round-03/ rounds/round-03-archive.json; fi
+          if [ -f rounds/round-02-archive.json ]; then git add chapters/round-02/ rounds/round-02-archive.json; fi
           if ! git diff --cached --quiet; then
-            git commit -m "Archive verified study card PNGs and inventory"
+            git commit -m "Archive verified card PNGs and inventory"
             git push origin HEAD:main
           fi
           echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
@@ -63,7 +74,9 @@ jobs:
           node-version: '22'
       - run: npm test
       - name: Verify persisted study archive
-        run: node scripts/archive-study-png.mjs
+        run: |
+          node scripts/archive-study-png.mjs
+          node scripts/archive-synthesis-png.mjs
       - name: Render independent knowledge-card PNGs
         run: |
           sudo apt-get update -qq
@@ -120,4 +133,3 @@ jobs:
           done
           echo "::error::Public course data could not be verified against the deployed artifact"
           exit 1
-

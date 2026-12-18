@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "chapter": "03",
+  "title": "目标、价值与自主性",
+  "style": "研习篇第09章课堂视觉基准；独立竖版书卷风",
+  "contentProvenance": "整章复盘后独立策展，非课堂缩印",
+  "imageStatus": "vector_draft_pending_png_and_visual_review",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "目标、价值与自主性",
+      "subtitle": "智能何以行动",
+      "diagram": "本章全局",
+      "takeaway": "智有所归，方成其用。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/01.svg"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "目的与手段",
+      "subtitle": "从提交到真实价值",
+      "diagram": "五层目标与手段",
+      "takeaway": "不以局部成功代替真实交付。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/02.svg"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "代理指标的反噬",
+      "subtitle": "古德哈特效应",
+      "diagram": "代理与真实价值曲线",
+      "takeaway": "指标最优未必价值最优。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/03.svg"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "目标误泛化",
+      "subtitle": "规格投机与分布变化",
+      "diagram": "两种错位机制",
+      "takeaway": "用新情境检验真实目标。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/04.svg"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "价值不确定性",
+      "subtitle": "沟通 · 确认 · 可纠正",
+      "diagram": "候选偏好与确认",
+      "takeaway": "自主智能懂得何时需要人。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/05.svg"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "自由与权力",
+      "subtitle": "软目标与硬约束",
+      "diagram": "自主性和授权矩阵",
+      "takeaway": "求解自由不等于执行权限。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/06.svg"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "使命与治理",
+      "subtitle": "持续使命 · 独立验收",
+      "diagram": "目标契约与独立角色",
+      "takeaway": "执行者不可自行定义成功。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/07.svg"
+    },
+    {
+      "id": "08",
+      "template": "principles",
+      "title": "本章心法",
+      "subtitle": "七大心法",
+      "diagram": "七项目标治理原则",
+      "takeaway": "智有所归，方成其用。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/08.svg"
+    }
+  ]
+}

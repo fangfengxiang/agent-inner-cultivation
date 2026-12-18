@@ -1,0 +1,55 @@
+{
+  "type": "world-cognition",
+  "representation": {
+    "branches": [
+      {
+        "name": "分院 A",
+        "revenue": 100,
+        "cost": 80,
+        "visits": 2000
+      },
+      {
+        "name": "分院 B",
+        "revenue": 200,
+        "cost": 180,
+        "visits": 2500
+      }
+    ],
+    "tasks": [
+      "profit",
+      "margin",
+      "price"
+    ],
+    "representations": [
+      "p",
+      "rc",
+      "all"
+    ],
+    "defaultTask": "profit",
+    "defaultRepresentation": "p",
+    "units": "收入成本万元，客单价元，业务量人次"
+  },
+  "causal": {
+    "priorU": 0.5,
+    "worldA": "X=U,Y=X",
+    "worldB": "X=U,Y=U",
+    "states": [
+      {
+        "id": "observe",
+        "A": 50,
+        "B": 50
+      },
+      {
+        "id": "do1",
+        "A": 100,
+        "B": 50
+      },
+      {
+        "id": "do0",
+        "A": 0,
+        "B": 50
+      }
+    ]
+  },
+  "provenance": "课堂假设，非生产数据"
+}

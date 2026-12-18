@@ -404,3 +404,22 @@
 - 解读：主体、能力、环境、证据与边界共同决定任务表现。
 - 关联章节：[智能的本质与系统边界](../chapters/round-03/r03-01-intelligence-system-boundaries/lesson.md)
 - 课程归档：[章节精要](../chapters/round-03/r03-01-intelligence-system-boundaries/knowledge-cards/post.md)
+
+## 以世界为师
+
+> 知其所知，亦知其所不知；不困于所知，亦不妄于未知。以世界为师，以求真为道。
+
+- 出处：会通篇第02章 · 课程原创结语
+- 解读：区分真实世界与表示，以证据约束认识，持续主动求知。
+- 关联章节：[世界、语言与认知](../chapters/round-03/r03-02-world-language-cognition/lesson.md)
+- 课程归档：[章节精要](../chapters/round-03/r03-02-world-language-cognition/knowledge-cards/post.md)
+
+
+## 智有所归
+
+> 智之所至，未必皆当为；能之所及，未必皆有益。智有所归，方成其用。
+
+- 出处：会通篇第03章 · 课程原创结语
+- 解读：价值统摄智能，授权界定自由，真实结果检验行动。
+- 关联章节：[目标、价值与自主性](../chapters/round-03/r03-03-goals-value-autonomy/lesson.md)
+- 课程归档：[章节精要](../chapters/round-03/r03-03-goals-value-autonomy/knowledge-cards/post.md)

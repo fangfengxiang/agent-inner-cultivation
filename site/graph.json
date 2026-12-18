@@ -41,7 +41,9 @@
         "posttraining",
         "greedy-decoding",
         "markov-property",
-        "state-transition"
+        "state-transition",
+        "value-uncertainty",
+        "goal-misgeneralization"
       ]
     },
     {
@@ -79,7 +81,12 @@
         "semantic-memory",
         "procedural-memory",
         "memory-consolidation",
-        "memory-governance"
+        "memory-governance",
+        "institutional-fact",
+        "ontological-commitment",
+        "task-sufficient-representation",
+        "epistemic-loop",
+        "bitemporal-history"
       ]
     },
     {
@@ -103,7 +110,10 @@
         "idempotency",
         "capability-abstraction",
         "programmatic-tool-calling",
-        "action-authorization"
+        "action-authorization",
+        "epistemic-action",
+        "autonomy-authority",
+        "constrained-decision"
       ]
     },
     {
@@ -128,7 +138,8 @@
         "checkpoint",
         "hitl",
         "workflow",
-        "sse"
+        "sse",
+        "temporal-goal"
       ]
     },
     {
@@ -152,7 +163,10 @@
         "evolution-governance",
         "evidence",
         "dataset",
-        "experiment"
+        "experiment",
+        "causal-identification",
+        "semantic-invariance",
+        "goodhart-law"
       ]
     },
     {
@@ -172,7 +186,10 @@
         "validation",
         "slo",
         "observability",
-        "first-principles"
+        "first-principles",
+        "means-ends",
+        "corrigibility",
+        "goal-governance"
       ]
     }
   ],
@@ -462,6 +479,10 @@
         {
           "chapter": "r02-05-memory-state-world-model",
           "section": "07"
+        },
+        {
+          "chapter": "r03-02-world-language-cognition",
+          "section": "09"
         }
       ],
       "domain": "cognition",
@@ -581,6 +602,10 @@
         {
           "chapter": "03-memory-knowledge",
           "section": "09"
+        },
+        {
+          "chapter": "r03-03-goals-value-autonomy",
+          "section": "10"
         }
       ],
       "domain": "cognition",
@@ -785,6 +810,10 @@
         {
           "chapter": "r03-01-intelligence-system-boundaries",
           "section": "08"
+        },
+        {
+          "chapter": "r03-03-goals-value-autonomy",
+          "section": "03"
         }
       ],
       "domain": "runtime",
@@ -824,6 +853,10 @@
         {
           "chapter": "02-context-engineering",
           "section": "01"
+        },
+        {
+          "chapter": "r03-02-world-language-cognition",
+          "section": "10"
         }
       ],
       "domain": "cognition",
@@ -870,6 +903,10 @@
         {
           "chapter": "r02-05-memory-state-world-model",
           "section": "13"
+        },
+        {
+          "chapter": "r03-03-goals-value-autonomy",
+          "section": "06"
         }
       ],
       "domain": "evidence",
@@ -901,6 +938,14 @@
         {
           "chapter": "r03-01-intelligence-system-boundaries",
           "section": "07"
+        },
+        {
+          "chapter": "r03-02-world-language-cognition",
+          "section": "10"
+        },
+        {
+          "chapter": "r03-03-goals-value-autonomy",
+          "section": "10"
         }
       ],
       "domain": "evidence",
@@ -958,6 +1003,14 @@
         {
           "chapter": "07-harness-engineering",
           "section": "03"
+        },
+        {
+          "chapter": "r03-02-world-language-cognition",
+          "section": "08"
+        },
+        {
+          "chapter": "r03-03-goals-value-autonomy",
+          "section": "09"
         }
       ],
       "domain": "runtime",
@@ -1176,6 +1229,10 @@
         {
           "chapter": "01-agent-fundamentals",
           "section": "01"
+        },
+        {
+          "chapter": "r03-03-goals-value-autonomy",
+          "section": "09"
         }
       ],
       "domain": "foundation",
@@ -1256,6 +1313,10 @@
         {
           "chapter": "09-interaction-long-running",
           "section": "09"
+        },
+        {
+          "chapter": "r03-03-goals-value-autonomy",
+          "section": "05"
         }
       ],
       "domain": "runtime",
@@ -1294,6 +1355,10 @@
         {
           "chapter": "10-evaluation-engineering",
           "section": "04"
+        },
+        {
+          "chapter": "r03-03-goals-value-autonomy",
+          "section": "01"
         }
       ],
       "domain": "evidence",
@@ -1604,6 +1669,10 @@
         {
           "chapter": "13-multi-agent-collaboration",
           "section": "05"
+        },
+        {
+          "chapter": "r03-03-goals-value-autonomy",
+          "section": "10"
         }
       ],
       "domain": "systems",
@@ -1741,6 +1810,10 @@
         {
           "chapter": "14-agent-system-engineering",
           "section": "03"
+        },
+        {
+          "chapter": "r03-03-goals-value-autonomy",
+          "section": "10"
         }
       ],
       "domain": "systems",
@@ -1822,6 +1895,10 @@
         {
           "chapter": "r03-01-intelligence-system-boundaries",
           "section": "09"
+        },
+        {
+          "chapter": "r03-02-world-language-cognition",
+          "section": "05"
         }
       ],
       "domain": "foundation",
@@ -1849,6 +1926,10 @@
         {
           "chapter": "r02-05-memory-state-world-model",
           "section": "09"
+        },
+        {
+          "chapter": "r03-02-world-language-cognition",
+          "section": "07"
         }
       ],
       "domain": "foundation",
@@ -1873,6 +1954,10 @@
         {
           "chapter": "r03-01-intelligence-system-boundaries",
           "section": "06"
+        },
+        {
+          "chapter": "r03-03-goals-value-autonomy",
+          "section": "05"
         }
       ],
       "domain": "foundation",
@@ -1932,6 +2017,10 @@
         {
           "chapter": "r03-01-intelligence-system-boundaries",
           "section": "09"
+        },
+        {
+          "chapter": "r03-02-world-language-cognition",
+          "section": "08"
         }
       ],
       "domain": "foundation",
@@ -1986,6 +2075,10 @@
         {
           "chapter": "r03-01-intelligence-system-boundaries",
           "section": "01"
+        },
+        {
+          "chapter": "r03-03-goals-value-autonomy",
+          "section": "03"
         }
       ],
       "domain": "foundation",
@@ -2017,6 +2110,10 @@
         {
           "chapter": "r03-01-intelligence-system-boundaries",
           "section": "06"
+        },
+        {
+          "chapter": "r03-03-goals-value-autonomy",
+          "section": "05"
         }
       ],
       "domain": "foundation",
@@ -2082,6 +2179,10 @@
         {
           "chapter": "01-agent-fundamentals",
           "section": "07"
+        },
+        {
+          "chapter": "r03-03-goals-value-autonomy",
+          "section": "07"
         }
       ],
       "domain": "foundation",
@@ -2143,6 +2244,10 @@
         {
           "chapter": "03-memory-knowledge",
           "section": "09"
+        },
+        {
+          "chapter": "r03-02-world-language-cognition",
+          "section": "09"
         }
       ],
       "domain": "cognition",
@@ -2170,6 +2275,10 @@
         {
           "chapter": "r03-01-intelligence-system-boundaries",
           "section": "05"
+        },
+        {
+          "chapter": "r03-02-world-language-cognition",
+          "section": "03"
         }
       ],
       "domain": "cognition",
@@ -2201,6 +2310,10 @@
         {
           "chapter": "r03-01-intelligence-system-boundaries",
           "section": "09"
+        },
+        {
+          "chapter": "r03-03-goals-value-autonomy",
+          "section": "07"
         }
       ],
       "domain": "action",
@@ -2301,6 +2414,10 @@
         {
           "chapter": "r03-01-intelligence-system-boundaries",
           "section": "09"
+        },
+        {
+          "chapter": "r03-02-world-language-cognition",
+          "section": "07"
         }
       ],
       "domain": "evidence",
@@ -2343,6 +2460,14 @@
         {
           "chapter": "r03-01-intelligence-system-boundaries",
           "section": "06"
+        },
+        {
+          "chapter": "r03-02-world-language-cognition",
+          "section": "07"
+        },
+        {
+          "chapter": "r03-03-goals-value-autonomy",
+          "section": "04"
         }
       ],
       "domain": "evidence",
@@ -2362,6 +2487,10 @@
         {
           "chapter": "14-agent-system-engineering",
           "section": "03"
+        },
+        {
+          "chapter": "r03-02-world-language-cognition",
+          "section": "06"
         }
       ],
       "domain": "systems",
@@ -2628,6 +2757,10 @@
         {
           "chapter": "r02-04-knowledge-retrieval",
           "section": "01"
+        },
+        {
+          "chapter": "r03-02-world-language-cognition",
+          "section": "05"
         }
       ],
       "domain": "cognition",
@@ -2647,6 +2780,10 @@
         {
           "chapter": "r02-04-knowledge-retrieval",
           "section": "03"
+        },
+        {
+          "chapter": "r03-02-world-language-cognition",
+          "section": "03"
         }
       ],
       "domain": "cognition",
@@ -2665,6 +2802,10 @@
       "sources": [
         {
           "chapter": "r02-04-knowledge-retrieval",
+          "section": "04"
+        },
+        {
+          "chapter": "r03-02-world-language-cognition",
           "section": "04"
         }
       ],
@@ -3031,12 +3172,339 @@
         {
           "chapter": "r02-06-tools-skills-action-space",
           "section": "10"
+        },
+        {
+          "chapter": "r03-03-goals-value-autonomy",
+          "section": "08"
         }
       ],
       "domain": "action",
       "aliases": [
         "行动授权",
         "Action Authorization"
+      ]
+    },
+    {
+      "id": "institutional-fact",
+      "name": "制度事实",
+      "label": "Institutional Fact",
+      "description": "组织规则使事件具备约定的业务性质。",
+      "type": "概念",
+      "chapter": "r03-02-world-language-cognition",
+      "sources": [
+        {
+          "chapter": "r03-02-world-language-cognition",
+          "section": "02"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "制度事实",
+        "Institutional Fact"
+      ]
+    },
+    {
+      "id": "ontological-commitment",
+      "name": "本体论承诺",
+      "label": "Ontological Commitment",
+      "description": "领域表示隐含对象、身份、关系及规则假设。",
+      "type": "概念",
+      "chapter": "r03-02-world-language-cognition",
+      "sources": [
+        {
+          "chapter": "r03-02-world-language-cognition",
+          "section": "04"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "本体论承诺",
+        "Ontological Commitment"
+      ]
+    },
+    {
+      "id": "task-sufficient-representation",
+      "name": "任务充分表示",
+      "label": "Task-sufficient Representation",
+      "description": "对给定任务不舍弃必要区别的表示。",
+      "type": "概念",
+      "chapter": "r03-02-world-language-cognition",
+      "sources": [
+        {
+          "chapter": "r03-02-world-language-cognition",
+          "section": "05"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "任务充分表示",
+        "Task-sufficient Representation"
+      ]
+    },
+    {
+      "id": "causal-identification",
+      "name": "因果识别",
+      "label": "Causal Identification",
+      "description": "区分观测分布与干预效果所需假设和证据。",
+      "type": "概念",
+      "chapter": "r03-02-world-language-cognition",
+      "sources": [
+        {
+          "chapter": "r03-02-world-language-cognition",
+          "section": "07"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "因果识别",
+        "Causal Identification"
+      ]
+    },
+    {
+      "id": "epistemic-action",
+      "name": "认识性行动",
+      "label": "Epistemic Action",
+      "description": "旨在改善信息条件和认识的行动。",
+      "type": "概念",
+      "chapter": "r03-02-world-language-cognition",
+      "sources": [
+        {
+          "chapter": "r03-02-world-language-cognition",
+          "section": "08"
+        }
+      ],
+      "domain": "action",
+      "aliases": [
+        "认识性行动",
+        "Epistemic Action"
+      ]
+    },
+    {
+      "id": "epistemic-loop",
+      "name": "认识闭环",
+      "label": "Epistemic Loop",
+      "description": "提出问题、假设、观测、检验和修正的课程逻辑模型。",
+      "type": "概念",
+      "chapter": "r03-02-world-language-cognition",
+      "sources": [
+        {
+          "chapter": "r03-02-world-language-cognition",
+          "section": "08"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "认识闭环",
+        "Epistemic Loop"
+      ]
+    },
+    {
+      "id": "bitemporal-history",
+      "name": "双时态历史",
+      "label": "Bitemporal History",
+      "description": "区分业务有效时间与记录时间。",
+      "type": "概念",
+      "chapter": "r03-02-world-language-cognition",
+      "sources": [
+        {
+          "chapter": "r03-02-world-language-cognition",
+          "section": "09"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "双时态历史",
+        "Bitemporal History"
+      ]
+    },
+    {
+      "id": "semantic-invariance",
+      "name": "语义不变性",
+      "label": "Semantic Invariance",
+      "description": "在满足语义及数据条件下跨物理表示的查询结果一致。",
+      "type": "概念",
+      "chapter": "r03-02-world-language-cognition",
+      "sources": [
+        {
+          "chapter": "r03-02-world-language-cognition",
+          "section": "10"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "语义不变性",
+        "Semantic Invariance"
+      ]
+    },
+    {
+      "id": "means-ends",
+      "name": "手段与目的",
+      "label": "Means and Ends",
+      "description": "价值决定手段的意义，局部执行不是交付目标。",
+      "type": "概念",
+      "chapter": "r03-03-goals-value-autonomy",
+      "sources": [
+        {
+          "chapter": "r03-03-goals-value-autonomy",
+          "section": "01"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "手段与目的",
+        "Means and Ends"
+      ]
+    },
+    {
+      "id": "value-uncertainty",
+      "name": "价值不确定性",
+      "label": "Value Uncertainty",
+      "description": "人类价值与偏好并非由指令完全决定。",
+      "type": "概念",
+      "chapter": "r03-03-goals-value-autonomy",
+      "sources": [
+        {
+          "chapter": "r03-03-goals-value-autonomy",
+          "section": "05"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "价值不确定性",
+        "Value Uncertainty"
+      ]
+    },
+    {
+      "id": "goodhart-law",
+      "name": "古德哈特效应",
+      "label": "Goodhart Effect",
+      "description": "代理度量优化可能破坏与真实价值的关系。",
+      "type": "概念",
+      "chapter": "r03-03-goals-value-autonomy",
+      "sources": [
+        {
+          "chapter": "r03-03-goals-value-autonomy",
+          "section": "03"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "古德哈特效应",
+        "Goodhart Effect"
+      ]
+    },
+    {
+      "id": "goal-misgeneralization",
+      "name": "目标误泛化",
+      "label": "Goal Misgeneralization",
+      "description": "训练规格正确时也可能在新情境追求错误代理。",
+      "type": "概念",
+      "chapter": "r03-03-goals-value-autonomy",
+      "sources": [
+        {
+          "chapter": "r03-03-goals-value-autonomy",
+          "section": "04"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "目标误泛化",
+        "Goal Misgeneralization"
+      ]
+    },
+    {
+      "id": "corrigibility",
+      "name": "可纠正性",
+      "label": "Corrigibility",
+      "description": "接受有效干预、停止与经授权修订。",
+      "type": "概念",
+      "chapter": "r03-03-goals-value-autonomy",
+      "sources": [
+        {
+          "chapter": "r03-03-goals-value-autonomy",
+          "section": "06"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "可纠正性",
+        "Corrigibility"
+      ]
+    },
+    {
+      "id": "autonomy-authority",
+      "name": "自由与权力",
+      "label": "Autonomy and Authority",
+      "description": "求解自主性与行动权力可以分别配置。",
+      "type": "概念",
+      "chapter": "r03-03-goals-value-autonomy",
+      "sources": [
+        {
+          "chapter": "r03-03-goals-value-autonomy",
+          "section": "07"
+        }
+      ],
+      "domain": "action",
+      "aliases": [
+        "自由与权力",
+        "Autonomy and Authority"
+      ]
+    },
+    {
+      "id": "constrained-decision",
+      "name": "约束决策",
+      "label": "Constrained Decision",
+      "description": "软目标在授权及硬约束可行域内优化。",
+      "type": "概念",
+      "chapter": "r03-03-goals-value-autonomy",
+      "sources": [
+        {
+          "chapter": "r03-03-goals-value-autonomy",
+          "section": "08"
+        }
+      ],
+      "domain": "action",
+      "aliases": [
+        "约束决策",
+        "Constrained Decision"
+      ]
+    },
+    {
+      "id": "temporal-goal",
+      "name": "目标时间结构",
+      "label": "Temporal Goal",
+      "description": "达成、维护、保护性质需不同运行机制。",
+      "type": "概念",
+      "chapter": "r03-03-goals-value-autonomy",
+      "sources": [
+        {
+          "chapter": "r03-03-goals-value-autonomy",
+          "section": "09"
+        }
+      ],
+      "domain": "runtime",
+      "aliases": [
+        "目标时间结构",
+        "Temporal Goal"
+      ]
+    },
+    {
+      "id": "goal-governance",
+      "name": "目标治理",
+      "label": "Goal Governance",
+      "description": "价值定义、目标管理、执行、验证相互制衡。",
+      "type": "概念",
+      "chapter": "r03-03-goals-value-autonomy",
+      "sources": [
+        {
+          "chapter": "r03-03-goals-value-autonomy",
+          "section": "10"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "目标治理",
+        "Goal Governance"
       ]
     }
   ],
@@ -4820,6 +5288,176 @@
         "chapter": "r03-01-intelligence-system-boundaries",
         "section": "08"
       }
+    },
+    {
+      "from": "ontology",
+      "to": "ontological-commitment",
+      "type": "has",
+      "claim": "领域本体包含对存在类型与身份关系的假设。",
+      "source": {
+        "chapter": "r03-02-world-language-cognition",
+        "section": "04"
+      }
+    },
+    {
+      "from": "institutional-fact",
+      "to": "semantic-model",
+      "type": "informs",
+      "claim": "有效组织制度确定业务含义。",
+      "source": {
+        "chapter": "r03-02-world-language-cognition",
+        "section": "02"
+      }
+    },
+    {
+      "from": "knowledge-representation",
+      "to": "task-sufficient-representation",
+      "type": "supports",
+      "claim": "任务充分性判断表示是否保留必要区别。",
+      "source": {
+        "chapter": "r03-02-world-language-cognition",
+        "section": "05"
+      }
+    },
+    {
+      "from": "causal-identification",
+      "to": "evidence",
+      "type": "uses",
+      "claim": "干预识别需要有区分力的证据或结构假设。",
+      "source": {
+        "chapter": "r03-02-world-language-cognition",
+        "section": "07"
+      }
+    },
+    {
+      "from": "epistemic-action",
+      "to": "epistemic-loop",
+      "type": "implements",
+      "claim": "认识性行动改善闭环的观测条件。",
+      "source": {
+        "chapter": "r03-02-world-language-cognition",
+        "section": "08"
+      }
+    },
+    {
+      "from": "epistemic-loop",
+      "to": "agent-loop",
+      "type": "extends",
+      "claim": "认识闭环可作为任务执行中的求知策略。",
+      "source": {
+        "chapter": "r03-02-world-language-cognition",
+        "section": "08"
+      }
+    },
+    {
+      "from": "bitemporal-history",
+      "to": "knowledge-version",
+      "type": "governs",
+      "claim": "两个时间维度支持历史认知及规则复现。",
+      "source": {
+        "chapter": "r03-02-world-language-cognition",
+        "section": "09"
+      }
+    },
+    {
+      "from": "semantic-invariance",
+      "to": "semantic-model",
+      "type": "governs",
+      "claim": "相同语义查询跨物理表示的一致性用于验收。",
+      "source": {
+        "chapter": "r03-02-world-language-cognition",
+        "section": "10"
+      }
+    },
+    {
+      "from": "means-ends",
+      "to": "outcome",
+      "type": "informs",
+      "claim": "执行证据必须服务真实交付和价值。",
+      "source": {
+        "chapter": "r03-03-goals-value-autonomy",
+        "section": "01"
+      }
+    },
+    {
+      "from": "value-uncertainty",
+      "to": "hitl",
+      "type": "supports",
+      "claim": "必要沟通与反馈可降低价值歧义。",
+      "source": {
+        "chapter": "r03-03-goals-value-autonomy",
+        "section": "05"
+      }
+    },
+    {
+      "from": "goodhart-law",
+      "to": "evaluation",
+      "type": "governs",
+      "claim": "代理指标需要真实价值反证。",
+      "source": {
+        "chapter": "r03-03-goals-value-autonomy",
+        "section": "03"
+      }
+    },
+    {
+      "from": "goal-misgeneralization",
+      "to": "regression",
+      "type": "informs",
+      "claim": "分布外情境检验能力和目标是否同时迁移。",
+      "source": {
+        "chapter": "r03-03-goals-value-autonomy",
+        "section": "04"
+      }
+    },
+    {
+      "from": "corrigibility",
+      "to": "authorization",
+      "type": "governs",
+      "claim": "撤销与暂停须在运行边界生效。",
+      "source": {
+        "chapter": "r03-03-goals-value-autonomy",
+        "section": "06"
+      }
+    },
+    {
+      "from": "autonomy-authority",
+      "to": "autonomy",
+      "type": "extends",
+      "claim": "求解自由不等于扩大现实权限。",
+      "source": {
+        "chapter": "r03-03-goals-value-autonomy",
+        "section": "07"
+      }
+    },
+    {
+      "from": "constrained-decision",
+      "to": "action-authorization",
+      "type": "uses",
+      "claim": "授权决定行动可行域。",
+      "source": {
+        "chapter": "r03-03-goals-value-autonomy",
+        "section": "08"
+      }
+    },
+    {
+      "from": "temporal-goal",
+      "to": "mission",
+      "type": "informs",
+      "claim": "持续使命通过有限任务实现，非永恒循环。",
+      "source": {
+        "chapter": "r03-03-goals-value-autonomy",
+        "section": "09"
+      }
+    },
+    {
+      "from": "goal-governance",
+      "to": "verification",
+      "type": "uses",
+      "claim": "结果验证不得由执行者随意重定义。",
+      "source": {
+        "chapter": "r03-03-goals-value-autonomy",
+        "section": "10"
+      }
     }
   ],
   "chapterMaps": [
@@ -5337,6 +5975,67 @@
         "authorization",
         "verification",
         "planning"
+      ]
+    },
+    {
+      "chapter": "r03-02-world-language-cognition",
+      "question": "智能认识世界的必要条件是什么，如何推导可靠的认知体系？",
+      "nodes": [
+        "institutional-fact",
+        "ontological-commitment",
+        "task-sufficient-representation",
+        "causal-identification",
+        "epistemic-action",
+        "epistemic-loop",
+        "bitemporal-history",
+        "semantic-invariance",
+        "ontology",
+        "semantic-model",
+        "knowledge-representation",
+        "r02-partial-observability",
+        "r02-world-model",
+        "observation",
+        "evidence",
+        "cognition-engineering",
+        "knowledge-version",
+        "agent-loop",
+        "verification",
+        "experiment",
+        "state",
+        "entity-linking",
+        "first-principles"
+      ]
+    },
+    {
+      "chapter": "r03-03-goals-value-autonomy",
+      "question": "为何行动，如何在价值不确定性与受控自主性之间设计治理？",
+      "nodes": [
+        "means-ends",
+        "value-uncertainty",
+        "goodhart-law",
+        "goal-misgeneralization",
+        "corrigibility",
+        "autonomy-authority",
+        "constrained-decision",
+        "temporal-goal",
+        "goal-governance",
+        "mission",
+        "authorization",
+        "action-authorization",
+        "autonomy",
+        "performance",
+        "evaluation",
+        "verification",
+        "validation",
+        "outcome",
+        "hitl",
+        "bounded-rationality",
+        "r02-voi",
+        "task-contract",
+        "agent-loop",
+        "governance",
+        "feedback",
+        "experiment"
       ]
     }
   ],
@@ -7406,6 +8105,102 @@
         "environment",
         "performance",
         "evaluation"
+      ]
+    },
+    "r03-02-world-language-cognition": {
+      "q1": [
+        "institutional-fact",
+        "semantic-model",
+        "bitemporal-history"
+      ],
+      "q2": [
+        "task-sufficient-representation",
+        "knowledge-representation"
+      ],
+      "q3": [
+        "causal-identification",
+        "evidence",
+        "experiment"
+      ],
+      "q4": [
+        "bitemporal-history",
+        "knowledge-version"
+      ],
+      "q5": [
+        "cognition-engineering",
+        "ontology",
+        "system-engineering"
+      ],
+      "q6": [
+        "epistemic-action",
+        "epistemic-loop",
+        "evidence"
+      ],
+      "q7": [
+        "semantic-invariance",
+        "semantic-model",
+        "verification"
+      ],
+      "q8": [
+        "ontological-commitment",
+        "task-sufficient-representation",
+        "bitemporal-history",
+        "semantic-invariance"
+      ],
+      "q9": [
+        "causal-identification",
+        "epistemic-loop",
+        "epistemic-action",
+        "evidence"
+      ]
+    },
+    "r03-03-goals-value-autonomy": {
+      "q1": [
+        "goodhart-law",
+        "means-ends",
+        "evaluation"
+      ],
+      "q2": [
+        "value-uncertainty",
+        "r02-voi",
+        "bounded-rationality"
+      ],
+      "q3": [
+        "goal-misgeneralization",
+        "experiment",
+        "regression"
+      ],
+      "q4": [
+        "constrained-decision",
+        "authorization",
+        "action-authorization"
+      ],
+      "q5": [
+        "temporal-goal",
+        "mission",
+        "agent-loop"
+      ],
+      "q6": [
+        "autonomy-authority",
+        "autonomy"
+      ],
+      "q7": [
+        "corrigibility",
+        "goal-governance",
+        "hitl"
+      ],
+      "q8": [
+        "means-ends",
+        "goodhart-law",
+        "goal-misgeneralization",
+        "temporal-goal",
+        "goal-governance"
+      ],
+      "q9": [
+        "value-uncertainty",
+        "constrained-decision",
+        "corrigibility",
+        "goal-governance"
       ]
     }
   },
