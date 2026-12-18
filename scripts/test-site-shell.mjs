@@ -19,6 +19,9 @@ try{
   assert.equal(await page.locator('.home-space').count(),2);
   assert.deepEqual(await page.locator('.home-space h2').allTextContents(),['观澜阁','造物轩']);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'home overflow '+width);
+  const theme=await page.evaluate(()=>({paper:getComputedStyle(document.documentElement).getPropertyValue('--paper').trim(),scene:getComputedStyle(document.querySelector('.home-hero'),'::before').backgroundImage,volume:getComputedStyle(document.querySelector('.home-volume'),'::before').backgroundImage}));
+  if(width<=760){assert.equal(theme.paper,'#f1eee4');assert.ok(theme.scene.includes('400%20230'),'mobile-specific landscape missing');assert.ok(theme.volume.includes('data:image/svg+xml'),'mobile volume artwork missing');}
+  else{assert.equal(theme.paper,'#f8f6f0');assert.ok(!theme.scene.includes('400%20230'),'desktop landscape unexpectedly changed');}
   for(let i=0;i<3;i++){const a=page.locator('.home-volume').nth(i);assert.equal(await a.getAttribute('href'),'#home/round-'+(i+1));}
   await page.locator('.home-volume').first().click();await page.locator('#app .round-switch').waitFor();assert.ok(await page.locator('#app .grid .card').count());
   await page.locator('.brand').click();await page.locator('.home-space').first().waitFor();
