@@ -63,6 +63,7 @@ jobs:
     if: always() && (needs.archive.result == 'success' || needs.archive.result == 'skipped')
     outputs:
       data_sha256: ${{ steps.release-manifest.outputs.data_sha256 }}
+      share_sha256: ${{ steps.release-manifest.outputs.share_sha256 }}
     # Playwright 1.56.1 supports this runner's Chromium dependencies.
     runs-on: ubuntu-24.04
     steps:
@@ -87,11 +88,14 @@ jobs:
           npm install --no-save --package-lock=false playwright@1.56.1
           npx playwright install --with-deps chromium
           sudo apt-get install -y poppler-utils
+          node scripts/render-share-cover.mjs
           node scripts/test-site-shell.mjs
           node scripts/render-topic-pdfs.mjs
       - name: Record published course data checksum
         id: release-manifest
-        run: echo "data_sha256=$(sha256sum dist/data.json | cut -d ' ' -f1)" >> "$GITHUB_OUTPUT"
+        run: |
+          echo "data_sha256=$(sha256sum dist/data.json | cut -d ' ' -f1)" >> "$GITHUB_OUTPUT"
+          echo "share_sha256=$(sha256sum dist/share-cover.png | cut -d ' ' -f1)" >> "$GITHUB_OUTPUT"
       - name: Upload single Pages artifact
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
@@ -133,4 +137,25 @@ jobs:
             sleep 8
           done
           echo "::error::Public course data could not be verified against the deployed artifact"
+          exit 1
+      - name: Verify public share metadata and cover
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+          EXPECTED_SHARE_SHA: ${{ needs.build.outputs.share_sha256 }}
+        run: |
+          set -eu
+          test -n "$EXPECTED_SHARE_SHA"
+          for i in $(seq 1 15); do
+            if curl --fail --silent --show-error --location --max-time 20 -H 'Cache-Control: no-cache' "${PAGE_URL%/}/?share-check=${GITHUB_SHA}-${i}" -o /tmp/public-home.html &&
+               grep -Fq '<meta property="og:image" content="https://fangfengxiang.github.io/agent-inner-cultivation/share-cover.png">' /tmp/public-home.html &&
+               grep -Fq '<meta name="twitter:image" content="https://fangfengxiang.github.io/agent-inner-cultivation/share-cover.png">' /tmp/public-home.html &&
+               curl --fail --silent --show-error --location --max-time 20 -H 'Cache-Control: no-cache' "${PAGE_URL%/}/share-cover.png?release=${GITHUB_SHA}-${i}" -D /tmp/share-headers -o /tmp/public-share.png &&
+               grep -Eiq '^content-type:[[:space:]]*image/png' /tmp/share-headers &&
+               test "$(sha256sum /tmp/public-share.png | cut -d ' ' -f1)" = "$EXPECTED_SHARE_SHA"; then
+              echo "Public share metadata and PNG match deployed build"
+              exit 0
+            fi
+            sleep 8
+          done
+          echo "::error::Public share preview could not be verified"
           exit 1
