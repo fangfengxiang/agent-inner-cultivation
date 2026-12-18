@@ -3,8 +3,8 @@
   "chapter": "04",
   "title": "系统性思维与复杂性",
   "style": "研习篇第09章课堂视觉基准；独立书卷风 3:4",
-  "contentProvenance": "依据已归档独立 SVG 卡片源原样栅格化；非历史原图恢复，未完成逐张人工视觉验收。",
-  "imageStatus": "png_archived",
+  "contentProvenance": "独立卡片首轮 PNG 逐张审查；封面留白、布雷斯路径拓扑与心法断句修订，待新 PNG 复核。",
+  "imageStatus": "vector_draft_pending_png_and_visual_review",
   "cards": [
     {
       "id": "01",
@@ -14,17 +14,8 @@
       "diagram": "整体与关系",
       "takeaway": "万物各得其所，方见整体之功。",
       "image": null,
-      "status": "png_rendered",
-      "vectorArtwork": "artwork/01.svg",
-      "pngEdition": {
-        "file": "cards/archived-01-ed37675cceee.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "a22e0685e6d2ccae61c45b2be73fc1c7c1bb6508656af1e98033561d85a4e763",
-        "sourceSha256": "ed37675cceeeeeab90fc5fdb5727bcb5fbbf33e25ff804802793e48c988ee524",
-        "sourceFormat": "svg"
-      },
-      "preferredEdition": "archived_svg_raster"
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/01.svg"
     },
     {
       "id": "02",
@@ -54,17 +45,8 @@
       "diagram": "拥塞外部性",
       "takeaway": "局部最优不必然是整体最优。",
       "image": null,
-      "status": "png_rendered",
-      "vectorArtwork": "artwork/03.svg",
-      "pngEdition": {
-        "file": "cards/archived-03-70594c7dea74.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "f200aca1b39ec9de0ca76adec96e084abfba9eb85ae6c69951960a187315ff25",
-        "sourceSha256": "70594c7dea747318f19a1e022c2d1c18d177791fa7a2205e3a79e6fa9b6453b0",
-        "sourceFormat": "svg"
-      },
-      "preferredEdition": "archived_svg_raster"
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/03.svg"
     },
     {
       "id": "04",
@@ -154,17 +136,8 @@
       "diagram": "七项判断",
       "takeaway": "观其关系，求其整体。",
       "image": null,
-      "status": "png_rendered",
-      "vectorArtwork": "artwork/08.svg",
-      "pngEdition": {
-        "file": "cards/archived-08-d392bd932743.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "9e4aad588d96136c28544bad0b41f8d50b0e59a5aef771ffbf63650c089189c8",
-        "sourceSha256": "d392bd93274388db6b9dbe04ff4de0c24c89b8c132e322531d59b3e1fd98d05e",
-        "sourceFormat": "svg"
-      },
-      "preferredEdition": "archived_svg_raster"
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/08.svg"
     }
   ]
 }
