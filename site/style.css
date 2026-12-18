@@ -220,15 +220,23 @@ footer{max-width:1164px;margin:auto;padding:26px 20px 36px;border-color:var(--li
  .home-hero{background:radial-gradient(ellipse at 9% 82%,#dbe3d84d,transparent 38%),radial-gradient(ellipse at 95% 77%,#cfdcd04d,transparent 40%);padding-top:42px;padding-bottom:50px}
  .home-title-row{display:flex;align-items:center;justify-content:center;gap:17px;max-width:100%;position:relative}
  .home-hero .home-title-row h1{margin:0;min-width:0}
- .home-seal{display:inline-flex;flex:none;flex-direction:column;align-items:center;justify-content:center;gap:0;width:32px;height:49px;padding:3px 2px;color:#fff6e5;background:#a44735;border:1px solid #963c2d;border-radius:2px 3px 2px 3px;box-shadow:inset 0 0 0 2px #f3e3cd55;transform:rotate(-2deg);font:600 19px/1.08 var(--serif);letter-spacing:0;user-select:none}
+ .brand-seal{display:inline-flex;flex:none;flex-direction:column;align-items:center;justify-content:center;width:19px;height:30px;padding:2px;color:#fff6e5;background:#a44735;border:1px solid #963c2d;border-radius:2px;box-shadow:inset 0 0 0 1px #f3e3cd77;transform:rotate(-2deg);font:600 11px/1.08 var(--serif);letter-spacing:0;user-select:none}
  .home-hero>p{position:relative;margin:19px 0 0;max-width:100%}
  @media(max-width:760px){
   header{background:linear-gradient(112deg,#eee9dc 0%,#f3f0e7 55%,#e7ebdf 100%);border-bottom-color:#cfd6c9}
   .home-hero{padding:29px 7px 49px;min-height:226px;background:radial-gradient(ellipse at 4% 80%,#cbd8cb66,transparent 43%),radial-gradient(ellipse at 96% 76%,#c3d2c366,transparent 45%)}
   .home-title-row{gap:9px}
   .home-hero .home-title-row h1{font-size:clamp(27px,7.7vw,43px);letter-spacing:0;white-space:nowrap}
-  .home-seal{width:23px;height:36px;font-size:14px;box-shadow:inset 0 0 0 1px #f3e3cd88}
+  .brand-seal{width:18px;height:28px;font-size:11px}
   .home-hero>p{margin-top:14px}
  }
  @media(max-width:350px){.home-hero .home-title-row h1{font-size:25px}.home-title-row{gap:6px}}
+}
+
+/* Seal is the small masthead signature, never a second hero decoration. */
+@media screen{
+ .brand{display:inline-flex;align-items:center;gap:9px;justify-content:flex-start}
+ .brand-name{display:inline-block;white-space:nowrap}
+ .home-title-row{gap:0}
+ @media(max-width:760px){.brand{gap:8px}.home-title-row{gap:0}}
 }

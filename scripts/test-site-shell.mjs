@@ -17,11 +17,12 @@ try{
   await page.goto(base);await page.locator('.home-volume').first().waitFor();
   assert.equal(await page.locator('.home-volume').count(),3);
   assert.equal(await page.locator('.home-title-row h1').innerText(),'Agent 内功心法');
-  assert.equal(await page.locator('.home-seal').count(),1);
-  assert.deepEqual(await page.locator('.home-seal span').allTextContents(),['内','功']);
-  assert.ok(await page.locator('.home-seal').isVisible(),'seal missing '+width);
-  const titleFits=await page.evaluate(()=>{const h=document.querySelector('.home-title-row'),s=document.querySelector('.home-seal'),t=h.querySelector('h1'),a=h.getBoundingClientRect(),b=s.getBoundingClientRect(),c=t.getBoundingClientRect();return b.right<=a.right+3&&c.left>=a.left-2&&c.right<b.left&&a.left>=0&&a.right<=innerWidth});
-  assert.ok(titleFits,'title and seal must fit without overlap '+width);
+  assert.equal(await page.locator('header .brand .brand-seal').count(),1);
+  assert.deepEqual(await page.locator('header .brand-seal span').allTextContents(),['内','功']);
+  assert.ok(await page.locator('header .brand-seal').isVisible(),'seal missing '+width);
+  assert.equal(await page.locator('.home-hero .brand-seal, .home-hero .home-seal').count(),0);
+  const titleFits=await page.evaluate(()=>{const h=document.querySelector('header .brand'),s=h.querySelector('.brand-seal'),t=h.querySelector('.brand-name'),a=h.getBoundingClientRect(),b=s.getBoundingClientRect(),c=t.getBoundingClientRect();return b.right<=a.right+3&&c.left>=a.left-2&&c.right<b.left&&b.right<=innerWidth&&b.left-c.right<16});
+  assert.ok(titleFits,'masthead text and seal must fit without overlap '+width);
   assert.equal(await page.locator('.home-space').count(),2);
   assert.deepEqual(await page.locator('.home-space h2').allTextContents(),['观澜阁','造物轩']);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'home overflow '+width);
