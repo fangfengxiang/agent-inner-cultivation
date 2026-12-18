@@ -1,7 +1,7 @@
 {
   "round": 3,
-  "chapters": 4,
-  "cards": 32,
+  "chapters": 5,
+  "cards": 40,
   "visualReview": "not_verified",
   "entries": [
     {
@@ -285,6 +285,77 @@
           "height": 1408,
           "sha256": "aed35564fc4ae130dcb105047e8fef8ceb017806d50b1a3a96d754a09660e602",
           "sourceSha256": "d9fcf23a099b76af31ec08eb91d9a5a2aafe6ad52d30ce4f6863a91996447dd1"
+        }
+      ]
+    },
+    {
+      "id": "r03-05-control-feedback-uncertainty",
+      "title": "控制、反馈与不确定性",
+      "path": "chapters/round-03/r03-05-control-feedback-uncertainty",
+      "cards": [
+        {
+          "id": "01",
+          "file": "cards/archived-01-117c1acea7b7.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "2ea0370e939f5d59eb3d1752563394278fb4076fd795de7466b64de3ac9200a7",
+          "sourceSha256": "117c1acea7b7c87615bd7ac4994b3aa61a2f35732f7e9198fe79dd73f0f96dcf"
+        },
+        {
+          "id": "02",
+          "file": "cards/archived-02-2fa08f4eff12.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "8282c7dc5c06c4c1f627802edd01adc7acdfcde5992c270a4d3020ae1667c166",
+          "sourceSha256": "2fa08f4eff12db9a1b81ae48115c6e5ddb65def2b5168b474636a7cd3a7393da"
+        },
+        {
+          "id": "03",
+          "file": "cards/archived-03-21908ca2a831.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "76d282d37a8312370d99d00d7e02158f754c776f8752148faa2d20e379d8cde0",
+          "sourceSha256": "21908ca2a831bb9e3eee5637ac5ca99aa19098180ee28786c36ac89692a701b0"
+        },
+        {
+          "id": "04",
+          "file": "cards/archived-04-c452d2e774b6.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "92c8d01dabddd044252950227558966f3e49898c096979d332a91a9cfa4f7dd6",
+          "sourceSha256": "c452d2e774b640ec9058806c1582766d48129c9b1ee94c090e01f6356f63bb12"
+        },
+        {
+          "id": "05",
+          "file": "cards/archived-05-1359b31fe174.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "2a18bb14ccf151e7b3a1f19b1fe8a276cdad3de8b511ffb994c54d6d278b7b59",
+          "sourceSha256": "1359b31fe174af0a3b7c03cf18ea50424b2a0a6409c2eaad1043df223214754d"
+        },
+        {
+          "id": "06",
+          "file": "cards/archived-06-946c4489c02b.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "facc761670d5d5412ca4cffb0b0b9f0a12415cfb74c63d33ea3a54d4f7ee38e4",
+          "sourceSha256": "946c4489c02b0ce011e441c76f053e0e622882f98ad957457faee362df4a52c2"
+        },
+        {
+          "id": "07",
+          "file": "cards/archived-07-6ce80298f4d6.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "111aab4dfd7a100657985b0070198c6c2cc0eca9df055ea8bfb4e8c516534963",
+          "sourceSha256": "6ce80298f4d64f9a8a04ac68a23dc6c3bdf574c2afbafe294967847c47a5c979"
+        },
+        {
+          "id": "08",
+          "file": "cards/archived-08-47214b415f15.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "4c5d39a1449ed7ce7a017dd3378f82f36fd6f4b820271bcacdf3f4e1eeb396d0",
+          "sourceSha256": "47214b415f15b7b990a1b6dd84ca989bc76a83edf4ec0b0cbfa554cebe63e42a"
         }
       ]
     }
