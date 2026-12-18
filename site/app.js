@@ -102,6 +102,10 @@ function chapterReferences(c){const p=panel('本章参考资料');p.append(c.ref
 function homeLanding(){
  const cover=hero('Agent 内功心法','从概念到原理，从原理到系统性工程。');
  cover.classList.add('home-hero');
+ const title=cover.querySelector('h1'),titleRow=el('div',null,'home-title-row'),seal=el('span',null,'home-seal');
+ seal.setAttribute('aria-hidden','true');
+ seal.append(el('span','内'),el('span','功'));
+ title.before(titleRow);titleRow.append(title,seal);
  root.append(cover);
  const volumes=el('section',null,'home-volumes');volumes.setAttribute('aria-label','教材篇章');
  for(const n of ROUND_NUMBERS){
