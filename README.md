@@ -126,4 +126,6 @@ Node.js 22，无第三方 npm 依赖。执行 `npm test` 进行语法与数据�
 
 - [会通篇第04章 · 系统性思维与复杂性](chapters/round-03/r03-04-systems-thinking-complexity/lesson.md)：已授课，答题待完成。
 
-前四章完整教材及题库独立归档，答题状态保持真实；会通篇 PNG 清单由专项流程生成。
+- [会通篇第05章 · 控制、反馈与不确定性](chapters/round-03/r03-05-control-feedback-uncertainty/lesson.md)：已授课，答题待完成。
+
+前五章完整教材及题库独立归档，答题状态保持真实；会通篇 PNG 清单由专项流程生成。

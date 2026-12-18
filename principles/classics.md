@@ -299,3 +299,30 @@
 - 解读：以环境、组织与规则改善整体行为的思想启发，不等同系统科学。
 - 关联章节：[系统性思维与复杂性](../chapters/round-03/r03-04-systems-thinking-complexity/lesson.md)
 - 课程归档：[章节精要](../chapters/round-03/r03-04-systems-thinking-complexity/knowledge-cards/post.md)
+
+## 反与变
+
+> 反者道之动，弱者道之用。
+
+- 出处：《道德经》第四十章
+- 解读：变化与调节的思想启发。
+- 关联章节：[控制、反馈与不确定性](../chapters/round-03/r03-05-control-feedback-uncertainty/lesson.md)
+- 课程归档：[章节精要](../chapters/round-03/r03-05-control-feedback-uncertainty/knowledge-cards/post.md)
+
+## 过犹不及
+
+> 过犹不及。
+
+- 出处：《论语·先进》
+- 解读：尺度与适度的启发，不等同稳定性定理。
+- 关联章节：[控制、反馈与不确定性](../chapters/round-03/r03-05-control-feedback-uncertainty/lesson.md)
+- 课程归档：[章节精要](../chapters/round-03/r03-05-control-feedback-uncertainty/knowledge-cards/post.md)
+
+## 因敌制胜
+
+> 水因地而制流，兵因敌而制胜。
+
+- 出处：《孙子兵法·虚实篇》
+- 解读：保持方向、随真实环境修正路径的启发。
+- 关联章节：[控制、反馈与不确定性](../chapters/round-03/r03-05-control-feedback-uncertainty/lesson.md)
+- 课程归档：[章节精要](../chapters/round-03/r03-05-control-feedback-uncertainty/knowledge-cards/post.md)

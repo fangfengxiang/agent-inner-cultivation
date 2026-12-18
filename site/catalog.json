@@ -626,6 +626,26 @@
       "authorEssayStatus": "deferred",
       "authorEssayTotal": 2,
       "authorEssayAnswered": 0
+    },
+    {
+      "id": "r03-05-control-feedback-uncertainty",
+      "title": "控制、反馈与不确定性",
+      "path": "chapters/round-03/r03-05-control-feedback-uncertainty",
+      "round": 3,
+      "prerequisites": [
+        "r02-01-agent-fundamentals",
+        "r02-05-memory-state-world-model",
+        "r02-07-reasoning-planning-agent-loop",
+        "r02-09-harness-interaction-long-running",
+        "r02-11-evaluation-evidence-experiment",
+        "r02-12-reliability-agent-engineering"
+      ],
+      "authorScore": null,
+      "authorObjectiveStatus": "pending",
+      "authorChoices": [],
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 0
     }
   ],
   "planned": [],

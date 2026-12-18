@@ -1,3 +1,4 @@
+import {composeChapterLesson} from '../site/chapter-references.js';
 import {validateGraph} from './knowledge-graph.mjs';
 import {readFileSync,writeFileSync,existsSync,mkdirSync,copyFileSync,rmSync} from 'node:fs';
 import {join,resolve,basename} from 'node:path';
@@ -22,7 +23,7 @@ assert.equal(chapterIds.size,catalog.chapters.length,'duplicate chapter ID acros
 for(const c of catalog.chapters){assert.ok([1,2,3].includes(c.round),'invalid round: '+c.id);assert.equal(c.path,'chapters/round-'+String(c.round).padStart(2,'0')+'/'+c.id);if(c.round>1)assert.ok(c.id.startsWith('r0'+c.round+'-'),'new round chapter ID must be namespaced');for(const id of c.prerequisites||[]){const prior=catalog.chapters.find(x=>x.id===id);assert.ok(prior&&prior.round<c.round,'invalid prerequisite: '+id)}}
 const roundDocuments={};for(const [n,doc] of Object.entries(catalog.roundDocuments||{})){assert.match(n,/^[123]$/);assert.ok(['review','plan'].includes(doc.kind));assert.equal(doc.path,'rounds/round-0'+n+'-'+doc.kind+'.md');roundDocuments[n]={...doc,body:read(doc.path)}}
 const dist='dist';rmSync(dist,{recursive:true,force:true});mkdirSync(dist,{recursive:true});
-for(const file of ['index.html','style.css','app.js','assessment.js','rounds.js','graph.json','cognition-review.js','knowledge-graph.js','pdf-export.js'])copyFileSync(join('site',file),join(dist,file));
+for(const file of ['index.html','style.css','app.js','assessment.js','rounds.js','graph.json','cognition-review.js','knowledge-graph.js','pdf-export.js','chapter-references.js'])copyFileSync(join('site',file),join(dist,file));
 const rev=process.env.GITHUB_SHA??'';
 if(/^[a-f0-9]{40}$/.test(rev)){
  const file=join(dist,'index.html');
@@ -102,6 +103,11 @@ const chapters=catalog.chapters.map(c=>{
  const referencePath=join(root,'references.md'),references=existsSync(referencePath)?read(referencePath):'';
  if(c.round>1){assert.ok(references.trim(),'chapter references are mandatory: '+c.id);assert.ok(/\]\(https?:\/\//.test(references),'chapter reference source URL required: '+c.id);assert.ok(/\]\(references\.md\)/.test(lesson),'lesson must link chapter references: '+c.id);}
  assert.ok(cards.cards.every(x=>x.image&&existsSync(join(dist,x.image))),'missing display image: '+c.id);
+ assert.ok(references.trim()&&/\]\(https?:\/\//.test(references),'all chapters need visible references: '+c.id);
+ const composed=composeChapterLesson(lesson,references);
+ assert.equal((composed.match(/^## 本章参考资料$/gm)||[]).length,1,'single references heading: '+c.id);
+ const bibliography=composed.slice(composed.lastIndexOf('\n## 本章参考资料\n'));
+ for(const m of references.matchAll(/\]\((https?:\/\/[^)]+)\)/g))assert.ok(bibliography.includes(m[1]),'missing visible source: '+c.id+' '+m[1]);
  const experimentPath=join(root,'experiments.json'),experiments=existsSync(experimentPath)?json(experimentPath):null;
  return {...c,experiments,cards,quiz,post,cardTitle:cardTitleLines[0],cardSubtitle:cardTitleLines[1],cardPostBody,review,lesson,summary,lessonDiagrams,references};
 });

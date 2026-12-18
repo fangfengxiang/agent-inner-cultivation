@@ -193,3 +193,7 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [核心认知 · 第04章](chapters/round-03/r03-04-systems-thinking-complexity/summary.md)
 - [参考资料 · 第04章](chapters/round-03/r03-04-systems-thinking-complexity/references.md)
 - [认知实验契约 · 第04章](chapters/round-03/r03-04-systems-thinking-complexity/experiments.json)
+- [会通篇第05章 · 控制、反馈与不确定性](chapters/round-03/r03-05-control-feedback-uncertainty/lesson.md)
+- [核心认知 · 第05章](chapters/round-03/r03-05-control-feedback-uncertainty/summary.md)
+- [参考资料 · 第05章](chapters/round-03/r03-05-control-feedback-uncertainty/references.md)
+- [认知实验契约 · 第05章](chapters/round-03/r03-05-control-feedback-uncertainty/experiments.json)

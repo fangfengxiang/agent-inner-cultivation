@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "chapter": "05",
+  "title": "控制、反馈与不确定性",
+  "style": "研习篇第09章课堂视觉基准；独立书卷风3:4",
+  "contentProvenance": "整章独立策展，非课堂图缩印",
+  "imageStatus": "vector_draft_pending_png_and_visual_review",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "控制、反馈与不确定性",
+      "subtitle": "从追求确定，走向驾驭变化",
+      "diagram": "目标与动态秩序",
+      "takeaway": "守其所当守，应其所当变。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/01.svg"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "可靠智能的闭环",
+      "subtitle": "目标 · 观测 · 行动 · 反馈",
+      "diagram": "控制器与被控对象",
+      "takeaway": "有循环，不一定有稳定性。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/02.svg"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "过犹不及",
+      "subtitle": "纠偏增益与反馈延迟",
+      "diagram": "稳定范围与动态轨迹",
+      "takeaway": "反馈迟到，不等于行动失败。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/03.svg"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "认识与调节",
+      "subtitle": "状态估计 · 必要多样性",
+      "diagram": "证据融合与异常策略",
+      "takeaway": "认识能力必须与行动相匹配。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/04.svg"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "谋定而动，因变而谋",
+      "subtitle": "滚动规划 · 鲁棒与适应",
+      "diagram": "预测时域与当前行动",
+      "takeaway": "守住目标，允许路径改变。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/05.svg"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "守界而行",
+      "subtitle": "安全不变性 · 受控试点",
+      "diagram": "合法轨迹与越界反例",
+      "takeaway": "终点正确不能抵消过程越界。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/06.svg"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "多层控制体系",
+      "subtitle": "行动 · 任务 · 演进 · 治理",
+      "diagram": "四层调节职责",
+      "takeaway": "不同时间尺度，采用不同调节机制。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/07.svg"
+    },
+    {
+      "id": "08",
+      "template": "principles",
+      "title": "本章心法",
+      "subtitle": "七条控制工程原则",
+      "diagram": "七项独立判断",
+      "takeaway": "虽万变，而不失其道。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/08.svg"
+    }
+  ]
+}

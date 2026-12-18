@@ -432,3 +432,12 @@
 - 解读：以问题结构组织智能，以关系、边界、演化与整体价值检验系统。
 - 关联章节：[系统性思维与复杂性](../chapters/round-03/r03-04-systems-thinking-complexity/lesson.md)
 - 课程归档：[章节精要](../chapters/round-03/r03-04-systems-thinking-complexity/knowledge-cards/post.md)
+
+## 万变不失其道
+
+> 智者非能尽知天下之变，而能察其变、应其变、御其变，虽万变，而不失其道。
+
+- 出处：会通篇第05章 · 课程原创结语
+- 解读：保持目标方向与安全边界，以真实反馈修正行动。
+- 关联章节：[控制、反馈与不确定性](../chapters/round-03/r03-05-control-feedback-uncertainty/lesson.md)
+- 课程归档：[章节精要](../chapters/round-03/r03-05-control-feedback-uncertainty/knowledge-cards/post.md)

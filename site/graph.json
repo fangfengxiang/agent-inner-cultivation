@@ -86,7 +86,8 @@
         "ontological-commitment",
         "task-sufficient-representation",
         "epistemic-loop",
-        "bitemporal-history"
+        "bitemporal-history",
+        "state-estimation"
       ]
     },
     {
@@ -113,7 +114,10 @@
         "action-authorization",
         "epistemic-action",
         "autonomy-authority",
-        "constrained-decision"
+        "constrained-decision",
+        "controllability",
+        "rolling-horizon-control",
+        "safety-invariance"
       ]
     },
     {
@@ -140,7 +144,8 @@
         "workflow",
         "sse",
         "temporal-goal",
-        "reinforcing-feedback"
+        "reinforcing-feedback",
+        "feedback-delay"
       ]
     },
     {
@@ -167,7 +172,8 @@
         "experiment",
         "causal-identification",
         "semantic-invariance",
-        "goodhart-law"
+        "goodhart-law",
+        "feedback-discrimination"
       ]
     },
     {
@@ -198,7 +204,13 @@
         "information-hiding",
         "amdahl-law",
         "system-leverage",
-        "complexity-transfer"
+        "complexity-transfer",
+        "cybernetics",
+        "control-stability",
+        "requisite-variety",
+        "good-regulator",
+        "robust-adaptive-control",
+        "multiscale-control"
       ]
     }
   ],
@@ -928,6 +940,10 @@
         {
           "chapter": "r03-04-systems-thinking-complexity",
           "section": "06"
+        },
+        {
+          "chapter": "r03-05-control-feedback-uncertainty",
+          "section": "02"
         }
       ],
       "domain": "evidence",
@@ -967,6 +983,10 @@
         {
           "chapter": "r03-03-goals-value-autonomy",
           "section": "10"
+        },
+        {
+          "chapter": "r03-05-control-feedback-uncertainty",
+          "section": "12"
         }
       ],
       "domain": "evidence",
@@ -986,6 +1006,10 @@
         {
           "chapter": "06-reflection-correction",
           "section": "02"
+        },
+        {
+          "chapter": "r03-05-control-feedback-uncertainty",
+          "section": "03"
         }
       ],
       "domain": "evidence",
@@ -1032,6 +1056,10 @@
         {
           "chapter": "r03-03-goals-value-autonomy",
           "section": "09"
+        },
+        {
+          "chapter": "r03-05-control-feedback-uncertainty",
+          "section": "14"
         }
       ],
       "domain": "runtime",
@@ -1108,6 +1136,10 @@
         {
           "chapter": "07-harness-engineering",
           "section": "04"
+        },
+        {
+          "chapter": "r03-05-control-feedback-uncertainty",
+          "section": "05"
         }
       ],
       "domain": "systems",
@@ -1557,6 +1589,10 @@
         {
           "chapter": "14-agent-system-engineering",
           "section": "12"
+        },
+        {
+          "chapter": "r03-05-control-feedback-uncertainty",
+          "section": "14"
         }
       ],
       "domain": "evidence",
@@ -1944,6 +1980,10 @@
         {
           "chapter": "r03-02-world-language-cognition",
           "section": "05"
+        },
+        {
+          "chapter": "r03-05-control-feedback-uncertainty",
+          "section": "05"
         }
       ],
       "domain": "foundation",
@@ -1975,6 +2015,10 @@
         {
           "chapter": "r03-02-world-language-cognition",
           "section": "07"
+        },
+        {
+          "chapter": "r03-05-control-feedback-uncertainty",
+          "section": "08"
         }
       ],
       "domain": "foundation",
@@ -2069,6 +2113,10 @@
         },
         {
           "chapter": "r03-04-systems-thinking-complexity",
+          "section": "06"
+        },
+        {
+          "chapter": "r03-05-control-feedback-uncertainty",
           "section": "06"
         }
       ],
@@ -2363,6 +2411,10 @@
         {
           "chapter": "r03-03-goals-value-autonomy",
           "section": "07"
+        },
+        {
+          "chapter": "r03-05-control-feedback-uncertainty",
+          "section": "11"
         }
       ],
       "domain": "action",
@@ -2386,6 +2438,10 @@
         {
           "chapter": "09-interaction-long-running",
           "section": "07"
+        },
+        {
+          "chapter": "r03-05-control-feedback-uncertainty",
+          "section": "04"
         }
       ],
       "domain": "action",
@@ -2525,6 +2581,10 @@
         {
           "chapter": "r03-04-systems-thinking-complexity",
           "section": "09"
+        },
+        {
+          "chapter": "r03-05-control-feedback-uncertainty",
+          "section": "13"
         }
       ],
       "domain": "evidence",
@@ -3393,6 +3453,10 @@
         {
           "chapter": "r03-04-systems-thinking-complexity",
           "section": "08"
+        },
+        {
+          "chapter": "r03-05-control-feedback-uncertainty",
+          "section": "10"
         }
       ],
       "domain": "evidence",
@@ -3572,6 +3636,10 @@
         {
           "chapter": "r03-04-systems-thinking-complexity",
           "section": "10"
+        },
+        {
+          "chapter": "r03-05-control-feedback-uncertainty",
+          "section": "14"
         }
       ],
       "domain": "systems",
@@ -3648,6 +3716,10 @@
         {
           "chapter": "r03-04-systems-thinking-complexity",
           "section": "06"
+        },
+        {
+          "chapter": "r03-05-control-feedback-uncertainty",
+          "section": "04"
         }
       ],
       "domain": "runtime",
@@ -3749,6 +3821,234 @@
       "aliases": [
         "复杂性转移",
         "Complexity Transfer"
+      ]
+    },
+    {
+      "id": "cybernetics",
+      "name": "控制论",
+      "label": "Cybernetics",
+      "description": "利用信息与反馈调节系统行为。",
+      "type": "概念",
+      "chapter": "r03-05-control-feedback-uncertainty",
+      "sources": [
+        {
+          "chapter": "r03-05-control-feedback-uncertainty",
+          "section": "02"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "控制论",
+        "Cybernetics"
+      ]
+    },
+    {
+      "id": "feedback-delay",
+      "name": "反馈延迟",
+      "label": "Feedback Delay",
+      "description": "迟到观测改变纠偏系统的动态行为。",
+      "type": "概念",
+      "chapter": "r03-05-control-feedback-uncertainty",
+      "sources": [
+        {
+          "chapter": "r03-05-control-feedback-uncertainty",
+          "section": "04"
+        }
+      ],
+      "domain": "runtime",
+      "aliases": [
+        "反馈延迟",
+        "Feedback Delay"
+      ]
+    },
+    {
+      "id": "control-stability",
+      "name": "控制稳定性",
+      "label": "Control Stability",
+      "description": "给定动力学条件下偏差是否有界或收敛。",
+      "type": "概念",
+      "chapter": "r03-05-control-feedback-uncertainty",
+      "sources": [
+        {
+          "chapter": "r03-05-control-feedback-uncertainty",
+          "section": "03"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "控制稳定性",
+        "Control Stability"
+      ]
+    },
+    {
+      "id": "controllability",
+      "name": "可控性",
+      "label": "Controllability",
+      "description": "依据允许输入到达所需状态的数学性质，与授权不同。",
+      "type": "概念",
+      "chapter": "r03-05-control-feedback-uncertainty",
+      "sources": [
+        {
+          "chapter": "r03-05-control-feedback-uncertainty",
+          "section": "05"
+        }
+      ],
+      "domain": "action",
+      "aliases": [
+        "可控性",
+        "Controllability"
+      ]
+    },
+    {
+      "id": "state-estimation",
+      "name": "状态估计",
+      "label": "State Estimation",
+      "description": "利用预测及观测修正对不可直接获知状态的认识。",
+      "type": "概念",
+      "chapter": "r03-05-control-feedback-uncertainty",
+      "sources": [
+        {
+          "chapter": "r03-05-control-feedback-uncertainty",
+          "section": "06"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "状态估计",
+        "State Estimation"
+      ]
+    },
+    {
+      "id": "requisite-variety",
+      "name": "必要多样性",
+      "label": "Requisite Variety",
+      "description": "调节能力受可利用信息及应对多样性限制。",
+      "type": "概念",
+      "chapter": "r03-05-control-feedback-uncertainty",
+      "sources": [
+        {
+          "chapter": "r03-05-control-feedback-uncertainty",
+          "section": "07"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "必要多样性",
+        "Requisite Variety"
+      ]
+    },
+    {
+      "id": "good-regulator",
+      "name": "良好调节器",
+      "label": "Good Regulator",
+      "description": "在特定最优调节条件下保留被调节系统的必要模型结构。",
+      "type": "概念",
+      "chapter": "r03-05-control-feedback-uncertainty",
+      "sources": [
+        {
+          "chapter": "r03-05-control-feedback-uncertainty",
+          "section": "08"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "良好调节器",
+        "Good Regulator"
+      ]
+    },
+    {
+      "id": "rolling-horizon-control",
+      "name": "滚动时域控制",
+      "label": "Receding Horizon Control",
+      "description": "有限预测、当前执行、反馈后再优化。",
+      "type": "概念",
+      "chapter": "r03-05-control-feedback-uncertainty",
+      "sources": [
+        {
+          "chapter": "r03-05-control-feedback-uncertainty",
+          "section": "09"
+        }
+      ],
+      "domain": "action",
+      "aliases": [
+        "滚动时域控制",
+        "Receding Horizon Control"
+      ]
+    },
+    {
+      "id": "robust-adaptive-control",
+      "name": "鲁棒与适应控制",
+      "label": "Robust and Adaptive Control",
+      "description": "通过结构容忍一定扰动或依据新观测调整策略。",
+      "type": "概念",
+      "chapter": "r03-05-control-feedback-uncertainty",
+      "sources": [
+        {
+          "chapter": "r03-05-control-feedback-uncertainty",
+          "section": "10"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "鲁棒与适应控制",
+        "Robust and Adaptive Control"
+      ]
+    },
+    {
+      "id": "safety-invariance",
+      "name": "安全不变性",
+      "label": "Safety Invariance",
+      "description": "整个状态轨迹保持在允许集合内。",
+      "type": "概念",
+      "chapter": "r03-05-control-feedback-uncertainty",
+      "sources": [
+        {
+          "chapter": "r03-05-control-feedback-uncertainty",
+          "section": "11"
+        }
+      ],
+      "domain": "action",
+      "aliases": [
+        "安全不变性",
+        "Safety Invariance"
+      ]
+    },
+    {
+      "id": "feedback-discrimination",
+      "name": "反馈区分力",
+      "label": "Feedback Discrimination",
+      "description": "反馈须能区分特定错误与正确结果。",
+      "type": "概念",
+      "chapter": "r03-05-control-feedback-uncertainty",
+      "sources": [
+        {
+          "chapter": "r03-05-control-feedback-uncertainty",
+          "section": "12"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "反馈区分力",
+        "Feedback Discrimination"
+      ]
+    },
+    {
+      "id": "multiscale-control",
+      "name": "多时间尺度控制",
+      "label": "Multiscale Control",
+      "description": "按行动、任务、演进、治理的时间尺度组织调节职责。",
+      "type": "概念",
+      "chapter": "r03-05-control-feedback-uncertainty",
+      "sources": [
+        {
+          "chapter": "r03-05-control-feedback-uncertainty",
+          "section": "14"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "多时间尺度控制",
+        "Multiscale Control"
       ]
     }
   ],
@@ -5792,6 +6092,126 @@
         "chapter": "r03-04-systems-thinking-complexity",
         "section": "11"
       }
+    },
+    {
+      "from": "cybernetics",
+      "to": "feedback",
+      "type": "uses",
+      "claim": "利用信息与反馈调节系统行为。",
+      "source": {
+        "chapter": "r03-05-control-feedback-uncertainty",
+        "section": "02"
+      }
+    },
+    {
+      "from": "feedback-delay",
+      "to": "feedback",
+      "type": "related",
+      "claim": "迟到观测改变纠偏系统的动态行为。",
+      "source": {
+        "chapter": "r03-05-control-feedback-uncertainty",
+        "section": "04"
+      }
+    },
+    {
+      "from": "control-stability",
+      "to": "cybernetics",
+      "type": "extends",
+      "claim": "给定动力学条件下偏差是否有界或收敛。",
+      "source": {
+        "chapter": "r03-05-control-feedback-uncertainty",
+        "section": "03"
+      }
+    },
+    {
+      "from": "controllability",
+      "to": "action-space",
+      "type": "related",
+      "claim": "依据允许输入到达所需状态的数学性质，与授权不同。",
+      "source": {
+        "chapter": "r03-05-control-feedback-uncertainty",
+        "section": "05"
+      }
+    },
+    {
+      "from": "state-estimation",
+      "to": "belief-state",
+      "type": "extends",
+      "claim": "利用预测及观测修正对不可直接获知状态的认识。",
+      "source": {
+        "chapter": "r03-05-control-feedback-uncertainty",
+        "section": "06"
+      }
+    },
+    {
+      "from": "requisite-variety",
+      "to": "cybernetics",
+      "type": "extends",
+      "claim": "调节能力受可利用信息及应对多样性限制。",
+      "source": {
+        "chapter": "r03-05-control-feedback-uncertainty",
+        "section": "07"
+      }
+    },
+    {
+      "from": "good-regulator",
+      "to": "r02-world-model",
+      "type": "related",
+      "claim": "在特定最优调节条件下保留被调节系统的必要模型结构。",
+      "source": {
+        "chapter": "r03-05-control-feedback-uncertainty",
+        "section": "08"
+      }
+    },
+    {
+      "from": "rolling-horizon-control",
+      "to": "planning",
+      "type": "extends",
+      "claim": "有限预测、当前执行、反馈后再优化。",
+      "source": {
+        "chapter": "r03-05-control-feedback-uncertainty",
+        "section": "09"
+      }
+    },
+    {
+      "from": "robust-adaptive-control",
+      "to": "control-stability",
+      "type": "related",
+      "claim": "通过结构容忍一定扰动或依据新观测调整策略。",
+      "source": {
+        "chapter": "r03-05-control-feedback-uncertainty",
+        "section": "10"
+      }
+    },
+    {
+      "from": "safety-invariance",
+      "to": "action-authorization",
+      "type": "governs",
+      "claim": "整个状态轨迹保持在允许集合内。",
+      "source": {
+        "chapter": "r03-05-control-feedback-uncertainty",
+        "section": "11"
+      }
+    },
+    {
+      "from": "feedback-discrimination",
+      "to": "evidence",
+      "type": "related",
+      "claim": "反馈须能区分特定错误与正确结果。",
+      "source": {
+        "chapter": "r03-05-control-feedback-uncertainty",
+        "section": "12"
+      }
+    },
+    {
+      "from": "multiscale-control",
+      "to": "agent-loop",
+      "type": "extends",
+      "claim": "按行动、任务、演进、治理的时间尺度组织调节职责。",
+      "source": {
+        "chapter": "r03-05-control-feedback-uncertainty",
+        "section": "14"
+      }
     }
   ],
   "chapterMaps": [
@@ -6401,6 +6821,39 @@
         "observation",
         "dag",
         "evidence"
+      ]
+    },
+    {
+      "chapter": "r03-05-control-feedback-uncertainty",
+      "question": "如何在不确定世界中利用真实反馈保持方向、稳定与安全？",
+      "nodes": [
+        "cybernetics",
+        "feedback-delay",
+        "control-stability",
+        "controllability",
+        "state-estimation",
+        "requisite-variety",
+        "good-regulator",
+        "rolling-horizon-control",
+        "robust-adaptive-control",
+        "safety-invariance",
+        "feedback-discrimination",
+        "multiscale-control",
+        "observability",
+        "observation",
+        "r02-partial-observability",
+        "r02-world-model",
+        "feedback",
+        "correction",
+        "idempotency",
+        "semantic-invariance",
+        "verification",
+        "experiment",
+        "authorization",
+        "agent-loop",
+        "evolution",
+        "goal-governance",
+        "reinforcing-feedback"
       ]
     }
   ],
@@ -8615,6 +9068,51 @@
         "amdahl-law",
         "system-leverage",
         "complexity-transfer"
+      ]
+    },
+    "r03-05-control-feedback-uncertainty": {
+      "q1": [
+        "feedback-delay",
+        "control-stability"
+      ],
+      "q2": [
+        "state-estimation",
+        "belief-state"
+      ],
+      "q3": [
+        "requisite-variety",
+        "semantic-invariance"
+      ],
+      "q4": [
+        "controllability",
+        "observability",
+        "authorization"
+      ],
+      "q5": [
+        "rolling-horizon-control",
+        "planning"
+      ],
+      "q6": [
+        "safety-invariance",
+        "authorization"
+      ],
+      "q7": [
+        "feedback-discrimination",
+        "verification",
+        "evidence"
+      ],
+      "q8": [
+        "feedback-delay",
+        "control-stability",
+        "rolling-horizon-control",
+        "safety-invariance"
+      ],
+      "q9": [
+        "state-estimation",
+        "requisite-variety",
+        "good-regulator",
+        "robust-adaptive-control",
+        "multiscale-control"
       ]
     }
   },
