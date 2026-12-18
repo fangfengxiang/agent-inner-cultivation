@@ -240,3 +240,5 @@ footer{max-width:1164px;margin:auto;padding:26px 20px 36px;border-color:var(--li
  .home-title-row{gap:0}
  @media(max-width:760px){.brand{gap:8px}.home-title-row{gap:0}}
 }
+
+@media screen{header{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px}header .repository-actions{margin:0;gap:2px;justify-self:end}header .repo-link,header .repo-star{display:inline-flex;align-items:center;justify-content:center;width:40px;height:44px;min-height:44px;padding:0;border:0;background:transparent;color:var(--ink);border-radius:7px}header .repository-actions svg{width:19px;height:19px}header .repository-actions a span{display:none}header .repository-actions a:hover{background:var(--sage)}@media(max-width:1100px){header{grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}header .brand{grid-column:1;grid-row:1;width:auto;justify-self:start}header .repository-actions{grid-column:2;grid-row:1}header #nav{grid-column:1/-1;grid-row:2;width:100%;justify-content:space-between}}@media(max-width:760px){header .repo-link,header .repo-star{width:36px}header .repository-actions{gap:0}header .brand{font-size:clamp(16px,5vw,21px);gap:7px}}}
