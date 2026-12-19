@@ -3,8 +3,8 @@
   "chapter": "07",
   "title": "时间、记忆与认知连续性",
   "style": "课堂基准与独立书卷风3:4",
-  "contentProvenance": "整章独立策展，部分图采用机制重构，非课堂图缩印",
-  "imageStatus": "vector_draft_pending_png_and_visual_review",
+  "contentProvenance": "依据已归档独立 SVG 卡片源原样栅格化；非历史原图恢复，未完成逐张人工视觉验收。",
+  "imageStatus": "png_archived",
   "cards": [
     {
       "id": "01",
@@ -14,8 +14,17 @@
       "diagram": "时间与认知连续性",
       "takeaway": "往事非为今日之藏，而为来日之智。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/01.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/01.svg",
+      "pngEdition": {
+        "file": "cards/archived-01-575c86243733.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "bccaef567f592cb3dabda32e7a2d03c8b15eb885a6a12e30a3104a0d8265ee78",
+        "sourceSha256": "575c862437332a0f4c2e4931eafc124da8a1808543ad16dc7c3036cb3d3c87a6",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "02",
@@ -25,8 +34,17 @@
       "diagram": "三个连续性层次",
       "takeaway": "记忆继承不等于授权继承。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/02.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/02.svg",
+      "pngEdition": {
+        "file": "cards/archived-02-96db6fbd9a61.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "eb1e113b5379e68f0e104dc2f04195f2ff4214ef209d5557d26719075a07e5c8",
+        "sourceSha256": "96db6fbd9a61f9fd6b84e4ca4c32aeeeccfbb36874bdd3018c727e3527a9fc5c",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "03",
@@ -36,8 +54,17 @@
       "diagram": "经历、重构与假设",
       "takeaway": "经验不是未来答案的模板。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/03.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/03.svg",
+      "pngEdition": {
+        "file": "cards/archived-03-418c125367ca.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "eba5a0754e84aa94bbfd023926ceaaa829a5c7c7882e849dceef434513ed72a9",
+        "sourceSha256": "418c125367ca9a77d95868f4bd77c2e85efba1aa924fe7c887c55b6f3ec185d6",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "04",
@@ -47,8 +74,17 @@
       "diagram": "记忆资源配置",
       "takeaway": "保留未来所需的认识能力。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/04.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/04.svg",
+      "pngEdition": {
+        "file": "cards/archived-04-2069d50f4870.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "ff6b8a93e0de2339c2c35424a5d410277dab684565e5f79a62733ba39b2e9d80",
+        "sourceSha256": "2069d50f487027eaea5d0db9cbff7de5625af47ccc36c83d27e1730163a36725",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "05",
@@ -58,8 +94,17 @@
       "diagram": "有效概率与风险阈值",
       "takeaway": "知道哪些过去仍有资格影响现在。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/05.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/05.svg",
+      "pngEdition": {
+        "file": "cards/archived-05-f9116784723f.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "6d27c437f878f2b6e17f69a659220202a2b0cb2644c5b888a56660021a559908",
+        "sourceSha256": "f9116784723f198a581514e02d0d525cce34327cb4de810179dae0d418b61b3e",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "06",
@@ -69,8 +114,17 @@
       "diagram": "事实时间与认知时间",
       "takeaway": "修正认识，不等于篡改历史。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/06.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/06.svg",
+      "pngEdition": {
+        "file": "cards/archived-06-52867276c205.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "a36a3e05886292f2dd58207bca00a5e3d874a07b38d0372877aaca1110a1f27a",
+        "sourceSha256": "52867276c20539c6e55911c53812fab0e867994a9712698fa4598a5339c8e133",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "07",
@@ -80,8 +134,17 @@
       "diagram": "前瞻记忆与可靠行动",
       "takeaway": "恢复状态，不重复历史副作用。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/07.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/07.svg",
+      "pngEdition": {
+        "file": "cards/archived-07-ed49ac02ac7b.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "ea5f989f7449f5481947a0db579b09ab0149433bbd750717acedab478f1b6d09",
+        "sourceSha256": "ed49ac02ac7b836e563eafd4e86777c9dec1b8aac14efe3fd8fd448d493d041d",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "08",
@@ -91,8 +154,17 @@
       "diagram": "承旧、辨时、存忘与践行",
       "takeaway": "智不囿于昔，而生于昔。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/08.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/08.svg",
+      "pngEdition": {
+        "file": "cards/archived-08-5a94c7182ce6.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "737c988f12abd3e12ee0bb226d281d3460a02e033f454cbb168a0b04e88c4152",
+        "sourceSha256": "5a94c7182ce60ebc54f077c5eb90afe256b0a4705a611614fa02eafc45b6d55b",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     }
   ]
 }

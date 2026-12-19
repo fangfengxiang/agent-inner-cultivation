@@ -1,7 +1,7 @@
 {
   "round": 3,
-  "chapters": 6,
-  "cards": 48,
+  "chapters": 7,
+  "cards": 56,
   "visualReview": "not_verified",
   "entries": [
     {
@@ -427,6 +427,77 @@
           "height": 1408,
           "sha256": "007d99f380e801d90adc305cb4276911440038203be048ee730ca0c267a2a004",
           "sourceSha256": "d4cf6f9786d2c9d2cb5526264e717a5001fe18b1752ca197173a35ee28f861db"
+        }
+      ]
+    },
+    {
+      "id": "r03-07-time-memory-continuity",
+      "title": "时间、记忆与认知连续性",
+      "path": "chapters/round-03/r03-07-time-memory-continuity",
+      "cards": [
+        {
+          "id": "01",
+          "file": "cards/archived-01-575c86243733.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "bccaef567f592cb3dabda32e7a2d03c8b15eb885a6a12e30a3104a0d8265ee78",
+          "sourceSha256": "575c862437332a0f4c2e4931eafc124da8a1808543ad16dc7c3036cb3d3c87a6"
+        },
+        {
+          "id": "02",
+          "file": "cards/archived-02-96db6fbd9a61.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "eb1e113b5379e68f0e104dc2f04195f2ff4214ef209d5557d26719075a07e5c8",
+          "sourceSha256": "96db6fbd9a61f9fd6b84e4ca4c32aeeeccfbb36874bdd3018c727e3527a9fc5c"
+        },
+        {
+          "id": "03",
+          "file": "cards/archived-03-418c125367ca.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "eba5a0754e84aa94bbfd023926ceaaa829a5c7c7882e849dceef434513ed72a9",
+          "sourceSha256": "418c125367ca9a77d95868f4bd77c2e85efba1aa924fe7c887c55b6f3ec185d6"
+        },
+        {
+          "id": "04",
+          "file": "cards/archived-04-2069d50f4870.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "ff6b8a93e0de2339c2c35424a5d410277dab684565e5f79a62733ba39b2e9d80",
+          "sourceSha256": "2069d50f487027eaea5d0db9cbff7de5625af47ccc36c83d27e1730163a36725"
+        },
+        {
+          "id": "05",
+          "file": "cards/archived-05-f9116784723f.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "6d27c437f878f2b6e17f69a659220202a2b0cb2644c5b888a56660021a559908",
+          "sourceSha256": "f9116784723f198a581514e02d0d525cce34327cb4de810179dae0d418b61b3e"
+        },
+        {
+          "id": "06",
+          "file": "cards/archived-06-52867276c205.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "a36a3e05886292f2dd58207bca00a5e3d874a07b38d0372877aaca1110a1f27a",
+          "sourceSha256": "52867276c20539c6e55911c53812fab0e867994a9712698fa4598a5339c8e133"
+        },
+        {
+          "id": "07",
+          "file": "cards/archived-07-ed49ac02ac7b.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "ea5f989f7449f5481947a0db579b09ab0149433bbd750717acedab478f1b6d09",
+          "sourceSha256": "ed49ac02ac7b836e563eafd4e86777c9dec1b8aac14efe3fd8fd448d493d041d"
+        },
+        {
+          "id": "08",
+          "file": "cards/archived-08-5a94c7182ce6.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "737c988f12abd3e12ee0bb226d281d3460a02e033f454cbb168a0b04e88c4152",
+          "sourceSha256": "5a94c7182ce60ebc54f077c5eb90afe256b0a4705a611614fa02eafc45b6d55b"
         }
       ]
     }
