@@ -198,7 +198,17 @@
         "memory-task-evaluation",
         "error-elimination",
         "confidence-calibration",
-        "evolution-acceptance"
+        "evolution-acceptance",
+        "epistemic-luck",
+        "bayesian-evidence",
+        "construct-validity",
+        "simpson-paradox",
+        "task-sampling",
+        "paired-test",
+        "benchmark-validity",
+        "meta-evaluation",
+        "metamorphic-testing",
+        "task-horizon"
       ]
     },
     {
@@ -241,7 +251,8 @@
         "nash-equilibrium",
         "mechanism-design",
         "polycentric-governance",
-        "separation-of-duties"
+        "separation-of-duties",
+        "pareto-frontier"
       ]
     }
   ],
@@ -902,6 +913,14 @@
         {
           "chapter": "r03-08-experience-metacognition-evolution",
           "section": "05"
+        },
+        {
+          "chapter": "r03-09-truth-evidence-evaluation",
+          "section": "04"
+        },
+        {
+          "chapter": "r03-09-truth-evidence-evaluation",
+          "section": "12"
         }
       ],
       "domain": "runtime",
@@ -1058,6 +1077,10 @@
         {
           "chapter": "r03-05-control-feedback-uncertainty",
           "section": "12"
+        },
+        {
+          "chapter": "r03-09-truth-evidence-evaluation",
+          "section": "11"
         }
       ],
       "domain": "evidence",
@@ -1518,6 +1541,10 @@
         {
           "chapter": "10-evaluation-engineering",
           "section": "05"
+        },
+        {
+          "chapter": "r03-09-truth-evidence-evaluation",
+          "section": "10"
         }
       ],
       "domain": "evidence",
@@ -2694,6 +2721,14 @@
         {
           "chapter": "r03-07-time-memory-continuity",
           "section": "12"
+        },
+        {
+          "chapter": "r03-09-truth-evidence-evaluation",
+          "section": "01"
+        },
+        {
+          "chapter": "r03-09-truth-evidence-evaluation",
+          "section": "03"
         }
       ],
       "domain": "evidence",
@@ -2713,6 +2748,10 @@
         {
           "chapter": "10-evaluation-engineering",
           "section": "07"
+        },
+        {
+          "chapter": "r03-09-truth-evidence-evaluation",
+          "section": "09"
         }
       ],
       "domain": "evidence",
@@ -2760,6 +2799,14 @@
         {
           "chapter": "r03-08-experience-metacognition-evolution",
           "section": "12"
+        },
+        {
+          "chapter": "r03-09-truth-evidence-evaluation",
+          "section": "07"
+        },
+        {
+          "chapter": "r03-09-truth-evidence-evaluation",
+          "section": "08"
         }
       ],
       "domain": "evidence",
@@ -3572,6 +3619,10 @@
         {
           "chapter": "r03-02-world-language-cognition",
           "section": "07"
+        },
+        {
+          "chapter": "r03-09-truth-evidence-evaluation",
+          "section": "06"
         }
       ],
       "domain": "evidence",
@@ -4853,6 +4904,215 @@
       "aliases": [
         "能力演进门禁",
         "Evolution Acceptance"
+      ]
+    },
+    {
+      "id": "epistemic-luck",
+      "name": "认识偶然性",
+      "label": "Epistemic Luck",
+      "description": "相同结果可能源于偶然或错误抵消，需可追溯证据及迁移检验。",
+      "type": "概念",
+      "chapter": "r03-09-truth-evidence-evaluation",
+      "sources": [
+        {
+          "chapter": "r03-09-truth-evidence-evaluation",
+          "section": "01"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "认识偶然性",
+        "Epistemic Luck"
+      ]
+    },
+    {
+      "id": "bayesian-evidence",
+      "name": "贝叶斯证据更新",
+      "label": "Bayesian Evidence",
+      "description": "以先验和似然更新后验；共同来源的证据须考虑依赖。",
+      "type": "概念",
+      "chapter": "r03-09-truth-evidence-evaluation",
+      "sources": [
+        {
+          "chapter": "r03-09-truth-evidence-evaluation",
+          "section": "03"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "贝叶斯证据更新",
+        "Bayesian Evidence"
+      ]
+    },
+    {
+      "id": "construct-validity",
+      "name": "构念效度",
+      "label": "Construct Validity",
+      "description": "评价指标是否真实度量声称的能力构念；不同于重复稳定性。",
+      "type": "概念",
+      "chapter": "r03-09-truth-evidence-evaluation",
+      "sources": [
+        {
+          "chapter": "r03-09-truth-evidence-evaluation",
+          "section": "04"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "构念效度",
+        "Construct Validity"
+      ]
+    },
+    {
+      "id": "simpson-paradox",
+      "name": "辛普森悖论",
+      "label": "Simpson's Paradox",
+      "description": "不同混合权重可导致分层趋势与总体趋势相反。",
+      "type": "概念",
+      "chapter": "r03-09-truth-evidence-evaluation",
+      "sources": [
+        {
+          "chapter": "r03-09-truth-evidence-evaluation",
+          "section": "06"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "辛普森悖论",
+        "Simpson's Paradox"
+      ]
+    },
+    {
+      "id": "task-sampling",
+      "name": "任务抽样",
+      "label": "Task Sampling",
+      "description": "区分任务总体、任务族、独立样本与重复运行。",
+      "type": "概念",
+      "chapter": "r03-09-truth-evidence-evaluation",
+      "sources": [
+        {
+          "chapter": "r03-09-truth-evidence-evaluation",
+          "section": "07"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "任务抽样",
+        "Task Sampling"
+      ]
+    },
+    {
+      "id": "paired-test",
+      "name": "配对实验",
+      "label": "Paired Test",
+      "description": "同任务比较结果并分析不一致对，区分效应和不确定性。",
+      "type": "概念",
+      "chapter": "r03-09-truth-evidence-evaluation",
+      "sources": [
+        {
+          "chapter": "r03-09-truth-evidence-evaluation",
+          "section": "08"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "配对实验",
+        "Paired Test"
+      ]
+    },
+    {
+      "id": "benchmark-validity",
+      "name": "基准有效性",
+      "label": "Benchmark Validity",
+      "description": "基准的污染、设计缺陷、环境与评分器可靠性需要持续审计。",
+      "type": "概念",
+      "chapter": "r03-09-truth-evidence-evaluation",
+      "sources": [
+        {
+          "chapter": "r03-09-truth-evidence-evaluation",
+          "section": "09"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "基准有效性",
+        "Benchmark Validity"
+      ]
+    },
+    {
+      "id": "meta-evaluation",
+      "name": "评价器评估",
+      "label": "Meta Evaluation",
+      "description": "对评分机制的正确性、偏差、分歧和可追踪性独立校验。",
+      "type": "概念",
+      "chapter": "r03-09-truth-evidence-evaluation",
+      "sources": [
+        {
+          "chapter": "r03-09-truth-evidence-evaluation",
+          "section": "10"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "评价器评估",
+        "Meta Evaluation"
+      ]
+    },
+    {
+      "id": "metamorphic-testing",
+      "name": "变形测试",
+      "label": "Metamorphic Testing",
+      "description": "依据业务变换前后的预期关系求证，需锚定真值与反例。",
+      "type": "概念",
+      "chapter": "r03-09-truth-evidence-evaluation",
+      "sources": [
+        {
+          "chapter": "r03-09-truth-evidence-evaluation",
+          "section": "11"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "变形测试",
+        "Metamorphic Testing"
+      ]
+    },
+    {
+      "id": "pareto-frontier",
+      "name": "帕累托前沿",
+      "label": "Pareto Frontier",
+      "description": "在硬约束下比较质量与成本等不可被支配的方案。",
+      "type": "概念",
+      "chapter": "r03-09-truth-evidence-evaluation",
+      "sources": [
+        {
+          "chapter": "r03-09-truth-evidence-evaluation",
+          "section": "12"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "帕累托前沿",
+        "Pareto Frontier"
+      ]
+    },
+    {
+      "id": "task-horizon",
+      "name": "任务时间跨度",
+      "label": "Task Horizon",
+      "description": "以人类任务所需时间与预设成功概率表达特定任务分布的能力估计。",
+      "type": "概念",
+      "chapter": "r03-09-truth-evidence-evaluation",
+      "sources": [
+        {
+          "chapter": "r03-09-truth-evidence-evaluation",
+          "section": "12"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "任务时间跨度",
+        "Task Horizon"
       ]
     }
   ],
@@ -7326,6 +7586,116 @@
         "chapter": "r03-08-experience-metacognition-evolution",
         "section": "11"
       }
+    },
+    {
+      "from": "epistemic-luck",
+      "to": "evidence",
+      "type": "contrasts",
+      "claim": "偶然正确缺乏可验证证据及迁移。",
+      "source": {
+        "chapter": "r03-09-truth-evidence-evaluation",
+        "section": "01"
+      }
+    },
+    {
+      "from": "bayesian-evidence",
+      "to": "evidence",
+      "type": "uses",
+      "claim": "以证据在假设下的似然更新判断。",
+      "source": {
+        "chapter": "r03-09-truth-evidence-evaluation",
+        "section": "03"
+      }
+    },
+    {
+      "from": "construct-validity",
+      "to": "evaluation",
+      "type": "governs",
+      "claim": "评价必须指向待测能力而非便利代理。",
+      "source": {
+        "chapter": "r03-09-truth-evidence-evaluation",
+        "section": "04"
+      }
+    },
+    {
+      "from": "simpson-paradox",
+      "to": "causal-identification",
+      "type": "informs",
+      "claim": "聚合权重与混杂影响推断。",
+      "source": {
+        "chapter": "r03-09-truth-evidence-evaluation",
+        "section": "06"
+      }
+    },
+    {
+      "from": "task-sampling",
+      "to": "experiment",
+      "type": "supports",
+      "claim": "抽样与任务族决定外推边界。",
+      "source": {
+        "chapter": "r03-09-truth-evidence-evaluation",
+        "section": "07"
+      }
+    },
+    {
+      "from": "paired-test",
+      "to": "experiment",
+      "type": "implements",
+      "claim": "同任务配对比较双向变化。",
+      "source": {
+        "chapter": "r03-09-truth-evidence-evaluation",
+        "section": "08"
+      }
+    },
+    {
+      "from": "benchmark-validity",
+      "to": "dataset",
+      "type": "governs",
+      "claim": "污染、歧义和题库老化约束基准。",
+      "source": {
+        "chapter": "r03-09-truth-evidence-evaluation",
+        "section": "09"
+      }
+    },
+    {
+      "from": "meta-evaluation",
+      "to": "grader",
+      "type": "governs",
+      "claim": "评分器本身须经独立验收。",
+      "source": {
+        "chapter": "r03-09-truth-evidence-evaluation",
+        "section": "10"
+      }
+    },
+    {
+      "from": "metamorphic-testing",
+      "to": "verification",
+      "type": "implements",
+      "claim": "变换关系及锚值补充业务验证。",
+      "source": {
+        "chapter": "r03-09-truth-evidence-evaluation",
+        "section": "11"
+      }
+    },
+    {
+      "from": "pareto-frontier",
+      "to": "evaluation",
+      "type": "uses",
+      "claim": "在硬约束内权衡多个目标。",
+      "source": {
+        "chapter": "r03-09-truth-evidence-evaluation",
+        "section": "12"
+      }
+    },
+    {
+      "from": "task-horizon",
+      "to": "evaluation",
+      "type": "informs",
+      "claim": "用人类任务时长定义可比难度指标。",
+      "source": {
+        "chapter": "r03-09-truth-evidence-evaluation",
+        "section": "12"
+      }
     }
   ],
   "chapterMaps": [
@@ -8063,6 +8433,34 @@
         "regression",
         "experiment",
         "authorization"
+      ]
+    },
+    {
+      "chapter": "r03-09-truth-evidence-evaluation",
+      "question": "如何区分偶然正确与真实能力，以独立证据衡量智能并检验系统演进？",
+      "nodes": [
+        "epistemic-luck",
+        "bayesian-evidence",
+        "construct-validity",
+        "simpson-paradox",
+        "task-sampling",
+        "paired-test",
+        "benchmark-validity",
+        "meta-evaluation",
+        "metamorphic-testing",
+        "pareto-frontier",
+        "task-horizon",
+        "evaluation",
+        "evidence",
+        "causal-identification",
+        "experiment",
+        "dataset",
+        "grader",
+        "verification",
+        "task-contract",
+        "goodhart-law",
+        "authorization",
+        "regression"
       ]
     }
   ],
@@ -10449,6 +10847,46 @@
         "evolutionary-search",
         "evolution-acceptance",
         "regression"
+      ]
+    },
+    "r03-09-truth-evidence-evaluation": {
+      "q1": [
+        "epistemic-luck",
+        "evidence"
+      ],
+      "q2": [
+        "bayesian-evidence"
+      ],
+      "q3": [
+        "construct-validity",
+        "evaluation"
+      ],
+      "q4": [
+        "causal-identification",
+        "experiment"
+      ],
+      "q5": [
+        "simpson-paradox"
+      ],
+      "q6": [
+        "paired-test",
+        "task-sampling"
+      ],
+      "q7": [
+        "metamorphic-testing",
+        "verification"
+      ],
+      "q8": [
+        "construct-validity",
+        "causal-identification",
+        "evidence",
+        "meta-evaluation"
+      ],
+      "q9": [
+        "paired-test",
+        "task-contract",
+        "pareto-frontier",
+        "benchmark-validity"
       ]
     }
   },

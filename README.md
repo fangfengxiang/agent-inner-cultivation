@@ -134,4 +134,6 @@ Node.js 22，无第三方 npm 依赖。执行 `npm test` 进行语法与数据�
 
 - [会通篇第08章 · 经验、元认知与持续进化](chapters/round-03/r03-08-experience-metacognition-evolution/lesson.md)：已授课，答题待完成。
 
-前八章完整教材及题库独立归档，答题状态保持真实；会通篇 PNG 清单由专项流程生成。
+- [会通篇第09章 · 真理、证据与智能评估](chapters/round-03/r03-09-truth-evidence-evaluation/lesson.md)：已授课（编辑恢复稿），答题待完成。
+
+前九章教材及题库独立归档，恢复状态与答题状态如实记录；会通篇 PNG 清单由专项流程生成。

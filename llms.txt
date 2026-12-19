@@ -209,3 +209,7 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [核心认知 · 第08章](chapters/round-03/r03-08-experience-metacognition-evolution/summary.md)
 - [参考资料 · 第08章](chapters/round-03/r03-08-experience-metacognition-evolution/references.md)
 - [认知实验契约 · 第08章](chapters/round-03/r03-08-experience-metacognition-evolution/experiments.json)
+- [会通篇第09章 · 真理、证据与智能评估](chapters/round-03/r03-09-truth-evidence-evaluation/lesson.md)
+- [核心认知 · 第09章](chapters/round-03/r03-09-truth-evidence-evaluation/summary.md)
+- [参考资料 · 第09章](chapters/round-03/r03-09-truth-evidence-evaluation/references.md)
+- [认知实验契约 · 第09章](chapters/round-03/r03-09-truth-evidence-evaluation/experiments.json)

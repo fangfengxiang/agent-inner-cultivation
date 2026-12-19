@@ -1,0 +1,59 @@
+{
+  "type": "truth-evidence-evaluation",
+  "bayes": {
+    "n": 10000,
+    "prior": [
+      0,
+      100,
+      1,
+      5
+    ],
+    "sensitivity": [
+      0,
+      100,
+      1,
+      90
+    ],
+    "falsePositive": [
+      0,
+      100,
+      1,
+      10
+    ]
+  },
+  "simpson": {
+    "old": [
+      90,
+      30
+    ],
+    "candidate": [
+      95,
+      40
+    ],
+    "oldHard": [
+      0,
+      120,
+      1,
+      20
+    ],
+    "newHard": [
+      0,
+      120,
+      1,
+      100
+    ],
+    "equalWeight": 50
+  },
+  "mcnemar": {
+    "n": 100,
+    "oldCorrect": 60,
+    "newCorrect": 70,
+    "newOnly": [
+      10,
+      40,
+      1,
+      10
+    ]
+  },
+  "provenance": "课堂三项教学实验恢复；模拟非实测"
+}

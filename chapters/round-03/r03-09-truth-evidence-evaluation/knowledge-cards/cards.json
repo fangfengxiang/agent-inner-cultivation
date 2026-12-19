@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "chapter": "09",
+  "title": "真理、证据与智能评估",
+  "style": "独立竖版书卷风；课堂图解重绘",
+  "contentProvenance": "授课主题恢复后独立编排，待人工视觉审核",
+  "imageStatus": "vector_draft_pending_png_and_visual_review",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "真理、证据与智能评估",
+      "subtitle": "从偶然正确走向有据之知",
+      "diagram": "事实·证据·评价",
+      "takeaway": "知其何以为中。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/01.svg"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "辨真识偶",
+      "subtitle": "相同答案，不同依据",
+      "diagram": "猜中 / 抵消 / 复算",
+      "takeaway": "正确不等于知道。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/02.svg"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "以证立论",
+      "subtitle": "贝叶斯更新与基准率",
+      "diagram": "450真报警 / 950假报警",
+      "takeaway": "新的证据，应有区分力。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/03.svg"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "先度其尺",
+      "subtitle": "测量的信度与效度",
+      "diagram": "靶心与偏差",
+      "takeaway": "先验证评价本身。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/04.svg"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "究其所以",
+      "subtitle": "相关 · 干预 · 反事实",
+      "diagram": "难度混杂",
+      "takeaway": "由相关，追问因果。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/05.svg"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "观全辨微",
+      "subtitle": "分层与配对评估",
+      "diagram": "辛普森悖论",
+      "takeaway": "总体与局部同观。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/06.svg"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "守界择优",
+      "subtitle": "效果、成本与边界",
+      "diagram": "帕累托前沿",
+      "takeaway": "硬约束内寻求最优。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/07.svg"
+    },
+    {
+      "id": "08",
+      "template": "principles",
+      "title": "以实求新",
+      "subtitle": "本章心法",
+      "diagram": "七条工程判断",
+      "takeaway": "不因所信，而谓之真。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/08.svg"
+    }
+  ]
+}

@@ -703,6 +703,24 @@
       "authorEssayStatus": "deferred",
       "authorEssayTotal": 2,
       "authorEssayAnswered": 0
+    },
+    {
+      "id": "r03-09-truth-evidence-evaluation",
+      "title": "真理、证据与智能评估",
+      "path": "chapters/round-03/r03-09-truth-evidence-evaluation",
+      "round": 3,
+      "prerequisites": [
+        "r02-11-evaluation-evidence-experiment",
+        "r03-02-world-language-cognition",
+        "r03-03-goals-value-autonomy",
+        "r03-08-experience-metacognition-evolution"
+      ],
+      "authorScore": null,
+      "authorObjectiveStatus": "pending",
+      "authorChoices": [],
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 0
     }
   ],
   "planned": [],

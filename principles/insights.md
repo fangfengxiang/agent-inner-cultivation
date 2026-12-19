@@ -468,3 +468,12 @@
 - 解读：经历不自动产生可靠能力，错误经独立求证才能成为成长材料。
 - 关联章节：[经验、元认知与持续进化](../chapters/round-03/r03-08-experience-metacognition-evolution/lesson.md)
 - 课程归档：[章节精要](../chapters/round-03/r03-08-experience-metacognition-evolution/knowledge-cards/post.md)
+
+## 真知有据
+
+> 不因所信，而谓之真；不因所欲，而谓之善。智者之贵，不在言必有中，而在知其何以为中。
+
+- 出处：会通篇第09章 · 课程原创结语
+- 解读：偶然正确与可靠认知不同；以可核验证据检验判断。
+- 关联章节：[真理、证据与智能评估](../chapters/round-03/r03-09-truth-evidence-evaluation/lesson.md)
+- 课程归档：[章节精要](../chapters/round-03/r03-09-truth-evidence-evaluation/knowledge-cards/post.md)
