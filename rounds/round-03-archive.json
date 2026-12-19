@@ -1,7 +1,7 @@
 {
   "round": 3,
-  "chapters": 5,
-  "cards": 40,
+  "chapters": 6,
+  "cards": 48,
   "visualReview": "not_verified",
   "entries": [
     {
@@ -356,6 +356,77 @@
           "height": 1408,
           "sha256": "4c5d39a1449ed7ce7a017dd3378f82f36fd6f4b820271bcacdf3f4e1eeb396d0",
           "sourceSha256": "47214b415f15b7b990a1b6dd84ca989bc76a83edf4ec0b0cbfa554cebe63e42a"
+        }
+      ]
+    },
+    {
+      "id": "r03-06-division-collaboration-governance",
+      "title": "智能的分工、协作与制衡",
+      "path": "chapters/round-03/r03-06-division-collaboration-governance",
+      "cards": [
+        {
+          "id": "01",
+          "file": "cards/archived-01-4853be376a7c.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "c12754b12a68d4ab60004f2913ee2994e879be5d111a92d6b5f86e3c620d08ba",
+          "sourceSha256": "4853be376a7cb6cdd779cc015bbe6cfc5e70da276b458ff8df66ab5a4b127d3c"
+        },
+        {
+          "id": "02",
+          "file": "cards/archived-02-19bde703f9b5.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "5106713a8914a7063bc9bcf8f18ee6aeff5882b9521653f81f34c0f659798d73",
+          "sourceSha256": "19bde703f9b543bebbacea754e52b4caca099e6f088da5d4f4b74f5a5cfb189a"
+        },
+        {
+          "id": "03",
+          "file": "cards/archived-03-d6747b07b8b8.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "717450ded18326fd1ee922d93d328c6e8a48998624988de52fc326b78142ef85",
+          "sourceSha256": "d6747b07b8b8483de8ed2fa99de25ffee3f5d2aef0f842e0fc26d8a690cf1efc"
+        },
+        {
+          "id": "04",
+          "file": "cards/archived-04-944d11a6501a.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "f039c7cf406f5c33d2e1a9604c02f236e51e2af8b08f68508b3e73a553998a2a",
+          "sourceSha256": "944d11a6501a0a35b7d22c9883359b526d09a0776bb1ea559cf0231c4196dd1f"
+        },
+        {
+          "id": "05",
+          "file": "cards/archived-05-d2af64351e42.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "041192c6ba411b10d2da79ac7274a4ef0207ebfaea2845134bb20a98043c2d47",
+          "sourceSha256": "d2af64351e422fdab8b6cf07f962b3eb0e68ad22f2e2afd3108e04c83e8e93d0"
+        },
+        {
+          "id": "06",
+          "file": "cards/archived-06-74671d689895.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "b8c56b21508449284eeb4516f3a39503fba5ead8c2a79c80a00df53b4e2d69d2",
+          "sourceSha256": "74671d689895ec270584c8e4cfad1fc534d76d66e3eddbcab8dfbcf34fcca870"
+        },
+        {
+          "id": "07",
+          "file": "cards/archived-07-6147efbec7e2.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "a43eb91ed7c07cb74c43a601dfeff07bebe83e4e23ee746b300d982045aac8ac",
+          "sourceSha256": "6147efbec7e2debfd2627e1bf127b7f62b923fba3241f5a187b060e8ddcf3512"
+        },
+        {
+          "id": "08",
+          "file": "cards/archived-08-d4cf6f9786d2.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "007d99f380e801d90adc305cb4276911440038203be048ee730ca0c267a2a004",
+          "sourceSha256": "d4cf6f9786d2c9d2cb5526264e717a5001fe18b1752ca197173a35ee28f861db"
         }
       ]
     }

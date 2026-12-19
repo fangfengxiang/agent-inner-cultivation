@@ -3,8 +3,8 @@
   "chapter": "06",
   "title": "智能的分工、协作与制衡",
   "style": "课堂基准与书卷风3:4",
-  "contentProvenance": "整章独立策展，非课堂图缩印",
-  "imageStatus": "vector_draft_pending_png_and_visual_review",
+  "contentProvenance": "依据已归档独立 SVG 卡片源原样栅格化；非历史原图恢复，未完成逐张人工视觉验收。",
+  "imageStatus": "png_archived",
   "cards": [
     {
       "id": "01",
@@ -14,8 +14,17 @@
       "diagram": "智能组织",
       "takeaway": "各尽其才，众智相济。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/01.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/01.svg",
+      "pngEdition": {
+        "file": "cards/archived-01-4853be376a7c.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "c12754b12a68d4ab60004f2913ee2994e879be5d111a92d6b5f86e3c620d08ba",
+        "sourceSha256": "4853be376a7cb6cdd779cc015bbe6cfc5e70da276b458ff8df66ab5a4b127d3c",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "02",
@@ -25,8 +34,17 @@
       "diagram": "能力差异",
       "takeaway": "角色差异不等于能力差异。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/02.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/02.svg",
+      "pngEdition": {
+        "file": "cards/archived-02-19bde703f9b5.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "5106713a8914a7063bc9bcf8f18ee6aeff5882b9521653f81f34c0f659798d73",
+        "sourceSha256": "19bde703f9b543bebbacea754e52b4caca099e6f088da5d4f4b74f5a5cfb189a",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "03",
@@ -36,8 +54,17 @@
       "diagram": "边际收益与成本",
       "takeaway": "能分，不等于值得分。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/03.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/03.svg",
+      "pngEdition": {
+        "file": "cards/archived-03-d6747b07b8b8.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "717450ded18326fd1ee922d93d328c6e8a48998624988de52fc326b78142ef85",
+        "sourceSha256": "d6747b07b8b8483de8ed2fa99de25ffee3f5d2aef0f842e0fc26d8a690cf1efc",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "04",
@@ -47,8 +74,17 @@
       "diagram": "收益矩阵",
       "takeaway": "设计正确行为发生的条件。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/04.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/04.svg",
+      "pngEdition": {
+        "file": "cards/archived-04-944d11a6501a.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "f039c7cf406f5c33d2e1a9604c02f236e51e2af8b08f68508b3e73a553998a2a",
+        "sourceSha256": "944d11a6501a0a35b7d22c9883359b526d09a0776bb1ea559cf0231c4196dd1f",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "05",
@@ -58,8 +94,17 @@
       "diagram": "证据与独立判断",
       "takeaway": "共识不能代替证据。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/05.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/05.svg",
+      "pngEdition": {
+        "file": "cards/archived-05-d2af64351e42.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "041192c6ba411b10d2da79ac7274a4ef0207ebfaea2845134bb20a98043c2d47",
+        "sourceSha256": "d2af64351e422fdab8b6cf07f962b3eb0e68ad22f2e2afd3108e04c83e8e93d0",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "06",
@@ -69,8 +114,17 @@
       "diagram": "任务契约",
       "takeaway": "事实共享，认知独立。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/06.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/06.svg",
+      "pngEdition": {
+        "file": "cards/archived-06-74671d689895.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "b8c56b21508449284eeb4516f3a39503fba5ead8c2a79c80a00df53b4e2d69d2",
+        "sourceSha256": "74671d689895ec270584c8e4cfad1fc534d76d66e3eddbcab8dfbcf34fcca870",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "07",
@@ -80,8 +134,17 @@
       "diagram": "制衡与多中心",
       "takeaway": "各有所长，各有所守。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/07.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/07.svg",
+      "pngEdition": {
+        "file": "cards/archived-07-6147efbec7e2.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "a43eb91ed7c07cb74c43a601dfeff07bebe83e4e23ee746b300d982045aac8ac",
+        "sourceSha256": "6147efbec7e2debfd2627e1bf127b7f62b923fba3241f5a187b060e8ddcf3512",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "08",
@@ -91,8 +154,17 @@
       "diagram": "分合与秩序",
       "takeaway": "但使万智各得其所。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/08.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/08.svg",
+      "pngEdition": {
+        "file": "cards/archived-08-d4cf6f9786d2.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "007d99f380e801d90adc305cb4276911440038203be048ee730ca0c267a2a004",
+        "sourceSha256": "d4cf6f9786d2c9d2cb5526264e717a5001fe18b1752ca197173a35ee28f861db",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     }
   ]
 }
