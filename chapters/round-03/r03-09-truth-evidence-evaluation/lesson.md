@@ -158,7 +158,7 @@ Stanford CS329Z（Engineering AI Agents）与 Harvard CS2680（Modern AI Systems
 
 ![评价的科学循环](diagrams/16-evidence-loop.svg)
 
-## 核心认知与心法
+## 本章心法
 
 - 辨真识偶：正确结果未必来自正确方法，换条件检验可迁移性。
 - 以证立论：记录出处、口径、版本、独立性和反证。
@@ -167,6 +167,8 @@ Stanford CS329Z（Engineering AI Agents）与 Harvard CS2680（Modern AI Systems
 - 观全辨微：看总体也看分层、配对及不确定性。
 - 守界择优：在硬约束内比较成本、收益与前沿。
 - 以实求新：以独立证据验证变革，不把假设和模拟当作实测。
+
+## 本章点睛
 
 不因所信，而谓之真；不因所欲，而谓之善。智者之贵，不在言必有中，而在知其何以为中。
 

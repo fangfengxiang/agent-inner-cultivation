@@ -17,9 +17,9 @@
 - [Stanford CS329Z: Engineering AI Agents](https://cs329z.stanford.edu/)：工程课程。
 - [Harvard CS2680: Agent Evaluation and Benchmarks](https://cs2680.seas.harvard.edu/notes/agent-evaluation)：任务、评分器、基准和时间跨度的课程讲解。
 - Zheng et al., [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena (2023)](https://arxiv.org/abs/2306.05685)：评价器偏差及局限。
-- Chen et al., [Metamorphic Testing: A Review of Challenges and Opportunities (2018)](https://doi.org/10.1145/3143561)：变形关系与测试预言机问题。
+- Chen et al., [Metamorphic Testing: A Review of Challenges and Opportunities (2018)](https://hub.hku.hk/handle/10722/254895)：变形关系与测试预言机问题。
 - METR et al., [Measuring AI Ability to Complete Long Tasks (2025)](https://arxiv.org/abs/2503.14499)：任务时长跨度、估计的适用边界。
-- [METR Time Horizon](https://metr.org/time-horizons/)：更新中的测量方法与结果，解读须固定版本。
+- [METR Time Horizon](https://metr.org/time-horizons/)：历史仪表板（页面注明2026-09-08后已停止主动更新），解读须固定版本。
 
 ## 实际基准审计
 

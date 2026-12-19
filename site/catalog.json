@@ -711,9 +711,9 @@
       "round": 3,
       "prerequisites": [
         "r02-11-evaluation-evidence-experiment",
-        "r03-02-world-language-cognition",
-        "r03-03-goals-value-autonomy",
-        "r03-08-experience-metacognition-evolution"
+        "r02-12-reliability-agent-engineering",
+        "r02-08-reflection-learning-evolution",
+        "r02-04-knowledge-retrieval"
       ],
       "authorScore": null,
       "authorObjectiveStatus": "pending",
