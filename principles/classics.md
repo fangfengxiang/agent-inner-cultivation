@@ -326,3 +326,12 @@
 - 解读：保持方向、随真实环境修正路径的启发。
 - 关联章节：[控制、反馈与不确定性](../chapters/round-03/r03-05-control-feedback-uncertainty/lesson.md)
 - 课程归档：[章节精要](../chapters/round-03/r03-05-control-feedback-uncertainty/knowledge-cards/post.md)
+
+## 义以分则和
+
+> 故义以分则和，和则一，一则多力，多力则强，强则胜物。
+
+- 出处：《荀子·王制》
+- 解读：分工与共同秩序的思想启发，保留历史语境。
+- 关联章节：[智能的分工、协作与制衡](../chapters/round-03/r03-06-division-collaboration-governance/lesson.md)
+- 课程归档：[章节精要](../chapters/round-03/r03-06-division-collaboration-governance/knowledge-cards/post.md)

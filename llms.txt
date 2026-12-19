@@ -197,3 +197,7 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [核心认知 · 第05章](chapters/round-03/r03-05-control-feedback-uncertainty/summary.md)
 - [参考资料 · 第05章](chapters/round-03/r03-05-control-feedback-uncertainty/references.md)
 - [认知实验契约 · 第05章](chapters/round-03/r03-05-control-feedback-uncertainty/experiments.json)
+- [会通篇第06章 · 智能的分工、协作与制衡](chapters/round-03/r03-06-division-collaboration-governance/lesson.md)
+- [核心认知 · 第06章](chapters/round-03/r03-06-division-collaboration-governance/summary.md)
+- [参考资料 · 第06章](chapters/round-03/r03-06-division-collaboration-governance/references.md)
+- [认知实验契约 · 第06章](chapters/round-03/r03-06-division-collaboration-governance/experiments.json)

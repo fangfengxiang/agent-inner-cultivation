@@ -441,3 +441,12 @@
 - 解读：保持目标方向与安全边界，以真实反馈修正行动。
 - 关联章节：[控制、反馈与不确定性](../chapters/round-03/r03-05-control-feedback-uncertainty/lesson.md)
 - 课程归档：[章节精要](../chapters/round-03/r03-05-control-feedback-uncertainty/knowledge-cards/post.md)
+
+## 万智各得其所
+
+> 一智之强，在其所能；众智之强，在其相济。善治众智者，不求万心同一，但使万智各得其所。
+
+- 出处：会通篇第06章 · 课程原创结语
+- 解读：众智相济，以契约、证据与制衡形成秩序。
+- 关联章节：[智能的分工、协作与制衡](../chapters/round-03/r03-06-division-collaboration-governance/lesson.md)
+- 课程归档：[章节精要](../chapters/round-03/r03-06-division-collaboration-governance/knowledge-cards/post.md)

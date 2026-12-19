@@ -87,7 +87,8 @@
         "task-sufficient-representation",
         "epistemic-loop",
         "bitemporal-history",
-        "state-estimation"
+        "state-estimation",
+        "distributed-knowledge"
       ]
     },
     {
@@ -117,7 +118,8 @@
         "constrained-decision",
         "controllability",
         "rolling-horizon-control",
-        "safety-invariance"
+        "safety-invariance",
+        "contract-net"
       ]
     },
     {
@@ -145,7 +147,8 @@
         "sse",
         "temporal-goal",
         "reinforcing-feedback",
-        "feedback-delay"
+        "feedback-delay",
+        "shared-facts"
       ]
     },
     {
@@ -173,7 +176,9 @@
         "causal-identification",
         "semantic-invariance",
         "goodhart-law",
-        "feedback-discrimination"
+        "feedback-discrimination",
+        "common-cause-error",
+        "epistemic-independence"
       ]
     },
     {
@@ -210,7 +215,13 @@
         "requisite-variety",
         "good-regulator",
         "robust-adaptive-control",
-        "multiscale-control"
+        "multiscale-control",
+        "specialization",
+        "transaction-cost",
+        "nash-equilibrium",
+        "mechanism-design",
+        "polycentric-governance",
+        "separation-of-duties"
       ]
     }
   ],
@@ -469,6 +480,10 @@
         {
           "chapter": "r02-06-tools-skills-action-space",
           "section": "05"
+        },
+        {
+          "chapter": "r03-06-division-collaboration-governance",
+          "section": "02"
         }
       ],
       "domain": "action",
@@ -843,6 +858,10 @@
         {
           "chapter": "r03-04-systems-thinking-complexity",
           "section": "10"
+        },
+        {
+          "chapter": "r03-06-division-collaboration-governance",
+          "section": "13"
         }
       ],
       "domain": "runtime",
@@ -1328,6 +1347,10 @@
         {
           "chapter": "09-interaction-long-running",
           "section": "08"
+        },
+        {
+          "chapter": "r03-06-division-collaboration-governance",
+          "section": "12"
         }
       ],
       "domain": "runtime",
@@ -1692,6 +1715,10 @@
         {
           "chapter": "r03-04-systems-thinking-complexity",
           "section": "09"
+        },
+        {
+          "chapter": "r03-06-division-collaboration-governance",
+          "section": "01"
         }
       ],
       "domain": "systems",
@@ -1711,6 +1738,10 @@
         {
           "chapter": "13-multi-agent-collaboration",
           "section": "03"
+        },
+        {
+          "chapter": "r03-06-division-collaboration-governance",
+          "section": "05"
         }
       ],
       "domain": "systems",
@@ -1734,6 +1765,10 @@
         {
           "chapter": "r03-03-goals-value-autonomy",
           "section": "10"
+        },
+        {
+          "chapter": "r03-06-division-collaboration-governance",
+          "section": "11"
         }
       ],
       "domain": "systems",
@@ -1776,6 +1811,10 @@
         {
           "chapter": "r03-04-systems-thinking-complexity",
           "section": "09"
+        },
+        {
+          "chapter": "r03-06-division-collaboration-governance",
+          "section": "14"
         }
       ],
       "domain": "systems",
@@ -1818,6 +1857,10 @@
         {
           "chapter": "r03-04-systems-thinking-complexity",
           "section": "09"
+        },
+        {
+          "chapter": "r03-06-division-collaboration-governance",
+          "section": "05"
         }
       ],
       "domain": "systems",
@@ -2345,6 +2388,10 @@
         {
           "chapter": "r03-02-world-language-cognition",
           "section": "09"
+        },
+        {
+          "chapter": "r03-06-division-collaboration-governance",
+          "section": "12"
         }
       ],
       "domain": "cognition",
@@ -2415,6 +2462,10 @@
         {
           "chapter": "r03-05-control-feedback-uncertainty",
           "section": "11"
+        },
+        {
+          "chapter": "r03-06-division-collaboration-governance",
+          "section": "10"
         }
       ],
       "domain": "action",
@@ -2527,6 +2578,10 @@
         {
           "chapter": "r03-04-systems-thinking-complexity",
           "section": "11"
+        },
+        {
+          "chapter": "r03-06-division-collaboration-governance",
+          "section": "09"
         }
       ],
       "domain": "evidence",
@@ -2585,6 +2640,10 @@
         {
           "chapter": "r03-05-control-feedback-uncertainty",
           "section": "13"
+        },
+        {
+          "chapter": "r03-06-division-collaboration-governance",
+          "section": "14"
         }
       ],
       "domain": "evidence",
@@ -3354,6 +3413,10 @@
         {
           "chapter": "r03-02-world-language-cognition",
           "section": "05"
+        },
+        {
+          "chapter": "r03-06-division-collaboration-governance",
+          "section": "04"
         }
       ],
       "domain": "cognition",
@@ -3514,6 +3577,10 @@
         {
           "chapter": "r03-03-goals-value-autonomy",
           "section": "03"
+        },
+        {
+          "chapter": "r03-06-division-collaboration-governance",
+          "section": "07"
         }
       ],
       "domain": "evidence",
@@ -4049,6 +4116,215 @@
       "aliases": [
         "多时间尺度控制",
         "Multiscale Control"
+      ]
+    },
+    {
+      "id": "specialization",
+      "name": "专业化",
+      "label": "Specialization",
+      "description": "知识、工具、模型或制度产生真实能力差异。",
+      "type": "概念",
+      "chapter": "r03-06-division-collaboration-governance",
+      "sources": [
+        {
+          "chapter": "r03-06-division-collaboration-governance",
+          "section": "02"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "专业化",
+        "Specialization"
+      ]
+    },
+    {
+      "id": "distributed-knowledge",
+      "name": "分散知识",
+      "label": "Distributed Knowledge",
+      "description": "决策所需知识分布于不同主体。",
+      "type": "概念",
+      "chapter": "r03-06-division-collaboration-governance",
+      "sources": [
+        {
+          "chapter": "r03-06-division-collaboration-governance",
+          "section": "04"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "分散知识",
+        "Distributed Knowledge"
+      ]
+    },
+    {
+      "id": "transaction-cost",
+      "name": "交易成本",
+      "label": "Transaction Cost",
+      "description": "委托与内部组织均有成本，比较净价值决定边界。",
+      "type": "概念",
+      "chapter": "r03-06-division-collaboration-governance",
+      "sources": [
+        {
+          "chapter": "r03-06-division-collaboration-governance",
+          "section": "05"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "交易成本",
+        "Transaction Cost"
+      ]
+    },
+    {
+      "id": "nash-equilibrium",
+      "name": "纳什均衡",
+      "label": "Nash Equilibrium",
+      "description": "无人可通过单方改变策略提高效用。",
+      "type": "概念",
+      "chapter": "r03-06-division-collaboration-governance",
+      "sources": [
+        {
+          "chapter": "r03-06-division-collaboration-governance",
+          "section": "06"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "纳什均衡",
+        "Nash Equilibrium"
+      ]
+    },
+    {
+      "id": "mechanism-design",
+      "name": "机制设计",
+      "label": "Mechanism Design",
+      "description": "通过规则设计诱导所期望的行为。",
+      "type": "概念",
+      "chapter": "r03-06-division-collaboration-governance",
+      "sources": [
+        {
+          "chapter": "r03-06-division-collaboration-governance",
+          "section": "07"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "机制设计",
+        "Mechanism Design"
+      ]
+    },
+    {
+      "id": "common-cause-error",
+      "name": "共同原因错误",
+      "label": "Common Cause Error",
+      "description": "共同错误前提使多主体错误相关。",
+      "type": "概念",
+      "chapter": "r03-06-division-collaboration-governance",
+      "sources": [
+        {
+          "chapter": "r03-06-division-collaboration-governance",
+          "section": "08"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "共同原因错误",
+        "Common Cause Error"
+      ]
+    },
+    {
+      "id": "epistemic-independence",
+      "name": "认知与证据独立性",
+      "label": "Epistemic Independence",
+      "description": "保留独立初判、证据与评价。",
+      "type": "概念",
+      "chapter": "r03-06-division-collaboration-governance",
+      "sources": [
+        {
+          "chapter": "r03-06-division-collaboration-governance",
+          "section": "09"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "认知与证据独立性",
+        "Epistemic Independence"
+      ]
+    },
+    {
+      "id": "polycentric-governance",
+      "name": "多中心治理",
+      "label": "Polycentric Governance",
+      "description": "相对自治的决策中心在共同规则下协调。",
+      "type": "概念",
+      "chapter": "r03-06-division-collaboration-governance",
+      "sources": [
+        {
+          "chapter": "r03-06-division-collaboration-governance",
+          "section": "10"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "多中心治理",
+        "Polycentric Governance"
+      ]
+    },
+    {
+      "id": "separation-of-duties",
+      "name": "职责制衡",
+      "label": "Separation of Duties",
+      "description": "区分决策、执行、验证、授权和停止权。",
+      "type": "概念",
+      "chapter": "r03-06-division-collaboration-governance",
+      "sources": [
+        {
+          "chapter": "r03-06-division-collaboration-governance",
+          "section": "10"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "职责制衡",
+        "Separation of Duties"
+      ]
+    },
+    {
+      "id": "contract-net",
+      "name": "合同网协议",
+      "label": "Contract Net Protocol",
+      "description": "任务公告、候选响应与动态委托。",
+      "type": "概念",
+      "chapter": "r03-06-division-collaboration-governance",
+      "sources": [
+        {
+          "chapter": "r03-06-division-collaboration-governance",
+          "section": "11"
+        }
+      ],
+      "domain": "action",
+      "aliases": [
+        "合同网协议",
+        "Contract Net Protocol"
+      ]
+    },
+    {
+      "id": "shared-facts",
+      "name": "共享事实",
+      "label": "Shared Facts",
+      "description": "协作共享权威事实、数据版本及明确更新规则。",
+      "type": "概念",
+      "chapter": "r03-06-division-collaboration-governance",
+      "sources": [
+        {
+          "chapter": "r03-06-division-collaboration-governance",
+          "section": "12"
+        }
+      ],
+      "domain": "runtime",
+      "aliases": [
+        "共享事实",
+        "Shared Facts"
       ]
     }
   ],
@@ -6212,6 +6488,116 @@
         "chapter": "r03-05-control-feedback-uncertainty",
         "section": "14"
       }
+    },
+    {
+      "from": "specialization",
+      "to": "domain-capability",
+      "type": "related",
+      "claim": "知识、工具、模型或制度产生真实能力差异。",
+      "source": {
+        "chapter": "r03-06-division-collaboration-governance",
+        "section": "02"
+      }
+    },
+    {
+      "from": "distributed-knowledge",
+      "to": "task-sufficient-representation",
+      "type": "related",
+      "claim": "决策所需知识分布于不同主体。",
+      "source": {
+        "chapter": "r03-06-division-collaboration-governance",
+        "section": "04"
+      }
+    },
+    {
+      "from": "transaction-cost",
+      "to": "coordination-cost",
+      "type": "extends",
+      "claim": "委托与内部组织均有成本，比较净价值决定边界。",
+      "source": {
+        "chapter": "r03-06-division-collaboration-governance",
+        "section": "05"
+      }
+    },
+    {
+      "from": "nash-equilibrium",
+      "to": "system-interaction",
+      "type": "related",
+      "claim": "无人可通过单方改变策略提高效用。",
+      "source": {
+        "chapter": "r03-06-division-collaboration-governance",
+        "section": "06"
+      }
+    },
+    {
+      "from": "mechanism-design",
+      "to": "goal-governance",
+      "type": "related",
+      "claim": "通过规则设计诱导所期望的行为。",
+      "source": {
+        "chapter": "r03-06-division-collaboration-governance",
+        "section": "07"
+      }
+    },
+    {
+      "from": "common-cause-error",
+      "to": "evaluation",
+      "type": "informs",
+      "claim": "共同错误前提使多主体错误相关。",
+      "source": {
+        "chapter": "r03-06-division-collaboration-governance",
+        "section": "08"
+      }
+    },
+    {
+      "from": "epistemic-independence",
+      "to": "feedback-discrimination",
+      "type": "related",
+      "claim": "保留独立初判、证据与评价。",
+      "source": {
+        "chapter": "r03-06-division-collaboration-governance",
+        "section": "09"
+      }
+    },
+    {
+      "from": "polycentric-governance",
+      "to": "autonomy-authority",
+      "type": "extends",
+      "claim": "相对自治的决策中心在共同规则下协调。",
+      "source": {
+        "chapter": "r03-06-division-collaboration-governance",
+        "section": "10"
+      }
+    },
+    {
+      "from": "separation-of-duties",
+      "to": "safety-invariance",
+      "type": "supports",
+      "claim": "区分决策、执行、验证、授权和停止权。",
+      "source": {
+        "chapter": "r03-06-division-collaboration-governance",
+        "section": "10"
+      }
+    },
+    {
+      "from": "contract-net",
+      "to": "task-contract",
+      "type": "related",
+      "claim": "任务公告、候选响应与动态委托。",
+      "source": {
+        "chapter": "r03-06-division-collaboration-governance",
+        "section": "11"
+      }
+    },
+    {
+      "from": "shared-facts",
+      "to": "event-log",
+      "type": "related",
+      "claim": "协作共享权威事实、数据版本及明确更新规则。",
+      "source": {
+        "chapter": "r03-06-division-collaboration-governance",
+        "section": "12"
+      }
     }
   ],
   "chapterMaps": [
@@ -6854,6 +7240,37 @@
         "evolution",
         "goal-governance",
         "reinforcing-feedback"
+      ]
+    },
+    {
+      "chapter": "r03-06-division-collaboration-governance",
+      "question": "具有局部自主性的智能主体如何通过分工、契约、独立求证与治理形成共同秩序？",
+      "nodes": [
+        "specialization",
+        "distributed-knowledge",
+        "transaction-cost",
+        "nash-equilibrium",
+        "mechanism-design",
+        "common-cause-error",
+        "epistemic-independence",
+        "polycentric-governance",
+        "separation-of-duties",
+        "contract-net",
+        "shared-facts",
+        "multi-agent",
+        "subagent",
+        "skill",
+        "task-contract",
+        "coordination-cost",
+        "task-sufficient-representation",
+        "goodhart-law",
+        "evidence",
+        "authorization",
+        "event-log",
+        "knowledge-version",
+        "collaboration-topology",
+        "evaluation",
+        "experiment"
       ]
     }
   ],
@@ -9113,6 +9530,49 @@
         "good-regulator",
         "robust-adaptive-control",
         "multiscale-control"
+      ]
+    },
+    "r03-06-division-collaboration-governance": {
+      "q1": [
+        "specialization",
+        "multi-agent"
+      ],
+      "q2": [
+        "transaction-cost",
+        "coordination-cost"
+      ],
+      "q3": [
+        "distributed-knowledge",
+        "task-sufficient-representation"
+      ],
+      "q4": [
+        "nash-equilibrium",
+        "mechanism-design"
+      ],
+      "q5": [
+        "common-cause-error",
+        "epistemic-independence"
+      ],
+      "q6": [
+        "polycentric-governance",
+        "authorization"
+      ],
+      "q7": [
+        "separation-of-duties",
+        "evidence"
+      ],
+      "q8": [
+        "specialization",
+        "distributed-knowledge",
+        "transaction-cost",
+        "common-cause-error",
+        "experiment"
+      ],
+      "q9": [
+        "mechanism-design",
+        "polycentric-governance",
+        "epistemic-independence",
+        "task-contract"
       ]
     }
   },

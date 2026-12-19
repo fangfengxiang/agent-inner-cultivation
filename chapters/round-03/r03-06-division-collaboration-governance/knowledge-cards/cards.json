@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "chapter": "06",
+  "title": "智能的分工、协作与制衡",
+  "style": "课堂基准与书卷风3:4",
+  "contentProvenance": "整章独立策展，非课堂图缩印",
+  "imageStatus": "vector_draft_pending_png_and_visual_review",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "智能的分工、协作与制衡",
+      "subtitle": "从个体智能，走向群体秩序",
+      "diagram": "智能组织",
+      "takeaway": "各尽其才，众智相济。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/01.svg"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "分工的本质",
+      "subtitle": "知识 · 工具 · 模型 · 制度",
+      "diagram": "能力差异",
+      "takeaway": "角色差异不等于能力差异。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/02.svg"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "因值定界",
+      "subtitle": "科斯 · 组织经济性",
+      "diagram": "边际收益与成本",
+      "takeaway": "能分，不等于值得分。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/03.svg"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "规则与秩序",
+      "subtitle": "博弈论 · 机制设计",
+      "diagram": "收益矩阵",
+      "takeaway": "设计正确行为发生的条件。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/04.svg"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "和而不同",
+      "subtitle": "分散知识 · 共同原因错误",
+      "diagram": "证据与独立判断",
+      "takeaway": "共识不能代替证据。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/05.svg"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "契约式自治",
+      "subtitle": "任务范围 · 权责 · 验收",
+      "diagram": "任务契约",
+      "takeaway": "事实共享，认知独立。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/06.svg"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "分权守衡",
+      "subtitle": "决策 · 执行 · 验证 · 治理",
+      "diagram": "制衡与多中心",
+      "takeaway": "各有所长，各有所守。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/07.svg"
+    },
+    {
+      "id": "08",
+      "template": "principles",
+      "title": "本章心法",
+      "subtitle": "七项智能组织原则",
+      "diagram": "分合与秩序",
+      "takeaway": "但使万智各得其所。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/08.svg"
+    }
+  ]
+}
