@@ -4,12 +4,12 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 
 // Preserve the approved generated artwork, including the seal beside Agent.
-const source=readFileSync('site/share-cover-v3.jpg');
-assert.equal(createHash('sha256').update(source).digest('hex'),'b28c2967de7ab72c839e5822b8c4243158a065ddc174961ba41d36f58732c882');
+const source=readFileSync('site/share-cover-v4.jpg');
+assert.equal(createHash('sha256').update(source).digest('hex'),'e9e3b6d6abed49b35248474bf911b47af68bcaae35d698a51f315c4d97a03881');
 assert.equal(source.subarray(0,2).toString('hex'),'ffd8');
-assert.deepEqual(readFileSync('dist/share-cover-v3.jpg'),source);
+assert.deepEqual(readFileSync('dist/share-cover-v4.jpg'),source);
 const html=readFileSync('dist/index.html','utf8');
-const url='https://fangfengxiang.github.io/agent-inner-cultivation/share-cover-v3.jpg';
+const url='https://fangfengxiang.github.io/agent-inner-cultivation/share-cover-v4.jpg';
 for(const tag of [
  '<meta property="og:image" content="'+url+'">',
  '<meta name="twitter:image" content="'+url+'">',

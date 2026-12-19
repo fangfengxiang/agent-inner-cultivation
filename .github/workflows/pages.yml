@@ -95,7 +95,7 @@ jobs:
         id: release-manifest
         run: |
           echo "data_sha256=$(sha256sum dist/data.json | cut -d ' ' -f1)" >> "$GITHUB_OUTPUT"
-          echo "share_sha256=$(sha256sum dist/share-cover-v3.jpg | cut -d ' ' -f1)" >> "$GITHUB_OUTPUT"
+          echo "share_sha256=$(sha256sum dist/share-cover-v4.jpg | cut -d ' ' -f1)" >> "$GITHUB_OUTPUT"
       - name: Upload single Pages artifact
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
@@ -147,9 +147,9 @@ jobs:
           test -n "$EXPECTED_SHARE_SHA"
           for i in $(seq 1 15); do
             if curl --fail --silent --show-error --location --max-time 20 -H 'Cache-Control: no-cache' "${PAGE_URL%/}/?share-check=${GITHUB_SHA}-${i}" -o /tmp/public-home.html &&
-               grep -Fq '<meta property="og:image" content="https://fangfengxiang.github.io/agent-inner-cultivation/share-cover-v3.jpg">' /tmp/public-home.html &&
-               grep -Fq '<meta name="twitter:image" content="https://fangfengxiang.github.io/agent-inner-cultivation/share-cover-v3.jpg">' /tmp/public-home.html &&
-               curl --fail --silent --show-error --location --max-time 20 -H 'Cache-Control: no-cache' "${PAGE_URL%/}/share-cover-v3.jpg?release=${GITHUB_SHA}-${i}" -D /tmp/share-headers -o /tmp/public-share.jpg &&
+               grep -Fq '<meta property="og:image" content="https://fangfengxiang.github.io/agent-inner-cultivation/share-cover-v4.jpg">' /tmp/public-home.html &&
+               grep -Fq '<meta name="twitter:image" content="https://fangfengxiang.github.io/agent-inner-cultivation/share-cover-v4.jpg">' /tmp/public-home.html &&
+               curl --fail --silent --show-error --location --max-time 20 -H 'Cache-Control: no-cache' "${PAGE_URL%/}/share-cover-v4.jpg?release=${GITHUB_SHA}-${i}" -D /tmp/share-headers -o /tmp/public-share.jpg &&
                grep -Eiq '^content-type:[[:space:]]*image/jpeg' /tmp/share-headers &&
                test "$(sha256sum /tmp/public-share.jpg | cut -d ' ' -f1)" = "$EXPECTED_SHARE_SHA"; then
               echo "Public share metadata and JPEG match deployed build"
