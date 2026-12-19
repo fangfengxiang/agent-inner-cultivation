@@ -1,7 +1,7 @@
 {
   "round": 3,
-  "chapters": 7,
-  "cards": 56,
+  "chapters": 8,
+  "cards": 64,
   "visualReview": "not_verified",
   "entries": [
     {
@@ -498,6 +498,77 @@
           "height": 1408,
           "sha256": "737c988f12abd3e12ee0bb226d281d3460a02e033f454cbb168a0b04e88c4152",
           "sourceSha256": "5a94c7182ce60ebc54f077c5eb90afe256b0a4705a611614fa02eafc45b6d55b"
+        }
+      ]
+    },
+    {
+      "id": "r03-08-experience-metacognition-evolution",
+      "title": "经验、元认知与持续进化",
+      "path": "chapters/round-03/r03-08-experience-metacognition-evolution",
+      "cards": [
+        {
+          "id": "01",
+          "file": "cards/archived-01-8c05dfd89f85.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "e57dcce65e1b9d6df7e392035f650cbcb5f329627491282a576025b011cdf62d",
+          "sourceSha256": "8c05dfd89f8545263b6806dc2b9a38ab7e97a21f3aec54fa771e0d057ee12b84"
+        },
+        {
+          "id": "02",
+          "file": "cards/archived-02-18152aa797e4.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "beb2f4c2f4a579a3ce58bd132064318c6871a9f53ac72341c97534be71f61948",
+          "sourceSha256": "18152aa797e418a515683a7e10b0deba662c4360b5b3d1dc921f0e672bd065b7"
+        },
+        {
+          "id": "03",
+          "file": "cards/archived-03-abe60cab6c51.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "226ca5f1614f0d644990f91dd50fe7d2b9381c06e7a26b1a6a8adaf3cbf2d403",
+          "sourceSha256": "abe60cab6c51c022ad45f152c80774217a3753df5b15276f151a0aaeaa6ea9e6"
+        },
+        {
+          "id": "04",
+          "file": "cards/archived-04-fd09fe39fa9d.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "e7ffbaa8eb00e43ee6258aafb6d72d6367f4a9a2a97b3670b181de980e4b5e6a",
+          "sourceSha256": "fd09fe39fa9d4774cd6c5760e0f839af61f36a4f9ee4a15b65393d1abf07c911"
+        },
+        {
+          "id": "05",
+          "file": "cards/archived-05-555ede1aa619.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "076fd81d589e3e0d4663145ce4410348ce8bb8a939f33a9fc84f80d25de72f02",
+          "sourceSha256": "555ede1aa61901f9e9815fb9f1ac27ba8c4d0a5f6bcf9b7c0486dc0b6d72d1e7"
+        },
+        {
+          "id": "06",
+          "file": "cards/archived-06-dfe6c45a836c.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "ee14e59e8e3941b5147726413b4811316c00ae80c8f89c367a77a4f5d1a1ee00",
+          "sourceSha256": "dfe6c45a836c57c01077c434b7b86d7eed0a51ae8fbda61e03497bff9b5fed4f"
+        },
+        {
+          "id": "07",
+          "file": "cards/archived-07-9e2f8caf6ac5.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "8e39ba794ac448320bfe849e0aca16c594299c1465ae09467d8c9b5587043355",
+          "sourceSha256": "9e2f8caf6ac532c2a614ec01fb09f635bb7eede2d8b610587b57113d4b108b00"
+        },
+        {
+          "id": "08",
+          "file": "cards/archived-08-7afcaf54ea1b.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "0bc02cfcc60f92cc829d65b9611d7b7f95484ebd5eedb8911bd3b8e4ec6771b5",
+          "sourceSha256": "7afcaf54ea1bdcddd356b1dda500fd2d1830d4a4f367d99ccf9d0881e2a6dc19"
         }
       ]
     }

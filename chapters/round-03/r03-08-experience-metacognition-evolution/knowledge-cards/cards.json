@@ -3,8 +3,8 @@
   "chapter": "08",
   "title": "经验、元认知与持续进化",
   "style": "课堂基准与独立书卷风3:4",
-  "contentProvenance": "整章独立策展；待 PNG 归档与逐图验收",
-  "imageStatus": "vector_draft_pending_png_and_visual_review",
+  "contentProvenance": "依据已归档独立 SVG 卡片源原样栅格化；非历史原图恢复，未完成逐张人工视觉验收。",
+  "imageStatus": "png_archived",
   "cards": [
     {
       "id": "01",
@@ -14,8 +14,17 @@
       "diagram": "经验与持续进化",
       "takeaway": "以智观世，以世炼智。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/01.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/01.svg",
+      "pngEdition": {
+        "file": "cards/archived-01-8c05dfd89f85.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "e57dcce65e1b9d6df7e392035f650cbcb5f329627491282a576025b011cdf62d",
+        "sourceSha256": "8c05dfd89f8545263b6806dc2b9a38ab7e97a21f3aec54fa771e0d057ee12b84",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "02",
@@ -25,8 +34,17 @@
       "diagram": "经验与知识的转换",
       "takeaway": "认识需要接受反例。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/02.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/02.svg",
+      "pngEdition": {
+        "file": "cards/archived-02-18152aa797e4.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "beb2f4c2f4a579a3ce58bd132064318c6871a9f53ac72341c97534be71f61948",
+        "sourceSha256": "18152aa797e418a515683a7e10b0deba662c4360b5b3d1dc921f0e672bd065b7",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "03",
@@ -36,8 +54,17 @@
       "diagram": "认知校准",
       "takeaway": "信心不等于正确性。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/03.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/03.svg",
+      "pngEdition": {
+        "file": "cards/archived-03-abe60cab6c51.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "226ca5f1614f0d644990f91dd50fe7d2b9381c06e7a26b1a6a8adaf3cbf2d403",
+        "sourceSha256": "abe60cab6c51c022ad45f152c80774217a3753df5b15276f151a0aaeaa6ea9e6",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "04",
@@ -47,8 +74,17 @@
       "diagram": "三重学习闭环",
       "takeaway": "改变行为生成的条件。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/04.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/04.svg",
+      "pngEdition": {
+        "file": "cards/archived-04-fd09fe39fa9d.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "e7ffbaa8eb00e43ee6258aafb6d72d6367f4a9a2a97b3670b181de980e4b5e6a",
+        "sourceSha256": "fd09fe39fa9d4774cd6c5760e0f839af61f36a4f9ee4a15b65393d1abf07c911",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "05",
@@ -58,8 +94,17 @@
       "diagram": "探索的工程经济性",
       "takeaway": "利用所知，探索未知。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/05.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/05.svg",
+      "pngEdition": {
+        "file": "cards/archived-05-555ede1aa619.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "076fd81d589e3e0d4663145ce4410348ce8bb8a939f33a9fc84f80d25de72f02",
+        "sourceSha256": "555ede1aa61901f9e9815fb9f1ac27ba8c4d0a5f6bcf9b7c0486dc0b6d72d1e7",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "06",
@@ -69,8 +114,17 @@
       "diagram": "演化与回归",
       "takeaway": "万新非皆为进。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/06.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/06.svg",
+      "pngEdition": {
+        "file": "cards/archived-06-dfe6c45a836c.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "ee14e59e8e3941b5147726413b4811316c00ae80c8f89c367a77a4f5d1a1ee00",
+        "sourceSha256": "dfe6c45a836c57c01077c434b7b86d7eed0a51ae8fbda61e03497bff9b5fed4f",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "07",
@@ -80,8 +134,17 @@
       "diagram": "证据、迁移、回归、治理",
       "takeaway": "改善解决问题的能力。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/07.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/07.svg",
+      "pngEdition": {
+        "file": "cards/archived-07-9e2f8caf6ac5.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "8e39ba794ac448320bfe849e0aca16c594299c1465ae09467d8c9b5587043355",
+        "sourceSha256": "9e2f8caf6ac532c2a614ec01fb09f635bb7eede2d8b610587b57113d4b108b00",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "08",
@@ -91,8 +154,17 @@
       "diagram": "知行相证",
       "takeaway": "贵能因失而得其新。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/08.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/08.svg",
+      "pngEdition": {
+        "file": "cards/archived-08-7afcaf54ea1b.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "0bc02cfcc60f92cc829d65b9611d7b7f95484ebd5eedb8911bd3b8e4ec6771b5",
+        "sourceSha256": "7afcaf54ea1bdcddd356b1dda500fd2d1830d4a4f367d99ccf9d0881e2a6dc19",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     }
   ]
 }
