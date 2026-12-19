@@ -450,3 +450,12 @@
 - 解读：众智相济，以契约、证据与制衡形成秩序。
 - 关联章节：[智能的分工、协作与制衡](../chapters/round-03/r03-06-division-collaboration-governance/lesson.md)
 - 课程归档：[章节精要](../chapters/round-03/r03-06-division-collaboration-governance/knowledge-cards/post.md)
+
+## 智不囿于昔，而生于昔
+
+> 往事如水，流而不返；所得如川，汇而成渊。智不囿于昔，而生于昔。
+
+- 出处：会通篇第07章 · 课程原创结语
+- 解读：过去为未来的认识与行动提供材料，不应成为不可修订的桎梏。
+- 关联章节：[时间、记忆与认知连续性](../chapters/round-03/r03-07-time-memory-continuity/lesson.md)
+- 课程归档：[章节精要](../chapters/round-03/r03-07-time-memory-continuity/knowledge-cards/post.md)

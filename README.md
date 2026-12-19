@@ -130,4 +130,6 @@ Node.js 22，无第三方 npm 依赖。执行 `npm test` 进行语法与数据�
 
 - [会通篇第06章 · 智能的分工、协作与制衡](chapters/round-03/r03-06-division-collaboration-governance/lesson.md)：已授课，答题待完成。
 
-前六章完整教材及题库独立归档，答题状态保持真实；会通篇 PNG 清单由专项流程生成。
+- [会通篇第07章 · 时间、记忆与认知连续性](chapters/round-03/r03-07-time-memory-continuity/lesson.md)：已授课，答题待完成。
+
+前七章完整教材及题库独立归档，答题状态保持真实；会通篇 PNG 清单由专项流程生成。

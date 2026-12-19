@@ -88,7 +88,12 @@
         "epistemic-loop",
         "bitemporal-history",
         "state-estimation",
-        "distributed-knowledge"
+        "distributed-knowledge",
+        "cognitive-continuity",
+        "episodic-future-simulation",
+        "information-bottleneck",
+        "adaptive-forgetting",
+        "memory-reconsolidation"
       ]
     },
     {
@@ -119,7 +124,8 @@
         "controllability",
         "rolling-horizon-control",
         "safety-invariance",
-        "contract-net"
+        "contract-net",
+        "prospective-memory"
       ]
     },
     {
@@ -148,7 +154,10 @@
         "temporal-goal",
         "reinforcing-feedback",
         "feedback-delay",
-        "shared-facts"
+        "shared-facts",
+        "identity-continuity",
+        "event-sourcing",
+        "checkpoint-economics"
       ]
     },
     {
@@ -178,7 +187,8 @@
         "goodhart-law",
         "feedback-discrimination",
         "common-cause-error",
-        "epistemic-independence"
+        "epistemic-independence",
+        "memory-task-evaluation"
       ]
     },
     {
@@ -519,6 +529,10 @@
         {
           "chapter": "r03-02-world-language-cognition",
           "section": "09"
+        },
+        {
+          "chapter": "r03-07-time-memory-continuity",
+          "section": "02"
         }
       ],
       "domain": "cognition",
@@ -549,6 +563,10 @@
         },
         {
           "chapter": "r02-05-memory-state-world-model",
+          "section": "01"
+        },
+        {
+          "chapter": "r03-07-time-memory-continuity",
           "section": "01"
         }
       ],
@@ -862,6 +880,10 @@
         {
           "chapter": "r03-06-division-collaboration-governance",
           "section": "13"
+        },
+        {
+          "chapter": "r03-07-time-memory-continuity",
+          "section": "11"
         }
       ],
       "domain": "runtime",
@@ -881,6 +903,10 @@
         {
           "chapter": "05-planning-orchestration",
           "section": "07"
+        },
+        {
+          "chapter": "r03-07-time-memory-continuity",
+          "section": "12"
         }
       ],
       "domain": "runtime",
@@ -1351,6 +1377,10 @@
         {
           "chapter": "r03-06-division-collaboration-governance",
           "section": "12"
+        },
+        {
+          "chapter": "r03-07-time-memory-continuity",
+          "section": "10"
         }
       ],
       "domain": "runtime",
@@ -1370,6 +1400,10 @@
         {
           "chapter": "09-interaction-long-running",
           "section": "07"
+        },
+        {
+          "chapter": "r03-07-time-memory-continuity",
+          "section": "10"
         }
       ],
       "domain": "runtime",
@@ -2392,6 +2426,10 @@
         {
           "chapter": "r03-06-division-collaboration-governance",
           "section": "12"
+        },
+        {
+          "chapter": "r03-07-time-memory-continuity",
+          "section": "08"
         }
       ],
       "domain": "cognition",
@@ -2466,6 +2504,10 @@
         {
           "chapter": "r03-06-division-collaboration-governance",
           "section": "10"
+        },
+        {
+          "chapter": "r03-07-time-memory-continuity",
+          "section": "09"
         }
       ],
       "domain": "action",
@@ -2493,6 +2535,10 @@
         {
           "chapter": "r03-05-control-feedback-uncertainty",
           "section": "04"
+        },
+        {
+          "chapter": "r03-07-time-memory-continuity",
+          "section": "10"
         }
       ],
       "domain": "action",
@@ -2582,6 +2628,10 @@
         {
           "chapter": "r03-06-division-collaboration-governance",
           "section": "09"
+        },
+        {
+          "chapter": "r03-07-time-memory-continuity",
+          "section": "12"
         }
       ],
       "domain": "evidence",
@@ -3139,6 +3189,10 @@
         {
           "chapter": "r02-03-context-engineering",
           "section": "09"
+        },
+        {
+          "chapter": "r03-07-time-memory-continuity",
+          "section": "05"
         }
       ],
       "domain": "cognition",
@@ -3177,6 +3231,10 @@
         {
           "chapter": "r02-05-memory-state-world-model",
           "section": "03"
+        },
+        {
+          "chapter": "r03-07-time-memory-continuity",
+          "section": "04"
         }
       ],
       "domain": "cognition",
@@ -3234,6 +3292,10 @@
         {
           "chapter": "r02-05-memory-state-world-model",
           "section": "06"
+        },
+        {
+          "chapter": "r03-07-time-memory-continuity",
+          "section": "07"
         }
       ],
       "domain": "cognition",
@@ -3291,6 +3353,10 @@
         {
           "chapter": "r02-05-memory-state-world-model",
           "section": "12"
+        },
+        {
+          "chapter": "r03-07-time-memory-continuity",
+          "section": "06"
         }
       ],
       "domain": "cognition",
@@ -3493,6 +3559,10 @@
         {
           "chapter": "r03-02-world-language-cognition",
           "section": "09"
+        },
+        {
+          "chapter": "r03-07-time-memory-continuity",
+          "section": "08"
         }
       ],
       "domain": "cognition",
@@ -3679,6 +3749,10 @@
       "sources": [
         {
           "chapter": "r03-03-goals-value-autonomy",
+          "section": "09"
+        },
+        {
+          "chapter": "r03-07-time-memory-continuity",
           "section": "09"
         }
       ],
@@ -4325,6 +4399,196 @@
       "aliases": [
         "共享事实",
         "Shared Facts"
+      ]
+    },
+    {
+      "id": "cognitive-continuity",
+      "name": "认知连续性",
+      "label": "Cognitive Continuity",
+      "description": "跨会话、实例与模型版本继承有效认识、任务责任并依据新证据修订。",
+      "type": "概念",
+      "chapter": "r03-07-time-memory-continuity",
+      "sources": [
+        {
+          "chapter": "r03-07-time-memory-continuity",
+          "section": "02"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "认知连续性",
+        "Cognitive Continuity"
+      ]
+    },
+    {
+      "id": "identity-continuity",
+      "name": "身份连续性",
+      "label": "Identity Continuity",
+      "description": "区分认知、任务及行动身份，授权须独立核验。",
+      "type": "概念",
+      "chapter": "r03-07-time-memory-continuity",
+      "sources": [
+        {
+          "chapter": "r03-07-time-memory-continuity",
+          "section": "03"
+        }
+      ],
+      "domain": "runtime",
+      "aliases": [
+        "身份连续性",
+        "Identity Continuity"
+      ]
+    },
+    {
+      "id": "episodic-future-simulation",
+      "name": "情景未来模拟",
+      "label": "Episodic Future Simulation",
+      "description": "从过去经历重新组合未来假设，不将假设视为事实。",
+      "type": "概念",
+      "chapter": "r03-07-time-memory-continuity",
+      "sources": [
+        {
+          "chapter": "r03-07-time-memory-continuity",
+          "section": "04"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "情景未来模拟",
+        "Episodic Future Simulation"
+      ]
+    },
+    {
+      "id": "information-bottleneck",
+      "name": "信息瓶颈",
+      "label": "Information Bottleneck",
+      "description": "压缩历史表示并保留与目标变量相关的信息。",
+      "type": "概念",
+      "chapter": "r03-07-time-memory-continuity",
+      "sources": [
+        {
+          "chapter": "r03-07-time-memory-continuity",
+          "section": "05"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "信息瓶颈",
+        "Information Bottleneck"
+      ]
+    },
+    {
+      "id": "adaptive-forgetting",
+      "name": "适应性遗忘",
+      "label": "Adaptive Forgetting",
+      "description": "根据知识时效、效用和风险决定其活跃程度。",
+      "type": "概念",
+      "chapter": "r03-07-time-memory-continuity",
+      "sources": [
+        {
+          "chapter": "r03-07-time-memory-continuity",
+          "section": "06"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "适应性遗忘",
+        "Adaptive Forgetting"
+      ]
+    },
+    {
+      "id": "memory-reconsolidation",
+      "name": "认知修订与再巩固",
+      "label": "Memory Reconsolidation",
+      "description": "借鉴记忆再巩固研究，在新证据下修订认识，保留历史证据。",
+      "type": "概念",
+      "chapter": "r03-07-time-memory-continuity",
+      "sources": [
+        {
+          "chapter": "r03-07-time-memory-continuity",
+          "section": "07"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "认知修订与再巩固",
+        "Memory Reconsolidation"
+      ]
+    },
+    {
+      "id": "prospective-memory",
+      "name": "前瞻记忆",
+      "label": "Prospective Memory",
+      "description": "保存尚待履行的意图与触发条件，不以旧授权替代当前授权。",
+      "type": "概念",
+      "chapter": "r03-07-time-memory-continuity",
+      "sources": [
+        {
+          "chapter": "r03-07-time-memory-continuity",
+          "section": "09"
+        }
+      ],
+      "domain": "action",
+      "aliases": [
+        "前瞻记忆",
+        "Prospective Memory"
+      ]
+    },
+    {
+      "id": "event-sourcing",
+      "name": "事件溯源",
+      "label": "Event Sourcing",
+      "description": "从已记录事件恢复确定性状态而非重复外部副作用。",
+      "type": "概念",
+      "chapter": "r03-07-time-memory-continuity",
+      "sources": [
+        {
+          "chapter": "r03-07-time-memory-continuity",
+          "section": "10"
+        }
+      ],
+      "domain": "runtime",
+      "aliases": [
+        "事件溯源",
+        "Event Sourcing"
+      ]
+    },
+    {
+      "id": "checkpoint-economics",
+      "name": "检查点经济性",
+      "label": "Checkpoint Economics",
+      "description": "在特定假设下权衡持久化成本与中断损失。",
+      "type": "概念",
+      "chapter": "r03-07-time-memory-continuity",
+      "sources": [
+        {
+          "chapter": "r03-07-time-memory-continuity",
+          "section": "10"
+        }
+      ],
+      "domain": "runtime",
+      "aliases": [
+        "检查点经济性",
+        "Checkpoint Economics"
+      ]
+    },
+    {
+      "id": "memory-task-evaluation",
+      "name": "跨任务记忆评价",
+      "label": "Memory Task Evaluation",
+      "description": "以时态准确性、任务恢复及后续价值检验记忆。",
+      "type": "概念",
+      "chapter": "r03-07-time-memory-continuity",
+      "sources": [
+        {
+          "chapter": "r03-07-time-memory-continuity",
+          "section": "11"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "跨任务记忆评价",
+        "Memory Task Evaluation"
       ]
     }
   ],
@@ -6598,6 +6862,106 @@
         "chapter": "r03-06-division-collaboration-governance",
         "section": "12"
       }
+    },
+    {
+      "from": "cognitive-continuity",
+      "to": "memory",
+      "type": "extends",
+      "claim": "跨会话、实例与模型版本继承有效认识、任务责任并依据新证据修订。",
+      "source": {
+        "chapter": "r03-07-time-memory-continuity",
+        "section": "02"
+      }
+    },
+    {
+      "from": "identity-continuity",
+      "to": "authorization",
+      "type": "related",
+      "claim": "区分认知、任务及行动身份，授权须独立核验。",
+      "source": {
+        "chapter": "r03-07-time-memory-continuity",
+        "section": "03"
+      }
+    },
+    {
+      "from": "episodic-future-simulation",
+      "to": "episodic-memory",
+      "type": "extends",
+      "claim": "从过去经历重新组合未来假设，不将假设视为事实。",
+      "source": {
+        "chapter": "r03-07-time-memory-continuity",
+        "section": "04"
+      }
+    },
+    {
+      "from": "information-bottleneck",
+      "to": "context-compaction",
+      "type": "related",
+      "claim": "压缩历史表示并保留与目标变量相关的信息。",
+      "source": {
+        "chapter": "r03-07-time-memory-continuity",
+        "section": "05"
+      }
+    },
+    {
+      "from": "adaptive-forgetting",
+      "to": "memory-governance",
+      "type": "extends",
+      "claim": "根据知识时效、效用和风险决定其活跃程度。",
+      "source": {
+        "chapter": "r03-07-time-memory-continuity",
+        "section": "06"
+      }
+    },
+    {
+      "from": "memory-reconsolidation",
+      "to": "memory-consolidation",
+      "type": "related",
+      "claim": "借鉴记忆再巩固研究，在新证据下修订认识，保留历史证据。",
+      "source": {
+        "chapter": "r03-07-time-memory-continuity",
+        "section": "07"
+      }
+    },
+    {
+      "from": "prospective-memory",
+      "to": "temporal-goal",
+      "type": "extends",
+      "claim": "保存尚待履行的意图与触发条件，不以旧授权替代当前授权。",
+      "source": {
+        "chapter": "r03-07-time-memory-continuity",
+        "section": "09"
+      }
+    },
+    {
+      "from": "event-sourcing",
+      "to": "event-log",
+      "type": "implements",
+      "claim": "从已记录事件恢复确定性状态而非重复外部副作用。",
+      "source": {
+        "chapter": "r03-07-time-memory-continuity",
+        "section": "10"
+      }
+    },
+    {
+      "from": "checkpoint-economics",
+      "to": "checkpoint",
+      "type": "extends",
+      "claim": "在特定假设下权衡持久化成本与中断损失。",
+      "source": {
+        "chapter": "r03-07-time-memory-continuity",
+        "section": "10"
+      }
+    },
+    {
+      "from": "memory-task-evaluation",
+      "to": "evaluation",
+      "type": "extends",
+      "claim": "以时态准确性、任务恢复及后续价值检验记忆。",
+      "source": {
+        "chapter": "r03-07-time-memory-continuity",
+        "section": "11"
+      }
     }
   ],
   "chapterMaps": [
@@ -7271,6 +7635,38 @@
         "collaboration-topology",
         "evaluation",
         "experiment"
+      ]
+    },
+    {
+      "chapter": "r03-07-time-memory-continuity",
+      "question": "智能如何在时间中继承认知、修订认识、履行承诺并可靠恢复行动？",
+      "nodes": [
+        "cognitive-continuity",
+        "identity-continuity",
+        "episodic-future-simulation",
+        "information-bottleneck",
+        "adaptive-forgetting",
+        "memory-reconsolidation",
+        "prospective-memory",
+        "event-sourcing",
+        "checkpoint-economics",
+        "memory-task-evaluation",
+        "memory",
+        "state",
+        "episodic-memory",
+        "context-compaction",
+        "memory-governance",
+        "memory-consolidation",
+        "bitemporal-history",
+        "knowledge-version",
+        "temporal-goal",
+        "authorization",
+        "event-log",
+        "checkpoint",
+        "idempotency",
+        "evaluation",
+        "task-state",
+        "evidence"
       ]
     }
   ],
@@ -9573,6 +9969,48 @@
         "polycentric-governance",
         "epistemic-independence",
         "task-contract"
+      ]
+    },
+    "r03-07-time-memory-continuity": {
+      "q1": [
+        "cognitive-continuity",
+        "identity-continuity"
+      ],
+      "q2": [
+        "information-bottleneck",
+        "context-compaction"
+      ],
+      "q3": [
+        "adaptive-forgetting",
+        "memory-governance"
+      ],
+      "q4": [
+        "bitemporal-history",
+        "knowledge-version"
+      ],
+      "q5": [
+        "prospective-memory",
+        "authorization"
+      ],
+      "q6": [
+        "event-sourcing",
+        "idempotency"
+      ],
+      "q7": [
+        "memory-task-evaluation",
+        "evaluation"
+      ],
+      "q8": [
+        "cognitive-continuity",
+        "identity-continuity",
+        "bitemporal-history",
+        "event-sourcing"
+      ],
+      "q9": [
+        "information-bottleneck",
+        "adaptive-forgetting",
+        "prospective-memory",
+        "memory-task-evaluation"
       ]
     }
   },

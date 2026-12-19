@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "chapter": "07",
+  "title": "时间、记忆与认知连续性",
+  "style": "课堂基准与独立书卷风3:4",
+  "contentProvenance": "整章独立策展，部分图采用机制重构，非课堂图缩印",
+  "imageStatus": "vector_draft_pending_png_and_visual_review",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "时间、记忆与认知连续性",
+      "subtitle": "从瞬时智能走向时间中的智能",
+      "diagram": "时间与认知连续性",
+      "takeaway": "往事非为今日之藏，而为来日之智。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/01.svg"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "认知连续性",
+      "subtitle": "计算 · 任务 · 认知 · 权责",
+      "diagram": "三个连续性层次",
+      "takeaway": "记忆继承不等于授权继承。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/02.svg"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "以往知来",
+      "subtitle": "情景记忆 · 未来模拟",
+      "diagram": "经历、重构与假设",
+      "takeaway": "经验不是未来答案的模板。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/03.svg"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "存要去繁",
+      "subtitle": "信息瓶颈 · 选择性记忆",
+      "diagram": "记忆资源配置",
+      "takeaway": "保留未来所需的认识能力。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/04.svg"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "忘而有度",
+      "subtitle": "知识时效 · 风险 · 遗忘",
+      "diagram": "有效概率与风险阈值",
+      "takeaway": "知道哪些过去仍有资格影响现在。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/05.svg"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "辨时识变",
+      "subtitle": "双时态 · 证据 · 认知修订",
+      "diagram": "事实时间与认知时间",
+      "takeaway": "修正认识，不等于篡改历史。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/06.svg"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "念其未竟",
+      "subtitle": "意图契约 · 状态恢复",
+      "diagram": "前瞻记忆与可靠行动",
+      "takeaway": "恢复状态，不重复历史副作用。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/07.svg"
+    },
+    {
+      "id": "08",
+      "template": "principles",
+      "title": "本章心法",
+      "subtitle": "七条时间中的智能原则",
+      "diagram": "承旧、辨时、存忘与践行",
+      "takeaway": "智不囿于昔，而生于昔。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/08.svg"
+    }
+  ]
+}

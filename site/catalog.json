@@ -665,6 +665,25 @@
       "authorEssayStatus": "deferred",
       "authorEssayTotal": 2,
       "authorEssayAnswered": 0
+    },
+    {
+      "id": "r03-07-time-memory-continuity",
+      "title": "时间、记忆与认知连续性",
+      "path": "chapters/round-03/r03-07-time-memory-continuity",
+      "round": 3,
+      "prerequisites": [
+        "r02-03-context-engineering",
+        "r02-05-memory-state-world-model",
+        "r02-08-reflection-learning-evolution",
+        "r02-09-harness-interaction-long-running",
+        "r02-11-evaluation-evidence-experiment"
+      ],
+      "authorScore": null,
+      "authorObjectiveStatus": "pending",
+      "authorChoices": [],
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 0
     }
   ],
   "planned": [],

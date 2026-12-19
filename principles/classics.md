@@ -335,3 +335,12 @@
 - 解读：分工与共同秩序的思想启发，保留历史语境。
 - 关联章节：[智能的分工、协作与制衡](../chapters/round-03/r03-06-division-collaboration-governance/lesson.md)
 - 课程归档：[章节精要](../chapters/round-03/r03-06-division-collaboration-governance/knowledge-cards/post.md)
+
+## 逝者如斯夫
+
+> 逝者如斯夫！不舍昼夜。
+
+- 出处：《论语·子罕》
+- 解读：时间流逝的思想启发，不等同计算或认知科学定律。
+- 关联章节：[时间、记忆与认知连续性](../chapters/round-03/r03-07-time-memory-continuity/lesson.md)
+- 课程归档：[章节精要](../chapters/round-03/r03-07-time-memory-continuity/knowledge-cards/post.md)
