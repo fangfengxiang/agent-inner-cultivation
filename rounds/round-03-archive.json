@@ -1,7 +1,7 @@
 {
   "round": 3,
-  "chapters": 8,
-  "cards": 64,
+  "chapters": 9,
+  "cards": 72,
   "visualReview": "not_verified",
   "entries": [
     {
@@ -569,6 +569,77 @@
           "height": 1408,
           "sha256": "0bc02cfcc60f92cc829d65b9611d7b7f95484ebd5eedb8911bd3b8e4ec6771b5",
           "sourceSha256": "7afcaf54ea1bdcddd356b1dda500fd2d1830d4a4f367d99ccf9d0881e2a6dc19"
+        }
+      ]
+    },
+    {
+      "id": "r03-09-truth-evidence-evaluation",
+      "title": "真理、证据与智能评估",
+      "path": "chapters/round-03/r03-09-truth-evidence-evaluation",
+      "cards": [
+        {
+          "id": "01",
+          "file": "cards/archived-01-91906fe0fc8f.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "62eb610db2aeab1f9e59e2452c2e22091ab24c3341f65b7cf73bf224e2c245ab",
+          "sourceSha256": "91906fe0fc8f31ccfe7f83fd478cf75aa5342af79c3fdadb374ffcd9ebe6203a"
+        },
+        {
+          "id": "02",
+          "file": "cards/archived-02-6855e842f5c0.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "466dd0500663e35faa1b9f9325dc66a338f49def3a8908aeff71daf0c6b5ed47",
+          "sourceSha256": "6855e842f5c04a1beb3fe4e848adad458b4566c07f842fcdc71b9e3cccb63b84"
+        },
+        {
+          "id": "03",
+          "file": "cards/archived-03-b8d27e2aa25d.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "e30d7aa54347160017f0485c7b64d798698801dca6ef92ec56e28a78a1f6be7b",
+          "sourceSha256": "b8d27e2aa25d9015918683bfeed9c65fa28ca3ad0637996e0f5e05f565c5d6ef"
+        },
+        {
+          "id": "04",
+          "file": "cards/archived-04-d0cc9fb4ac5a.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "dba1a07e432b1ccd19ca2a74c6b0891bda06c0af100d2d8f0b147d539024f572",
+          "sourceSha256": "d0cc9fb4ac5ac454d4abcd37fa3a1d86dddf34546a1221bdd0ddf805988a7ca0"
+        },
+        {
+          "id": "05",
+          "file": "cards/archived-05-f619ef7e9bb1.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "fbb2f16547a115c78528172f0c63cf8c9d902abf5adbc92580647edfeeeccf57",
+          "sourceSha256": "f619ef7e9bb1bef3dc8107afb8920bac42746e93eb366af8f1113e087a967d64"
+        },
+        {
+          "id": "06",
+          "file": "cards/archived-06-7d690484528b.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "f777beb543db139531e2c1612f576fc97a9edb4b56cb0291cc14d2e2042190a3",
+          "sourceSha256": "7d690484528b7589c2d84edc2a4d8ab5a3cbe00ed39fb935ebfbe36aa6265678"
+        },
+        {
+          "id": "07",
+          "file": "cards/archived-07-71e161537ef5.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "4fcbbbab75e71a817ec3d21c783c5d54424a1f6496afd1c90e83c69e021ce26a",
+          "sourceSha256": "71e161537ef5f9bdc0b8e2df83da2900ccecb663c5979fb574725fa70ea3f601"
+        },
+        {
+          "id": "08",
+          "file": "cards/archived-08-934c0ffe1137.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "97aee99edb88fe9332ee8ac734d307173c48013b15576ef3781bb34b1ab08094",
+          "sourceSha256": "934c0ffe11374f79aab4a2bb66ae37326316707151a6e41a2a4dd340f5e5fdf1"
         }
       ]
     }
