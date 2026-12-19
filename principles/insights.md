@@ -459,3 +459,12 @@
 - 解读：过去为未来的认识与行动提供材料，不应成为不可修订的桎梏。
 - 关联章节：[时间、记忆与认知连续性](../chapters/round-03/r03-07-time-memory-continuity/lesson.md)
 - 课程归档：[章节精要](../chapters/round-03/r03-07-time-memory-continuity/knowledge-cards/post.md)
+
+## 贵能因失而得其新
+
+> 所知有限，求知无止；所得有形，所进无定。智者不贵无失，贵能因失而得其新。
+
+- 出处：会通篇第08章 · 课程原创结语
+- 解读：经历不自动产生可靠能力，错误经独立求证才能成为成长材料。
+- 关联章节：[经验、元认知与持续进化](../chapters/round-03/r03-08-experience-metacognition-evolution/lesson.md)
+- 课程归档：[章节精要](../chapters/round-03/r03-08-experience-metacognition-evolution/knowledge-cards/post.md)

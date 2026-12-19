@@ -684,6 +684,25 @@
       "authorEssayStatus": "deferred",
       "authorEssayTotal": 2,
       "authorEssayAnswered": 0
+    },
+    {
+      "id": "r03-08-experience-metacognition-evolution",
+      "title": "经验、元认知与持续进化",
+      "path": "chapters/round-03/r03-08-experience-metacognition-evolution",
+      "round": 3,
+      "prerequisites": [
+        "r02-02-model-intelligence",
+        "r02-05-memory-state-world-model",
+        "r02-08-reflection-learning-evolution",
+        "r02-11-evaluation-evidence-experiment",
+        "r02-12-reliability-agent-engineering"
+      ],
+      "authorScore": null,
+      "authorObjectiveStatus": "pending",
+      "authorChoices": [],
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 0
     }
   ],
   "planned": [],

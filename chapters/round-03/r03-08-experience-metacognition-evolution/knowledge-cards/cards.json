@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "chapter": "08",
+  "title": "经验、元认知与持续进化",
+  "style": "课堂基准与独立书卷风3:4",
+  "contentProvenance": "整章独立策展；待 PNG 归档与逐图验收",
+  "imageStatus": "vector_draft_pending_png_and_visual_review",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "经验、元认知与持续进化",
+      "subtitle": "从认识世界，走向修正自身",
+      "diagram": "经验与持续进化",
+      "takeaway": "以智观世，以世炼智。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/01.svg"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "因事成知",
+      "subtitle": "同化 · 顺应 · 批判",
+      "diagram": "经验与知识的转换",
+      "takeaway": "认识需要接受反例。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/02.svg"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "自知其知",
+      "subtitle": "元认知 · 监控 · 控制",
+      "diagram": "认知校准",
+      "takeaway": "信心不等于正确性。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/03.svg"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "治其所生",
+      "subtitle": "单循环与双循环学习",
+      "diagram": "三重学习闭环",
+      "takeaway": "改变行为生成的条件。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/04.svg"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "守成求变",
+      "subtitle": "探索与利用 · 长期收益",
+      "diagram": "探索的工程经济性",
+      "takeaway": "利用所知，探索未知。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/05.svg"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "择善而进",
+      "subtitle": "候选 · 评价 · 选择 · 保留",
+      "diagram": "演化与回归",
+      "takeaway": "万新非皆为进。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/06.svg"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "内环成事，外环成能",
+      "subtitle": "Evolution Loop",
+      "diagram": "证据、迁移、回归、治理",
+      "takeaway": "改善解决问题的能力。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/07.svg"
+    },
+    {
+      "id": "08",
+      "template": "principles",
+      "title": "本章心法",
+      "subtitle": "七条持续进化原则",
+      "diagram": "知行相证",
+      "takeaway": "贵能因失而得其新。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/08.svg"
+    }
+  ]
+}

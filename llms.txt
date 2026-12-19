@@ -205,3 +205,7 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [核心认知 · 第07章](chapters/round-03/r03-07-time-memory-continuity/summary.md)
 - [参考资料 · 第07章](chapters/round-03/r03-07-time-memory-continuity/references.md)
 - [认知实验契约 · 第07章](chapters/round-03/r03-07-time-memory-continuity/experiments.json)
+- [会通篇第08章 · 经验、元认知与持续进化](chapters/round-03/r03-08-experience-metacognition-evolution/lesson.md)
+- [核心认知 · 第08章](chapters/round-03/r03-08-experience-metacognition-evolution/summary.md)
+- [参考资料 · 第08章](chapters/round-03/r03-08-experience-metacognition-evolution/references.md)
+- [认知实验契约 · 第08章](chapters/round-03/r03-08-experience-metacognition-evolution/experiments.json)

@@ -344,3 +344,21 @@
 - 解读：时间流逝的思想启发，不等同计算或认知科学定律。
 - 关联章节：[时间、记忆与认知连续性](../chapters/round-03/r03-07-time-memory-continuity/lesson.md)
 - 课程归档：[章节精要](../chapters/round-03/r03-07-time-memory-continuity/knowledge-cards/post.md)
+
+## 苟日新
+
+> 苟日新，日日新，又日新。
+
+- 出处：《礼记·大学》
+- 解读：持续学习、认识诚实及知行相证的思想启发，非机器学习定律。
+- 关联章节：[经验、元认知与持续进化](../chapters/round-03/r03-08-experience-metacognition-evolution/lesson.md)
+- 课程归档：[章节精要](../chapters/round-03/r03-08-experience-metacognition-evolution/knowledge-cards/post.md)
+
+## 知是行之始
+
+> 知是行之始，行是知之成。
+
+- 出处：王阳明《传习录》
+- 解读：持续学习、认识诚实及知行相证的思想启发，非机器学习定律。
+- 关联章节：[经验、元认知与持续进化](../chapters/round-03/r03-08-experience-metacognition-evolution/lesson.md)
+- 课程归档：[章节精要](../chapters/round-03/r03-08-experience-metacognition-evolution/knowledge-cards/post.md)

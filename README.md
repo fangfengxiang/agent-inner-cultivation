@@ -132,4 +132,6 @@ Node.js 22，无第三方 npm 依赖。执行 `npm test` 进行语法与数据�
 
 - [会通篇第07章 · 时间、记忆与认知连续性](chapters/round-03/r03-07-time-memory-continuity/lesson.md)：已授课，答题待完成。
 
-前七章完整教材及题库独立归档，答题状态保持真实；会通篇 PNG 清单由专项流程生成。
+- [会通篇第08章 · 经验、元认知与持续进化](chapters/round-03/r03-08-experience-metacognition-evolution/lesson.md)：已授课，答题待完成。
+
+前八章完整教材及题库独立归档，答题状态保持真实；会通篇 PNG 清单由专项流程生成。

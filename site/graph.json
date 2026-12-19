@@ -93,7 +93,12 @@
         "episodic-future-simulation",
         "information-bottleneck",
         "adaptive-forgetting",
-        "memory-reconsolidation"
+        "memory-reconsolidation",
+        "assimilation-accommodation",
+        "metacognition",
+        "double-loop-learning",
+        "evolutionary-search",
+        "complementary-learning"
       ]
     },
     {
@@ -125,7 +130,8 @@
         "rolling-horizon-control",
         "safety-invariance",
         "contract-net",
-        "prospective-memory"
+        "prospective-memory",
+        "exploration-exploitation"
       ]
     },
     {
@@ -157,7 +163,8 @@
         "shared-facts",
         "identity-continuity",
         "event-sourcing",
-        "checkpoint-economics"
+        "checkpoint-economics",
+        "evolution-loop"
       ]
     },
     {
@@ -188,7 +195,10 @@
         "feedback-discrimination",
         "common-cause-error",
         "epistemic-independence",
-        "memory-task-evaluation"
+        "memory-task-evaluation",
+        "error-elimination",
+        "confidence-calibration",
+        "evolution-acceptance"
       ]
     },
     {
@@ -494,6 +504,10 @@
         {
           "chapter": "r03-06-division-collaboration-governance",
           "section": "02"
+        },
+        {
+          "chapter": "r03-08-experience-metacognition-evolution",
+          "section": "10"
         }
       ],
       "domain": "action",
@@ -884,6 +898,10 @@
         {
           "chapter": "r03-07-time-memory-continuity",
           "section": "11"
+        },
+        {
+          "chapter": "r03-08-experience-metacognition-evolution",
+          "section": "05"
         }
       ],
       "domain": "runtime",
@@ -950,6 +968,10 @@
         {
           "chapter": "06-reflection-correction",
           "section": "01"
+        },
+        {
+          "chapter": "r03-08-experience-metacognition-evolution",
+          "section": "04"
         }
       ],
       "domain": "evidence",
@@ -989,6 +1011,10 @@
         {
           "chapter": "r03-05-control-feedback-uncertainty",
           "section": "02"
+        },
+        {
+          "chapter": "r03-08-experience-metacognition-evolution",
+          "section": "04"
         }
       ],
       "domain": "evidence",
@@ -1074,6 +1100,10 @@
         {
           "chapter": "06-reflection-correction",
           "section": "03"
+        },
+        {
+          "chapter": "r03-08-experience-metacognition-evolution",
+          "section": "10"
         }
       ],
       "domain": "evidence",
@@ -1507,6 +1537,10 @@
         {
           "chapter": "10-evaluation-engineering",
           "section": "12"
+        },
+        {
+          "chapter": "r03-08-experience-metacognition-evolution",
+          "section": "11"
         }
       ],
       "domain": "evidence",
@@ -1530,6 +1564,10 @@
         {
           "chapter": "r02-02-model-intelligence",
           "section": "08"
+        },
+        {
+          "chapter": "r03-08-experience-metacognition-evolution",
+          "section": "10"
         }
       ],
       "domain": "foundation",
@@ -1650,6 +1688,10 @@
         {
           "chapter": "r03-05-control-feedback-uncertainty",
           "section": "14"
+        },
+        {
+          "chapter": "r03-08-experience-metacognition-evolution",
+          "section": "11"
         }
       ],
       "domain": "evidence",
@@ -1669,6 +1711,10 @@
         {
           "chapter": "12-agent-evolution",
           "section": "05"
+        },
+        {
+          "chapter": "r03-08-experience-metacognition-evolution",
+          "section": "03"
         }
       ],
       "domain": "evidence",
@@ -1688,6 +1734,10 @@
         {
           "chapter": "12-agent-evolution",
           "section": "04"
+        },
+        {
+          "chapter": "r03-08-experience-metacognition-evolution",
+          "section": "01"
         }
       ],
       "domain": "evidence",
@@ -1707,6 +1757,10 @@
         {
           "chapter": "12-agent-evolution",
           "section": "07"
+        },
+        {
+          "chapter": "r03-08-experience-metacognition-evolution",
+          "section": "09"
         }
       ],
       "domain": "evidence",
@@ -1725,6 +1779,10 @@
       "sources": [
         {
           "chapter": "12-agent-evolution",
+          "section": "11"
+        },
+        {
+          "chapter": "r03-08-experience-metacognition-evolution",
           "section": "11"
         }
       ],
@@ -2508,6 +2566,10 @@
         {
           "chapter": "r03-07-time-memory-continuity",
           "section": "09"
+        },
+        {
+          "chapter": "r03-08-experience-metacognition-evolution",
+          "section": "12"
         }
       ],
       "domain": "action",
@@ -2694,6 +2756,10 @@
         {
           "chapter": "r03-06-division-collaboration-governance",
           "section": "14"
+        },
+        {
+          "chapter": "r03-08-experience-metacognition-evolution",
+          "section": "12"
         }
       ],
       "domain": "evidence",
@@ -3037,6 +3103,10 @@
         {
           "chapter": "r03-02-world-language-cognition",
           "section": "04"
+        },
+        {
+          "chapter": "r03-08-experience-metacognition-evolution",
+          "section": "02"
         }
       ],
       "domain": "cognition",
@@ -3651,6 +3721,10 @@
         {
           "chapter": "r03-06-division-collaboration-governance",
           "section": "07"
+        },
+        {
+          "chapter": "r03-08-experience-metacognition-evolution",
+          "section": "08"
         }
       ],
       "domain": "evidence",
@@ -4589,6 +4663,196 @@
       "aliases": [
         "跨任务记忆评价",
         "Memory Task Evaluation"
+      ]
+    },
+    {
+      "id": "assimilation-accommodation",
+      "name": "同化与顺应",
+      "label": "Assimilation and Accommodation",
+      "description": "区分既有图式中的知识增长与认知结构修订。",
+      "type": "概念",
+      "chapter": "r03-08-experience-metacognition-evolution",
+      "sources": [
+        {
+          "chapter": "r03-08-experience-metacognition-evolution",
+          "section": "02"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "同化与顺应",
+        "Assimilation and Accommodation"
+      ]
+    },
+    {
+      "id": "error-elimination",
+      "name": "批判与错误消除",
+      "label": "Error Elimination",
+      "description": "提出试探性理论并接受反例检验，产生新问题。",
+      "type": "概念",
+      "chapter": "r03-08-experience-metacognition-evolution",
+      "sources": [
+        {
+          "chapter": "r03-08-experience-metacognition-evolution",
+          "section": "03"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "批判与错误消除",
+        "Error Elimination"
+      ]
+    },
+    {
+      "id": "metacognition",
+      "name": "元认知",
+      "label": "Metacognition",
+      "description": "认知活动本身成为监控、评价与调节对象。",
+      "type": "概念",
+      "chapter": "r03-08-experience-metacognition-evolution",
+      "sources": [
+        {
+          "chapter": "r03-08-experience-metacognition-evolution",
+          "section": "04"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "元认知",
+        "Metacognition"
+      ]
+    },
+    {
+      "id": "confidence-calibration",
+      "name": "置信度校准",
+      "label": "Confidence Calibration",
+      "description": "以真实结果检验报告概率与实际频率的关系。",
+      "type": "概念",
+      "chapter": "r03-08-experience-metacognition-evolution",
+      "sources": [
+        {
+          "chapter": "r03-08-experience-metacognition-evolution",
+          "section": "05"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "置信度校准",
+        "Confidence Calibration"
+      ]
+    },
+    {
+      "id": "double-loop-learning",
+      "name": "双循环学习",
+      "label": "Double-loop Learning",
+      "description": "从纠正行为转向审视行为生成的规则与假设。",
+      "type": "概念",
+      "chapter": "r03-08-experience-metacognition-evolution",
+      "sources": [
+        {
+          "chapter": "r03-08-experience-metacognition-evolution",
+          "section": "06"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "双循环学习",
+        "Double-loop Learning"
+      ]
+    },
+    {
+      "id": "exploration-exploitation",
+      "name": "探索与利用",
+      "label": "Exploration and Exploitation",
+      "description": "权衡已知能力的即时收益与发现新能力的未来价值。",
+      "type": "概念",
+      "chapter": "r03-08-experience-metacognition-evolution",
+      "sources": [
+        {
+          "chapter": "r03-08-experience-metacognition-evolution",
+          "section": "07"
+        }
+      ],
+      "domain": "action",
+      "aliases": [
+        "探索与利用",
+        "Exploration and Exploitation"
+      ]
+    },
+    {
+      "id": "evolutionary-search",
+      "name": "演化搜索",
+      "label": "Evolutionary Search",
+      "description": "生成候选、独立评价、选择并保留有效变化。",
+      "type": "概念",
+      "chapter": "r03-08-experience-metacognition-evolution",
+      "sources": [
+        {
+          "chapter": "r03-08-experience-metacognition-evolution",
+          "section": "08"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "演化搜索",
+        "Evolutionary Search"
+      ]
+    },
+    {
+      "id": "complementary-learning",
+      "name": "互补学习",
+      "label": "Complementary Learning",
+      "description": "区分快速经验获取和稳定知识能力整合。",
+      "type": "概念",
+      "chapter": "r03-08-experience-metacognition-evolution",
+      "sources": [
+        {
+          "chapter": "r03-08-experience-metacognition-evolution",
+          "section": "09"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "互补学习",
+        "Complementary Learning"
+      ]
+    },
+    {
+      "id": "evolution-loop",
+      "name": "能力演进闭环",
+      "label": "Evolution Loop",
+      "description": "由真实经验、诊断、候选改进、独立验证与版本发布形成跨任务学习闭环。",
+      "type": "概念",
+      "chapter": "r03-08-experience-metacognition-evolution",
+      "sources": [
+        {
+          "chapter": "r03-08-experience-metacognition-evolution",
+          "section": "11"
+        }
+      ],
+      "domain": "runtime",
+      "aliases": [
+        "能力演进闭环",
+        "Evolution Loop"
+      ]
+    },
+    {
+      "id": "evolution-acceptance",
+      "name": "能力演进门禁",
+      "label": "Evolution Acceptance",
+      "description": "以证据、迁移、回归和治理条件决定接受、保留基准或回退。",
+      "type": "概念",
+      "chapter": "r03-08-experience-metacognition-evolution",
+      "sources": [
+        {
+          "chapter": "r03-08-experience-metacognition-evolution",
+          "section": "11"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "能力演进门禁",
+        "Evolution Acceptance"
       ]
     }
   ],
@@ -6962,6 +7226,106 @@
         "chapter": "r03-07-time-memory-continuity",
         "section": "11"
       }
+    },
+    {
+      "from": "assimilation-accommodation",
+      "to": "ontology",
+      "type": "related",
+      "claim": "区分既有图式中的知识增长与认知结构修订。",
+      "source": {
+        "chapter": "r03-08-experience-metacognition-evolution",
+        "section": "02"
+      }
+    },
+    {
+      "from": "error-elimination",
+      "to": "experience-distillation",
+      "type": "informs",
+      "claim": "提出试探性理论并接受反例检验，产生新问题。",
+      "source": {
+        "chapter": "r03-08-experience-metacognition-evolution",
+        "section": "03"
+      }
+    },
+    {
+      "from": "metacognition",
+      "to": "reflection",
+      "type": "extends",
+      "claim": "认知活动本身成为监控、评价与调节对象。",
+      "source": {
+        "chapter": "r03-08-experience-metacognition-evolution",
+        "section": "04"
+      }
+    },
+    {
+      "from": "confidence-calibration",
+      "to": "evaluation",
+      "type": "extends",
+      "claim": "以真实结果检验报告概率与实际频率的关系。",
+      "source": {
+        "chapter": "r03-08-experience-metacognition-evolution",
+        "section": "05"
+      }
+    },
+    {
+      "from": "double-loop-learning",
+      "to": "evolution",
+      "type": "extends",
+      "claim": "从纠正行为转向审视行为生成的规则与假设。",
+      "source": {
+        "chapter": "r03-08-experience-metacognition-evolution",
+        "section": "06"
+      }
+    },
+    {
+      "from": "exploration-exploitation",
+      "to": "constrained-decision",
+      "type": "related",
+      "claim": "权衡已知能力的即时收益与发现新能力的未来价值。",
+      "source": {
+        "chapter": "r03-08-experience-metacognition-evolution",
+        "section": "07"
+      }
+    },
+    {
+      "from": "evolutionary-search",
+      "to": "evolution",
+      "type": "implements",
+      "claim": "生成候选、独立评价、选择并保留有效变化。",
+      "source": {
+        "chapter": "r03-08-experience-metacognition-evolution",
+        "section": "08"
+      }
+    },
+    {
+      "from": "complementary-learning",
+      "to": "stability-plasticity",
+      "type": "related",
+      "claim": "区分快速经验获取和稳定知识能力整合。",
+      "source": {
+        "chapter": "r03-08-experience-metacognition-evolution",
+        "section": "09"
+      }
+    },
+    {
+      "from": "evolution-loop",
+      "to": "agent-loop",
+      "type": "contrasts",
+      "claim": "由真实经验、诊断、候选改进、独立验证与版本发布形成跨任务学习闭环。",
+      "source": {
+        "chapter": "r03-08-experience-metacognition-evolution",
+        "section": "11"
+      }
+    },
+    {
+      "from": "evolution-acceptance",
+      "to": "evolution-governance",
+      "type": "implements",
+      "claim": "以证据、迁移、回归和治理条件决定接受、保留基准或回退。",
+      "source": {
+        "chapter": "r03-08-experience-metacognition-evolution",
+        "section": "11"
+      }
     }
   ],
   "chapterMaps": [
@@ -7667,6 +8031,38 @@
         "evaluation",
         "task-state",
         "evidence"
+      ]
+    },
+    {
+      "chapter": "r03-08-experience-metacognition-evolution",
+      "question": "智能如何从经历形成可验证的认知与能力变化，并在保持可靠性的同时持续进化？",
+      "nodes": [
+        "assimilation-accommodation",
+        "error-elimination",
+        "metacognition",
+        "confidence-calibration",
+        "double-loop-learning",
+        "exploration-exploitation",
+        "evolutionary-search",
+        "complementary-learning",
+        "evolution-loop",
+        "evolution-acceptance",
+        "experience-distillation",
+        "ontology",
+        "dreaming",
+        "reflection",
+        "evaluation",
+        "feedback",
+        "goodhart-law",
+        "stability-plasticity",
+        "reflexion",
+        "skill",
+        "model-training",
+        "evolution",
+        "evolution-governance",
+        "regression",
+        "experiment",
+        "authorization"
       ]
     }
   ],
@@ -10011,6 +10407,48 @@
         "adaptive-forgetting",
         "prospective-memory",
         "memory-task-evaluation"
+      ]
+    },
+    "r03-08-experience-metacognition-evolution": {
+      "q1": [
+        "assimilation-accommodation",
+        "ontology"
+      ],
+      "q2": [
+        "error-elimination",
+        "experience-distillation"
+      ],
+      "q3": [
+        "confidence-calibration",
+        "metacognition"
+      ],
+      "q4": [
+        "double-loop-learning",
+        "skill"
+      ],
+      "q5": [
+        "exploration-exploitation",
+        "constrained-decision"
+      ],
+      "q6": [
+        "evolutionary-search",
+        "goodhart-law"
+      ],
+      "q7": [
+        "evolution-acceptance",
+        "stability-plasticity"
+      ],
+      "q8": [
+        "assimilation-accommodation",
+        "error-elimination",
+        "metacognition",
+        "double-loop-learning"
+      ],
+      "q9": [
+        "exploration-exploitation",
+        "evolutionary-search",
+        "evolution-acceptance",
+        "regression"
       ]
     }
   },
