@@ -34,6 +34,11 @@ try{
   await page.locator('.brand').click();await page.locator('.home-space').first().waitFor();
   await page.locator('.home-space.guanlan').click();await page.locator('.study-cover').waitFor();assert.ok(await page.locator('#app').innerText().then(t=>t.includes('OpenWorker Harness')));
   await page.goto(base+'#engineering-studies/openworker');await page.locator('.study-workspace').waitFor();
+  const studyTitles=['用 Harness 封装 LLM 构建 Agent','为什么需要 Agent Harness 工程','Agent 安全：实现 Guardrails','Agent 记忆','跟随吴恩达动手构建'];
+  assert.equal(await page.locator('.study-sidebar [data-lesson]').count(),5);
+  for(let n=0;n<5;n++){await page.goto(base+'#engineering-studies/openworker/'+String(n+1).padStart(2,'0'));await page.locator('.study-lesson h2').filter({hasText:studyTitles[n]}).waitFor();assert.ok(await page.locator('.study-prose h3').count()>=3);assert.ok(await page.locator('.study-illustration').count()>=1);assert.ok(await page.locator('.study-inline-sources a').count()>=1);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'study overflow '+width);}
+  await page.goto(base+'#engineering-studies/openworker/03');await page.locator('.study-proposal').waitFor();await page.getByRole('button',{name:'拒绝',exact:true}).click();assert.ok((await page.locator('.study-illustration .study-detail').innerText()).includes('未执行'));
+
   await page.goto(base+'#home');await page.locator('.home-space.zaowu').waitFor();await page.locator('.home-space.zaowu').click();await page.locator('#app .hero h1').filter({hasText:'实践'}).waitFor();
   await page.goto(base+'#home');await page.locator('.home-volume').first().waitFor();await page.locator('.nav-more summary').click();assert.equal(await page.locator('.nav-more').evaluate(e=>e.open),true);await page.keyboard.press('Escape');assert.equal(await page.locator('.nav-more').evaluate(e=>e.open),false);
   const chapter=data.chapters[0];await page.goto(base+'#chapter/'+chapter.id);await page.locator('#app .panel .md').first().waitFor();assert.equal(await page.locator('#app .hero h1').innerText(),chapter.title);assert.equal(await page.locator('a[download]').filter({hasText:'下载为 PDF'}).count(),1);
