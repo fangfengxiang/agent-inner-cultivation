@@ -289,8 +289,5 @@ GitHub 与 Star 图标从页脚移至顶部字标所在行最右侧，采用无�
 ### 网站分享封面（学习者确认）
 以最后确认的《云海远亭内功印》方形原画为准：暖宣纸、淡灰青烟岚远山、左上竹叶、右下远亭及朱砂「内功」竖印，大面积真实留白。微信卡片左侧已有网站标题，右侧缩略图禁止重复 Agent 内功心法题字或副标题，不加太阳、彩色花枝、立体书籍、营销标语或整张微信聊天截图。保留批准原画构图，仅缩放压缩。源资源 site/share-cover-v5.webp 为 600×600 批准图压缩版；正式 Pages 构建通过 scripts/render-share-cover.mjs 解码并输出 share-cover-v5.jpg 与兼容旧路径 share-cover.png，保留 v3/v4 JPEG 路径。首页静态 head 使用绝对 HTTPS og:image、Twitter 元数据、尺寸和描述；部署后校验公开 HTML、JPEG 类型及文件哈希。不承诺微信必然读取 OG；JS-SDK 需公众号授权与服务端签名，密钥不得写入静态站。分享优化不改变课程内容及网站布局。
 
-## 观澜阁：先观其人，再究其工程（2026-12-19，学习者确认）
-观澜阁与自编三篇教程的目标不同：学习他人的优秀思想、叙事与实践，接受不同的教学方式。不得将三轮、七环节、费曼题型或源码目录套给外部课程。**先尊重原作，再理解作者，最后适量补充。**
-有原课则按原课章数、名称、顺序、案例、实践方式学习，补充不冒充原作。缺少视频/字幕时明确标注，只能提供独立伴读，不宣称完整复述；不搬运未授权视频、讲义、字幕和计分题库。有作者架构文章则沿其问题、背景、取舍研读；只有工程项目时先体验产品，再选择真实业务路径、作者文档、关键实现及必要的架构/控制/数据视图。图只在帮助理解时出现，源码默认折叠，证据与解释清楚分开，实验区分真实与模拟。
-参考 AOSA（https://aosabook.org/en/）关注构建者对结构及设计原因的解释；500 Lines or Less（https://aosabook.org/en/500L/introduction.html）观察小规模真实设计决定；Delft Students on Software Architecture（https://avandeursen.com/2013/12/30/teaching-software-architecture-with-github/）结合真实项目和架构推理。这些是不同的研读路径，不是新的统一教学模板。
-OpenWorker 专题严格保留公开原课的五讲顺序，第五讲包含实验，复习及术语表返回原平台。撤下旧十二个源码导览入口。原课 https://www.deeplearning.ai/courses/agent-harness-engineering；公告 https://community.deeplearning.ai/t/new-course-agent-harness-engineering-build-an-agent-by-wrapping-an-llm-with-a-harness/896782；目录旁证 https://www.beri.net/learning/dlai-agent-harness-engineering、https://readcopilot.ionichina.com/articles/73724；源码基线 5cc16c23c8dd9f196f26d341b825fac956fc9e7a。当前是原课顺序伴读，视频逐段证据尚缺，不标为完成原视频学习。自编三篇、历史记录、站点首页和分享资源不变。
+## 观澜阁研读（按需加载）
+观澜阁先尊重原作、理解作者，再适量补充，不套自编三篇的教学模板。研读前阅读 [独立研读方法](engineering-studies/methodology.md)；OpenWorker 专题另读 [原课设计](engineering-studies/openworker/course-design.md)、[资料索引](engineering-studies/openworker/sources.md) 与 [字幕研究记录](engineering-studies/openworker/transcript-research.md)。仅已核实的作者讲解可标为原课事实；原始视频与逐段字幕缺失时保持伴读标识。公开仓库禁止未经许可的完整字幕、视频与讲义。其他既有内容和视觉规范不变。
