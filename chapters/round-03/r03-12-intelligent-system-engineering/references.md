@@ -10,3 +10,5 @@
 - [NIST AI RMF](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/)：风险治理与生命周期。
 - 《荀子·劝学》：工具与学习者主体性。
 - [会通篇前十一章](https://github.com/fangfengxiang/agent-inner-cultivation/tree/main/chapters/round-03)：各章原理、研究依据与证据边界。
+- [David Parnas · On the Criteria To Be Used in Decomposing Systems into Modules（1972）](https://experts.mcmaster.ca/scholarly-works/2169027)：信息隐藏与模块边界，课程将思想迁移至认知和能力契约。
+- [NASA · Technical Planning](https://www.nasa.gov/reference/6-1-technical-planning/)：需求、集成、验证与确认的跨生命周期计划。
