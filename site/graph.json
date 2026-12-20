@@ -98,7 +98,8 @@
         "metacognition",
         "double-loop-learning",
         "evolutionary-search",
-        "complementary-learning"
+        "complementary-learning",
+        "agent-cognitive-load"
       ]
     },
     {
@@ -131,7 +132,8 @@
         "safety-invariance",
         "contract-net",
         "prospective-memory",
-        "exploration-exploitation"
+        "exploration-exploitation",
+        "architecture-routing"
       ]
     },
     {
@@ -164,7 +166,8 @@
         "identity-continuity",
         "event-sourcing",
         "checkpoint-economics",
-        "evolution-loop"
+        "evolution-loop",
+        "shared-runtime-boundary"
       ]
     },
     {
@@ -208,7 +211,9 @@
         "benchmark-validity",
         "meta-evaluation",
         "metamorphic-testing",
-        "task-horizon"
+        "task-horizon",
+        "end-to-end-argument",
+        "architecture-decision-record"
       ]
     },
     {
@@ -252,7 +257,13 @@
         "mechanism-design",
         "polycentric-governance",
         "separation-of-duties",
-        "pareto-frontier"
+        "pareto-frontier",
+        "architecture-fit",
+        "essential-accidental-complexity",
+        "probabilistic-deterministic-boundary",
+        "compound-ai-system",
+        "ports-adapters",
+        "architecture-economics"
       ]
     }
   ],
@@ -368,6 +379,10 @@
         {
           "chapter": "r03-01-intelligence-system-boundaries",
           "section": "03"
+        },
+        {
+          "chapter": "r03-10-ai-native-architecture-design",
+          "section": "19"
         }
       ],
       "domain": "runtime",
@@ -921,6 +936,10 @@
         {
           "chapter": "r03-09-truth-evidence-evaluation",
           "section": "12"
+        },
+        {
+          "chapter": "r03-10-ai-native-architecture-design",
+          "section": "20"
         }
       ],
       "domain": "runtime",
@@ -1158,6 +1177,10 @@
         {
           "chapter": "r03-05-control-feedback-uncertainty",
           "section": "14"
+        },
+        {
+          "chapter": "r03-10-ai-native-architecture-design",
+          "section": "07"
         }
       ],
       "domain": "runtime",
@@ -1980,6 +2003,10 @@
         {
           "chapter": "r03-06-division-collaboration-governance",
           "section": "05"
+        },
+        {
+          "chapter": "r03-10-ai-native-architecture-design",
+          "section": "21"
         }
       ],
       "domain": "systems",
@@ -2007,6 +2034,14 @@
         {
           "chapter": "r03-04-systems-thinking-complexity",
           "section": "02"
+        },
+        {
+          "chapter": "r03-10-ai-native-architecture-design",
+          "section": "03"
+        },
+        {
+          "chapter": "r03-10-ai-native-architecture-design",
+          "section": "16"
         }
       ],
       "domain": "systems",
@@ -2030,6 +2065,10 @@
         {
           "chapter": "r03-04-systems-thinking-complexity",
           "section": "08"
+        },
+        {
+          "chapter": "r03-10-ai-native-architecture-design",
+          "section": "05"
         }
       ],
       "domain": "systems",
@@ -2807,6 +2846,10 @@
         {
           "chapter": "r03-09-truth-evidence-evaluation",
           "section": "08"
+        },
+        {
+          "chapter": "r03-10-ai-native-architecture-design",
+          "section": "23"
         }
       ],
       "domain": "evidence",
@@ -3497,6 +3540,10 @@
         {
           "chapter": "r03-01-intelligence-system-boundaries",
           "section": "09"
+        },
+        {
+          "chapter": "r03-10-ai-native-architecture-design",
+          "section": "09"
         }
       ],
       "domain": "action",
@@ -3925,6 +3972,10 @@
         {
           "chapter": "r03-04-systems-thinking-complexity",
           "section": "03"
+        },
+        {
+          "chapter": "r03-10-ai-native-architecture-design",
+          "section": "02"
         }
       ],
       "domain": "systems",
@@ -4024,6 +4075,10 @@
         {
           "chapter": "r03-04-systems-thinking-complexity",
           "section": "08"
+        },
+        {
+          "chapter": "r03-10-ai-native-architecture-design",
+          "section": "17"
         }
       ],
       "domain": "systems",
@@ -5113,6 +5168,215 @@
       "aliases": [
         "任务时间跨度",
         "Task Horizon"
+      ]
+    },
+    {
+      "id": "architecture-fit",
+      "name": "架构契合",
+      "label": "Architecture Fit",
+      "description": "依据问题、环境及能力缺口决定系统形式。",
+      "type": "概念",
+      "chapter": "r03-10-ai-native-architecture-design",
+      "sources": [
+        {
+          "chapter": "r03-10-ai-native-architecture-design",
+          "section": "03"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "架构契合",
+        "Architecture Fit"
+      ]
+    },
+    {
+      "id": "essential-accidental-complexity",
+      "name": "本质与偶然复杂性",
+      "label": "Essential and Accidental Complexity",
+      "description": "管理问题内在复杂性，去除实现引入的无益复杂度。",
+      "type": "概念",
+      "chapter": "r03-10-ai-native-architecture-design",
+      "sources": [
+        {
+          "chapter": "r03-10-ai-native-architecture-design",
+          "section": "02"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "本质与偶然复杂性",
+        "Essential and Accidental Complexity"
+      ]
+    },
+    {
+      "id": "probabilistic-deterministic-boundary",
+      "name": "智工分界",
+      "label": "Intelligence–Engineering Boundary",
+      "description": "开放判断交给智能，权威事实、执行与授权以工程契约守护。",
+      "type": "概念",
+      "chapter": "r03-10-ai-native-architecture-design",
+      "sources": [
+        {
+          "chapter": "r03-10-ai-native-architecture-design",
+          "section": "05"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "智工分界",
+        "Intelligence–Engineering Boundary"
+      ]
+    },
+    {
+      "id": "architecture-routing",
+      "name": "架构路由",
+      "label": "Architecture Routing",
+      "description": "按任务分布、分类能力、损失与成本选择工作流、Agent或混合模式。",
+      "type": "概念",
+      "chapter": "r03-10-ai-native-architecture-design",
+      "sources": [
+        {
+          "chapter": "r03-10-ai-native-architecture-design",
+          "section": "07"
+        }
+      ],
+      "domain": "action",
+      "aliases": [
+        "架构路由",
+        "Architecture Routing"
+      ]
+    },
+    {
+      "id": "agent-cognitive-load",
+      "name": "智能体认知负荷",
+      "label": "Agent Cognitive Load",
+      "description": "按任务提供最小充分业务语义、观察与行动，隐藏无关实现。",
+      "type": "概念",
+      "chapter": "r03-10-ai-native-architecture-design",
+      "sources": [
+        {
+          "chapter": "r03-10-ai-native-architecture-design",
+          "section": "09"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "智能体认知负荷",
+        "Agent Cognitive Load"
+      ]
+    },
+    {
+      "id": "compound-ai-system",
+      "name": "复合智能系统",
+      "label": "Compound AI System",
+      "description": "模型、知识、工具、环境与验证共同形成可评估系统能力。",
+      "type": "概念",
+      "chapter": "r03-10-ai-native-architecture-design",
+      "sources": [
+        {
+          "chapter": "r03-10-ai-native-architecture-design",
+          "section": "16"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "复合智能系统",
+        "Compound AI System"
+      ]
+    },
+    {
+      "id": "ports-adapters",
+      "name": "端口与适配器",
+      "label": "Ports and Adapters",
+      "description": "隔离外部可变实现，稳定领域能力契约。",
+      "type": "概念",
+      "chapter": "r03-10-ai-native-architecture-design",
+      "sources": [
+        {
+          "chapter": "r03-10-ai-native-architecture-design",
+          "section": "17"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "端口与适配器",
+        "Ports and Adapters"
+      ]
+    },
+    {
+      "id": "shared-runtime-boundary",
+      "name": "共享Runtime边界",
+      "label": "Shared Runtime Boundary",
+      "description": "共享公共生命周期及治理机制，保留领域认知、任务策略与风险差异。",
+      "type": "概念",
+      "chapter": "r03-10-ai-native-architecture-design",
+      "sources": [
+        {
+          "chapter": "r03-10-ai-native-architecture-design",
+          "section": "19"
+        }
+      ],
+      "domain": "runtime",
+      "aliases": [
+        "共享Runtime边界",
+        "Shared Runtime Boundary"
+      ]
+    },
+    {
+      "id": "end-to-end-argument",
+      "name": "端到端论证",
+      "label": "End-to-End Argument",
+      "description": "系统功能位置由应用目标决定，底层正确不能代替业务结果验证。",
+      "type": "概念",
+      "chapter": "r03-10-ai-native-architecture-design",
+      "sources": [
+        {
+          "chapter": "r03-10-ai-native-architecture-design",
+          "section": "20"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "端到端论证",
+        "End-to-End Argument"
+      ]
+    },
+    {
+      "id": "architecture-economics",
+      "name": "架构经济性",
+      "label": "Architecture Economics",
+      "description": "新增抽象和基础设施须经任务收益、复用及全生命周期成本评价。",
+      "type": "概念",
+      "chapter": "r03-10-ai-native-architecture-design",
+      "sources": [
+        {
+          "chapter": "r03-10-ai-native-architecture-design",
+          "section": "21"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "架构经济性",
+        "Architecture Economics"
+      ]
+    },
+    {
+      "id": "architecture-decision-record",
+      "name": "架构决策记录",
+      "label": "Architecture Decision Record",
+      "description": "保留目标、方案、理由、代价、证据与复审反证条件。",
+      "type": "概念",
+      "chapter": "r03-10-ai-native-architecture-design",
+      "sources": [
+        {
+          "chapter": "r03-10-ai-native-architecture-design",
+          "section": "23"
+        }
+      ],
+      "domain": "evidence",
+      "aliases": [
+        "架构决策记录",
+        "Architecture Decision Record"
       ]
     }
   ],
@@ -7696,6 +7960,116 @@
         "chapter": "r03-09-truth-evidence-evaluation",
         "section": "12"
       }
+    },
+    {
+      "from": "architecture-fit",
+      "to": "system-engineering",
+      "type": "governs",
+      "claim": "依据问题、环境及能力缺口决定系统形式。",
+      "source": {
+        "chapter": "r03-10-ai-native-architecture-design",
+        "section": "03"
+      }
+    },
+    {
+      "from": "essential-accidental-complexity",
+      "to": "system-interaction",
+      "type": "informs",
+      "claim": "管理问题内在复杂性，去除实现引入的无益复杂度。",
+      "source": {
+        "chapter": "r03-10-ai-native-architecture-design",
+        "section": "02"
+      }
+    },
+    {
+      "from": "probabilistic-deterministic-boundary",
+      "to": "business-contract",
+      "type": "governs",
+      "claim": "开放判断交给智能，权威事实、执行与授权以工程契约守护。",
+      "source": {
+        "chapter": "r03-10-ai-native-architecture-design",
+        "section": "05"
+      }
+    },
+    {
+      "from": "architecture-routing",
+      "to": "agent-loop",
+      "type": "informs",
+      "claim": "按任务分布、分类能力、损失与成本选择工作流、Agent或混合模式。",
+      "source": {
+        "chapter": "r03-10-ai-native-architecture-design",
+        "section": "07"
+      }
+    },
+    {
+      "from": "agent-cognitive-load",
+      "to": "capability-abstraction",
+      "type": "governs",
+      "claim": "按任务提供最小充分业务语义、观察与行动，隐藏无关实现。",
+      "source": {
+        "chapter": "r03-10-ai-native-architecture-design",
+        "section": "09"
+      }
+    },
+    {
+      "from": "compound-ai-system",
+      "to": "system-engineering",
+      "type": "extends",
+      "claim": "模型、知识、工具、环境与验证共同形成可评估系统能力。",
+      "source": {
+        "chapter": "r03-10-ai-native-architecture-design",
+        "section": "16"
+      }
+    },
+    {
+      "from": "ports-adapters",
+      "to": "information-hiding",
+      "type": "implements",
+      "claim": "隔离外部可变实现，稳定领域能力契约。",
+      "source": {
+        "chapter": "r03-10-ai-native-architecture-design",
+        "section": "17"
+      }
+    },
+    {
+      "from": "shared-runtime-boundary",
+      "to": "harness",
+      "type": "extends",
+      "claim": "共享公共生命周期及治理机制，保留领域认知、任务策略与风险差异。",
+      "source": {
+        "chapter": "r03-10-ai-native-architecture-design",
+        "section": "19"
+      }
+    },
+    {
+      "from": "end-to-end-argument",
+      "to": "evaluation",
+      "type": "governs",
+      "claim": "系统功能位置由应用目标决定，底层正确不能代替业务结果验证。",
+      "source": {
+        "chapter": "r03-10-ai-native-architecture-design",
+        "section": "20"
+      }
+    },
+    {
+      "from": "architecture-economics",
+      "to": "coordination-cost",
+      "type": "informs",
+      "claim": "新增抽象和基础设施须经任务收益、复用及全生命周期成本评价。",
+      "source": {
+        "chapter": "r03-10-ai-native-architecture-design",
+        "section": "21"
+      }
+    },
+    {
+      "from": "architecture-decision-record",
+      "to": "experiment",
+      "type": "uses",
+      "claim": "保留目标、方案、理由、代价、证据与复审反证条件。",
+      "source": {
+        "chapter": "r03-10-ai-native-architecture-design",
+        "section": "23"
+      }
     }
   ],
   "chapterMaps": [
@@ -8461,6 +8835,35 @@
         "goodhart-law",
         "authorization",
         "regression"
+      ]
+    },
+    {
+      "chapter": "r03-10-ai-native-architecture-design",
+      "question": "怎样组织概率性智能与确定性工程，在可验证、低负荷、可演进的系统中实现业务价值？",
+      "nodes": [
+        "architecture-fit",
+        "essential-accidental-complexity",
+        "probabilistic-deterministic-boundary",
+        "architecture-routing",
+        "agent-cognitive-load",
+        "compound-ai-system",
+        "ports-adapters",
+        "shared-runtime-boundary",
+        "end-to-end-argument",
+        "architecture-economics",
+        "architecture-decision-record",
+        "system-engineering",
+        "information-hiding",
+        "business-contract",
+        "agent-loop",
+        "harness",
+        "cognition-engineering",
+        "domain-capability",
+        "coordination-cost",
+        "evaluation",
+        "evolution-governance",
+        "task-contract",
+        "authorization"
       ]
     }
   ],
@@ -10887,6 +11290,46 @@
         "task-contract",
         "pareto-frontier",
         "benchmark-validity"
+      ]
+    },
+    "r03-10-ai-native-architecture-design": {
+      "q1": [
+        "architecture-fit"
+      ],
+      "q2": [
+        "essential-accidental-complexity"
+      ],
+      "q3": [
+        "information-hiding",
+        "ports-adapters"
+      ],
+      "q4": [
+        "probabilistic-deterministic-boundary",
+        "business-contract"
+      ],
+      "q5": [
+        "evolution-governance",
+        "architecture-fit"
+      ],
+      "q6": [
+        "architecture-routing",
+        "architecture-economics"
+      ],
+      "q7": [
+        "coordination-cost",
+        "shared-runtime-boundary"
+      ],
+      "q8": [
+        "architecture-fit",
+        "essential-accidental-complexity",
+        "ports-adapters",
+        "end-to-end-argument"
+      ],
+      "q9": [
+        "shared-runtime-boundary",
+        "architecture-decision-record",
+        "architecture-economics",
+        "evaluation"
       ]
     }
   },

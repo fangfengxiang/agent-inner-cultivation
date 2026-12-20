@@ -1,0 +1,86 @@
+{
+  "type": "ai-native-architecture",
+  "routing": {
+    "novel": [
+      0,
+      100,
+      5,
+      30
+    ],
+    "recall": [
+      30,
+      100,
+      5,
+      85
+    ],
+    "loss": [
+      0,
+      50,
+      5,
+      15
+    ],
+    "regularFalseRoute": 0.1,
+    "workflow": [
+      0.98,
+      0.35,
+      1
+    ],
+    "agent": [
+      0.94,
+      0.84,
+      4
+    ],
+    "overhead": 0.2
+  },
+  "verification": {
+    "error": [
+      0,
+      50,
+      1,
+      10
+    ],
+    "severity": [
+      1,
+      100,
+      1,
+      20
+    ],
+    "detection": [
+      0,
+      100,
+      5,
+      80
+    ],
+    "verificationCost": 0.3,
+    "repairCost": 1,
+    "falsePositive": 0.05,
+    "falsePositiveCost": 2
+  },
+  "investment": {
+    "agents": [
+      1,
+      20,
+      1,
+      5
+    ],
+    "saving": [
+      0,
+      100,
+      5,
+      40
+    ],
+    "startup": [
+      20,
+      300,
+      10,
+      100
+    ],
+    "maintenance": [
+      0,
+      100,
+      5,
+      30
+    ]
+  },
+  "provenance": "课堂假设，非真实测评"
+}

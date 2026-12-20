@@ -721,6 +721,25 @@
       "authorEssayStatus": "deferred",
       "authorEssayTotal": 2,
       "authorEssayAnswered": 0
+    },
+    {
+      "id": "r03-10-ai-native-architecture-design",
+      "title": "智能原生架构与设计哲学",
+      "path": "chapters/round-03/r03-10-ai-native-architecture-design",
+      "round": 3,
+      "prerequisites": [
+        "r02-06-tools-skills-action-space",
+        "r02-07-reasoning-planning-agent-loop",
+        "r02-09-harness-interaction-long-running",
+        "r02-10-multi-agent-collaboration",
+        "r02-12-reliability-agent-engineering"
+      ],
+      "authorScore": null,
+      "authorObjectiveStatus": "pending",
+      "authorChoices": [],
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 0
     }
   ],
   "planned": [],

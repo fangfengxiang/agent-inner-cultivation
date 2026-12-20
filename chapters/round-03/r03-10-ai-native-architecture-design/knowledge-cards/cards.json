@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "chapter": "10",
+  "title": "智能原生架构与设计哲学",
+  "style": "书卷风课堂基准独立3:4",
+  "contentProvenance": "两次授课23节独立策展，PNG及人工视觉验收分别记录",
+  "imageStatus": "vector_draft_pending_png_and_visual_review",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "智能原生架构与设计哲学",
+      "subtitle": "以智能应万变，以工程守其序",
+      "diagram": "00-cover",
+      "takeaway": "因道而立法，因事而成器。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/01.svg"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "因境成形",
+      "subtitle": "形式适应真实业务",
+      "diagram": "03-fit",
+      "takeaway": "技术先进，不等于架构适切。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/02.svg"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "辨其繁简",
+      "subtitle": "本质与偶然复杂性",
+      "diagram": "02-complexity",
+      "takeaway": "去无益之繁，存必要之理。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/03.svg"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "智工相济",
+      "subtitle": "智能与工程职责边界",
+      "diagram": "05-boundary",
+      "takeaway": "以智应变，以工守序。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/04.svg"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "藏变守恒",
+      "subtitle": "稳定能力契约与易变实现",
+      "diagram": "04-hiding",
+      "takeaway": "隔离变化，保留本质。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/05.svg"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "轻其负累",
+      "subtitle": "从工具到领域能力",
+      "diagram": "09-cognitive-load",
+      "takeaway": "最小充分的认知与行动空间。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/06.svg"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "循证成器",
+      "subtitle": "架构取舍与长期演进",
+      "diagram": "23-adr",
+      "takeaway": "以实效决定变与不变。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/07.svg"
+    },
+    {
+      "id": "08",
+      "template": "principles",
+      "title": "架构八大心法",
+      "subtitle": "合而不拘 · 知其取舍",
+      "diagram": "24-synthesis",
+      "takeaway": "知何时用器，何时舍器。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/08.svg"
+    }
+  ]
+}

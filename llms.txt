@@ -213,3 +213,7 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [核心认知 · 第09章](chapters/round-03/r03-09-truth-evidence-evaluation/summary.md)
 - [参考资料 · 第09章](chapters/round-03/r03-09-truth-evidence-evaluation/references.md)
 - [认知实验契约 · 第09章](chapters/round-03/r03-09-truth-evidence-evaluation/experiments.json)
+- [会通篇第10章 · 智能原生架构与设计哲学](chapters/round-03/r03-10-ai-native-architecture-design/lesson.md)
+- [核心认知 · 第10章](chapters/round-03/r03-10-ai-native-architecture-design/summary.md)
+- [参考资料 · 第10章](chapters/round-03/r03-10-ai-native-architecture-design/references.md)
+- [认知实验契约 · 第10章](chapters/round-03/r03-10-ai-native-architecture-design/experiments.json)

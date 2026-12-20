@@ -477,3 +477,12 @@
 - 解读：偶然正确与可靠认知不同；以可核验证据检验判断。
 - 关联章节：[真理、证据与智能评估](../chapters/round-03/r03-09-truth-evidence-evaluation/lesson.md)
 - 课程归档：[章节精要](../chapters/round-03/r03-09-truth-evidence-evaluation/knowledge-cards/post.md)
+
+## 因道立法，因事成器
+
+> 架构之道，不在驾驭万器，而在知何时用器，何时舍器。
+
+- 出处：会通篇第10章 · 课程原创结语
+- 解读：以业务价值而非技术形式决定架构取舍。
+- 关联章节：[智能原生架构与设计哲学](../chapters/round-03/r03-10-ai-native-architecture-design/lesson.md)
+- 课程归档：[章节精要](../chapters/round-03/r03-10-ai-native-architecture-design/knowledge-cards/post.md)
