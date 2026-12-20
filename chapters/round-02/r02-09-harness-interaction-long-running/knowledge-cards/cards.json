@@ -2,152 +2,160 @@
   "schemaVersion": 1,
   "chapter": "09",
   "title": "Harness、交互与长时任务",
-  "style": "design-system/editorial-archive",
-  "contentProvenance": "整章复盘独立 PNG 绘制；第06章实际 PNG 为参照；旧矢量图保留历史",
-  "imageStatus": "editorial_png_pending_visual_review",
+  "style": "design-system/classroom-visual",
+  "contentProvenance": "依据本章正式教程、核心认知和课堂图解重绘；不是恢复历史原图。",
+  "imageStatus": "editorial_png_archived",
   "cards": [
     {
       "id": "01",
       "template": "cover",
       "title": "Harness、交互与长时任务",
-      "subtitle": "连接智能与真实世界",
-      "diagram": "智能／运行／现实",
-      "takeaway": "以器载智，以制护行",
+      "subtitle": "让模型能在真实世界里做事，也能接着做。",
+      "diagram": "以 Model 为核心，Loop 和 Harness 形成分层运行边界",
+      "takeaway": "让智能的行动可控、可续、可查证。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-01.png",
+        "file": "cards/review-01-f290e0b9b1fa.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "d3af46389c56a99647a4f5dcd93b48e754e8809a756963159e79d4781802f9bf"
+        "sha256": "f290e0b9b1fa6ef352a97ba465f261e98ab949139dcbb7f479215891472cd173"
       },
       "preferredEdition": "editorial_archive",
+      "artworkSource": "study-revision-artwork/01.svg",
       "legacyVectorArtwork": "artwork/01.svg"
     },
     {
       "id": "02",
       "template": "diagram",
-      "title": "运行边界",
-      "subtitle": "区分 Loop、Runtime 与 Harness",
-      "diagram": "Model／Loop／Runtime／Harness",
-      "takeaway": "统一基础机制，不统一领域求解",
+      "title": "从判断到行动，中间有哪些职责",
+      "subtitle": "统一运行基础设施，不统一领域求解策略",
+      "diagram": "Model、Loop、Runtime 与 Harness 的职责对照",
+      "takeaway": "模型能力增强，权限与业务事实仍需明确。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-02.png",
+        "file": "cards/review-02-7f55653ea5af.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "7fa71b46dfa966401391f1c3919a29c9bc7c217ce94d9ba0394a96b2196d6a1a"
+        "sha256": "7f55653ea5afd263aa02459918cd9e1bd4664b4d14ff26870fd7faaad1b290fa"
       },
       "preferredEdition": "editorial_archive",
+      "artworkSource": "study-revision-artwork/02.svg",
       "legacyVectorArtwork": "artwork/02.svg"
     },
     {
       "id": "03",
       "template": "diagram",
-      "title": "双域交互",
-      "subtitle": "智能与环境",
-      "diagram": "认知与决策／工具与执行",
-      "takeaway": "行动与反馈连接两侧",
+      "title": "智能与环境，不是同一个世界",
+      "subtitle": "模型提出请求，环境负责鉴权、执行与返回证据。",
+      "diagram": "智能侧与环境侧双向交互",
+      "takeaway": "模型提出动作，不等于动作已被执行。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-03.png",
+        "file": "cards/review-03-a95ac3dfab47.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "1da26bfbfc4820d78bf5526a70b31ae8b987455f4d4c1082cd15d3e5cad66567"
+        "sha256": "a95ac3dfab478322607bca94c0b5815da9990b03b183f55448e3340db7df5ec2"
       },
       "preferredEdition": "editorial_archive",
+      "artworkSource": "study-revision-artwork/03.svg",
       "legacyVectorArtwork": "artwork/03.svg"
     },
     {
       "id": "04",
       "template": "diagram",
-      "title": "任务生命周期",
-      "subtitle": "连接不是任务",
-      "diagram": "创建／执行／挂起／恢复／完成",
-      "takeaway": "任务应独立于单次连接",
+      "title": "断线以后，任务还在不在？",
+      "subtitle": "产品选择“断线继续”时，任务独立于 SSE 连接。",
+      "diagram": "连接轨道与任务轨道的双轨时间线",
+      "takeaway": "SSE 传消息；持久状态让任务可恢复。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-04.png",
+        "file": "cards/review-04-182dd4ca02de.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "723d0f61422e1a30cd48db98730520c031c8ae67a642775b161bd76467063962"
+        "sha256": "182dd4ca02de80e8174221616259ec323bf55f462ed0187549b87728ee6a80a7"
       },
       "preferredEdition": "editorial_archive",
+      "artworkSource": "study-revision-artwork/04.svg",
       "legacyVectorArtwork": "artwork/04.svg"
     },
     {
       "id": "05",
       "template": "diagram",
-      "title": "检查点与幂等",
-      "subtitle": "恢复与真实状态",
-      "diagram": "检查点／幂等／权威状态",
-      "takeaway": "三种机制不可相互替代",
+      "title": "响应丢了，订单可能已创建",
+      "subtitle": "“没有收到结果”与“业务没有发生”不可互换。",
+      "diagram": "任务连续性、重复副作用与权威结果三者不可互相替代",
+      "takeaway": "查不到权威结果，就保留未知，不猜成功或失败。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-05.png",
+        "file": "cards/review-05-329e6736bf20.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "84e4b01838ea33c36b02a0d57e79a243d157c66bdf3bdb54fc9eaabdcac3ef88"
+        "sha256": "329e6736bf202efe9b801292ab95e3e6c6bcc664a3e2cf40e0de5c860af3ba14"
       },
       "preferredEdition": "editorial_archive",
+      "artworkSource": "study-revision-artwork/05.svg",
       "legacyVectorArtwork": "artwork/05.svg"
     },
     {
       "id": "06",
       "template": "diagram",
-      "title": "人在回路",
-      "subtitle": "必要时移交控制权",
-      "diagram": "批准／修改／拒绝",
-      "takeaway": "授权与恢复协同",
+      "title": "人回来时，知道自己在批什么",
+      "subtitle": "将行动的决定权交还给人，而不丢失任务进度。",
+      "diagram": "等待状态的批准、修改、拒绝三条路径",
+      "takeaway": "恢复不是“收到同意就继续”，而是按获批范围执行。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-06.png",
+        "file": "cards/review-06-8872966e2ff0.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "bdd6fde8b11b015fa104085865da4c020cccc32280c04c1fe9267a5356561936"
+        "sha256": "8872966e2ff08e2e4c05d1388f77c3038bfce401b6ee1d6a259d7e49b4ba5be7"
       },
       "preferredEdition": "editorial_archive",
+      "artworkSource": "study-revision-artwork/06.svg",
       "legacyVectorArtwork": "artwork/06.svg"
     },
     {
       "id": "07",
       "template": "diagram",
-      "title": "运行能力",
-      "subtitle": "统一契约、领域自治",
-      "diagram": "交互／控制／求解／执行／状态",
-      "takeaway": "复用平台能力，按需补齐",
+      "title": "给下一次运行留什么",
+      "subtitle": "一个小步的验收证据，比一段笼统的对话总结可靠。",
+      "diagram": "进度文件、Git 历史、测试与工作区交接",
+      "takeaway": "恢复需要当前真实状态，不是记住全部历史。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-07.png",
+        "file": "cards/review-07-c8d335f977ce.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "bca166192d8d427b39d40c8eb04e2eb3ce645b2f2bb3c74001ed72e402d697de"
+        "sha256": "c8d335f977ceed9aeacb51fdda2b2bb73cdd8f028ad9977edc5d27a3eea22b87"
       },
       "preferredEdition": "editorial_archive",
+      "artworkSource": "study-revision-artwork/07.svg",
       "legacyVectorArtwork": "artwork/07.svg"
     },
     {
       "id": "08",
       "template": "principles",
       "title": "本章心法",
-      "subtitle": "以器载智，以制护行",
-      "diagram": "运行有迹／中断可续／行有所界／事有所验",
-      "takeaway": "使智能可靠地作用于世界",
+      "subtitle": "换了模型、连接或进程，关键事实仍该找得到。",
+      "diagram": "长时任务的跨运行设计原则",
+      "takeaway": "先验证一个任务能安全续办，再谈平台规模。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-08.png",
+        "file": "cards/review-08-36515c9b9c92.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "efbd333acd46f755c57cad0812459b38d71e684ed501795c8828120c507368be"
+        "sha256": "36515c9b9c92a5665cafd2cff7fdd25046514c95e35becc0ca464879b56cd22e"
       },
       "preferredEdition": "editorial_archive",
+      "artworkSource": "study-revision-artwork/08.svg",
       "legacyVectorArtwork": "artwork/08.svg"
     }
   ]

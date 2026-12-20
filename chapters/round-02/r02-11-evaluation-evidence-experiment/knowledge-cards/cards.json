@@ -2,24 +2,24 @@
   "schemaVersion": 1,
   "chapter": "11",
   "title": "评估、证据与实验原理",
-  "style": "design-system/editorial-archive",
-  "contentProvenance": "整章复盘独立 PNG 绘制；第06章实际 PNG 为参照；旧矢量图保留历史",
+  "style": "design-system/round02-10-12",
+  "contentProvenance": "以同章 lesson.md、summary.md 和课堂案例为依据重新编排；早期浅青宋式卡片提供视觉基准，非历史原图复刻。",
   "imageStatus": "editorial_png_pending_visual_review",
   "cards": [
     {
       "id": "01",
       "template": "cover",
       "title": "评估、证据与实验原理",
-      "subtitle": "以事实立论，以实验求真",
-      "diagram": "假设／实验／证据／判断",
-      "takeaway": "评估检验能力假设",
+      "subtitle": "别让“看起来对”，替代“确实做对”。",
+      "diagram": "表达／过程／实效",
+      "takeaway": "真正的评估，能指出证据在哪一层丢失。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-01.png",
+        "file": "cards/study-v3-01-40498aac7b.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "d295b185980f76152fb7de07080c246ad58a60b0c24c3b6c20c73db798a32497"
+        "sha256": "40498aac7bf946a7fde1e6571f26d5f477e27d67e0fa7558d35da124f211ddbf"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/01.svg"
@@ -27,17 +27,17 @@
     {
       "id": "02",
       "template": "diagram",
-      "title": "评估的三个对象",
-      "subtitle": "说了什么，怎样做到，实际发生什么",
-      "diagram": "Output／Trajectory／Outcome",
-      "takeaway": "权威结果与关键过程共同验证",
+      "title": "三层证据，三个问题",
+      "subtitle": "拿订单创建核验举例，不规定唯一合法路径。",
+      "diagram": "Output｜说了什么／Trajectory｜做了什么／Outcome｜改变了什么",
+      "takeaway": "以权威订单状态和数量判定结果，而非模型自报。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-02.png",
+        "file": "cards/study-v3-02-2d2f8faaa3.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "269983867a46dd037c93eae3b93bd833ad4955429325be0b94bed5bc558c591a"
+        "sha256": "2d2f8faaa32fb44721c3a18f9c5a089628b74ee94967c755e405341b7a70142d"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/02.svg"
@@ -45,17 +45,17 @@
     {
       "id": "03",
       "template": "diagram",
-      "title": "可信评分",
-      "subtitle": "以问题性质选择评价机制",
-      "diagram": "程序／模型／专家",
-      "takeaway": "客观事实优先于主观判断",
+      "title": "把评分任务交给对的人",
+      "subtitle": "可客观复核的事项，别交给模型猜。",
+      "diagram": "程序先判硬条件／模型看开放表达／专家核难题",
+      "takeaway": "评分器的稳定，不等于它测得准。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-03.png",
+        "file": "cards/study-v3-03-820009db92.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "386ed043a3866ccae2ce345e62498a9fd09cb738d97a91d809e79bcca5a0a42b"
+        "sha256": "820009db9265b521fa9f5948399d995e467959e550c94cfa207ae834cf551b6f"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/03.svg"
@@ -63,17 +63,17 @@
     {
       "id": "04",
       "template": "diagram",
-      "title": "评估数据集",
-      "subtitle": "覆盖真实任务空间",
-      "diagram": "代表性／覆盖性／独立性／时效性",
-      "takeaway": "满分不等于全局能力",
+      "title": "一次成功与次次成功",
+      "subtitle": "单次成功率 80%，独立同分布下连续做 5 次。",
+      "diagram": "至少成功一次  pass@5／五次都成功",
+      "takeaway": "同样是 80%，不同业务需要问不同的问题。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-04.png",
+        "file": "cards/study-v3-04-a845474e18.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "190b8d3d7c0093b0d3983c530c6c6ab2e953727606c34ba194ee9e3b80fb43ba"
+        "sha256": "a845474e1888fdeb128fee1ebc794bd8c076fc1701cda5796dadf5d496e61835"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/04.svg"
@@ -81,17 +81,17 @@
     {
       "id": "05",
       "template": "diagram",
-      "title": "能力与可靠性",
-      "subtitle": "独立尝试 p=80%，k=5",
-      "diagram": "99.968%／32.768%",
-      "takeaway": "至少一次成功不同于每次成功",
+      "title": "对照实验：只改变一个因素",
+      "subtitle": "问：认知 Skill 是否让术语理解更准确？",
+      "diagram": "同一任务集／对照 A／实验 B／保留每题差值",
+      "takeaway": "同一批任务配对比较，同时观察正确率、耗时和越权。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-05.png",
+        "file": "cards/study-v3-05-3d2de9e333.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "2ea501ba2e2b60b128d92f65ae13b773571c48127423b32ff5e5165999632443"
+        "sha256": "3d2de9e333517e6dc8860cc9813971801986c17c0654e1f12d017c11f4b67a92"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/05.svg"
@@ -99,17 +99,17 @@
     {
       "id": "06",
       "template": "diagram",
-      "title": "科学实验",
-      "subtitle": "对照、消融、统计证据",
-      "diagram": "基线 A／候选 B",
-      "takeaway": "控制变量，验证净收益",
+      "title": "涨了 10 个百分点，够吗？",
+      "subtitle": "比例相同，证据强度可能完全不同。",
+      "diagram": "7/10 → 8/10／700/1000 → 800/1000／必要时按任务分组",
+      "takeaway": "业务收益与数据有效性，不能靠样本量保证。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-06.png",
+        "file": "cards/study-v3-06-0f74380e68.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "9475ba621dae86ac238eeac25d0351a7400e12d5535a5d921113ef6d674baf85"
+        "sha256": "0f74380e6861738ef1dbe6931c01d8227a5b01c370609b560bf2bd781af2d2d5"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/06.svg"
@@ -117,17 +117,17 @@
     {
       "id": "07",
       "template": "diagram",
-      "title": "评估闭环",
-      "subtitle": "从设计到生产再演化",
-      "diagram": "设计／开发／发布／生产／演化",
-      "takeaway": "真实目标与证据驱动研发",
+      "title": "测评如何反哺研发",
+      "subtitle": "从可复现任务开始，不从排行榜开始。",
+      "diagram": "任务库／运行与采证／独立评分／发布门禁",
+      "takeaway": "把真实失败变成回归用例，并保留证据。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-07.png",
+        "file": "cards/study-v3-07-6210ecd2fd.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "378c1136916fde081e3a05b841652f51793623d4fe5af36136f7d44891cd2780"
+        "sha256": "6210ecd2fdf057e0191f9e773094abc86f024bf6d59f05f45084f36796f80c07"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/07.svg"
@@ -136,16 +136,16 @@
       "id": "08",
       "template": "principles",
       "title": "本章心法",
-      "subtitle": "以事实立论，以实验求真",
-      "diagram": "测有所据／验有所界／不以偶成为常能／不以高分代真知",
-      "takeaway": "因证而改，因验而进",
+      "subtitle": "别为了得分而改系统，问这个分数代表什么。",
+      "diagram": "以效验言／以据定位／以试证变",
+      "takeaway": "以事实立论，以实验求真。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-08.png",
+        "file": "cards/study-v3-08-73834509c7.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "44d88ed8a3c61113b85c0697bf623c4ac4a840217803c3f57b37cf8b49789bcd"
+        "sha256": "73834509c7cbc6a5373b9cb2eb5fc0c97df92d0366423ef610f966abced6ce2a"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/08.svg"

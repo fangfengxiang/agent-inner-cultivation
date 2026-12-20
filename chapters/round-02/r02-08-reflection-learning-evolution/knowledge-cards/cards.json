@@ -2,170 +2,179 @@
   "schemaVersion": 1,
   "chapter": "08",
   "title": "反思、学习与持续进化",
-  "style": "design-system/editorial-archive",
-  "contentProvenance": "整章复盘独立 PNG 绘制；第06章实际 PNG 为参照；旧矢量图保留历史",
-  "imageStatus": "editorial_png_pending_visual_review",
+  "style": "design-system/classroom-visual",
+  "contentProvenance": "依据本章正式教程、核心认知和课堂图解重绘；不是恢复历史原图。",
+  "imageStatus": "editorial_png_archived",
   "cards": [
     {
       "id": "01",
       "template": "cover",
       "title": "反思、学习与持续进化",
-      "subtitle": "因事而悟，因证而进",
-      "diagram": "经验／反馈／学习／进化",
-      "takeaway": "从一次做对到持续做得更好",
+      "subtitle": "做对一次，怎样变成下一次也会？",
+      "diagram": "经验经由反馈、归因、候选更新与验证形成闭环",
+      "takeaway": "没有陌生任务验证，不能把纠错叫作学习。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-01.png",
+        "file": "cards/review-01-aa8868ec0497.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "b32a11915451ab635da1f62bc8576559fd73f8ad6d85a664d131288fff7608e6"
+        "sha256": "aa8868ec0497c02bfa2ddbd7ca4ff139d5eab61dce72e548008607234660394b"
       },
       "preferredEdition": "editorial_archive",
+      "artworkSource": "study-revision-artwork/01.svg",
       "legacyVectorArtwork": "artwork/01.svg"
     },
     {
       "id": "02",
       "template": "diagram",
-      "title": "第一性原理：为什么需要学习？",
-      "subtitle": "研习篇 · 第08章",
-      "diagram": "设计者认知有限，环境变化，模型知识有限，真实任务提供新信息。经验、反馈、归因、更新、验证组成学习闭环。经历不等于经验，经验不等于知识，知识不等于能力。",
-      "takeaway": "设计者认知有限，环境变化，模型知识有限，真实任务提供新信息",
+      "title": "修好一次，不等于学会",
+      "subtitle": "看改变能否延伸到当前任务之外",
+      "diagram": "比较当下纠错与跨任务学习",
+      "takeaway": "把“未来怎样做”写成规则，再让事实裁决。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-02.png",
+        "file": "cards/review-02-012b12935f2f.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "4738ad72910e51aaf5b79e7ea13aef372d0b42b7dd781e35d6eda7b4447e2bbb"
+        "sha256": "012b12935f2f4e1f1c09d104bf30227213467199417123e85a572ff51407fcd5"
       },
       "preferredEdition": "editorial_archive",
+      "artworkSource": "study-revision-artwork/02.svg",
       "legacyVectorArtwork": "artwork/02.svg"
     },
     {
       "id": "03",
       "template": "diagram",
-      "title": "反思、纠错、学习与进化",
-      "subtitle": "研习篇 · 第08章",
-      "diagram": "反思审视求解，纠错修正当前任务，学习改善后续行为，进化持续改善系统。以 Coding Agent 为例：发现空指针、修复并测试、提炼条件明确的防御规则、更新 Skill 并验证陌生任务。学习不限于反思，也可来自监督、示范与探索。",
-      "takeaway": "反思审视求解，纠错修正当前任务，学习改善后续行为，进化持续改善系统",
+      "title": "让证据打断自我解释",
+      "subtitle": "反思的价值在于找到新信息",
+      "diagram": "利润下降案例：自我评价、确定性校验、环境反馈",
+      "takeaway": "多问一遍，不等于多知道一件事。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-03.png",
+        "file": "cards/review-03-2598636421b9.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "11a46ddff2e4f24e7342ffcfcd04e65327c8a7a867f18dfe14ea0c7dd2c68afd"
+        "sha256": "2598636421b97549ea7f2126a34ac3b790734eb05b0d379d274f89dc99356970"
       },
       "preferredEdition": "editorial_archive",
+      "artworkSource": "study-revision-artwork/03.svg",
       "legacyVectorArtwork": "artwork/03.svg"
     },
     {
       "id": "04",
       "template": "diagram",
-      "title": "反思：二阶认知",
-      "subtitle": "研习篇 · 第08章",
-      "diagram": "一阶认知解决问题，二阶认知审视假设、证据、方法及遗漏变量。例如分院利润下降，反思须检查数据是否支撑归因及是否有其他解释。模型自我评价并不等于发现真实错误。",
-      "takeaway": "一阶认知解决问题，二阶认知审视假设、证据、方法及遗漏变量",
+      "title": "别把偶然写成规则",
+      "subtitle": "连接超时，只是症状，不是归因",
+      "diagram": "经验蒸馏：触发、调查、反证和资产边界",
+      "takeaway": "标注适用范围，才有值得复用的经验。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-04.png",
+        "file": "cards/review-04-ffe6a9eef78b.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "478216bbe655aaa393f6348869d77154874f82cbea4c68a446394727ad50f4f0"
+        "sha256": "ffe6a9eef78bab519415dca5116fa4a774bc874becc1c374f5192b7c1f928c39"
       },
       "preferredEdition": "editorial_archive",
+      "artworkSource": "study-revision-artwork/04.svg",
       "legacyVectorArtwork": "artwork/04.svg"
     },
     {
       "id": "05",
       "template": "diagram",
-      "title": "自我纠错的边界",
-      "subtitle": "研习篇 · 第08章",
-      "diagram": "Self-Refine 展示模型自我反馈迭代改善；Large Language Models Cannot Self-Correct Reasoning Yet 揭示缺少外部反馈的推理任务可能退化。自评、独立模型评价、确定性验证、环境反馈、专家反馈各有局限。测试只证明覆盖条件。改善反馈信息而非盲目增加反思次数。",
-      "takeaway": "Self-Refine 展示模型自我反馈迭代改善；Large Language Models Cannot Self-Correct Reasoning Yet 揭示缺少外部反馈的推理任务可能退化",
+      "title": "学习发生在哪一层",
+      "subtitle": "能跨任务复用，不必改变模型参数",
+      "diagram": "Self-Refine、Reflexion 与 Voyager 的边界",
+      "takeaway": "别用模型没变，否定系统行为已经改变。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-05.png",
+        "file": "cards/review-05-990ecff6e66a.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "ebbc2c8115ec73ecf5bfe4d115bd2022dbb68f0e8468ece7ff67028a33f77e45"
+        "sha256": "990ecff6e66a0a392241ce87b51045359fa3636c57f223a6c1f6ac4801e29407"
       },
       "preferredEdition": "editorial_archive",
+      "artworkSource": "study-revision-artwork/05.svg",
       "legacyVectorArtwork": "artwork/05.svg"
     },
     {
       "id": "06",
       "template": "diagram",
-      "title": "系统学习与参数学习",
-      "subtitle": "研习篇 · 第08章",
-      "diagram": "a_t=π_θ(o_t,M_t,K_t,H_t)，θ 为参数，M 为经验记忆，K 为知识与 Skill，H 为 Harness。改变可影响未来行为的资产并验证效果，可能形成系统学习。上下文调整只影响当前上下文，记忆和 Skill 可跨任务，参数训练是另一机制；写记忆不等于训练。",
-      "takeaway": "a_t=π_θ(o_t,M_t,K_t,H_t)，θ 为参数，M 为经验记忆，K 为知识与 Skill，H 为 Harness",
+      "title": "一再犯错，就动规则",
+      "subtitle": "单循环改行为，双循环改支配行为的规则",
+      "diagram": "并行取数案例：检查依赖建模与调度权",
+      "takeaway": "不要用再说一次，修复不在措辞里的问题。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-06.png",
+        "file": "cards/review-06-fc3464e9fb7a.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "af66bf270ca358999df8fa1e6f4af11da5b6458a947c7ecf709a20f125fe6a65"
+        "sha256": "fc3464e9fb7a1c033b599c32e958aeb6702a39f52626e9f5b6096e9e9a8bc778"
       },
       "preferredEdition": "editorial_archive",
+      "artworkSource": "study-revision-artwork/06.svg",
       "legacyVectorArtwork": "artwork/06.svg"
     },
     {
       "id": "07",
       "template": "diagram",
-      "title": "三个真实研究案例",
-      "subtitle": "研习篇 · 第08章",
-      "diagram": "Self-Refine（2023）研究任务内生成、反馈、修订；Reflexion（NeurIPS 2023）以语言反思及经验记忆指导后续尝试，无需参数更新；Voyager（2023/2024）在 Minecraft 持续探索并保存可复用程序技能。分别对应当前结果改善、经验复用、能力沉淀。",
-      "takeaway": "Self-Refine（2023）研究任务内生成、反馈、修订；Reflexion（NeurIPS 2023）以语言反思及经验记忆指导后续尝试，无需参数更新；Voyager（2023/2024）在 Minecraft 持续探索并保存可复用程序技能",
+      "title": "让新规则先过评测",
+      "subtitle": "质量、成本、稳定性，不是同一件事",
+      "diagram": "每次成功期望成本算例：1/0.75 与 1.2/0.85",
+      "takeaway": "成功率更高，也可能贵约 5.9%。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-07.png",
+        "file": "cards/review-07-ba8a5fb7ca79.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "29ad070cd5d9a0198cafe307119ec82da5946774e104f05dbf6b715c18dceeb0"
+        "sha256": "ba8a5fb7ca79714eeb2cd5d860940fd4d30e27786c621b5840877cbb931802d1"
       },
       "preferredEdition": "editorial_archive",
+      "artworkSource": "study-revision-artwork/07.svg",
       "legacyVectorArtwork": "artwork/07.svg"
     },
     {
       "id": "08",
       "template": "diagram",
-      "title": "经验演化体系",
-      "subtitle": "从经验到能力",
-      "diagram": "真实工程实践→冥想盆暂存→反思归因→候选规则→独立评估→版本化发布→新任务反馈。无净收益则拒绝或修订。冥想盆仅承担经验暂存与显式反思，长期资产由 Skill 仓库管理，Runtime 提供能力并收集反馈。",
-      "takeaway": "以独立验证控制演化",
+      "title": "从一条经验到可发布改动",
+      "subtitle": "先做候选，验证之后再生效",
+      "diagram": "暂存、归因、对照、发布；效果退化可回滚",
+      "takeaway": "只有被验证的净收益，才值得成为默认。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-08.png",
+        "file": "cards/review-08-66be6e1e7daa.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "f7d281a175ee706ebb483a9efbd6dff35eb59071a2353c8d7f28f7d3362cf8a1"
+        "sha256": "66be6e1e7daa2f1421d1e1ec06e7691a2d6a4e8026f0c1ad594c12d915e7aa57"
       },
       "preferredEdition": "editorial_archive",
+      "artworkSource": "study-revision-artwork/08.svg",
       "legacyVectorArtwork": "artwork/08.svg"
     },
     {
       "id": "09",
       "template": "principles",
       "title": "本章心法",
-      "subtitle": "因事而悟，因证而进",
-      "diagram": "历事而察；反思有证；得法而验；积累有舍",
-      "takeaway": "真正成长在于未来做得更好",
+      "subtitle": "让每一次复盘，都有机会被现实反驳。",
+      "diagram": "反思与学习的五条可迁移判断",
+      "takeaway": "经验不是发生过的事，是被证据校准的规则。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-09.png",
+        "file": "cards/review-09-dba5186a74a2.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "2510139542a8175837d812b7feada478b21172eed0c716f0966b8211d9fecd30"
+        "sha256": "dba5186a74a20e4f1fa5c4aa6970ed529045fa7e7348335eb7fcbc4f3d8c264c"
       },
       "preferredEdition": "editorial_archive",
+      "artworkSource": "study-revision-artwork/09.svg",
       "legacyVectorArtwork": "artwork/09.svg"
     }
   ]

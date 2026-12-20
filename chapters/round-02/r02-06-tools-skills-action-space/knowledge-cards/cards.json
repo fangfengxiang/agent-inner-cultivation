@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "chapter": "06",
   "title": "工具、Skill 与行动空间",
-  "style": "design-system/v1",
-  "contentProvenance": "实际课堂整理；独立 PNG 重绘",
-  "imageStatus": "editorial_v2",
+  "style": "design-system/study-06-07",
+  "contentProvenance": "按章节教学与核心认知重编，版式为独立复绘；第06章沿用已归档原封面",
+  "imageStatus": "editorial_png",
   "cards": [
     {
       "id": "01",
@@ -26,170 +26,170 @@
     {
       "id": "02",
       "template": "diagram",
-      "title": "能力抽象",
-      "subtitle": "能力、工具与接口",
-      "diagram": "Capability／实际业务能力；Tool／面向智能的调用入口；API、MCP、本地函数／可选接入机制",
-      "takeaway": "可选接入机制",
+      "title": "能力不等于接口",
+      "subtitle": "同一个查数能力，可以从不同的入口调用。",
+      "diagram": "能力：按财务口径取得某分院的净收入。；工具：query_metrics 接收指标、期间和组织。；接口：API、MCP、本地函数都可承载这个工具。；行动空间：只包含此时可用、获准且执行得了的行动。",
+      "takeaway": "先定义要办成的事，再决定暴露哪些入口。",
       "image": null,
-      "status": "pending_generation",
+      "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-v2-02-84a37c1b2c.png",
+        "file": "cards/study-edit-02-341ce45330.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "84a37c1b2cef80760e06676ce8e8967381989b24af5283cf473c5589e32ace7c"
+        "sha256": "341ce45330367b5502cdbdd9200c03a5dc070316be5273aca911f3e8df3b1a78"
       },
       "preferredEdition": "editorial_v2"
     },
     {
       "id": "03",
       "template": "diagram",
-      "title": "领域工具",
-      "subtitle": "稳定规则与自主求解",
-      "diagram": "底层接口暴露／模型组织确定性依赖；领域能力封装／工程落实稳定依赖；开放探索／保留必要原子能力",
-      "takeaway": "保留必要原子能力",
+      "title": "什么时候封装成工具？",
+      "subtitle": "判断对象不是 API 的数量，而是业务规则有多稳定。",
+      "diagram": "你在解决什么问题？：区分稳定口径与开放探索。；核算一项指标：把退款、期间、单位校验封装进查数契约。；定位陌生代码缺陷：保留读文件、跑测试等可自由组合的操作。；两者可以配合：先用专用工具取权威数据，再用受控代码临时分析。",
+      "takeaway": "封装确定的规则，不锁死未知的解法。",
       "image": null,
-      "status": "pending_generation",
+      "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-v2-03-57687dfad5.png",
+        "file": "cards/study-edit-03-42913250e7.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "57687dfad5e44c410b7a2f1577e62f8f64a4a4922b7daf13c35f76d22b3209fb"
+        "sha256": "42913250e7c6552d711cd7bda0575dfde832b16359f98cf011f949fa2732b772"
       },
       "preferredEdition": "editorial_v2"
     },
     {
       "id": "04",
       "template": "diagram",
-      "title": "ACI",
-      "subtitle": "面向智能的接口",
-      "diagram": "API 质量／正确、稳定、安全；Agent 接口质量／发现、理解、纠错；语义化结果／数值、单位、期间、口径",
-      "takeaway": "数值、单位、期间、口径",
+      "title": "让工具结果可用",
+      "subtitle": "一个数字即使真实，也不一定能支撑眼前的判断。",
+      "diagram": "只有数值：1,200,000\n单位、期间、口径均未知；带上语义：净收入 ¥120 万\n5 月 · A 分院\n口径 v3；再给验证线索：例如：退款数据尚未齐全。模型应补取或标明缺口，不要强行归因。",
+      "takeaway": "工具不仅要返回结果，还要让模型知道该不该用。",
       "image": null,
-      "status": "pending_generation",
+      "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-v2-04-71a3239f93.png",
+        "file": "cards/study-edit-04-e619f7b0b3.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "71a3239f93ea653b6c674cf74b4a7891cd9eeeeb54f039cd7ecea75b376ee4b4"
+        "sha256": "e619f7b0b32f7cbc5a03c7638ca28042257f2bd46060605606ceebfb2cf04132"
       },
       "preferredEdition": "editorial_v2"
     },
     {
       "id": "05",
       "template": "diagram",
-      "title": "Tool 与 Skill",
-      "subtitle": "知行相济",
-      "diagram": "Skill／知道怎样做；Tool／实际可调用能力；知行相济／在专业方法指导下行动",
-      "takeaway": "在专业方法指导下行动",
+      "title": "Tool 与 Skill 各做什么",
+      "subtitle": "Tool 负责执行，Skill 负责告诉你什么时候、按什么方法执行。",
+      "diagram": "Tool：查询净收入，返回指定范围的结果和完整性状态。；Skill：比较利润前，先核对期间、单位和指标定义。；不能凭文字获得访问权：Skill 可以附脚本，但脚本仍需要宿主的执行能力与业务授权。",
+      "takeaway": "方法可以共享，权限不能靠说明书发放。",
       "image": null,
-      "status": "pending_generation",
+      "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-v2-05-948c4906ae.png",
+        "file": "cards/study-edit-05-97c859cbd1.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "948c4906aed90dd9227806bddbf9508efb2139017cc2e950dcd0de0dab629fae"
+        "sha256": "97c859cbd12436661010f1aa62fd0d5c65dff3246bfd3458c02a60b134c75a0d"
       },
       "preferredEdition": "editorial_v2"
     },
     {
       "id": "06",
       "template": "diagram",
-      "title": "专用与通用能力",
-      "subtitle": "开放性与约束",
-      "diagram": "专用工具／明确业务契约；混合体系／权威数据与开放分析；通用执行器／探索、组合与验证",
-      "takeaway": "探索、组合与验证",
+      "title": "专用工具与通用执行",
+      "subtitle": "在同一项财务任务中，两种能力可以分别处理不同层次的问题。",
+      "diagram": "固定口径：用专用查数工具读取权威数据，统一单位和期间。；临时分析：用受控代码算分组、排序和敏感性，不改定义。；验证交付：核对输入覆盖、计算结果和证据；缺数不填成零。",
+      "takeaway": "通用执行器扩展手段，不扩张权限。",
       "image": null,
-      "status": "pending_generation",
+      "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-v2-06-a226f4266e.png",
+        "file": "cards/study-edit-06-4c5a987d48.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "a226f4266e6a518223914c2851c0b5b2c40fd8797aadc01445cc4eefb03420d3"
+        "sha256": "4c5a987d48e1e49dd39883e116dca357069460d30c7887880f8992ae5628b41a"
       },
       "preferredEdition": "editorial_v2"
     },
     {
       "id": "07",
       "template": "diagram",
-      "title": "能力发现",
-      "subtitle": "按需披露与授权",
-      "diagram": "Registered／已注册能力；Discoverable + Available／发现、可用及授权；Selected／本次决策所选行动",
-      "takeaway": "本次决策所选行动",
+      "title": "工具多了，怎样找对？",
+      "subtitle": "搜索是把候选缩小；授权是另一道必须通过的检查。",
+      "diagram": "先给索引：500 个工具，每个 250 token，全部加载约 12.5 万。；再加载候选：假设索引仅 2,000 token，选五个，合计约 3,250。；最后检查：搜得到不等于用得了；执行前仍需做权限与状态检查。",
+      "takeaway": "这是教学估算，不含工具结果、检索失败或重试。",
       "image": null,
-      "status": "pending_generation",
+      "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-v2-07-be2c72adc0.png",
+        "file": "cards/study-edit-07-4729fe05fe.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "be2c72adc03f6fe6ec88a301a4a2a92498f910a11d8ccfbe1d70cce20d9b619e"
+        "sha256": "4729fe05fea7ebc472b6797c5a12954bc5b490d6809404e2bdf9f29978cf80f3"
       },
       "preferredEdition": "editorial_v2"
     },
     {
       "id": "08",
       "template": "diagram",
-      "title": "Skill 结构",
-      "subtitle": "渐进披露",
-      "diagram": "Metadata／名称与适用场景；SKILL.md／核心方法与原则；Resources／按需参考、脚本及模板",
-      "takeaway": "按需参考、脚本及模板",
+      "title": "Skill 的按需加载",
+      "subtitle": "先让 Agent 知道何时用，再给它执行时需要的方法与材料。",
+      "diagram": "发现：目录列出名称与适用范围，判断是否相关。；加载：阅读 SKILL.md：步骤、限制、完成条件。；取用：只在当前步骤需要时读取规范、脚本和样例。；复用：多个工作流共享一套专业方法，避免重复维护。",
+      "takeaway": "一个 Skill 的好坏，取决于它能否改善真实任务。",
       "image": null,
-      "status": "pending_generation",
+      "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-v2-08-58cc5a73e7.png",
+        "file": "cards/study-edit-08-20b74d3868.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "58cc5a73e7ebe2926b0fd146ce3528f487c9349e224af0e02ee0eff693716178"
+        "sha256": "20b74d3868382e475014136cca8076f36cd3f8c59fbe900c873205ad471d1233"
       },
       "preferredEdition": "editorial_v2"
     },
     {
       "id": "09",
       "template": "diagram",
-      "title": "程序化调用",
-      "subtitle": "智能与确定性计算",
-      "diagram": "逐次调用／模型与工具多轮交互；程序化调用／批量取数、筛选、计算；验证／实际结果与执行边界",
-      "takeaway": "实际结果与执行边界",
+      "title": "程序化工具调用",
+      "subtitle": "依赖关系已确定时，让传统程序接手重复的机械步骤。",
+      "diagram": "拉取多个分院的月度数据：先确定所需指标、组织范围、读取权限。；逐次问模型：适合处理未知分支，但重复传回长表会占上下文。；交给受控程序：批量拉数、过滤和汇总，只带证据与摘要回模型。；仍需设边界：程序有沙盒、预算和权限；输出要核验，不能直接当事实。",
+      "takeaway": "把推理花在判断上，把重复计算交给程序。",
       "image": null,
-      "status": "pending_generation",
+      "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-v2-09-471423874d.png",
+        "file": "cards/study-edit-09-dad058ad21.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "471423874da1fe5b2feb730ab7f24b2926e87a929bf83699db285ed58951b4b2"
+        "sha256": "dad058ad21ddb0e64aeef91efba805cb06b67cf851cf6f3ff28aa9a339b11de2"
       },
       "preferredEdition": "editorial_v2"
     },
     {
       "id": "10",
       "template": "diagram",
-      "title": "行动边界",
-      "subtitle": "可用、授权、可行",
-      "diagram": "能力可用／当前可以访问；具有授权／用户及业务权限；业务可行／状态与前置条件",
-      "takeaway": "状态与前置条件",
+      "title": "行动必须同时过三关",
+      "subtitle": "能找到一个操作，不代表现在可以执行。",
+      "diagram": "可用：提供取消预约；获准：是本人预约；可行：符合退款规则；三个条件同时满足：还需核对预约当前状态；不满足则拒绝或交给人工，判断由执行系统作出。",
+      "takeaway": "方法提醒守界，执行层负责守界。",
       "image": null,
-      "status": "pending_generation",
+      "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-v2-10-ebfe8a697e.png",
+        "file": "cards/study-edit-10-ff29ed7b3a.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "ebfe8a697ef4b93d4982f1ddf18900733c48737425d42e709158d1fd38232755"
+        "sha256": "ff29ed7b3a719153f67034d5887f8fa6a5cbcf7b024b2ea08b94a8cb314a6f89"
       },
       "preferredEdition": "editorial_v2"
     },
     {
       "id": "11",
       "template": "diagram",
-      "title": "MCP",
-      "subtitle": "连接与业务契约",
-      "diagram": "业务 Agent／模型与 Skill；MCP／标准化发现与调用；业务系统／语义、权限及真实结果",
-      "takeaway": "语义、权限及真实结果",
+      "title": "MCP 统一什么？",
+      "subtitle": "能连上不同工具，不等于知道何时该调用、如何信任结果。",
+      "diagram": "MCP：标准接入：应用能通过约定方式发现与调用外部工具。；连接已解决：统一工具声明、参数交换和结果返回等机制。；业务仍待设计：例如退款口径、数据权限、数值单位和完整性。；用同一题检验：换接入方式后，仍要验证查对指标、算对口径、返回证据。",
+      "takeaway": "协议解决连接，能力工程解决能否把事做对。",
       "image": null,
-      "status": "pending_generation",
+      "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-v2-11-515ea4bba8.png",
+        "file": "cards/study-edit-11-6c1b7f03eb.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "515ea4bba848c25668f6065b53defd659a10d1d5169a507dd6e91a68cd0d7be9"
+        "sha256": "6c1b7f03eb1339e4c95463a0b3a1518a088f0c580ad15da087a0d192e0128f5e"
       },
       "preferredEdition": "editorial_v2"
     },
@@ -197,16 +197,16 @@
       "id": "12",
       "template": "principles",
       "title": "本章心法",
-      "subtitle": "善假于物，知行有道。",
-      "diagram": "以事定能；器以载道；知行相济；智工分治；按需执器；行有所界；以果验能",
-      "takeaway": "工具工程的最高境界，不是赋予智能无数工具，而是让智能拥有恰当的行动自由，并使每一次行动都能够可靠地作用于世界。",
+      "subtitle": "先问怎样把事做成，再问需要几件工具。",
+      "diagram": "以事定能：从交付倒推最小行动空间。；器以载道：把稳定口径写进工具契约。；知行相济：Skill 给方法，Tool 做事情。；智工分治：把重复计算交给受控程序。；按需执器：缩小工具候选，再按授权选择。；行有所界：执行时重新确认权限与状态。；以果验能：用真实任务和可核对结果评估。",
+      "takeaway": "自由不是无所不能，而是能在边界内把事办成。",
       "image": null,
-      "status": "pending_generation",
+      "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-v2-12-8a22bcb714.png",
+        "file": "cards/study-edit-12-33963b494d.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "8a22bcb714a7874511266b61e55b548fc9bda9ceb9fed9743d0dc4b6cf69907c"
+        "sha256": "33963b494d147bb8ca4dd323af67f0beaff6e23ae72a8e55883f57aca7e3dd2b"
       },
       "preferredEdition": "editorial_v2"
     }

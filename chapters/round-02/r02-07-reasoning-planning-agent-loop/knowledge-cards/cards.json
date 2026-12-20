@@ -2,24 +2,24 @@
   "schemaVersion": 1,
   "chapter": "07",
   "title": "推理、规划与 Agent Loop",
-  "style": "design-system/editorial-archive",
-  "contentProvenance": "整章复盘独立 PNG 绘制；第06章实际 PNG 为参照；旧矢量图保留历史",
-  "imageStatus": "editorial_png_pending_visual_review",
+  "style": "design-system/study-06-07",
+  "contentProvenance": "按章节教学与核心认知重编，版式为独立复绘；第06章沿用已归档原封面",
+  "imageStatus": "editorial_png",
   "cards": [
     {
       "id": "01",
       "template": "cover",
       "title": "推理、规划与 Agent Loop",
-      "subtitle": "因目标而谋，因反馈而变",
-      "diagram": "目标—观察—决策—行动—反馈",
-      "takeaway": "以目标为始，以证据为终",
+      "subtitle": "计划不是轨道。每次行动获得的新证据，都可能改变下一步。",
+      "diagram": "观察：拿到证据；决策：选下一步；行动：查数或执行；反馈：纠正假设；验收：目标与证据",
+      "takeaway": "不以跑完步骤为完成，以目标已经被证据验证为完成。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-01.png",
+        "file": "cards/study-edit-01-9be1b4f3b1.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "22768b8aed3e43f6d3917964bcaea19e0e7796413461ad8828efbeb4ffbbbcaa"
+        "sha256": "9be1b4f3b1a2e775d277f0e2503b352c84d87cf1e6f0a0a895fe61d95a5b8e61"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/01.svg"
@@ -27,17 +27,17 @@
     {
       "id": "02",
       "template": "diagram",
-      "title": "第一性原理：为何需要 Loop",
-      "subtitle": "研习篇 · 第07章",
-      "diagram": "信息不完备需要观察，目标与现状的差距需要决策，多步任务需要执行，不确定结果需要反馈，有限资源需要停止。一次确定性行动足够时无需自主循环。",
-      "takeaway": "信息不完备需要观察，目标与现状的差距需要决策，多步任务需要执行，不确定结果需要反馈，有限资源需要停止",
+      "title": "什么时候才需要循环？",
+      "subtitle": "事前无法确定的不是步骤数量，而是下一步需要什么证据。",
+      "diagram": "一次已够：知道期间和口径，查一次上月净收入即可交付。；需要再看：追查利润下降，查到成本缺失之后才知道要补查。；循环的判断标准：还有证据缺口，并且下一步有机会补上它；否则交付、等待或停止。",
+      "takeaway": "步骤多不等于需要自主循环。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-02.png",
+        "file": "cards/study-edit-02-4aed0bfeab.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "d21732bb2bece8dd03b7fc2c6e4d29cbb96a2b52b513c8a6072b0f1b3831bc76"
+        "sha256": "4aed0bfeab61244c98adef1d6730bba9eb579ec253d1efe19e4522f30aff136f"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/02.svg"
@@ -45,17 +45,17 @@
     {
       "id": "03",
       "template": "diagram",
-      "title": "推理、规划、决策与行动",
-      "subtitle": "研习篇 · 第07章",
-      "diagram": "推理理解事实和关系；规划构造未来行动路径；决策选择下一步；行动获取信息或改变环境；反馈修正假设。规划不是执行承诺。",
-      "takeaway": "推理理解事实和关系；规划构造未来行动路径；决策选择下一步；行动获取信息或改变环境；反馈修正假设",
+      "title": "推理不是规划",
+      "subtitle": "用一次利润异常调查区分五种工作。",
+      "diagram": "推理：发现收入稳定，利润下降未必来自收入端。；规划：决定分别核对成本和费用，再按同一口径归因。；决策：发现成本接口超时，先读取可用的费用快照。；行动与反馈：取数后发现费用只覆盖九成；更新结论或补数。",
+      "takeaway": "规划是候选路径，决策才选定当前一步。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-03.png",
+        "file": "cards/study-edit-03-18e3208c97.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "89a4906bdfc509c76e8f295d327237e0b904ce0f267473df951f761026119075"
+        "sha256": "18e3208c97f8e89a312c91fff4ed99114b0cb714667f5f67265687ed7bc86328"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/03.svg"
@@ -63,17 +63,17 @@
     {
       "id": "04",
       "template": "diagram",
-      "title": "序列决策的数学抽象",
-      "subtitle": "研习篇 · 第07章",
-      "diagram": "目标 G、约束 C、真实状态 s、观测 o、认知状态 b、行动 a、策略 π。a_t=π(b_t,G,C)，s_(t+1)~P(·|s_t,a_t)，b_(t+1)=U(b_t,a_t,o_(t+1))。这是教学抽象，不要求显式概率模型。认知不等于现实，闭环不保证收敛。",
-      "takeaway": "目标 G、约束 C、真实状态 s、观测 o、认知状态 b、行动 a、策略 π",
+      "title": "Agent 看见的不是全局",
+      "subtitle": "真实状态、可观测信息和基于证据的判断，是三层不同的东西。",
+      "diagram": "真实状态：财务系统里发生了什么，不一定都能观测。；观察：接口只返回账期内已入账成本，另有两天待入账。；当前判断：现有证据仅支持部分覆盖，不能断言成本未涨。；行动：补查缺失交易或等待入账，再更新判断。",
+      "takeaway": "没有观察到，不等于没有发生。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-04.png",
+        "file": "cards/study-edit-04-1fecf35285.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "3438e7a886d93fa5d2817276fc1bd30edc8e040321ba62f979af916a3dfa99d2"
+        "sha256": "1fecf352853604b97129e189cc73c861ca3f92b35a0cd55964652c923b095727"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/04.svg"
@@ -81,17 +81,17 @@
     {
       "id": "05",
       "template": "diagram",
-      "title": "规划是搜索可能的未来",
-      "subtitle": "研习篇 · 第07章",
-      "diagram": "每步五种行动、十步完整序列有 5^10=9765625 种。启发式、剪枝与分解减少搜索。无显式规划、预先规划、滚动规划、分层规划是不同策略而非智能等级。缺少日志时提前拟定二十步排障方案可能浪费资源。",
-      "takeaway": "每步五种行动、十步完整序列有 5^10=9765625 种",
+      "title": "规划是搜索未来",
+      "subtitle": "若十步各有五种选择，完整序列有 9,765,625 种。",
+      "diagram": "先判断哪一步能减少不确定性：不必把所有可能的未来都先写完。；条件稳定：验收与依赖清楚时，可以先列步骤再执行。；条件未知：先查关键日志，下一步根据真正的报错决定。；分层缩小搜索：把复杂任务拆成若干子目标；遇到反证重新规划。",
+      "takeaway": "计划越细，不代表越适合一个信息不足的任务。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-05.png",
+        "file": "cards/study-edit-05-0959aeccdf.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "69c1f9d230a98fb46141f05f059dc5e78abd4ea36bd88f771f9421a97802213c"
+        "sha256": "0959aeccdff461f3c334fef735e3596496c37d3b08dfe6c7eba396b6b6a91ec5"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/05.svg"
@@ -100,16 +100,16 @@
       "id": "06",
       "template": "diagram",
       "title": "工作流与自主决策",
-      "subtitle": "研习篇 · 第07章",
-      "diagram": "核心区分是路径主要由谁、何时、依据何种信息决定，而非确定性与随机性。工作流可含动态分支，Agent 可用确定性搜索。自主性应匹配任务不确定性。",
-      "takeaway": "核心区分是路径主要由谁、何时、依据何种信息决定，而非确定性与随机性",
+      "subtitle": "差别在于谁根据什么证据决定路径，而不是用不用模型。",
+      "diagram": "工作流：月报路径固定；缺数按预定规则告警。；自主决策：异常排查根据日志变化决定查配置、数据还是依赖。；可以在同一系统里并存：月报正常处理走工作流；异常过门槛才交给 Agent；验收与权限始终是确定规则。",
+      "takeaway": "把自主性放在确实需要临场判断的那一段。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-06.png",
+        "file": "cards/study-edit-06-a8386016a7.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "8de0f3b8db560583e9d37acdaa7befa25393c0ab4c0238f127ca92902284c544"
+        "sha256": "a8386016a75277fee7a939ada17ca97b7e8a7b850d43cf12e1f750e51b609b14"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/06.svg"
@@ -117,17 +117,17 @@
     {
       "id": "07",
       "template": "diagram",
-      "title": "真实研究：ReAct",
-      "subtitle": "研习篇 · 第07章",
-      "diagram": "Yao 等在 ICLR 2023 发表 ReAct，将语言推理与外部行动结合，在知识问答与交互环境中验证。其价值是外部证据参与决策，而非强制每次生成三段文字；并行工具、批量执行、异常重规划均可合理。",
-      "takeaway": "Yao 等在 ICLR 2023 发表 ReAct，将语言推理与外部行动结合，在知识问答与交互环境中验证",
+      "title": "让证据进入推理",
+      "subtitle": "ReAct 的要义不是照着写三段文字，而是让外部观察改变决策。",
+      "diagram": "暂定解释：初步怀疑利润下降来自成本增长。；有目的地查询：拉同口径成本曲线，不查与判断无关的旁支。；按返回修正：成本持平，费用上升。改查费用明细与一次性项目。",
+      "takeaway": "研究依据：Yao 等，ReAct，ICLR 2023。图中为教学示例。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-07.png",
+        "file": "cards/study-edit-07-0c945af2d7.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "aa5360d5cfe4b6eb87687e2029f802f1c316d9c08bef4f5ac5a458af60d9de86"
+        "sha256": "0c945af2d707484e1d99fa8e3632b7798f22f1dea8a68f876b50f2c9079f8720"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/07.svg"
@@ -135,17 +135,17 @@
     {
       "id": "08",
       "template": "diagram",
-      "title": "财务 Agent 教学案例",
-      "subtitle": "研习篇 · 第07章",
-      "diagram": "分析分院利润下降：业务认知→指标依赖→取数计划→独立收入、成本、费用并行取数→确定性计算→归因与证据校验→补数或交付。依赖而非文字顺序决定调度。缺少关键成本数据，即使工具成功也不能宣告完成。此为假设案例，非生产验证。",
-      "takeaway": "分析分院利润下降：业务认知→指标依赖→取数计划→独立收入、成本、费用并行取数→确定性计算→归因与证据校验→补数或交付",
+      "title": "靠依赖调度，靠证据停机",
+      "subtitle": "利润归因教学例：同口径取数之后，才能合成结论。",
+      "diagram": "收入：同一期间、同一组织；成本：核对覆盖、延迟与漏项；费用：区分一次性与经常性；依赖满足，才开始归因：独立取数可以并行。缺关键成本先补数或挂起；预算用完报告证据缺口，不假装交付。",
+      "takeaway": "工具调用成功，只证明调用完成。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-08.png",
+        "file": "cards/study-edit-08-2e54fcc703.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "5a1ef5e09d635e1aa37b912cf9dfc109fc88e8358e37f97cbf6268491698e224"
+        "sha256": "2e54fcc7039f3585c347e2094f77c5a5adb755e055f5cf08a09dc66e38746e63"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/08.svg"
@@ -154,16 +154,16 @@
       "id": "09",
       "template": "principles",
       "title": "本章心法",
-      "subtitle": "以目标为始，以证据为终",
-      "diagram": "因目标而谋，因反馈而变。规划是对未来的假设；行动是认识或改变世界的手段；循环不是智能本身；自主是在约束中寻找解。以目标为始，以证据为终。",
-      "takeaway": "因目标而谋，因反馈而变",
+      "subtitle": "回路服务于判断与交付，不为多跑几轮而存在。",
+      "diagram": "以目标定路：先写交付物与验收证据。；因信息而谋：局部未知先观察，不先写死全程。；以观测改判：反馈若推翻假设，下一步随之改变。；以依赖调度：独立可并，依赖必等。；行有止境：证据齐则收；缺证据、待外部与用尽预算分开。",
+      "takeaway": "以目标为始，以证据为终。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-09.png",
+        "file": "cards/study-edit-09-3cb8f14f86.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "42c3295658d53ce8bfd3293166ac8634813466fad9ecaee1ec558433d0792de3"
+        "sha256": "3cb8f14f86981e6e22f01191aaa5acd88a241944daf6f62f6d79f3b5e06a8893"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/09.svg"

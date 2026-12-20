@@ -2,24 +2,24 @@
   "schemaVersion": 1,
   "chapter": "12",
   "title": "可靠性与 Agent 工程原理",
-  "style": "design-system/editorial-archive",
-  "contentProvenance": "整章复盘独立 PNG 绘制；第06章实际 PNG 为参照；旧矢量图保留历史",
+  "style": "design-system/round02-10-12",
+  "contentProvenance": "以同章 lesson.md、summary.md 和课堂案例为依据重新编排；早期浅青宋式卡片提供视觉基准，非历史原图复刻。",
   "imageStatus": "editorial_png_pending_visual_review",
   "cards": [
     {
       "id": "01",
       "template": "cover",
       "title": "可靠性与 Agent 工程原理",
-      "subtitle": "以智求变，以制守常",
-      "diagram": "认知／行动／反馈／约束",
-      "takeaway": "可信智能",
+      "subtitle": "推理可以不确定，关键行动必须有边界。",
+      "diagram": "看懂目标／守住契约／读回状态／受控执行",
+      "takeaway": "可靠不是不失败，而是让失败可发现、可控制、可恢复。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-01.png",
+        "file": "cards/study-v3-01-f8aa2b6aa0.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "4694cbd001d785c93a888a235da02a7de5c851d4b95839350c9b6e315e55c5ab"
+        "sha256": "f8aa2b6aa0c35341b3204bb886cf52d741823daa9ada446d1461c74e3b75fe9a"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/01.svg"
@@ -27,17 +27,17 @@
     {
       "id": "02",
       "template": "diagram",
-      "title": "智能与工程",
-      "subtitle": "两种能力共同决定可信程度",
-      "diagram": "智能性／可靠性",
-      "takeaway": "聪明不等于可靠",
+      "title": "超时不是失败证明",
+      "subtitle": "系统可能已经提交，只是响应没回来。",
+      "diagram": "提交命令／客户端超时／已提交／未确认",
+      "takeaway": "能核验就先核验；写入状态不明时不盲重试。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-02.png",
+        "file": "cards/study-v3-02-499ec04f66.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "0a663f5849a3339c6c34e70f71c174473e4ef8bb21d5d8c488f02e2a5e60a92c"
+        "sha256": "499ec04f66a8c80a9cca05dcc37d6d7bb6a7ea3599ef068f896281b844195929"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/02.svg"
@@ -45,17 +45,17 @@
     {
       "id": "03",
       "template": "diagram",
-      "title": "反馈与控制",
-      "subtitle": "正反馈可能放大错误",
-      "diagram": "超时／重试／负载／失败",
-      "takeaway": "限制故障传播",
+      "title": "从超时到重试风暴",
+      "subtitle": "每次重试都像补救，叠在一起却可能拖垮服务。",
+      "diagram": "下游开始变慢／上游加倍重试／故障被放大／恢复后验结果",
+      "takeaway": "预算、退避和隔离要在故障前就设好。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-03.png",
+        "file": "cards/study-v3-03-a2fcc8a61e.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "9f079d6b9c7396297938abe41431b24c9a12395f8599d957c7ec51f13c8cc6fa"
+        "sha256": "a2fcc8a61eeecb3286728c401f2409674ee64eba23d0f4356e94e639e81471ac"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/03.svg"
@@ -63,17 +63,17 @@
     {
       "id": "04",
       "template": "diagram",
-      "title": "确定性契约",
-      "subtitle": "将智能与业务不变量分工",
-      "diagram": "理解规划／授权校验／确定性执行",
-      "takeaway": "让工程守住业务边界",
+      "title": "模型选指标，契约管执行",
+      "subtitle": "以财务 Agent 做教学例子。",
+      "diagram": "意图与假设／公式与权限／落地与验收",
+      "takeaway": "概率智能负责求解，业务规则负责守恒。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-04.png",
+        "file": "cards/study-v3-04-7786be31bc.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "a3db12acea51e359897e80748f6c319db0eb393db171d41d989be2d63033497b"
+        "sha256": "7786be31bc8cdfa9b09f6c6df06d77566388d9ee9aa5afba62293791915b124f"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/04.svg"
@@ -81,17 +81,17 @@
     {
       "id": "05",
       "template": "diagram",
-      "title": "风险与纵深防御",
-      "subtitle": "按影响和可逆性控制",
-      "diagram": "预防／检测／隔离／恢复",
-      "takeaway": "风险决定控制强度",
+      "title": "局部 98%，整体多少？",
+      "subtitle": "五个独立必要环节，每个成功率都是 98%。",
+      "diagram": "任一环节单独成功／五环节全部成功  0.98 × … × 0.98",
+      "takeaway": "真实故障可能相关；90.39% 是模型结果，不是实测 SLO。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-05.png",
+        "file": "cards/study-v3-05-d9449af420.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "88dc3bcb50a7366b545b8d5a1591c781de3a463e27612fc93cd5c76212f6c2d5"
+        "sha256": "d9449af420907e078284ba1a90d15ad463a995878f6c099db3643c8416de2824"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/05.svg"
@@ -99,17 +99,17 @@
     {
       "id": "06",
       "template": "diagram",
-      "title": "整体可靠性",
-      "subtitle": "五个98%必要独立环节",
-      "diagram": "98%／90.39%",
-      "takeaway": "局部优秀不等于整体优秀",
+      "title": "区分预算和红线",
+      "subtitle": "轻微波动可以预算化，越权不能。",
+      "diagram": "服务指标 SLI／服务目标 SLO／风险红线",
+      "takeaway": "把不可放行的风险做成硬门禁，而不是平均分。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-06.png",
+        "file": "cards/study-v3-06-367fbdb957.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "310f9ac488c829aa7b9b383720998bb39c0c1d69aac57c9a8739253ebbd93613"
+        "sha256": "367fbdb95760bf591628ebf06d6159e49e2e76c9d7f8b6be6cce6f2587b34fac"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/06.svg"
@@ -117,17 +117,17 @@
     {
       "id": "07",
       "template": "diagram",
-      "title": "企业可靠性闭环",
-      "subtitle": "认知、求解、执行、评估",
-      "diagram": "目标／认知／求解／执行／证据",
-      "takeaway": "以真实结果验收",
+      "title": "故障恢复并不止于恢复",
+      "subtitle": "一次事件，留下下一次可复查的证据。",
+      "diagram": "识别与止损／恢复后核验／建立失败用例／纳入发布回归",
+      "takeaway": "恢复已经验证，才谈得上可重复的改进。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-07.png",
+        "file": "cards/study-v3-07-689c9510c9.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "82a262be90e19705c6766781e9100ca8820daace51e524f9182640734ecb460d"
+        "sha256": "689c9510c9aa980e774be1bdb1a8c4212a0885e5110fe09643e467f28c9c9222"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/07.svg"
@@ -136,16 +136,16 @@
       "id": "08",
       "template": "principles",
       "title": "本章心法",
-      "subtitle": "以智求变，以制守常",
-      "diagram": "行有所界／以反馈纠偏／未乱而治／既乱能复",
-      "takeaway": "以证据建立长久之信",
+      "subtitle": "用反馈管理不确定性，用契约约束真实改变。",
+      "diagram": "以界约行／以证验成／以事促演",
+      "takeaway": "以智求变，以制守常。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/editorial-archive-08.png",
+        "file": "cards/study-v3-08-313db533b7.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "2904e9389f4e00032c18bb806fe4544993ae1209dee97ba11eeb4c1eb29ade32"
+        "sha256": "313db533b7d33a38f32bce367a6d1e8e69af47ef8ce42da50d977573d6e077d8"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/08.svg"

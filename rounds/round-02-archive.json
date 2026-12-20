@@ -470,90 +470,90 @@
         },
         {
           "id": "02",
-          "file": "cards/editorial-v2-02-84a37c1b2c.png",
+          "file": "cards/study-edit-02-341ce45330.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "84a37c1b2cef80760e06676ce8e8967381989b24af5283cf473c5589e32ace7c",
+          "sha256": "341ce45330367b5502cdbdd9200c03a5dc070316be5273aca911f3e8df3b1a78",
           "sourceSha256": null
         },
         {
           "id": "03",
-          "file": "cards/editorial-v2-03-57687dfad5.png",
+          "file": "cards/study-edit-03-42913250e7.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "57687dfad5e44c410b7a2f1577e62f8f64a4a4922b7daf13c35f76d22b3209fb",
+          "sha256": "42913250e7c6552d711cd7bda0575dfde832b16359f98cf011f949fa2732b772",
           "sourceSha256": null
         },
         {
           "id": "04",
-          "file": "cards/editorial-v2-04-71a3239f93.png",
+          "file": "cards/study-edit-04-e619f7b0b3.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "71a3239f93ea653b6c674cf74b4a7891cd9eeeeb54f039cd7ecea75b376ee4b4",
+          "sha256": "e619f7b0b32f7cbc5a03c7638ca28042257f2bd46060605606ceebfb2cf04132",
           "sourceSha256": null
         },
         {
           "id": "05",
-          "file": "cards/editorial-v2-05-948c4906ae.png",
+          "file": "cards/study-edit-05-97c859cbd1.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "948c4906aed90dd9227806bddbf9508efb2139017cc2e950dcd0de0dab629fae",
+          "sha256": "97c859cbd12436661010f1aa62fd0d5c65dff3246bfd3458c02a60b134c75a0d",
           "sourceSha256": null
         },
         {
           "id": "06",
-          "file": "cards/editorial-v2-06-a226f4266e.png",
+          "file": "cards/study-edit-06-4c5a987d48.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "a226f4266e6a518223914c2851c0b5b2c40fd8797aadc01445cc4eefb03420d3",
+          "sha256": "4c5a987d48e1e49dd39883e116dca357069460d30c7887880f8992ae5628b41a",
           "sourceSha256": null
         },
         {
           "id": "07",
-          "file": "cards/editorial-v2-07-be2c72adc0.png",
+          "file": "cards/study-edit-07-4729fe05fe.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "be2c72adc03f6fe6ec88a301a4a2a92498f910a11d8ccfbe1d70cce20d9b619e",
+          "sha256": "4729fe05fea7ebc472b6797c5a12954bc5b490d6809404e2bdf9f29978cf80f3",
           "sourceSha256": null
         },
         {
           "id": "08",
-          "file": "cards/editorial-v2-08-58cc5a73e7.png",
+          "file": "cards/study-edit-08-20b74d3868.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "58cc5a73e7ebe2926b0fd146ce3528f487c9349e224af0e02ee0eff693716178",
+          "sha256": "20b74d3868382e475014136cca8076f36cd3f8c59fbe900c873205ad471d1233",
           "sourceSha256": null
         },
         {
           "id": "09",
-          "file": "cards/editorial-v2-09-471423874d.png",
+          "file": "cards/study-edit-09-dad058ad21.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "471423874da1fe5b2feb730ab7f24b2926e87a929bf83699db285ed58951b4b2",
+          "sha256": "dad058ad21ddb0e64aeef91efba805cb06b67cf851cf6f3ff28aa9a339b11de2",
           "sourceSha256": null
         },
         {
           "id": "10",
-          "file": "cards/editorial-v2-10-ebfe8a697e.png",
+          "file": "cards/study-edit-10-ff29ed7b3a.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "ebfe8a697ef4b93d4982f1ddf18900733c48737425d42e709158d1fd38232755",
+          "sha256": "ff29ed7b3a719153f67034d5887f8fa6a5cbcf7b024b2ea08b94a8cb314a6f89",
           "sourceSha256": null
         },
         {
           "id": "11",
-          "file": "cards/editorial-v2-11-515ea4bba8.png",
+          "file": "cards/study-edit-11-6c1b7f03eb.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "515ea4bba848c25668f6065b53defd659a10d1d5169a507dd6e91a68cd0d7be9",
+          "sha256": "6c1b7f03eb1339e4c95463a0b3a1518a088f0c580ad15da087a0d192e0128f5e",
           "sourceSha256": null
         },
         {
           "id": "12",
-          "file": "cards/editorial-v2-12-8a22bcb714.png",
+          "file": "cards/study-edit-12-33963b494d.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "8a22bcb714a7874511266b61e55b548fc9bda9ceb9fed9743d0dc4b6cf69907c",
+          "sha256": "33963b494d147bb8ca4dd323af67f0beaff6e23ae72a8e55883f57aca7e3dd2b",
           "sourceSha256": null
         }
       ]
@@ -565,74 +565,74 @@
       "cards": [
         {
           "id": "01",
-          "file": "cards/editorial-archive-01.png",
+          "file": "cards/study-edit-01-9be1b4f3b1.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "22768b8aed3e43f6d3917964bcaea19e0e7796413461ad8828efbeb4ffbbbcaa",
+          "sha256": "9be1b4f3b1a2e775d277f0e2503b352c84d87cf1e6f0a0a895fe61d95a5b8e61",
           "sourceSha256": null
         },
         {
           "id": "02",
-          "file": "cards/editorial-archive-02.png",
+          "file": "cards/study-edit-02-4aed0bfeab.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "d21732bb2bece8dd03b7fc2c6e4d29cbb96a2b52b513c8a6072b0f1b3831bc76",
+          "sha256": "4aed0bfeab61244c98adef1d6730bba9eb579ec253d1efe19e4522f30aff136f",
           "sourceSha256": null
         },
         {
           "id": "03",
-          "file": "cards/editorial-archive-03.png",
+          "file": "cards/study-edit-03-18e3208c97.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "89a4906bdfc509c76e8f295d327237e0b904ce0f267473df951f761026119075",
+          "sha256": "18e3208c97f8e89a312c91fff4ed99114b0cb714667f5f67265687ed7bc86328",
           "sourceSha256": null
         },
         {
           "id": "04",
-          "file": "cards/editorial-archive-04.png",
+          "file": "cards/study-edit-04-1fecf35285.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "3438e7a886d93fa5d2817276fc1bd30edc8e040321ba62f979af916a3dfa99d2",
+          "sha256": "1fecf352853604b97129e189cc73c861ca3f92b35a0cd55964652c923b095727",
           "sourceSha256": null
         },
         {
           "id": "05",
-          "file": "cards/editorial-archive-05.png",
+          "file": "cards/study-edit-05-0959aeccdf.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "69c1f9d230a98fb46141f05f059dc5e78abd4ea36bd88f771f9421a97802213c",
+          "sha256": "0959aeccdff461f3c334fef735e3596496c37d3b08dfe6c7eba396b6b6a91ec5",
           "sourceSha256": null
         },
         {
           "id": "06",
-          "file": "cards/editorial-archive-06.png",
+          "file": "cards/study-edit-06-a8386016a7.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "8de0f3b8db560583e9d37acdaa7befa25393c0ab4c0238f127ca92902284c544",
+          "sha256": "a8386016a75277fee7a939ada17ca97b7e8a7b850d43cf12e1f750e51b609b14",
           "sourceSha256": null
         },
         {
           "id": "07",
-          "file": "cards/editorial-archive-07.png",
+          "file": "cards/study-edit-07-0c945af2d7.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "aa5360d5cfe4b6eb87687e2029f802f1c316d9c08bef4f5ac5a458af60d9de86",
+          "sha256": "0c945af2d707484e1d99fa8e3632b7798f22f1dea8a68f876b50f2c9079f8720",
           "sourceSha256": null
         },
         {
           "id": "08",
-          "file": "cards/editorial-archive-08.png",
+          "file": "cards/study-edit-08-2e54fcc703.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "5a1ef5e09d635e1aa37b912cf9dfc109fc88e8358e37f97cbf6268491698e224",
+          "sha256": "2e54fcc7039f3585c347e2094f77c5a5adb755e055f5cf08a09dc66e38746e63",
           "sourceSha256": null
         },
         {
           "id": "09",
-          "file": "cards/editorial-archive-09.png",
+          "file": "cards/study-edit-09-3cb8f14f86.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "42c3295658d53ce8bfd3293166ac8634813466fad9ecaee1ec558433d0792de3",
+          "sha256": "3cb8f14f86981e6e22f01191aaa5acd88a241944daf6f62f6d79f3b5e06a8893",
           "sourceSha256": null
         }
       ]
@@ -644,74 +644,74 @@
       "cards": [
         {
           "id": "01",
-          "file": "cards/editorial-archive-01.png",
+          "file": "cards/review-01-aa8868ec0497.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "b32a11915451ab635da1f62bc8576559fd73f8ad6d85a664d131288fff7608e6",
+          "sha256": "aa8868ec0497c02bfa2ddbd7ca4ff139d5eab61dce72e548008607234660394b",
           "sourceSha256": null
         },
         {
           "id": "02",
-          "file": "cards/editorial-archive-02.png",
+          "file": "cards/review-02-012b12935f2f.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "4738ad72910e51aaf5b79e7ea13aef372d0b42b7dd781e35d6eda7b4447e2bbb",
+          "sha256": "012b12935f2f4e1f1c09d104bf30227213467199417123e85a572ff51407fcd5",
           "sourceSha256": null
         },
         {
           "id": "03",
-          "file": "cards/editorial-archive-03.png",
+          "file": "cards/review-03-2598636421b9.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "11a46ddff2e4f24e7342ffcfcd04e65327c8a7a867f18dfe14ea0c7dd2c68afd",
+          "sha256": "2598636421b97549ea7f2126a34ac3b790734eb05b0d379d274f89dc99356970",
           "sourceSha256": null
         },
         {
           "id": "04",
-          "file": "cards/editorial-archive-04.png",
+          "file": "cards/review-04-ffe6a9eef78b.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "478216bbe655aaa393f6348869d77154874f82cbea4c68a446394727ad50f4f0",
+          "sha256": "ffe6a9eef78bab519415dca5116fa4a774bc874becc1c374f5192b7c1f928c39",
           "sourceSha256": null
         },
         {
           "id": "05",
-          "file": "cards/editorial-archive-05.png",
+          "file": "cards/review-05-990ecff6e66a.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "ebbc2c8115ec73ecf5bfe4d115bd2022dbb68f0e8468ece7ff67028a33f77e45",
+          "sha256": "990ecff6e66a0a392241ce87b51045359fa3636c57f223a6c1f6ac4801e29407",
           "sourceSha256": null
         },
         {
           "id": "06",
-          "file": "cards/editorial-archive-06.png",
+          "file": "cards/review-06-fc3464e9fb7a.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "af66bf270ca358999df8fa1e6f4af11da5b6458a947c7ecf709a20f125fe6a65",
+          "sha256": "fc3464e9fb7a1c033b599c32e958aeb6702a39f52626e9f5b6096e9e9a8bc778",
           "sourceSha256": null
         },
         {
           "id": "07",
-          "file": "cards/editorial-archive-07.png",
+          "file": "cards/review-07-ba8a5fb7ca79.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "29ad070cd5d9a0198cafe307119ec82da5946774e104f05dbf6b715c18dceeb0",
+          "sha256": "ba8a5fb7ca79714eeb2cd5d860940fd4d30e27786c621b5840877cbb931802d1",
           "sourceSha256": null
         },
         {
           "id": "08",
-          "file": "cards/editorial-archive-08.png",
+          "file": "cards/review-08-53a5c2ed677f.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "f7d281a175ee706ebb483a9efbd6dff35eb59071a2353c8d7f28f7d3362cf8a1",
+          "sha256": "53a5c2ed677fd0fb408634b77de656f2119beab8602319f8b759f6150802a2b3",
           "sourceSha256": null
         },
         {
           "id": "09",
-          "file": "cards/editorial-archive-09.png",
+          "file": "cards/review-09-dba5186a74a2.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "2510139542a8175837d812b7feada478b21172eed0c716f0966b8211d9fecd30",
+          "sha256": "dba5186a74a20e4f1fa5c4aa6970ed529045fa7e7348335eb7fcbc4f3d8c264c",
           "sourceSha256": null
         }
       ]
@@ -723,66 +723,66 @@
       "cards": [
         {
           "id": "01",
-          "file": "cards/editorial-archive-01.png",
+          "file": "cards/review-01-f290e0b9b1fa.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "d3af46389c56a99647a4f5dcd93b48e754e8809a756963159e79d4781802f9bf",
+          "sha256": "f290e0b9b1fa6ef352a97ba465f261e98ab949139dcbb7f479215891472cd173",
           "sourceSha256": null
         },
         {
           "id": "02",
-          "file": "cards/editorial-archive-02.png",
+          "file": "cards/review-02-7f55653ea5af.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "7fa71b46dfa966401391f1c3919a29c9bc7c217ce94d9ba0394a96b2196d6a1a",
+          "sha256": "7f55653ea5afd263aa02459918cd9e1bd4664b4d14ff26870fd7faaad1b290fa",
           "sourceSha256": null
         },
         {
           "id": "03",
-          "file": "cards/editorial-archive-03.png",
+          "file": "cards/review-03-a95ac3dfab47.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "1da26bfbfc4820d78bf5526a70b31ae8b987455f4d4c1082cd15d3e5cad66567",
+          "sha256": "a95ac3dfab478322607bca94c0b5815da9990b03b183f55448e3340db7df5ec2",
           "sourceSha256": null
         },
         {
           "id": "04",
-          "file": "cards/editorial-archive-04.png",
+          "file": "cards/review-04-182dd4ca02de.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "723d0f61422e1a30cd48db98730520c031c8ae67a642775b161bd76467063962",
+          "sha256": "182dd4ca02de80e8174221616259ec323bf55f462ed0187549b87728ee6a80a7",
           "sourceSha256": null
         },
         {
           "id": "05",
-          "file": "cards/editorial-archive-05.png",
+          "file": "cards/review-05-329e6736bf20.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "84e4b01838ea33c36b02a0d57e79a243d157c66bdf3bdb54fc9eaabdcac3ef88",
+          "sha256": "329e6736bf202efe9b801292ab95e3e6c6bcc664a3e2cf40e0de5c860af3ba14",
           "sourceSha256": null
         },
         {
           "id": "06",
-          "file": "cards/editorial-archive-06.png",
+          "file": "cards/review-06-8872966e2ff0.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "bdd6fde8b11b015fa104085865da4c020cccc32280c04c1fe9267a5356561936",
+          "sha256": "8872966e2ff08e2e4c05d1388f77c3038bfce401b6ee1d6a259d7e49b4ba5be7",
           "sourceSha256": null
         },
         {
           "id": "07",
-          "file": "cards/editorial-archive-07.png",
+          "file": "cards/review-07-c8d335f977ce.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "bca166192d8d427b39d40c8eb04e2eb3ce645b2f2bb3c74001ed72e402d697de",
+          "sha256": "c8d335f977ceed9aeacb51fdda2b2bb73cdd8f028ad9977edc5d27a3eea22b87",
           "sourceSha256": null
         },
         {
           "id": "08",
-          "file": "cards/editorial-archive-08.png",
+          "file": "cards/review-08-36515c9b9c92.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "efbd333acd46f755c57cad0812459b38d71e684ed501795c8828120c507368be",
+          "sha256": "36515c9b9c92a5665cafd2cff7fdd25046514c95e35becc0ca464879b56cd22e",
           "sourceSha256": null
         }
       ]
@@ -794,66 +794,66 @@
       "cards": [
         {
           "id": "01",
-          "file": "cards/editorial-archive-01.png",
+          "file": "cards/study-v3-01-340a791c77.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "5f6e9ac78cc8a0cbe86d050e485b088ea162aa880984218362ec2b4794ec77ab",
+          "sha256": "340a791c77760d0772dd44bac145d29887c399c6c587cf35ef5d97a41dac4c29",
           "sourceSha256": null
         },
         {
           "id": "02",
-          "file": "cards/editorial-archive-02.png",
+          "file": "cards/study-v3-02-e716a59911.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "742b11a8adeb22f8ba8a4d3cb6bd2161ba71a2ec4f67962fd3d556684461e693",
+          "sha256": "e716a59911ce1654bf38b679e5178accf1a0bbdb425663c107ec81d47d809277",
           "sourceSha256": null
         },
         {
           "id": "03",
-          "file": "cards/editorial-archive-03.png",
+          "file": "cards/study-v3-03-5baf0577c3.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "c50ed6bd03b7e2c2b6f1ce9d0a6ee9d9872eefe8e3ab0b2c246e635b78baec4b",
+          "sha256": "5baf0577c38359e18a1d92592c103fbf073ee934d8cefc886192c2d77a627d2b",
           "sourceSha256": null
         },
         {
           "id": "04",
-          "file": "cards/editorial-archive-04.png",
+          "file": "cards/study-v3-04-862b41fc28.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "e6d9c1089ee715cc46182013c53d27fa8d980dd88b95ad1ba90e775356c710a5",
+          "sha256": "862b41fc28a0462aaa700bc9de9ccc946637a705aec5ec0132202ba33175c201",
           "sourceSha256": null
         },
         {
           "id": "05",
-          "file": "cards/editorial-archive-05.png",
+          "file": "cards/study-v3-05-1eb274f1dd.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "acb2ef94d77b4a7d94d612b74c38749886a2236d92063d0fce620d2fa5ad2605",
+          "sha256": "1eb274f1ddc7403fbba1346ddd146d29d8e8713046d4ca644aa93063fe626404",
           "sourceSha256": null
         },
         {
           "id": "06",
-          "file": "cards/editorial-archive-06.png",
+          "file": "cards/study-v3-06-dde7cf12bc.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "ee754821f4722a8509281f74a49fc7bc320e912c1a4f6dc0051831e25bd37688",
+          "sha256": "dde7cf12bca3b4a8a1db157db2437806ebd8a61fee67e0810f2897a54e5c080a",
           "sourceSha256": null
         },
         {
           "id": "07",
-          "file": "cards/editorial-archive-07.png",
+          "file": "cards/study-v3-07-0b21bc14f8.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "c72665f38f1f8aae2cb692d2d85ec1825112b4ee594c1f8ce7120228b5e3cb81",
+          "sha256": "0b21bc14f82ab33883ee3c0c21557e51bffbdc388139da7776bb184c3aaf8441",
           "sourceSha256": null
         },
         {
           "id": "08",
-          "file": "cards/editorial-archive-08.png",
+          "file": "cards/study-v3-08-98ec0cac0d.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "31eceac44bd42353146a87a4317bf4eb8f683eec9cb9687b141fec87daf83e69",
+          "sha256": "98ec0cac0da0bbcd66c2f4dc96ede0c35e98bd343adfb22133197eddc2168fa7",
           "sourceSha256": null
         }
       ]
@@ -865,66 +865,66 @@
       "cards": [
         {
           "id": "01",
-          "file": "cards/editorial-archive-01.png",
+          "file": "cards/study-v3-01-40498aac7b.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "d295b185980f76152fb7de07080c246ad58a60b0c24c3b6c20c73db798a32497",
+          "sha256": "40498aac7bf946a7fde1e6571f26d5f477e27d67e0fa7558d35da124f211ddbf",
           "sourceSha256": null
         },
         {
           "id": "02",
-          "file": "cards/editorial-archive-02.png",
+          "file": "cards/study-v3-02-2d2f8faaa3.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "269983867a46dd037c93eae3b93bd833ad4955429325be0b94bed5bc558c591a",
+          "sha256": "2d2f8faaa32fb44721c3a18f9c5a089628b74ee94967c755e405341b7a70142d",
           "sourceSha256": null
         },
         {
           "id": "03",
-          "file": "cards/editorial-archive-03.png",
+          "file": "cards/study-v3-03-820009db92.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "386ed043a3866ccae2ce345e62498a9fd09cb738d97a91d809e79bcca5a0a42b",
+          "sha256": "820009db9265b521fa9f5948399d995e467959e550c94cfa207ae834cf551b6f",
           "sourceSha256": null
         },
         {
           "id": "04",
-          "file": "cards/editorial-archive-04.png",
+          "file": "cards/study-v3-04-a845474e18.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "190b8d3d7c0093b0d3983c530c6c6ab2e953727606c34ba194ee9e3b80fb43ba",
+          "sha256": "a845474e1888fdeb128fee1ebc794bd8c076fc1701cda5796dadf5d496e61835",
           "sourceSha256": null
         },
         {
           "id": "05",
-          "file": "cards/editorial-archive-05.png",
+          "file": "cards/study-v3-05-3d2de9e333.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "2ea501ba2e2b60b128d92f65ae13b773571c48127423b32ff5e5165999632443",
+          "sha256": "3d2de9e333517e6dc8860cc9813971801986c17c0654e1f12d017c11f4b67a92",
           "sourceSha256": null
         },
         {
           "id": "06",
-          "file": "cards/editorial-archive-06.png",
+          "file": "cards/study-v3-06-0f74380e68.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "9475ba621dae86ac238eeac25d0351a7400e12d5535a5d921113ef6d674baf85",
+          "sha256": "0f74380e6861738ef1dbe6931c01d8227a5b01c370609b560bf2bd781af2d2d5",
           "sourceSha256": null
         },
         {
           "id": "07",
-          "file": "cards/editorial-archive-07.png",
+          "file": "cards/study-v3-07-6210ecd2fd.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "378c1136916fde081e3a05b841652f51793623d4fe5af36136f7d44891cd2780",
+          "sha256": "6210ecd2fdf057e0191f9e773094abc86f024bf6d59f05f45084f36796f80c07",
           "sourceSha256": null
         },
         {
           "id": "08",
-          "file": "cards/editorial-archive-08.png",
+          "file": "cards/study-v3-08-73834509c7.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "44d88ed8a3c61113b85c0697bf623c4ac4a840217803c3f57b37cf8b49789bcd",
+          "sha256": "73834509c7cbc6a5373b9cb2eb5fc0c97df92d0366423ef610f966abced6ce2a",
           "sourceSha256": null
         }
       ]
@@ -936,66 +936,66 @@
       "cards": [
         {
           "id": "01",
-          "file": "cards/editorial-archive-01.png",
+          "file": "cards/study-v3-01-f8aa2b6aa0.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "4694cbd001d785c93a888a235da02a7de5c851d4b95839350c9b6e315e55c5ab",
+          "sha256": "f8aa2b6aa0c35341b3204bb886cf52d741823daa9ada446d1461c74e3b75fe9a",
           "sourceSha256": null
         },
         {
           "id": "02",
-          "file": "cards/editorial-archive-02.png",
+          "file": "cards/study-v3-02-499ec04f66.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "0a663f5849a3339c6c34e70f71c174473e4ef8bb21d5d8c488f02e2a5e60a92c",
+          "sha256": "499ec04f66a8c80a9cca05dcc37d6d7bb6a7ea3599ef068f896281b844195929",
           "sourceSha256": null
         },
         {
           "id": "03",
-          "file": "cards/editorial-archive-03.png",
+          "file": "cards/study-v3-03-a2fcc8a61e.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "9f079d6b9c7396297938abe41431b24c9a12395f8599d957c7ec51f13c8cc6fa",
+          "sha256": "a2fcc8a61eeecb3286728c401f2409674ee64eba23d0f4356e94e639e81471ac",
           "sourceSha256": null
         },
         {
           "id": "04",
-          "file": "cards/editorial-archive-04.png",
+          "file": "cards/study-v3-04-7786be31bc.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "a3db12acea51e359897e80748f6c319db0eb393db171d41d989be2d63033497b",
+          "sha256": "7786be31bc8cdfa9b09f6c6df06d77566388d9ee9aa5afba62293791915b124f",
           "sourceSha256": null
         },
         {
           "id": "05",
-          "file": "cards/editorial-archive-05.png",
+          "file": "cards/study-v3-05-d9449af420.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "88dc3bcb50a7366b545b8d5a1591c781de3a463e27612fc93cd5c76212f6c2d5",
+          "sha256": "d9449af420907e078284ba1a90d15ad463a995878f6c099db3643c8416de2824",
           "sourceSha256": null
         },
         {
           "id": "06",
-          "file": "cards/editorial-archive-06.png",
+          "file": "cards/study-v3-06-367fbdb957.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "310f9ac488c829aa7b9b383720998bb39c0c1d69aac57c9a8739253ebbd93613",
+          "sha256": "367fbdb95760bf591628ebf06d6159e49e2e76c9d7f8b6be6cce6f2587b34fac",
           "sourceSha256": null
         },
         {
           "id": "07",
-          "file": "cards/editorial-archive-07.png",
+          "file": "cards/study-v3-07-689c9510c9.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "82a262be90e19705c6766781e9100ca8820daace51e524f9182640734ecb460d",
+          "sha256": "689c9510c9aa980e774be1bdb1a8c4212a0885e5110fe09643e467f28c9c9222",
           "sourceSha256": null
         },
         {
           "id": "08",
-          "file": "cards/editorial-archive-08.png",
+          "file": "cards/study-v3-08-313db533b7.png",
           "width": 1086,
           "height": 1448,
-          "sha256": "2904e9389f4e00032c18bb806fe4544993ae1209dee97ba11eeb4c1eb29ade32",
+          "sha256": "313db533b7d33a38f32bce367a6d1e8e69af47ef8ce42da50d977573d6e077d8",
           "sourceSha256": null
         }
       ]
