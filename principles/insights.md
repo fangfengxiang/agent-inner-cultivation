@@ -504,3 +504,12 @@
 - 解读：从真实目标设计，凭独立证据验证，通过受控演进形成长期价值。
 - 关联章节：[智能系统工程总论](../chapters/round-03/r03-12-intelligent-system-engineering/lesson.md)
 - 课程归档：[章节精要](../chapters/round-03/r03-12-intelligent-system-engineering/knowledge-cards/post.md)
+
+## 既明其理，复归其事
+
+> 始于一器，究于万理。观其本质，察其相生。不为所知所囿，不为所能所拘。既明其理，复归其事；知行相济，日有所新。
+
+- 出处：会通篇第13章 · 课程原创结语
+- 解读：从具体实践抽象规律，辨其边界，再回到具体问题；以知行相济与独立证据支撑长期成长。
+- 关联章节：[智能系统工程总论](../chapters/round-03/r03-12-intelligent-system-engineering/lesson.md)、[工程哲学与知行之道](../chapters/round-03/r03-13-engineering-philosophy/lesson.md)
+- 课程归档：[章节精要](../chapters/round-03/r03-13-engineering-philosophy/knowledge-cards/post.md)

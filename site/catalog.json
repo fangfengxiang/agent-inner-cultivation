@@ -778,6 +778,25 @@
       "authorEssayStatus": "deferred",
       "authorEssayTotal": 2,
       "authorEssayAnswered": 0
+    },
+    {
+      "id": "r03-13-engineering-philosophy",
+      "title": "工程哲学与知行之道",
+      "path": "chapters/round-03/r03-13-engineering-philosophy",
+      "round": 3,
+      "prerequisites": [
+        "r02-01-agent-fundamentals",
+        "r02-07-reasoning-planning-agent-loop",
+        "r02-08-reflection-learning-evolution",
+        "r02-11-evaluation-evidence-experiment",
+        "r02-12-reliability-agent-engineering"
+      ],
+      "authorScore": null,
+      "authorObjectiveStatus": "pending",
+      "authorChoices": [],
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 0
     }
   ],
   "planned": [],

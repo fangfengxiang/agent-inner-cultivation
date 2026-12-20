@@ -9,3 +9,4 @@
 - [Anthropic · Building Effective Agents](https://www.anthropic.com/research/building-effective-agents)：简单可组合的架构。
 - [NIST AI RMF](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/)：风险治理与生命周期。
 - 《荀子·劝学》：工具与学习者主体性。
+- [会通篇前十一章](https://github.com/fangfengxiang/agent-inner-cultivation/tree/main/chapters/round-03)：各章原理、研究依据与证据边界。

@@ -4,27 +4,18 @@
   "title": "智能系统工程总论",
   "style": "继承研习篇09课堂视觉与会通篇竖版",
   "contentProvenance": "依据已归档独立 SVG 卡片源原样栅格化；非历史原图恢复，未完成逐张人工视觉验收。",
-  "imageStatus": "png_archived",
+  "imageStatus": "pending_png_rebuild",
   "cards": [
     {
       "id": "01",
       "template": "cover",
       "title": "智能系统工程总论",
-      "subtitle": "由知而行 · 由行而证 · 由证而进",
+      "subtitle": "合万理于一事，成万法于一器",
       "diagram": "00-cover",
       "takeaway": "万法归于事，万事验于实。",
       "image": null,
-      "status": "png_rendered",
-      "vectorArtwork": "artwork/01.svg",
-      "pngEdition": {
-        "file": "cards/archived-01-e194a8600e95.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "4911de719cd6eb5ca4e8b7be703227f718102a500ac8408fe16d261dae78c664",
-        "sourceSha256": "e194a8600e95f87bf9ba23f10b73a78e5c0612997907356c265b247f9729c48c",
-        "sourceFormat": "svg"
-      },
-      "preferredEdition": "archived_svg_raster"
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/01.svg"
     },
     {
       "id": "02",
@@ -149,22 +140,13 @@
     {
       "id": "08",
       "template": "principles",
-      "title": "智能系统十二心法",
-      "subtitle": "识器 · 明理 · 得道",
+      "title": "智能系统工程八心法",
+      "subtitle": "以值立事 · 循证成器",
       "diagram": "16-principles",
       "takeaway": "因事成法，以实证道。",
       "image": null,
-      "status": "png_rendered",
-      "vectorArtwork": "artwork/08.svg",
-      "pngEdition": {
-        "file": "cards/archived-08-897175a64148.png",
-        "width": 1056,
-        "height": 1408,
-        "sha256": "f5096370a0fcc22a3b5ac9941d898a82032b2548ec7a27dac2cf8b34a4aae718",
-        "sourceSha256": "897175a64148da6a554a270ea7e20cec11eb0f9210ef691bcc2a408bb049466f",
-        "sourceFormat": "svg"
-      },
-      "preferredEdition": "archived_svg_raster"
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/08.svg"
     }
   ]
 }

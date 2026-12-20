@@ -43,7 +43,8 @@
         "markov-property",
         "state-transition",
         "value-uncertainty",
-        "goal-misgeneralization"
+        "goal-misgeneralization",
+        "practical-wisdom"
       ]
     },
     {
@@ -99,7 +100,10 @@
         "double-loop-learning",
         "evolutionary-search",
         "complementary-learning",
-        "agent-cognitive-load"
+        "agent-cognitive-load",
+        "engineering-knowledge",
+        "semantic-value-boundary",
+        "inquiry-action"
       ]
     },
     {
@@ -278,7 +282,13 @@
         "end-to-end-probability",
         "lifecycle-risk",
         "incremental-value-delivery",
-        "durable-engineering-assets"
+        "durable-engineering-assets",
+        "general-engineering",
+        "truth-fit-good",
+        "engineering-tensions",
+        "enabling-constraints",
+        "abstraction-return",
+        "eight-engineering-questions"
       ]
     }
   ],
@@ -5678,6 +5688,196 @@
         "持久工程资产",
         "Durable Engineering Assets"
       ]
+    },
+    {
+      "id": "general-engineering",
+      "name": "一般工程观",
+      "label": "General Engineering",
+      "description": "有限资源、知识及现实约束下组织事物创造或维持价值。",
+      "type": "概念",
+      "chapter": "r03-13-engineering-philosophy",
+      "sources": [
+        {
+          "chapter": "r03-13-engineering-philosophy",
+          "section": "02"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "一般工程观",
+        "General Engineering"
+      ]
+    },
+    {
+      "id": "truth-fit-good",
+      "name": "真宜善",
+      "label": "Truth, Fit and Good",
+      "description": "科学真实性、工程适切性与价值正当性相互约束但不等同。",
+      "type": "概念",
+      "chapter": "r03-13-engineering-philosophy",
+      "sources": [
+        {
+          "chapter": "r03-13-engineering-philosophy",
+          "section": "03"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "真宜善",
+        "Truth, Fit and Good"
+      ]
+    },
+    {
+      "id": "engineering-knowledge",
+      "name": "工程知识生成",
+      "label": "Engineering Knowledge",
+      "description": "工程实践、实验和设计生成条件性知识，反哺认知。",
+      "type": "概念",
+      "chapter": "r03-13-engineering-philosophy",
+      "sources": [
+        {
+          "chapter": "r03-13-engineering-philosophy",
+          "section": "04"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "工程知识生成",
+        "Engineering Knowledge"
+      ]
+    },
+    {
+      "id": "engineering-tensions",
+      "name": "工程张力",
+      "label": "Engineering Tensions",
+      "description": "有限与无限、变化与稳定、自主与秩序等需要情境化权衡。",
+      "type": "概念",
+      "chapter": "r03-13-engineering-philosophy",
+      "sources": [
+        {
+          "chapter": "r03-13-engineering-philosophy",
+          "section": "05"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "工程张力",
+        "Engineering Tensions"
+      ]
+    },
+    {
+      "id": "semantic-value-boundary",
+      "name": "信息与语义价值边界",
+      "label": "Information and Semantic Value",
+      "description": "香农信息量不直接衡量意义、知识真实性与风险价值。",
+      "type": "概念",
+      "chapter": "r03-13-engineering-philosophy",
+      "sources": [
+        {
+          "chapter": "r03-13-engineering-philosophy",
+          "section": "06"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "信息与语义价值边界",
+        "Information and Semantic Value"
+      ]
+    },
+    {
+      "id": "inquiry-action",
+      "name": "知行相生",
+      "label": "Inquiry and Action",
+      "description": "受控认识性行动获得证据并修正认知；非自动自我强化。",
+      "type": "概念",
+      "chapter": "r03-13-engineering-philosophy",
+      "sources": [
+        {
+          "chapter": "r03-13-engineering-philosophy",
+          "section": "08"
+        }
+      ],
+      "domain": "cognition",
+      "aliases": [
+        "知行相生",
+        "Inquiry and Action"
+      ]
+    },
+    {
+      "id": "enabling-constraints",
+      "name": "赋能约束",
+      "label": "Enabling Constraints",
+      "description": "必要约束可使能力可靠协作和施展，过度控制也可能抑制价值。",
+      "type": "概念",
+      "chapter": "r03-13-engineering-philosophy",
+      "sources": [
+        {
+          "chapter": "r03-13-engineering-philosophy",
+          "section": "09"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "赋能约束",
+        "Enabling Constraints"
+      ]
+    },
+    {
+      "id": "practical-wisdom",
+      "name": "实践智慧",
+      "label": "Practical Wisdom",
+      "description": "在具体价值情境中判断适宜行动，区分技术可行与价值正当。",
+      "type": "概念",
+      "chapter": "r03-13-engineering-philosophy",
+      "sources": [
+        {
+          "chapter": "r03-13-engineering-philosophy",
+          "section": "10"
+        }
+      ],
+      "domain": "foundation",
+      "aliases": [
+        "实践智慧",
+        "Practical Wisdom"
+      ]
+    },
+    {
+      "id": "abstraction-return",
+      "name": "由深返浅",
+      "label": "Abstraction and Return",
+      "description": "从具体实践抽象规律，检验边界后迁移回现实，选择充分而简单的设计。",
+      "type": "概念",
+      "chapter": "r03-13-engineering-philosophy",
+      "sources": [
+        {
+          "chapter": "r03-13-engineering-philosophy",
+          "section": "13"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "由深返浅",
+        "Abstraction and Return"
+      ]
+    },
+    {
+      "id": "eight-engineering-questions",
+      "name": "八问成事",
+      "label": "Eight Engineering Questions",
+      "description": "目标、认知、系统、设计、控制、证据、演进及价值的工程自问法。",
+      "type": "概念",
+      "chapter": "r03-13-engineering-philosophy",
+      "sources": [
+        {
+          "chapter": "r03-13-engineering-philosophy",
+          "section": "14"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "八问成事",
+        "Eight Engineering Questions"
+      ]
     }
   ],
   "edges": [
@@ -8520,6 +8720,156 @@
         "chapter": "r03-12-intelligent-system-engineering",
         "section": "15"
       }
+    },
+    {
+      "from": "general-engineering",
+      "to": "system-engineering",
+      "type": "related",
+      "claim": "有限资源、知识及现实约束下组织事物创造或维持价值。",
+      "source": {
+        "chapter": "r03-13-engineering-philosophy",
+        "section": "02"
+      }
+    },
+    {
+      "from": "truth-fit-good",
+      "to": "architecture-fit",
+      "type": "related",
+      "claim": "科学真实性、工程适切性与价值正当性相互约束但不等同。",
+      "source": {
+        "chapter": "r03-13-engineering-philosophy",
+        "section": "03"
+      }
+    },
+    {
+      "from": "engineering-knowledge",
+      "to": "experience-distillation",
+      "type": "related",
+      "claim": "工程实践、实验和设计生成条件性知识，反哺认知。",
+      "source": {
+        "chapter": "r03-13-engineering-philosophy",
+        "section": "04"
+      }
+    },
+    {
+      "from": "engineering-tensions",
+      "to": "architecture-economics",
+      "type": "related",
+      "claim": "有限与无限、变化与稳定、自主与秩序等需要情境化权衡。",
+      "source": {
+        "chapter": "r03-13-engineering-philosophy",
+        "section": "05"
+      }
+    },
+    {
+      "from": "semantic-value-boundary",
+      "to": "information-bottleneck",
+      "type": "related",
+      "claim": "香农信息量不直接衡量意义、知识真实性与风险价值。",
+      "source": {
+        "chapter": "r03-13-engineering-philosophy",
+        "section": "06"
+      }
+    },
+    {
+      "from": "inquiry-action",
+      "to": "epistemic-action",
+      "type": "related",
+      "claim": "受控认识性行动获得证据并修正认知；非自动自我强化。",
+      "source": {
+        "chapter": "r03-13-engineering-philosophy",
+        "section": "08"
+      }
+    },
+    {
+      "from": "enabling-constraints",
+      "to": "safety-invariance",
+      "type": "related",
+      "claim": "必要约束可使能力可靠协作和施展，过度控制也可能抑制价值。",
+      "source": {
+        "chapter": "r03-13-engineering-philosophy",
+        "section": "09"
+      }
+    },
+    {
+      "from": "practical-wisdom",
+      "to": "value-uncertainty",
+      "type": "related",
+      "claim": "在具体价值情境中判断适宜行动，区分技术可行与价值正当。",
+      "source": {
+        "chapter": "r03-13-engineering-philosophy",
+        "section": "10"
+      }
+    },
+    {
+      "from": "abstraction-return",
+      "to": "first-principles",
+      "type": "related",
+      "claim": "从具体实践抽象规律，检验边界后迁移回现实，选择充分而简单的设计。",
+      "source": {
+        "chapter": "r03-13-engineering-philosophy",
+        "section": "13"
+      }
+    },
+    {
+      "from": "eight-engineering-questions",
+      "to": "four-contracts",
+      "type": "related",
+      "claim": "目标、认知、系统、设计、控制、证据、演进及价值的工程自问法。",
+      "source": {
+        "chapter": "r03-13-engineering-philosophy",
+        "section": "14"
+      }
+    },
+    {
+      "from": "general-engineering",
+      "to": "artificial-system-fit",
+      "type": "related",
+      "claim": "从智能系统的适配关系抽象一般工程活动。",
+      "source": {
+        "chapter": "r03-13-engineering-philosophy",
+        "section": "02"
+      }
+    },
+    {
+      "from": "truth-fit-good",
+      "to": "validation",
+      "type": "related",
+      "claim": "业务确认不自动证明价值正当。",
+      "source": {
+        "chapter": "r03-13-engineering-philosophy",
+        "section": "03"
+      }
+    },
+    {
+      "from": "practical-wisdom",
+      "to": "durable-engineering-assets",
+      "type": "related",
+      "claim": "实践判断关注长期资产的适切取舍。",
+      "source": {
+        "chapter": "r03-13-engineering-philosophy",
+        "section": "10"
+      }
+    },
+    {
+      "from": "abstraction-return",
+      "to": "incremental-value-delivery",
+      "type": "related",
+      "claim": "迁移回具体任务，用最小价值闭环检验抽象思想。",
+      "source": {
+        "chapter": "r03-13-engineering-philosophy",
+        "section": "13"
+      }
+    },
+    {
+      "from": "inquiry-action",
+      "to": "evolution-timescales",
+      "type": "related",
+      "claim": "真实证据使经验能够转化为长期能力。",
+      "source": {
+        "chapter": "r03-13-engineering-philosophy",
+        "section": "08"
+      }
     }
   ],
   "chapterMaps": [
@@ -9361,6 +9711,32 @@
         "evolution-acceptance",
         "lifecycle-risk",
         "incremental-value-delivery"
+      ]
+    },
+    {
+      "chapter": "r03-13-engineering-philosophy",
+      "question": "如何由智能系统工程探究一般工程、认知、价值与实践，并返归真实问题？",
+      "nodes": [
+        "general-engineering",
+        "truth-fit-good",
+        "engineering-knowledge",
+        "engineering-tensions",
+        "semantic-value-boundary",
+        "inquiry-action",
+        "enabling-constraints",
+        "practical-wisdom",
+        "abstraction-return",
+        "eight-engineering-questions",
+        "architecture-fit",
+        "information-bottleneck",
+        "experiment",
+        "task-sufficient-representation",
+        "evidence",
+        "epistemic-independence",
+        "authorization",
+        "governance",
+        "validation",
+        "evolution-acceptance"
       ]
     }
   ],
@@ -11919,6 +12295,51 @@
         "durable-engineering-assets",
         "end-to-end-probability",
         "evolution-governance"
+      ]
+    },
+    "r03-13-engineering-philosophy": {
+      "q1": [
+        "truth-fit-good",
+        "architecture-fit"
+      ],
+      "q2": [
+        "semantic-value-boundary",
+        "information-bottleneck"
+      ],
+      "q3": [
+        "engineering-knowledge",
+        "experiment"
+      ],
+      "q4": [
+        "task-sufficient-representation",
+        "evidence"
+      ],
+      "q5": [
+        "inquiry-action",
+        "epistemic-independence"
+      ],
+      "q6": [
+        "enabling-constraints",
+        "authorization",
+        "governance"
+      ],
+      "q7": [
+        "abstraction-return",
+        "validation"
+      ],
+      "q8": [
+        "general-engineering",
+        "truth-fit-good",
+        "engineering-tensions",
+        "practical-wisdom",
+        "abstraction-return"
+      ],
+      "q9": [
+        "semantic-value-boundary",
+        "inquiry-action",
+        "engineering-knowledge",
+        "eight-engineering-questions",
+        "evolution-acceptance"
       ]
     }
   },

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "chapter": "r03-13-engineering-philosophy",
+  "title": "工程哲学与知行之道",
+  "style": "米白纸底、墨绿、灰绿、朱砂、书卷气；沿用第12章已归档版式",
+  "contentProvenance": "依据课堂重绘关系，非原始截图",
+  "imageStatus": "pending_png",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "工程哲学与知行之道",
+      "subtitle": "由器入理 · 由理明道 · 由道返器",
+      "diagram": "00-cover",
+      "takeaway": "既明其理，复归其事。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/01.svg"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "工程究竟是什么",
+      "subtitle": "价值、世界、知识、行动、资源与约束",
+      "diagram": "02-engineering",
+      "takeaway": "在真实约束中创造价值。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/02.svg"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "真、宜、善",
+      "subtitle": "科学认识 · 工程适切 · 价值正当",
+      "diagram": "03-truth-fit-good",
+      "takeaway": "知其为真，择其所宜，辨其所善。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/03.svg"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "工程的六重张力",
+      "subtitle": "在有限与无限之间作出判断",
+      "diagram": "05-tensions",
+      "takeaway": "简、稳与自由皆有其度。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/04.svg"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "从信息到认识",
+      "subtitle": "世界 · 信息 · 知识 · 智能 · 行动 · 价值",
+      "diagram": "06-information",
+      "takeaway": "信息不自动成为智慧。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/05.svg"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "知行相生",
+      "subtitle": "认识 · 行动 · 证据 · 修正",
+      "diagram": "08-inquiry",
+      "takeaway": "以知导行，以行求知。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/06.svg"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "由深返浅",
+      "subtitle": "具体实践与抽象规律的往复",
+      "diagram": "11-return",
+      "takeaway": "回到具体之事，却已不复旧日之见。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/07.svg"
+    },
+    {
+      "id": "08",
+      "template": "principles",
+      "title": "八问成事",
+      "subtitle": "认识 · 设计 · 行动 · 价值",
+      "diagram": "12-eight-questions",
+      "takeaway": "知行相济，日有所新。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/08.svg"
+    }
+  ]
+}

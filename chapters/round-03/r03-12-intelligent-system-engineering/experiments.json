@@ -1,6 +1,6 @@
 {
   "type": "intelligent-system-engineering",
-  "provenance": "课堂教学假设，非真实测评；保存原交互参数和公式，网页交互待恢复",
+  "provenance": "课堂教学假设，非真实测评；公式、参数及默认状态可复算",
   "chain": {
     "stages": [
       "业务认知",
@@ -42,5 +42,31 @@
       37.5,
       12.5
     ]
+  },
+  "parallel": {
+    "stages": [
+      "收入查询",
+      "成本查询",
+      "费用查询"
+    ],
+    "min": 1,
+    "max": 20,
+    "step": 1,
+    "defaults": [
+      6,
+      8,
+      4
+    ],
+    "overhead": {
+      "min": 0,
+      "max": 15,
+      "step": 1,
+      "default": 1
+    },
+    "serialFormula": "a+b+c",
+    "parallelFormula": "max(a,b,c)+overhead",
+    "defaultSerial": 18,
+    "defaultParallel": 9,
+    "assumptions": "任务独立、资源充分，未计数据库竞争、连接池、限流、重试"
   }
 }
