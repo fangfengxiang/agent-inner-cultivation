@@ -270,7 +270,15 @@
         "task-reconciliation",
         "retry-amplification",
         "error-budget",
-        "runtime-governance-loop"
+        "runtime-governance-loop",
+        "artificial-system-fit",
+        "system-v-model",
+        "four-contracts",
+        "evolution-timescales",
+        "end-to-end-probability",
+        "lifecycle-risk",
+        "incremental-value-delivery",
+        "durable-engineering-assets"
       ]
     }
   ],
@@ -5518,6 +5526,158 @@
         "三重治理闭环",
         "Three Control Loops"
       ]
+    },
+    {
+      "id": "artificial-system-fit",
+      "name": "人工系统适配",
+      "label": "Artificial System Fit",
+      "description": "目标、内部系统与外部环境共同决定设计价值。",
+      "type": "概念",
+      "chapter": "r03-12-intelligent-system-engineering",
+      "sources": [
+        {
+          "chapter": "r03-12-intelligent-system-engineering",
+          "section": "01"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "人工系统适配",
+        "Artificial System Fit"
+      ]
+    },
+    {
+      "id": "system-v-model",
+      "name": "系统工程验证链",
+      "label": "Systems Engineering V-model",
+      "description": "需求分解与自底向上验证、业务确认相互追溯。",
+      "type": "概念",
+      "chapter": "r03-12-intelligent-system-engineering",
+      "sources": [
+        {
+          "chapter": "r03-12-intelligent-system-engineering",
+          "section": "03"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "系统工程验证链",
+        "Systems Engineering V-model"
+      ]
+    },
+    {
+      "id": "four-contracts",
+      "name": "智能系统四契约",
+      "label": "Four System Contracts",
+      "description": "目标、认知、能力与证据契约连接真实任务和运行。",
+      "type": "概念",
+      "chapter": "r03-12-intelligent-system-engineering",
+      "sources": [
+        {
+          "chapter": "r03-12-intelligent-system-engineering",
+          "section": "06"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "智能系统四契约",
+        "Four System Contracts"
+      ]
+    },
+    {
+      "id": "evolution-timescales",
+      "name": "系统演进时间尺度",
+      "label": "Evolution Timescales",
+      "description": "任务、能力、系统三个时间尺度的证据驱动闭环。",
+      "type": "概念",
+      "chapter": "r03-12-intelligent-system-engineering",
+      "sources": [
+        {
+          "chapter": "r03-12-intelligent-system-engineering",
+          "section": "07"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "系统演进时间尺度",
+        "Evolution Timescales"
+      ]
+    },
+    {
+      "id": "end-to-end-probability",
+      "name": "端到端条件概率链",
+      "label": "End-to-End Probability Chain",
+      "description": "必须通过的环节以条件概率链描述联合成功，局部指标不等于整体。",
+      "type": "概念",
+      "chapter": "r03-12-intelligent-system-engineering",
+      "sources": [
+        {
+          "chapter": "r03-12-intelligent-system-engineering",
+          "section": "12"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "端到端条件概率链",
+        "End-to-End Probability Chain"
+      ]
+    },
+    {
+      "id": "lifecycle-risk",
+      "name": "全生命周期风险治理",
+      "label": "Lifecycle Risk Governance",
+      "description": "识别、衡量、处置与治理贯穿设计至演进。",
+      "type": "概念",
+      "chapter": "r03-12-intelligent-system-engineering",
+      "sources": [
+        {
+          "chapter": "r03-12-intelligent-system-engineering",
+          "section": "13"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "全生命周期风险治理",
+        "Lifecycle Risk Governance"
+      ]
+    },
+    {
+      "id": "incremental-value-delivery",
+      "name": "渐进价值交付",
+      "label": "Incremental Value Delivery",
+      "description": "每一阶段形成真实、可运行、可验收的业务闭环。",
+      "type": "概念",
+      "chapter": "r03-12-intelligent-system-engineering",
+      "sources": [
+        {
+          "chapter": "r03-12-intelligent-system-engineering",
+          "section": "14"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "渐进价值交付",
+        "Incremental Value Delivery"
+      ]
+    },
+    {
+      "id": "durable-engineering-assets",
+      "name": "持久工程资产",
+      "label": "Durable Engineering Assets",
+      "description": "业务语义、任务和能力契约、证据等与易变技术解耦。",
+      "type": "概念",
+      "chapter": "r03-12-intelligent-system-engineering",
+      "sources": [
+        {
+          "chapter": "r03-12-intelligent-system-engineering",
+          "section": "15"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "持久工程资产",
+        "Durable Engineering Assets"
+      ]
     }
   ],
   "edges": [
@@ -8280,6 +8440,86 @@
         "chapter": "r03-11-reliability-governance",
         "section": "10"
       }
+    },
+    {
+      "from": "artificial-system-fit",
+      "to": "architecture-fit",
+      "type": "related",
+      "claim": "目标、内部系统与外部环境共同决定设计价值。",
+      "source": {
+        "chapter": "r03-12-intelligent-system-engineering",
+        "section": "01"
+      }
+    },
+    {
+      "from": "system-v-model",
+      "to": "validation",
+      "type": "related",
+      "claim": "需求分解与自底向上验证、业务确认相互追溯。",
+      "source": {
+        "chapter": "r03-12-intelligent-system-engineering",
+        "section": "03"
+      }
+    },
+    {
+      "from": "four-contracts",
+      "to": "task-contract",
+      "type": "related",
+      "claim": "目标、认知、能力与证据契约连接真实任务和运行。",
+      "source": {
+        "chapter": "r03-12-intelligent-system-engineering",
+        "section": "06"
+      }
+    },
+    {
+      "from": "evolution-timescales",
+      "to": "evolution-loop",
+      "type": "related",
+      "claim": "任务、能力、系统三个时间尺度的证据驱动闭环。",
+      "source": {
+        "chapter": "r03-12-intelligent-system-engineering",
+        "section": "07"
+      }
+    },
+    {
+      "from": "end-to-end-probability",
+      "to": "evaluation",
+      "type": "related",
+      "claim": "必须通过的环节以条件概率链描述联合成功，局部指标不等于整体。",
+      "source": {
+        "chapter": "r03-12-intelligent-system-engineering",
+        "section": "12"
+      }
+    },
+    {
+      "from": "lifecycle-risk",
+      "to": "governance",
+      "type": "related",
+      "claim": "识别、衡量、处置与治理贯穿设计至演进。",
+      "source": {
+        "chapter": "r03-12-intelligent-system-engineering",
+        "section": "13"
+      }
+    },
+    {
+      "from": "incremental-value-delivery",
+      "to": "system-engineering",
+      "type": "related",
+      "claim": "每一阶段形成真实、可运行、可验收的业务闭环。",
+      "source": {
+        "chapter": "r03-12-intelligent-system-engineering",
+        "section": "14"
+      }
+    },
+    {
+      "from": "durable-engineering-assets",
+      "to": "information-hiding",
+      "type": "related",
+      "claim": "业务语义、任务和能力契约、证据等与易变技术解耦。",
+      "source": {
+        "chapter": "r03-12-intelligent-system-engineering",
+        "section": "15"
+      }
     }
   ],
   "chapterMaps": [
@@ -9095,6 +9335,32 @@
         "slo",
         "runtime-governance-loop",
         "corrigibility"
+      ]
+    },
+    {
+      "chapter": "r03-12-intelligent-system-engineering",
+      "question": "如何从真实业务问题独立设计、建设、验证并持续演进可靠智能系统？",
+      "nodes": [
+        "system-v-model",
+        "validation",
+        "artificial-system-fit",
+        "architecture-fit",
+        "first-principles",
+        "end-to-end-probability",
+        "evaluation",
+        "causal-identification",
+        "evidence",
+        "business-contract",
+        "durable-engineering-assets",
+        "experiment",
+        "evolution-governance",
+        "shared-runtime-boundary",
+        "four-contracts",
+        "domain-capability",
+        "evolution-timescales",
+        "evolution-acceptance",
+        "lifecycle-risk",
+        "incremental-value-delivery"
       ]
     }
   ],
@@ -11604,6 +11870,55 @@
         "task-reconciliation",
         "retry-amplification",
         "corrigibility"
+      ]
+    },
+    "r03-12-intelligent-system-engineering": {
+      "q1": [
+        "system-v-model",
+        "validation"
+      ],
+      "q2": [
+        "artificial-system-fit",
+        "architecture-fit",
+        "first-principles"
+      ],
+      "q3": [
+        "end-to-end-probability",
+        "evaluation"
+      ],
+      "q4": [
+        "causal-identification",
+        "evidence",
+        "business-contract"
+      ],
+      "q5": [
+        "durable-engineering-assets",
+        "experiment",
+        "evolution-governance"
+      ],
+      "q6": [
+        "shared-runtime-boundary",
+        "four-contracts",
+        "domain-capability"
+      ],
+      "q7": [
+        "evolution-timescales",
+        "evolution-acceptance",
+        "lifecycle-risk"
+      ],
+      "q8": [
+        "artificial-system-fit",
+        "system-v-model",
+        "four-contracts",
+        "lifecycle-risk",
+        "incremental-value-delivery"
+      ],
+      "q9": [
+        "causal-identification",
+        "evolution-timescales",
+        "durable-engineering-assets",
+        "end-to-end-probability",
+        "evolution-governance"
       ]
     }
   },

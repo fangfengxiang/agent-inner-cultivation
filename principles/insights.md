@@ -495,3 +495,12 @@
 - 解读：以系统不变量、独立防御及可纠正性保障自主行动。
 - 关联章节：[可靠智能与工程治理](../chapters/round-03/r03-11-reliability-governance/lesson.md)
 - 课程归档：[章节精要](../chapters/round-03/r03-11-reliability-governance/knowledge-cards/post.md)
+
+## 因事成法，以实证道
+
+> 识万器而不为器所囿，通万法而不为法所拘。因事成法，以实证道，知行无尽，精进无穷。
+
+- 出处：会通篇第12章 · 课程原创结语
+- 解读：从真实目标设计，凭独立证据验证，通过受控演进形成长期价值。
+- 关联章节：[智能系统工程总论](../chapters/round-03/r03-12-intelligent-system-engineering/lesson.md)
+- 课程归档：[章节精要](../chapters/round-03/r03-12-intelligent-system-engineering/knowledge-cards/post.md)

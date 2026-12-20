@@ -63,7 +63,7 @@
 
 - 分类：目标控制
 - 原则：先确定目标与验收条件，允许依据证据改变路径，不擅自变更目标或授权。
-- 实践：Coding Agent 发现真正问题在其他文件时调整计划，超出授权范围重新确认。
+- 实践：Coding Agent 发现真正问题在其他文件时调整计划，超出授权范围重新确认。 将目标、认知、能力、证据形成可追溯契约，以验证和业务确认分别检验；见[智能系统工程总论](../chapters/round-03/r03-12-intelligent-system-engineering/lesson.md)。
 - 关联章节：[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)、[Agent 评估工程](../chapters/round-01/10-evaluation-engineering/lesson.md)、[Agent 系统工程](../chapters/round-01/14-agent-system-engineering/lesson.md)
 
 ## 依赖为序

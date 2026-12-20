@@ -1,0 +1,46 @@
+{
+  "type": "intelligent-system-engineering",
+  "provenance": "课堂教学假设，非真实测评；保存原交互参数和公式，网页交互待恢复",
+  "chain": {
+    "stages": [
+      "业务认知",
+      "任务规划",
+      "取数执行",
+      "分析推理",
+      "结果验证"
+    ],
+    "min": 50,
+    "max": 100,
+    "step": 1,
+    "defaults": [
+      95,
+      90,
+      85,
+      95,
+      98
+    ],
+    "formula": "100*product(p_i/100)",
+    "defaultPercent": 67.660425,
+    "perfectStageGainFormula": "P*100/p_i-P（P 与 p_i 使用百分数）"
+  },
+  "finance": {
+    "unit": "万元",
+    "baseline": {
+      "revenue": 1000,
+      "cost": 600,
+      "expense": 250,
+      "profit": 150
+    },
+    "current": {
+      "revenue": 960,
+      "cost": 630,
+      "expense": 260,
+      "profit": 70
+    },
+    "contribution": [
+      50,
+      37.5,
+      12.5
+    ]
+  }
+}

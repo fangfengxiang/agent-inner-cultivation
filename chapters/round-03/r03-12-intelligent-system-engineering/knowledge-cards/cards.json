@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "chapter": "r03-12-intelligent-system-engineering",
+  "title": "智能系统工程总论",
+  "style": "继承研习篇09课堂视觉与会通篇竖版",
+  "contentProvenance": "根据实际课堂独立策划",
+  "imageStatus": "SVG设计稿，PNG等待既有归档工作流，人工验收未进行",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "智能系统工程总论",
+      "subtitle": "由知而行 · 由行而证 · 由证而进",
+      "diagram": "00-cover",
+      "takeaway": "万法归于事，万事验于实。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/01.svg"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "知其所为",
+      "subtitle": "由业务愿景到任务验收",
+      "diagram": "03-vmodel",
+      "takeaway": "验证与业务确认，缺一不可。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/02.svg"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "因事成法",
+      "subtitle": "由目标推导必要能力",
+      "diagram": "04-goal",
+      "takeaway": "目标稳定，路径动态。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/03.svg"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "智工相济",
+      "subtitle": "认知、行动、运行与证据",
+      "diagram": "06-architecture",
+      "takeaway": "职责必要，不等于组件必要。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/04.svg"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "三重时间尺度",
+      "subtitle": "成事 · 成能 · 成势",
+      "diagram": "07-timescales",
+      "takeaway": "经验以证据成为能力。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/05.svg"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "数有其据",
+      "subtitle": "会计分解与因果识别",
+      "diagram": "09-waterfall",
+      "takeaway": "恒等式不能单独证明因果。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/06.svg"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "循证精进",
+      "subtitle": "价值闭环与渐进演进",
+      "diagram": "14-delivery",
+      "takeaway": "每一步独立成事。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/07.svg"
+    },
+    {
+      "id": "08",
+      "template": "principles",
+      "title": "智能系统十二心法",
+      "subtitle": "识器 · 明理 · 得道",
+      "diagram": "16-principles",
+      "takeaway": "因事成法，以实证道。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/08.svg"
+    }
+  ]
+}
