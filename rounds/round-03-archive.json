@@ -1,7 +1,7 @@
 {
   "round": 3,
-  "chapters": 9,
-  "cards": 72,
+  "chapters": 10,
+  "cards": 80,
   "visualReview": "not_verified",
   "entries": [
     {
@@ -640,6 +640,77 @@
           "height": 1408,
           "sha256": "97aee99edb88fe9332ee8ac734d307173c48013b15576ef3781bb34b1ab08094",
           "sourceSha256": "934c0ffe11374f79aab4a2bb66ae37326316707151a6e41a2a4dd340f5e5fdf1"
+        }
+      ]
+    },
+    {
+      "id": "r03-10-ai-native-architecture-design",
+      "title": "智能原生架构与设计哲学",
+      "path": "chapters/round-03/r03-10-ai-native-architecture-design",
+      "cards": [
+        {
+          "id": "01",
+          "file": "cards/archived-01-76157417c8de.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "f7c5dca6df14601682dca95110f195de9b8c71630dca305b9e99a5c4f282824f",
+          "sourceSha256": "76157417c8dec240ec2ba96bd9516ad98f06c25355e9bd86ba551edcf263e083"
+        },
+        {
+          "id": "02",
+          "file": "cards/archived-02-6d8fd7dbfe54.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "84af07adccdb22247bfdbd87379797ef3248eac643ad9e3834b4f9960efbf7df",
+          "sourceSha256": "6d8fd7dbfe54dfe3e0f9344e5e8f07933671c9daa33400e94d96566e348796bd"
+        },
+        {
+          "id": "03",
+          "file": "cards/archived-03-2b70ff49cf94.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "5beb1abcd13570110aeb29eb9890be28993c2ed0b8cfe452f449ad2a239c0e9e",
+          "sourceSha256": "2b70ff49cf945dc6f6e6cf185919290de1889421163c3ad43fa502c9f977f994"
+        },
+        {
+          "id": "04",
+          "file": "cards/archived-04-d3324228775e.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "e35518f4c29cfd431e6bea25aa7b8568f5d06fe78579fc3435b5bc0379a639c0",
+          "sourceSha256": "d3324228775e926bf7bdcc8114503d93770fadf01257e269722234f583c18ab2"
+        },
+        {
+          "id": "05",
+          "file": "cards/archived-05-94ec4d67e429.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "4c7200c3c2ef503eb1169e95dcd5251b292aa0c70c761a6fb2cfefa29b29e9c5",
+          "sourceSha256": "94ec4d67e429b922b85941a284ec3d6d9b2fdfe3851baafd77e837e858709e9b"
+        },
+        {
+          "id": "06",
+          "file": "cards/archived-06-7ef6a87d32eb.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "700757d05ce6ca4c86fd5f5ff583a90abdb77905bf0de5d29fa6ccc21c43c14b",
+          "sourceSha256": "7ef6a87d32eb65290f9af3f2880173ea52d6c3d4a41681b305324e2f096721a0"
+        },
+        {
+          "id": "07",
+          "file": "cards/archived-07-a699da52ff30.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "93e32ff4cfdd29a19be66cff3da7589eea801da8ec54827bbb5d7cede10e1b91",
+          "sourceSha256": "a699da52ff30d467142a7f20bf3c4cd9dd75874febcf5c81874b88a8d7ac962f"
+        },
+        {
+          "id": "08",
+          "file": "cards/archived-08-532a269b9415.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "3f93fc04df18a0cb5f4a3bcb73c8f78d8c63996557a8280613bfb013575d7e51",
+          "sourceSha256": "532a269b94156c79f7d37895fb8ec0fac6d91f2d979a9e3545c222fad8aa9100"
         }
       ]
     }
