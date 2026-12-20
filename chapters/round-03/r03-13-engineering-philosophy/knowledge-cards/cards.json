@@ -3,8 +3,8 @@
   "chapter": "r03-13-engineering-philosophy",
   "title": "工程哲学与知行之道",
   "style": "米白纸底、墨绿、灰绿、朱砂、书卷气；沿用第12章已归档版式",
-  "contentProvenance": "依据完整终章重新独立设计图解与竖版卡片；保留米白、墨绿、朱砂、淡青竹叶和山水点缀，非历史原件复刻。",
-  "imageStatus": "pending_png_rebuild",
+  "contentProvenance": "依据已归档独立 SVG 卡片源原样栅格化；非历史原图恢复，未完成逐张人工视觉验收。",
+  "imageStatus": "png_archived",
   "cards": [
     {
       "id": "01",
@@ -14,8 +14,17 @@
       "diagram": "00-cover",
       "takeaway": "既明其理，复归其事。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/01.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/01.svg",
+      "pngEdition": {
+        "file": "cards/archived-01-4660664c4cbb.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "f7033f4dc626976741709635ec77578d8722d7716370f33639d0e2f45a364bb3",
+        "sourceSha256": "4660664c4cbb251bb7d57ace27733c32944848238c631c5e1ffa69d81af71d99",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "02",
@@ -25,8 +34,17 @@
       "diagram": "02-engineering",
       "takeaway": "在真实约束中创造价值。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/02.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/02.svg",
+      "pngEdition": {
+        "file": "cards/archived-02-67ec490a3d62.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "f4b54dfc053d30398c7d516f2b5d66d1dd44143fdcff865fcf36d52c011a8f8d",
+        "sourceSha256": "67ec490a3d62449e7562e04f2b35458987b5451073ea3e7f5d9944b400b09b07",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "03",
@@ -36,8 +54,17 @@
       "diagram": "03-truth-fit-good",
       "takeaway": "知其为真，择其所宜，辨其所善。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/03.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/03.svg",
+      "pngEdition": {
+        "file": "cards/archived-03-6352f08e9fab.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "4014ae2029fbb1cbdcb8addbe3e06fd3d7c91b19ae052a24ac933bf5d348f5eb",
+        "sourceSha256": "6352f08e9fab3238d78df36a48c5d3085342c50035c087c2a1412aacc59475ba",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "04",
@@ -47,8 +74,17 @@
       "diagram": "05-tensions",
       "takeaway": "简、稳与自由皆有其度。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/04.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/04.svg",
+      "pngEdition": {
+        "file": "cards/archived-04-ec0fc49d0b3d.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "7ccc5f41d4618c6f4b1afecc157183e66c21727e87fd1b251af36e6bb65143b1",
+        "sourceSha256": "ec0fc49d0b3dcfdefb718130f03ac87d5c07bc88eafd591b09ec927f07df4494",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "05",
@@ -58,8 +94,17 @@
       "diagram": "06-information",
       "takeaway": "信息不自动成为智慧。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/05.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/05.svg",
+      "pngEdition": {
+        "file": "cards/archived-05-af635e461377.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "de8e5925d31e3539b8f724f924645cd6c2c22b390801ae7d928046b3bf76f3ed",
+        "sourceSha256": "af635e461377cb3bfd098459b89ab8d3be0418bae0079fe3843e5a1fd8d333f4",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "06",
@@ -69,8 +114,17 @@
       "diagram": "08-inquiry",
       "takeaway": "以知导行，以行求知。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/06.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/06.svg",
+      "pngEdition": {
+        "file": "cards/archived-06-593d35f85732.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "bf928b738c8b4b0718503e769a9a49f293b8cea5c89d375c95c8e2cbd110f027",
+        "sourceSha256": "593d35f857324b1546f8e0bd0692be223f19c594f885b12a21e796c81aa7934e",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "07",
@@ -80,8 +134,17 @@
       "diagram": "11-return",
       "takeaway": "回到具体之事，却已不复旧日之见。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/07.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/07.svg",
+      "pngEdition": {
+        "file": "cards/archived-07-2f9ad1b7f414.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "3e66c2afb9eb28e6e61abf41071a84c67c31f03455df6d2160f30e0051f09c74",
+        "sourceSha256": "2f9ad1b7f4144d74661347344eece969736a5318fd1fe24d9821a181b38b45ee",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "08",
@@ -91,8 +154,17 @@
       "diagram": "12-eight-questions",
       "takeaway": "知行相济，日有所新。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/08.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/08.svg",
+      "pngEdition": {
+        "file": "cards/archived-08-f76c78c79b5b.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "a42f2f6db24891c143af19b1df11a6532b69cf5ff8b5980e187d910ded1567f3",
+        "sourceSha256": "f76c78c79b5b5912c2862b83ab456775c7ac78decc62f1e403a612ac01eae2ca",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     }
   ]
 }

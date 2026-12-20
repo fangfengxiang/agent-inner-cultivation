@@ -863,67 +863,67 @@
       "cards": [
         {
           "id": "01",
-          "file": "cards/archived-01-a4aae2b8a713.png",
+          "file": "cards/archived-01-4660664c4cbb.png",
           "width": 1056,
           "height": 1408,
-          "sha256": "860af82d88c70598d0bb3eb33e85b21b3f28ba762daab4b6e2a239451a0c7d36",
-          "sourceSha256": "a4aae2b8a7132984d0857aa86ef8a3d3fd9410022f090c50ea5602189b355cb9"
+          "sha256": "f7033f4dc626976741709635ec77578d8722d7716370f33639d0e2f45a364bb3",
+          "sourceSha256": "4660664c4cbb251bb7d57ace27733c32944848238c631c5e1ffa69d81af71d99"
         },
         {
           "id": "02",
-          "file": "cards/archived-02-8a5645441e37.png",
+          "file": "cards/archived-02-67ec490a3d62.png",
           "width": 1056,
           "height": 1408,
-          "sha256": "6187ff9fb6fa48ddc94ca913446c7acd9827ef2133f35ec6e82ff27fb30cc2dc",
-          "sourceSha256": "8a5645441e37004e065efbfe2735adf64c65363b229cdceb1396d0b6a2e42371"
+          "sha256": "f4b54dfc053d30398c7d516f2b5d66d1dd44143fdcff865fcf36d52c011a8f8d",
+          "sourceSha256": "67ec490a3d62449e7562e04f2b35458987b5451073ea3e7f5d9944b400b09b07"
         },
         {
           "id": "03",
-          "file": "cards/archived-03-b557e5119159.png",
+          "file": "cards/archived-03-6352f08e9fab.png",
           "width": 1056,
           "height": 1408,
-          "sha256": "ba68e163ccb8353d304f8e928269d1bef4a8c7c40ec497dad3f286cc554568db",
-          "sourceSha256": "b557e511915976a05a57e99e5126d6eda0ec4ba6360b8fc6e226ebd647abcab8"
+          "sha256": "4014ae2029fbb1cbdcb8addbe3e06fd3d7c91b19ae052a24ac933bf5d348f5eb",
+          "sourceSha256": "6352f08e9fab3238d78df36a48c5d3085342c50035c087c2a1412aacc59475ba"
         },
         {
           "id": "04",
-          "file": "cards/archived-04-0e08547302db.png",
+          "file": "cards/archived-04-ec0fc49d0b3d.png",
           "width": 1056,
           "height": 1408,
-          "sha256": "558217bef116bde4c4385c0db49b97fc2b1e7501f0a4730a54db2c495039b4dd",
-          "sourceSha256": "0e08547302dbba0e6919460cc195379054309f19fe6c219166649b8ec3fa4e72"
+          "sha256": "7ccc5f41d4618c6f4b1afecc157183e66c21727e87fd1b251af36e6bb65143b1",
+          "sourceSha256": "ec0fc49d0b3dcfdefb718130f03ac87d5c07bc88eafd591b09ec927f07df4494"
         },
         {
           "id": "05",
-          "file": "cards/archived-05-5abd774553ad.png",
+          "file": "cards/archived-05-af635e461377.png",
           "width": 1056,
           "height": 1408,
-          "sha256": "2754f783c1aa59b2b0510e70fd79357cad553192b52620346a0a9d7a3e47575b",
-          "sourceSha256": "5abd774553ad7c9cde1cf694631700fc0bb27d461c55fb364098841d3d6f5f91"
+          "sha256": "de8e5925d31e3539b8f724f924645cd6c2c22b390801ae7d928046b3bf76f3ed",
+          "sourceSha256": "af635e461377cb3bfd098459b89ab8d3be0418bae0079fe3843e5a1fd8d333f4"
         },
         {
           "id": "06",
-          "file": "cards/archived-06-9c00793eab77.png",
+          "file": "cards/archived-06-593d35f85732.png",
           "width": 1056,
           "height": 1408,
-          "sha256": "0aa7f93a97b1e3ab64f240eadbcce271f4b5be43790f1be8605e5265430b4a10",
-          "sourceSha256": "9c00793eab770bdd40da508e860111b60dc7af2eb48e68b8f95ee4ecb887ff9b"
+          "sha256": "bf928b738c8b4b0718503e769a9a49f293b8cea5c89d375c95c8e2cbd110f027",
+          "sourceSha256": "593d35f857324b1546f8e0bd0692be223f19c594f885b12a21e796c81aa7934e"
         },
         {
           "id": "07",
-          "file": "cards/archived-07-53c5dce3e4d0.png",
+          "file": "cards/archived-07-2f9ad1b7f414.png",
           "width": 1056,
           "height": 1408,
-          "sha256": "374936fa24156f94479e93bb2dbc666f4f30e43a1ffefbd9505d2bf4b666e1ee",
-          "sourceSha256": "53c5dce3e4d03ea576c6bd90988c6915b1b5057ba53f8273f151dbdd7274025b"
+          "sha256": "3e66c2afb9eb28e6e61abf41071a84c67c31f03455df6d2160f30e0051f09c74",
+          "sourceSha256": "2f9ad1b7f4144d74661347344eece969736a5318fd1fe24d9821a181b38b45ee"
         },
         {
           "id": "08",
-          "file": "cards/archived-08-e339bb823add.png",
+          "file": "cards/archived-08-f76c78c79b5b.png",
           "width": 1056,
           "height": 1408,
-          "sha256": "d0c32f1279de678924a5324b994b0fb56ddc689103d7019f1a424924f1cafc09",
-          "sourceSha256": "e339bb823addc889630b3bb2e5f01e3b4bfee3cea664753004d3b333a61c3f53"
+          "sha256": "a42f2f6db24891c143af19b1df11a6532b69cf5ff8b5980e187d910ded1567f3",
+          "sourceSha256": "f76c78c79b5b5912c2862b83ab456775c7ac78decc62f1e403a612ac01eae2ca"
         }
       ]
     }
