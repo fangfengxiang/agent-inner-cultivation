@@ -61,4 +61,18 @@ const report={round:3,chapters:entries.length,cards:verified,visualReview:'not_v
 const reportPath='rounds/round-03-archive.json';
 if(apply)writeFileSync(reportPath,JSON.stringify(report,null,2)+'\n');
 else {assert.ok(existsSync(reportPath),'missing archive inventory');assert.deepEqual(json(reportPath),report,'archive inventory differs; regenerate explicitly with --apply')}
+if(apply){
+ const lock=json('rounds/round-03-finales-integrity.json');
+ for(const chapter of lock.chapters){
+  const text=readFileSync(chapter.path,'utf8');
+  const refs=[...new Set([...text.matchAll(/!\[[^\]]*\]\((diagrams\/[^)]+\.svg)\)/g)].map(m=>m[1]))];
+  for(const ref of refs){
+   const file=safe(dirname(chapter.path),ref);
+   const render=spawnSync('rsvg-convert',['-w','340',file],{maxBuffer:8*1024*1024});
+   assert.equal(render.status,0,'Classroom SVG raster validation: '+file+' '+String(render.stderr||''));
+   assert.equal(render.stdout.subarray(0,8).toString('hex'),'89504e470d0a1a0a','Invalid classroom diagram output: '+file);
+  }
+  console.log('Classroom SVG render verified: '+chapter.path+' '+refs.length+' diagrams');
+ }
+}
 console.log('Synthesis archive: '+chapters.length+' chapters; '+verified+' verified source PNGs; '+created+' newly archived.');
