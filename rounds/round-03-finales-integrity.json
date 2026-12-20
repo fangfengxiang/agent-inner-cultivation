@@ -2,7 +2,6 @@
   "schema": 1,
   "description": "正式终章完整正文归档锁；内容源为 lesson.md，不允许以章节精要或复述替代。变更须明确核对并刷新锁。",
   "baselineCommit": "20bf24fa5fac5cef2a3d3f6ead232d75ebbaa483",
-  "approvedRevisionCommit": "240f21166f300b738af154c05cc3e3562b843c86",
   "verification": "基线正文段块按原顺序全部保留；锁定增强后完整正文 Git blob SHA-1；学习题库及答前基线未改。",
   "chapters": [
     {
@@ -21,5 +20,6 @@
       "gitBlobSha1": "942fbf59ec08f9731bd71e447ee647040e215e4b",
       "diagrams": 21
     }
-  ]
+  ],
+  "lockedRevisionCommit": "240f21166f300b738af154c05cc3e3562b843c86"
 }
