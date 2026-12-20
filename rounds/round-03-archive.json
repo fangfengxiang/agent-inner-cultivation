@@ -1,7 +1,7 @@
 {
   "round": 3,
-  "chapters": 12,
-  "cards": 96,
+  "chapters": 13,
+  "cards": 104,
   "visualReview": "not_verified",
   "entries": [
     {
@@ -792,11 +792,11 @@
       "cards": [
         {
           "id": "01",
-          "file": "cards/archived-01-e194a8600e95.png",
+          "file": "cards/archived-01-e0f04d5e8624.png",
           "width": 1056,
           "height": 1408,
-          "sha256": "4911de719cd6eb5ca4e8b7be703227f718102a500ac8408fe16d261dae78c664",
-          "sourceSha256": "e194a8600e95f87bf9ba23f10b73a78e5c0612997907356c265b247f9729c48c"
+          "sha256": "a1be1b97f542b35bc547e93f1470c9d941be06cf841e38a640119014136a9107",
+          "sourceSha256": "e0f04d5e862489e1a39e19981a06afda6ed854193ae735b799da0e251fc01ce5"
         },
         {
           "id": "02",
@@ -848,11 +848,82 @@
         },
         {
           "id": "08",
-          "file": "cards/archived-08-897175a64148.png",
+          "file": "cards/archived-08-5c378c463964.png",
           "width": 1056,
           "height": 1408,
-          "sha256": "f5096370a0fcc22a3b5ac9941d898a82032b2548ec7a27dac2cf8b34a4aae718",
-          "sourceSha256": "897175a64148da6a554a270ea7e20cec11eb0f9210ef691bcc2a408bb049466f"
+          "sha256": "70e535142c71bd9889cceedc05e1892941d0f159bfb1b56de8c76e1526867f0f",
+          "sourceSha256": "5c378c463964de5d259b5d04fa5e44210c63e11e88b0d56f4d477874d3918f1b"
+        }
+      ]
+    },
+    {
+      "id": "r03-13-engineering-philosophy",
+      "title": "工程哲学与知行之道",
+      "path": "chapters/round-03/r03-13-engineering-philosophy",
+      "cards": [
+        {
+          "id": "01",
+          "file": "cards/archived-01-a4aae2b8a713.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "860af82d88c70598d0bb3eb33e85b21b3f28ba762daab4b6e2a239451a0c7d36",
+          "sourceSha256": "a4aae2b8a7132984d0857aa86ef8a3d3fd9410022f090c50ea5602189b355cb9"
+        },
+        {
+          "id": "02",
+          "file": "cards/archived-02-8a5645441e37.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "6187ff9fb6fa48ddc94ca913446c7acd9827ef2133f35ec6e82ff27fb30cc2dc",
+          "sourceSha256": "8a5645441e37004e065efbfe2735adf64c65363b229cdceb1396d0b6a2e42371"
+        },
+        {
+          "id": "03",
+          "file": "cards/archived-03-b557e5119159.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "ba68e163ccb8353d304f8e928269d1bef4a8c7c40ec497dad3f286cc554568db",
+          "sourceSha256": "b557e511915976a05a57e99e5126d6eda0ec4ba6360b8fc6e226ebd647abcab8"
+        },
+        {
+          "id": "04",
+          "file": "cards/archived-04-0e08547302db.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "558217bef116bde4c4385c0db49b97fc2b1e7501f0a4730a54db2c495039b4dd",
+          "sourceSha256": "0e08547302dbba0e6919460cc195379054309f19fe6c219166649b8ec3fa4e72"
+        },
+        {
+          "id": "05",
+          "file": "cards/archived-05-5abd774553ad.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "2754f783c1aa59b2b0510e70fd79357cad553192b52620346a0a9d7a3e47575b",
+          "sourceSha256": "5abd774553ad7c9cde1cf694631700fc0bb27d461c55fb364098841d3d6f5f91"
+        },
+        {
+          "id": "06",
+          "file": "cards/archived-06-9c00793eab77.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "0aa7f93a97b1e3ab64f240eadbcce271f4b5be43790f1be8605e5265430b4a10",
+          "sourceSha256": "9c00793eab770bdd40da508e860111b60dc7af2eb48e68b8f95ee4ecb887ff9b"
+        },
+        {
+          "id": "07",
+          "file": "cards/archived-07-53c5dce3e4d0.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "374936fa24156f94479e93bb2dbc666f4f30e43a1ffefbd9505d2bf4b666e1ee",
+          "sourceSha256": "53c5dce3e4d03ea576c6bd90988c6915b1b5057ba53f8273f151dbdd7274025b"
+        },
+        {
+          "id": "08",
+          "file": "cards/archived-08-e339bb823add.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "d0c32f1279de678924a5324b994b0fb56ddc689103d7019f1a424924f1cafc09",
+          "sourceSha256": "e339bb823addc889630b3bb2e5f01e3b4bfee3cea664753004d3b333a61c3f53"
         }
       ]
     }

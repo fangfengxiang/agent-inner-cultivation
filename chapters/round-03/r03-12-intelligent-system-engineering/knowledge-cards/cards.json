@@ -4,7 +4,7 @@
   "title": "智能系统工程总论",
   "style": "继承研习篇09课堂视觉与会通篇竖版",
   "contentProvenance": "依据已归档独立 SVG 卡片源原样栅格化；非历史原图恢复，未完成逐张人工视觉验收。",
-  "imageStatus": "pending_png_rebuild",
+  "imageStatus": "png_archived",
   "cards": [
     {
       "id": "01",
@@ -14,8 +14,17 @@
       "diagram": "00-cover",
       "takeaway": "万法归于事，万事验于实。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/01.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/01.svg",
+      "pngEdition": {
+        "file": "cards/archived-01-e0f04d5e8624.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "a1be1b97f542b35bc547e93f1470c9d941be06cf841e38a640119014136a9107",
+        "sourceSha256": "e0f04d5e862489e1a39e19981a06afda6ed854193ae735b799da0e251fc01ce5",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "02",
@@ -145,8 +154,17 @@
       "diagram": "16-principles",
       "takeaway": "因事成法，以实证道。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/08.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/08.svg",
+      "pngEdition": {
+        "file": "cards/archived-08-5c378c463964.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "70e535142c71bd9889cceedc05e1892941d0f159bfb1b56de8c76e1526867f0f",
+        "sourceSha256": "5c378c463964de5d259b5d04fa5e44210c63e11e88b0d56f4d477874d3918f1b",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     }
   ]
 }
