@@ -3,8 +3,8 @@
   "chapter": "r03-11-reliability-governance",
   "title": "可靠智能与工程治理",
   "style": "继承研习篇09课堂视觉与会通篇竖版",
-  "contentProvenance": "课堂原理重新策划",
-  "imageStatus": "SVG设计稿，PNG未完成，人工验收未通过/未进行",
+  "contentProvenance": "依据已归档独立 SVG 卡片源原样栅格化；非历史原图恢复，未完成逐张人工视觉验收。",
+  "imageStatus": "png_archived",
   "cards": [
     {
       "id": "01",
@@ -14,8 +14,17 @@
       "diagram": "00-cover",
       "takeaway": "智可应变，行不可失其度。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/01.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/01.svg",
+      "pngEdition": {
+        "file": "cards/archived-01-1c84d15ff78b.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "f85cea90d8ba3c7946aeb897a5ecbaf182c2930479bf6931dee6db9d23e5b8a7",
+        "sourceSha256": "1c84d15ff78b8d30e2578f7d62277be7544e9036416f8c915402c8aaf3359b13",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "02",
@@ -25,8 +34,17 @@
       "diagram": "02-stamp",
       "takeaway": "安全是系统交互的属性。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/02.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/02.svg",
+      "pngEdition": {
+        "file": "cards/archived-02-e37e8803928f.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "dc0dc03c2e0f8c267be7c4050aa1a5f6f5da6dd8cb4803c3cf59cdf5994c2efb",
+        "sourceSha256": "e37e8803928fe78da7d6feb1a59b35d8f196ba1026dfa613942cfab6a412a5b5",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "03",
@@ -36,8 +54,17 @@
       "diagram": "03-invariant",
       "takeaway": "路径可以变化，原则不能失守。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/03.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/03.svg",
+      "pngEdition": {
+        "file": "cards/archived-03-633e52994608.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "1e9bcc849b57fab4dbb955743415d57f103f09b597ad29f24102808604f652ba",
+        "sourceSha256": "633e52994608d98303947c81b3e8e5e90a5d7a9d740195b650d4ede61699f66b",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "04",
@@ -47,8 +74,17 @@
       "diagram": "05-authority",
       "takeaway": "数据不能自行赋予权力。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/04.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/04.svg",
+      "pngEdition": {
+        "file": "cards/archived-04-586f70e28838.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "d367628612cb6f9da482c683e7c0294c4ef6e1b9e342e11b637a71933f6dc967",
+        "sourceSha256": "586f70e288389540875fba4a58c8c25d9a2498f72fcca1b607937839f75f034d",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "05",
@@ -58,8 +94,17 @@
       "diagram": "06-common",
       "takeaway": "防御贵在互补，不在数量。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/05.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/05.svg",
+      "pngEdition": {
+        "file": "cards/archived-05-cc3672e67896.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "25c1b4821b1f6454fec4a94876034b55270557d34120214ef3d5550cd3491e16",
+        "sourceSha256": "cc3672e678961b8b7b55e04c63df035b2b550960a3d33779ddba41e21cac778f",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "06",
@@ -69,8 +114,17 @@
       "diagram": "07-recovery",
       "takeaway": "恢复真实任务，不重复行动。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/06.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/06.svg",
+      "pngEdition": {
+        "file": "cards/archived-06-6483cfaed29b.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "5fbcdd81bd141a803d36e4e97ae1fa3b92448ff5ad47d25e9ad91f8776e0541c",
+        "sourceSha256": "6483cfaed29b3fe485f72d9950fd00b5a6a13b4cbcb7f5ff7eb46333e8aebedb",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "07",
@@ -80,8 +134,17 @@
       "diagram": "10-loops",
       "takeaway": "内环成事，中环守序，外环治权。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/07.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/07.svg",
+      "pngEdition": {
+        "file": "cards/archived-07-6b563f13faab.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "d3cd45ab5cf55232584975bdcc4902ebd1c801fba753abd2a5ddc8e5dc75504a",
+        "sourceSha256": "6b563f13faab9404f70b2c21e46d6711f6b1e5925c52f3bfe2fced4eca2e8e02",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "08",
@@ -91,8 +154,17 @@
       "diagram": "11-corrigibility",
       "takeaway": "变不失道，过有所止。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/08.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/08.svg",
+      "pngEdition": {
+        "file": "cards/archived-08-d7e894043eca.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "7fc00f98be7e381c5c5ff43921f1052134b32dc473b7d904ef5a0693579b0195",
+        "sourceSha256": "d7e894043eca3a98eeb4b867b7c3ac0694de4f4abec1eefdf69dc8075c7cb11e",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     }
   ]
 }
