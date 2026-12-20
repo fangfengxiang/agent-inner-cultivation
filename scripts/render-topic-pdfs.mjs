@@ -12,7 +12,7 @@ let browser;
 try{
  browser=await chromium.launch({headless:true});
  const page=await browser.newPage();
- for(const [kind,items] of [['inquiry',data.inquiries||[]],['practice',data.practices||[]],['chapter',data.chapters.filter(c=>c.lesson?.trim())]])for(const item of items){
+ for(const [kind,items] of [['engineering-studies/data-runtime',data.dataRuntimeStudies||[]],['inquiry',data.inquiries||[]],['practice',data.practices||[]],['chapter',data.chapters.filter(c=>c.lesson?.trim())]])for(const item of items){
   await page.goto('http://127.0.0.1:'+server.address().port+'/#'+kind+'/'+item.id);
   await page.waitForFunction(title=>document.querySelector('#app .hero h1')?.textContent?.includes(title)&&!!document.querySelector('#app .panel .md'),item.title);
   const download=page.locator('a[download]').filter({hasText:'下载为 PDF'});assert.equal(await download.count(),1,'missing PDF button '+item.id);assert.equal(await download.getAttribute('download'),item.title+'.pdf');await page.evaluate(()=>window.prepareTopicPdf());

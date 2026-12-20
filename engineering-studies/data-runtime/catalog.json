@@ -1,0 +1,14 @@
+[
+  {
+    "id": "01",
+    "title": "器之道：从数据库接口到 Agent 原生工具",
+    "path": "engineering-studies/data-runtime/01",
+    "lessonDiagrams": [
+      "diagrams/01-responsibility.svg",
+      "diagrams/02-call-chain.svg",
+      "diagrams/03-compiler.svg",
+      "diagrams/04-result.svg",
+      "diagrams/05-runtime.svg"
+    ]
+  }
+]

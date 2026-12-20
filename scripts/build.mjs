@@ -116,7 +116,8 @@ const principles=loadPrinciples(chapters),inquiries=loadInquiries(chapters),prac
 validateGraph(graph,chapters,inquiries);
 writeFileSync(join(dist,'inquiries.json'),JSON.stringify(inquiries,null,2));
 writeFileSync(join(dist,'principles.json'),JSON.stringify(principles,null,2));
-writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters,principles,inquiries,practices,roundDocuments,readingLibrary,extendedReading,courseDesign,courseDesignDiagrams}));writeFileSync(join(dist,'.nojekyll'),'');console.log('Validated '+chapters.length+' chapters, '+chapters.reduce((n,c)=>n+c.cards.cards.length,0)+' card contracts; built dist/');
+const dataRuntimeStudies=JSON.parse(read('engineering-studies/data-runtime/catalog.json')).map(m=>({...m,body:read(m.path+'/lesson.md')}));
+writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters,principles,inquiries,practices,roundDocuments,readingLibrary,extendedReading,courseDesign,courseDesignDiagrams,dataRuntimeStudies}));writeFileSync(join(dist,'.nojekyll'),'');console.log('Validated '+chapters.length+' chapters, '+chapters.reduce((n,c)=>n+c.cards.cards.length,0)+' card contracts; built dist/');
 
  // AI-readable publication: explicit allowlist; no local user state or secrets.
  const publish=p=>{const target=join(dist,p);mkdirSync(resolve(target,'..'),{recursive:true});copyFileSync(p,target)};
@@ -124,6 +125,7 @@ writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters,princip
  for(const name of ['README.md','01-harness-cover.svg','02-layered-architecture.svg','03-two-perspectives.svg','04-controlled-autonomy.svg','05-async-timeline.svg'])publish('design-system/classroom-visual/'+name);
  publish('resources/reading-library.md');publish('resources/extended-reading.md');
  for(const p of ["engineering-studies/methodology.md","engineering-studies/openworker/course-design.md","engineering-studies/openworker/sources.md","engineering-studies/openworker/transcript-research.md"])publish(p);
+ publish('engineering-studies/data-runtime/README.md');publish('engineering-studies/data-runtime/catalog.json');for(const m of dataRuntimeStudies){publish(m.path+'/lesson.md');publish(m.path+'/quiz.json');for(const d of m.lessonDiagrams)publish(m.path+'/'+d)}
  publish('resources/course-design.md');for(const d of courseDesignDiagrams)publish('resources/'+d);
  for(const doc of Object.values(roundDocuments))publish(doc.path);
  publish('inquiries/README.md');
