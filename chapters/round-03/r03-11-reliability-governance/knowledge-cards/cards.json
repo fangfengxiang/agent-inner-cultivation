@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "chapter": "r03-11-reliability-governance",
+  "title": "可靠智能与工程治理",
+  "style": "继承研习篇09课堂视觉与会通篇竖版",
+  "contentProvenance": "课堂原理重新策划",
+  "imageStatus": "SVG设计稿，PNG未完成，人工验收未通过/未进行",
+  "cards": [
+    {
+      "id": "01",
+      "template": "cover",
+      "title": "可靠智能与工程治理",
+      "subtitle": "容智能之变，守系统之常",
+      "diagram": "00-cover",
+      "takeaway": "智可应变，行不可失其度。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/01.svg"
+    },
+    {
+      "id": "02",
+      "template": "diagram",
+      "title": "局部正确，整体失序",
+      "subtitle": "STAMP 与系统约束",
+      "diagram": "02-stamp",
+      "takeaway": "安全是系统交互的属性。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/02.svg"
+    },
+    {
+      "id": "03",
+      "template": "diagram",
+      "title": "守常应变",
+      "subtitle": "系统不变量与自由求解",
+      "diagram": "03-invariant",
+      "takeaway": "路径可以变化，原则不能失守。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/03.svg"
+    },
+    {
+      "id": "04",
+      "template": "diagram",
+      "title": "智不逾界",
+      "subtitle": "可信授权与纵深防御",
+      "diagram": "05-authority",
+      "takeaway": "数据不能自行赋予权力。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/04.svg"
+    },
+    {
+      "id": "05",
+      "template": "diagram",
+      "title": "分权制衡",
+      "subtitle": "共同盲区与独立证据",
+      "diagram": "06-common",
+      "takeaway": "防御贵在互补，不在数量。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/05.svg"
+    },
+    {
+      "id": "06",
+      "template": "diagram",
+      "title": "失而能复",
+      "subtitle": "任务连续性与幂等恢复",
+      "diagram": "07-recovery",
+      "takeaway": "恢复真实任务，不重复行动。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/06.svg"
+    },
+    {
+      "id": "07",
+      "template": "diagram",
+      "title": "损有所止",
+      "subtitle": "任务、运行、治理三闭环",
+      "diagram": "10-loops",
+      "takeaway": "内环成事，中环守序，外环治权。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/07.svg"
+    },
+    {
+      "id": "08",
+      "template": "principles",
+      "title": "可靠智能八大心法",
+      "subtitle": "知限而进 · 可纠正",
+      "diagram": "11-corrigibility",
+      "takeaway": "变不失道，过有所止。",
+      "image": null,
+      "status": "designed_svg",
+      "vectorArtwork": "artwork/08.svg"
+    }
+  ]
+}

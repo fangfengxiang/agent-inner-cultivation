@@ -1,0 +1,53 @@
+{
+  "type": "reliability-governance",
+  "provenance": "课堂假设；原互动参数及公式，站点互动实现待补",
+  "defense": {
+    "error": [
+      1,
+      40,
+      1,
+      10
+    ],
+    "detection": [
+      10,
+      99,
+      1,
+      80
+    ],
+    "commonBlindSpot": [
+      0,
+      80,
+      1,
+      30
+    ],
+    "layers": [
+      1,
+      4,
+      1,
+      3
+    ],
+    "independent": "e*(1-d)^n",
+    "correlated": "e*(c+(1-c)*(1-d)^n)",
+    "defaultResidualPercent": [
+      0.08,
+      3.056
+    ]
+  },
+  "errorBudget": {
+    "tasks": 100000,
+    "slo": [
+      99,
+      99.9,
+      99.99
+    ],
+    "defaultSlo": 99.9,
+    "used": [
+      0,
+      200,
+      1,
+      40
+    ],
+    "formula": "N*(1-SLO)-F",
+    "defaultRemaining": 60
+  }
+}

@@ -217,3 +217,7 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [核心认知 · 第10章](chapters/round-03/r03-10-ai-native-architecture-design/summary.md)
 - [参考资料 · 第10章](chapters/round-03/r03-10-ai-native-architecture-design/references.md)
 - [认知实验契约 · 第10章](chapters/round-03/r03-10-ai-native-architecture-design/experiments.json)
+- [会通篇第11章 · 可靠智能与工程治理](chapters/round-03/r03-11-reliability-governance/lesson.md)
+- [核心认知 · 第11章](chapters/round-03/r03-11-reliability-governance/summary.md)
+- [参考资料 · 第11章](chapters/round-03/r03-11-reliability-governance/references.md)
+- [认知实验契约 · 第11章](chapters/round-03/r03-11-reliability-governance/experiments.json)

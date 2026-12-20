@@ -263,7 +263,14 @@
         "probabilistic-deterministic-boundary",
         "compound-ai-system",
         "ports-adapters",
-        "architecture-economics"
+        "architecture-economics",
+        "stamp-system-safety",
+        "defense-in-depth",
+        "authority-data-separation",
+        "task-reconciliation",
+        "retry-amplification",
+        "error-budget",
+        "runtime-governance-loop"
       ]
     }
   ],
@@ -5378,6 +5385,139 @@
         "架构决策记录",
         "Architecture Decision Record"
       ]
+    },
+    {
+      "id": "stamp-system-safety",
+      "name": "系统理论事故模型",
+      "label": "STAMP",
+      "description": "安全是控制与交互约束属性，不只是组件可靠性。",
+      "type": "概念",
+      "chapter": "r03-11-reliability-governance",
+      "sources": [
+        {
+          "chapter": "r03-11-reliability-governance",
+          "section": "02"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "系统理论事故模型",
+        "STAMP"
+      ]
+    },
+    {
+      "id": "defense-in-depth",
+      "name": "纵深防御",
+      "label": "Defense in Depth",
+      "description": "以互补防御控制残余风险，警惕共同失效。",
+      "type": "概念",
+      "chapter": "r03-11-reliability-governance",
+      "sources": [
+        {
+          "chapter": "r03-11-reliability-governance",
+          "section": "04"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "纵深防御",
+        "Defense in Depth"
+      ]
+    },
+    {
+      "id": "authority-data-separation",
+      "name": "信息与权威分离",
+      "label": "Authority/Data Separation",
+      "description": "外部信息提供证据，不自动授予权限。",
+      "type": "概念",
+      "chapter": "r03-11-reliability-governance",
+      "sources": [
+        {
+          "chapter": "r03-11-reliability-governance",
+          "section": "05"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "信息与权威分离",
+        "Authority/Data Separation"
+      ]
+    },
+    {
+      "id": "task-reconciliation",
+      "name": "业务状态核对",
+      "label": "Reconciliation",
+      "description": "对照外部事实与执行记录恢复任务。",
+      "type": "概念",
+      "chapter": "r03-11-reliability-governance",
+      "sources": [
+        {
+          "chapter": "r03-11-reliability-governance",
+          "section": "07"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "业务状态核对",
+        "Reconciliation"
+      ]
+    },
+    {
+      "id": "retry-amplification",
+      "name": "重试放大",
+      "label": "Retry Amplification",
+      "description": "局部重试通过强化反馈增加全局故障。",
+      "type": "概念",
+      "chapter": "r03-11-reliability-governance",
+      "sources": [
+        {
+          "chapter": "r03-11-reliability-governance",
+          "section": "08"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "重试放大",
+        "Retry Amplification"
+      ]
+    },
+    {
+      "id": "error-budget",
+      "name": "错误预算",
+      "label": "Error Budget",
+      "description": "以任务 SLO 衡量普通失败预算，不抵消重大安全风险。",
+      "type": "概念",
+      "chapter": "r03-11-reliability-governance",
+      "sources": [
+        {
+          "chapter": "r03-11-reliability-governance",
+          "section": "09"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "错误预算",
+        "Error Budget"
+      ]
+    },
+    {
+      "id": "runtime-governance-loop",
+      "name": "三重治理闭环",
+      "label": "Three Control Loops",
+      "description": "任务、运行、治理职责制衡。",
+      "type": "概念",
+      "chapter": "r03-11-reliability-governance",
+      "sources": [
+        {
+          "chapter": "r03-11-reliability-governance",
+          "section": "10"
+        }
+      ],
+      "domain": "systems",
+      "aliases": [
+        "三重治理闭环",
+        "Three Control Loops"
+      ]
     }
   ],
   "edges": [
@@ -8070,6 +8210,76 @@
         "chapter": "r03-10-ai-native-architecture-design",
         "section": "23"
       }
+    },
+    {
+      "from": "stamp-system-safety",
+      "to": "system-interaction",
+      "type": "related",
+      "claim": "安全是控制与交互约束属性，不只是组件可靠性。",
+      "source": {
+        "chapter": "r03-11-reliability-governance",
+        "section": "02"
+      }
+    },
+    {
+      "from": "defense-in-depth",
+      "to": "authorization",
+      "type": "related",
+      "claim": "以互补防御控制残余风险，警惕共同失效。",
+      "source": {
+        "chapter": "r03-11-reliability-governance",
+        "section": "04"
+      }
+    },
+    {
+      "from": "authority-data-separation",
+      "to": "authorization",
+      "type": "related",
+      "claim": "外部信息提供证据，不自动授予权限。",
+      "source": {
+        "chapter": "r03-11-reliability-governance",
+        "section": "05"
+      }
+    },
+    {
+      "from": "task-reconciliation",
+      "to": "idempotency",
+      "type": "related",
+      "claim": "对照外部事实与执行记录恢复任务。",
+      "source": {
+        "chapter": "r03-11-reliability-governance",
+        "section": "07"
+      }
+    },
+    {
+      "from": "retry-amplification",
+      "to": "reinforcing-feedback",
+      "type": "related",
+      "claim": "局部重试通过强化反馈增加全局故障。",
+      "source": {
+        "chapter": "r03-11-reliability-governance",
+        "section": "08"
+      }
+    },
+    {
+      "from": "error-budget",
+      "to": "slo",
+      "type": "related",
+      "claim": "以任务 SLO 衡量普通失败预算，不抵消重大安全风险。",
+      "source": {
+        "chapter": "r03-11-reliability-governance",
+        "section": "09"
+      }
+    },
+    {
+      "from": "runtime-governance-loop",
+      "to": "governance",
+      "type": "related",
+      "claim": "任务、运行、治理职责制衡。",
+      "source": {
+        "chapter": "r03-11-reliability-governance",
+        "section": "10"
+      }
     }
   ],
   "chapterMaps": [
@@ -8864,6 +9074,27 @@
         "evolution-governance",
         "task-contract",
         "authorization"
+      ]
+    },
+    {
+      "chapter": "r03-11-reliability-governance",
+      "question": "如何使自主智能在不确定环境中保持安全、可靠、可恢复和可治理？",
+      "nodes": [
+        "stamp-system-safety",
+        "system-interaction",
+        "safety-invariance",
+        "authorization",
+        "common-cause-error",
+        "defense-in-depth",
+        "authority-data-separation",
+        "task-reconciliation",
+        "idempotency",
+        "retry-amplification",
+        "reinforcing-feedback",
+        "error-budget",
+        "slo",
+        "runtime-governance-loop",
+        "corrigibility"
       ]
     }
   ],
@@ -11330,6 +11561,49 @@
         "architecture-decision-record",
         "architecture-economics",
         "evaluation"
+      ]
+    },
+    "r03-11-reliability-governance": {
+      "q1": [
+        "stamp-system-safety",
+        "system-interaction"
+      ],
+      "q2": [
+        "safety-invariance",
+        "authorization"
+      ],
+      "q3": [
+        "common-cause-error",
+        "defense-in-depth"
+      ],
+      "q4": [
+        "authority-data-separation",
+        "authorization"
+      ],
+      "q5": [
+        "task-reconciliation",
+        "idempotency"
+      ],
+      "q6": [
+        "retry-amplification",
+        "reinforcing-feedback"
+      ],
+      "q7": [
+        "error-budget",
+        "slo",
+        "safety-invariance"
+      ],
+      "q8": [
+        "stamp-system-safety",
+        "safety-invariance",
+        "defense-in-depth",
+        "authority-data-separation"
+      ],
+      "q9": [
+        "runtime-governance-loop",
+        "task-reconciliation",
+        "retry-amplification",
+        "corrigibility"
       ]
     }
   },

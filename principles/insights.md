@@ -486,3 +486,12 @@
 - 解读：以业务价值而非技术形式决定架构取舍。
 - 关联章节：[智能原生架构与设计哲学](../chapters/round-03/r03-10-ai-native-architecture-design/lesson.md)
 - 课程归档：[章节精要](../chapters/round-03/r03-10-ai-native-architecture-design/knowledge-cards/post.md)
+
+## 变不失道，过有所止
+
+> 善治智能者，不求其无变，而求变不失道；不求其无过，而求过有所止。
+
+- 出处：会通篇第11章 · 课程原创结语
+- 解读：以系统不变量、独立防御及可纠正性保障自主行动。
+- 关联章节：[可靠智能与工程治理](../chapters/round-03/r03-11-reliability-governance/lesson.md)
+- 课程归档：[章节精要](../chapters/round-03/r03-11-reliability-governance/knowledge-cards/post.md)

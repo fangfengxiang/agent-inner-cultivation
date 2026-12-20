@@ -740,6 +740,24 @@
       "authorEssayStatus": "deferred",
       "authorEssayTotal": 2,
       "authorEssayAnswered": 0
+    },
+    {
+      "id": "r03-11-reliability-governance",
+      "title": "可靠智能与工程治理",
+      "path": "chapters/round-03/r03-11-reliability-governance",
+      "round": 3,
+      "prerequisites": [
+        "r02-06-tools-skills-action-space",
+        "r02-09-harness-interaction-long-running",
+        "r02-11-evaluation-evidence-experiment",
+        "r02-12-reliability-agent-engineering"
+      ],
+      "authorScore": null,
+      "authorObjectiveStatus": "pending",
+      "authorChoices": [],
+      "authorEssayStatus": "deferred",
+      "authorEssayTotal": 2,
+      "authorEssayAnswered": 0
     }
   ],
   "planned": [],

@@ -27,7 +27,7 @@
 
 - 分类：智能与确定性
 - 原则：智能适合开放问题的动态求解，工程落实明确规则并治理不确定性。区分设计态约束与运行态决策；确定性不等于正确性。领域内自治其责，领域间契约相连。
-- 实践：明确的业务计算、状态、预算、授权和不变量由工程落实；外部操作超时通过权威状态与幂等契约恢复，而非猜测。认知深化见第四章第9题学习复盘。
+- 实践：明确的业务计算、状态、预算、授权和不变量由工程落实；外部操作超时通过权威状态与幂等契约恢复，而非猜测。认知深化见第四章第9题学习复盘。 以系统不变量守住授权、权威定义及业务状态，控制共同失效、重试放大与重大风险；见[可靠智能与工程治理](../chapters/round-03/r03-11-reliability-governance/lesson.md)。
 - 关联章节：[Agent 的本质](../chapters/round-01/01-agent-fundamentals/lesson.md)、[上下文工程](../chapters/round-01/02-context-engineering/lesson.md)、[工具与能力工程](../chapters/round-01/04-tools-capabilities/lesson.md)、[规划与任务编排](../chapters/round-01/05-planning-orchestration/lesson.md)、[反思与自我纠正](../chapters/round-01/06-reflection-correction/lesson.md)、[Harness 工程](../chapters/round-01/07-harness-engineering/lesson.md)、[Coding Agent 与通用 Agent](../chapters/round-01/08-coding-general-agents/lesson.md)、[模型训练与能力边界](../chapters/round-01/11-model-training-boundaries/lesson.md)、[多 Agent 协作](../chapters/round-01/13-multi-agent-collaboration/lesson.md)、[Agent 系统工程](../chapters/round-01/14-agent-system-engineering/lesson.md)
 
 ## 少而充分
