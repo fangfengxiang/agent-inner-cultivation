@@ -4,7 +4,7 @@
 
 - [Herbert A. Simon · The Sciences of the Artificial](https://mitpress.mit.edu/9780262691918/the-sciences-of-the-artificial/)：人工科学与设计哲学。
 - [Walter G. Vincenti · What Engineers Know and How They Know It](https://press.jhu.edu/books/title/3022/what-engineers-know-and-how-they-know-it)：航空工程史、工程知识生成。
-- [Donald A. Schön · The Reflective Practitioner](https://www.routledge.com/The-Reflective-Practitioner-How-Professionals-Think-in-Action/Schon/p/book/9781857423198)：行动中的反思与实践判断。
+- [Donald A. Schön · The Reflective Practitioner](https://www.routledge.com/The-Reflective-Practitioner-How-Professionals-Think-in-Action-1st-Edition/Schn/p/book/9781857423198)：行动中的反思与实践判断。
 - [Claude E. Shannon · A Mathematical Theory of Communication](https://doi.org/10.1002/j.1538-7305.1948.tb01338.x)：通信信息量与语义边界。
 - [Stanford Encyclopedia of Philosophy · Episteme and Techne](https://plato.stanford.edu/entries/episteme-techne/)：知识与技艺的哲学语境。
 - [Stanford Encyclopedia of Philosophy · Aristotle's Ethics](https://plato.stanford.edu/entries/aristotle-ethics/)：实践智慧与《尼各马可伦理学》第六卷。
