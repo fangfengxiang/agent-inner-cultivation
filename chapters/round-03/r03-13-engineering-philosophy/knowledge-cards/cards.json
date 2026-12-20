@@ -4,7 +4,7 @@
   "title": "工程哲学与知行之道",
   "style": "米白纸底、墨绿、灰绿、朱砂、书卷气；沿用第12章已归档版式",
   "contentProvenance": "依据已归档独立 SVG 卡片源原样栅格化；非历史原图恢复，未完成逐张人工视觉验收。",
-  "imageStatus": "pending_png_rebuild",
+  "imageStatus": "png_archived",
   "cards": [
     {
       "id": "01",
@@ -134,8 +134,17 @@
       "diagram": "11-return",
       "takeaway": "回到具体之事，却已不复旧日之见。",
       "image": null,
-      "status": "designed_svg",
-      "vectorArtwork": "artwork/07.svg"
+      "status": "png_rendered",
+      "vectorArtwork": "artwork/07.svg",
+      "pngEdition": {
+        "file": "cards/archived-07-d269de82b25b.png",
+        "width": 1056,
+        "height": 1408,
+        "sha256": "fe4edf52a198d90ad44eb812bc623a0102b02cf97736dac63a9d832aa5524921",
+        "sourceSha256": "d269de82b25b6a30bff6decd65be54d64d7b7cb5083cfe4ccf75f561233a2669",
+        "sourceFormat": "svg"
+      },
+      "preferredEdition": "archived_svg_raster"
     },
     {
       "id": "08",

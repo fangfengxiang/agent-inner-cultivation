@@ -911,11 +911,11 @@
         },
         {
           "id": "07",
-          "file": "cards/archived-07-5f8975a387c0.png",
+          "file": "cards/archived-07-d269de82b25b.png",
           "width": 1056,
           "height": 1408,
-          "sha256": "2cd6c852d502ef7d6fa85e27d2eb2888591c5bbb488c71bcce51c9ac0303205f",
-          "sourceSha256": "5f8975a387c078744f5f390c923898aefad357118c00ac08b083586b04bd358b"
+          "sha256": "fe4edf52a198d90ad44eb812bc623a0102b02cf97736dac63a9d832aa5524921",
+          "sourceSha256": "d269de82b25b6a30bff6decd65be54d64d7b7cb5083cfe4ccf75f561233a2669"
         },
         {
           "id": "08",
