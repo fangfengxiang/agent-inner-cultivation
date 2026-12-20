@@ -1,7 +1,7 @@
 {
   "round": 3,
-  "chapters": 11,
-  "cards": 88,
+  "chapters": 12,
+  "cards": 96,
   "visualReview": "not_verified",
   "entries": [
     {
@@ -782,6 +782,77 @@
           "height": 1408,
           "sha256": "7fc00f98be7e381c5c5ff43921f1052134b32dc473b7d904ef5a0693579b0195",
           "sourceSha256": "d7e894043eca3a98eeb4b867b7c3ac0694de4f4abec1eefdf69dc8075c7cb11e"
+        }
+      ]
+    },
+    {
+      "id": "r03-12-intelligent-system-engineering",
+      "title": "智能系统工程总论",
+      "path": "chapters/round-03/r03-12-intelligent-system-engineering",
+      "cards": [
+        {
+          "id": "01",
+          "file": "cards/archived-01-e194a8600e95.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "4911de719cd6eb5ca4e8b7be703227f718102a500ac8408fe16d261dae78c664",
+          "sourceSha256": "e194a8600e95f87bf9ba23f10b73a78e5c0612997907356c265b247f9729c48c"
+        },
+        {
+          "id": "02",
+          "file": "cards/archived-02-9810b01d76ae.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "b80c8720f41cd8bdf1a93d87cb1e866592e647e4626adb70f6b26c6131257f73",
+          "sourceSha256": "9810b01d76ae514b31d42e113aa1234b2bc217fe83a9798ecca74451aa322f82"
+        },
+        {
+          "id": "03",
+          "file": "cards/archived-03-3f3c8f8f4e3b.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "e2a39efd13ddfdf251ae941cf3b016d4eda95c8d065601f4a4f959661bcf04cc",
+          "sourceSha256": "3f3c8f8f4e3be1e37f54d7d9aac920bf3c65e336b7af0093050b2b777a6ec27a"
+        },
+        {
+          "id": "04",
+          "file": "cards/archived-04-987892a599c1.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "ec76e0baabb37bde3d1166daa1c6c4493a543115fbbc4c3d3e07202be8029514",
+          "sourceSha256": "987892a599c123f7293e86b323a57305473a0d5f11cecebfdbce4f72baf3969e"
+        },
+        {
+          "id": "05",
+          "file": "cards/archived-05-630308f22036.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "ff8ad369ed21368f3804ca9d1f5100d7f53d3f31599f5a8bc7b10a5b9e9f7214",
+          "sourceSha256": "630308f22036bc4c90e19f7d4e140d0c522a57526060b1d894adbf909d43fb9a"
+        },
+        {
+          "id": "06",
+          "file": "cards/archived-06-34e1ffe12d98.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "0ccedbc8da1c6ea86db24cbe3e1d33a4aa856b8d3a3cd2b9cfabedec379b90e5",
+          "sourceSha256": "34e1ffe12d98c3fe86b8b1ced60e9f931b5992ae8c0491dfa9fa8d9a51b6470b"
+        },
+        {
+          "id": "07",
+          "file": "cards/archived-07-c7df427b9b88.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "72980b49be780a2ee30f81fa9ee36e85ed372bf52fabd247b427e54aabee4daa",
+          "sourceSha256": "c7df427b9b885f49b9f139d5c7aad5130e6b457b40f2424cbb1c32075d4b6d4c"
+        },
+        {
+          "id": "08",
+          "file": "cards/archived-08-897175a64148.png",
+          "width": 1056,
+          "height": 1408,
+          "sha256": "f5096370a0fcc22a3b5ac9941d898a82032b2548ec7a27dac2cf8b34a4aae718",
+          "sourceSha256": "897175a64148da6a554a270ea7e20cec11eb0f9210ef691bcc2a408bb049466f"
         }
       ]
     }
