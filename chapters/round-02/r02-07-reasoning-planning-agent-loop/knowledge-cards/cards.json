@@ -10,16 +10,16 @@
       "id": "01",
       "template": "cover",
       "title": "推理、规划与 Agent Loop",
-      "subtitle": "计划不是轨道。每次行动获得的新证据，都可能改变下一步。",
-      "diagram": "观察：拿到证据；决策：选下一步；行动：查数或执行；反馈：纠正假设；验收：目标与证据",
-      "takeaway": "不以跑完步骤为完成，以目标已经被证据验证为完成。",
+      "subtitle": "下一步要不要改，取决于新证据。",
+      "diagram": "观察：看到什么；决策：做哪一步；行动：读取或改变；反馈：判断要不要改；验收：目标达成；证据够就交付，不够就再看。",
+      "takeaway": "",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-edit-01-9be1b4f3b1.png",
+        "file": "cards/study-edit-01-a000a04ed6.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "9be1b4f3b1a2e775d277f0e2503b352c84d87cf1e6f0a0a895fe61d95a5b8e61"
+        "sha256": "a000a04ed61f8878eb03fb4f4501d260fc2cb3ea865a6c4ad18834a1bd98ea41"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/01.svg"
@@ -27,17 +27,17 @@
     {
       "id": "02",
       "template": "diagram",
-      "title": "什么时候才需要循环？",
-      "subtitle": "关键不是步骤有几步，而是下一步何时能确定。",
-      "diagram": "一次已够：目标、输入和执行结果已明确，无须反复判断。；需要再看：下一步依赖尚未获得的观察，先行动以取得证据。；每一轮都应有理由：只有行动能缩小证据缺口，才值得再循环。",
-      "takeaway": "步骤多不等于需要自主循环。",
+      "title": "什么时候需要循环？",
+      "subtitle": "看下一步能不能现在定下来。",
+      "diagram": "能确定：按规则推进；还不能确定：先取证，再决定",
+      "takeaway": "步数多，不等于需要自主循环。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-edit-02-3737035674.png",
+        "file": "cards/study-edit-02-d74f305a75.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "3737035674ffbb37debf1c3e2b7857974d659ae04aa9d682bd7be031f120e1a6"
+        "sha256": "d74f305a755b89efbdd0ba52db359987caa487084a7f49bbff22c0f781188058"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/02.svg"
@@ -46,16 +46,16 @@
       "id": "03",
       "template": "diagram",
       "title": "推理不是规划",
-      "subtitle": "从理解现在，到选择并检验下一步。",
-      "diagram": "推理：依据已有观察解释当前情况，识别未知。；规划：构造可行路径，比较依赖、成本和风险。；决策：结合目标、约束和当前证据，选定下一步。；行动与反馈：读取或改变环境，再用反馈修正判断。",
-      "takeaway": "规划给出候选路径，决策选定此刻的一步。",
+      "subtitle": "",
+      "diagram": "推理：解释已经看到的证据。；规划：构造并比较可能的路径。；决策：选择眼下要做的一步。；行动：读取或改变环境，取得反馈。",
+      "takeaway": "",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-edit-03-0e3cfc9b35.png",
+        "file": "cards/study-edit-03-adac77612b.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "0e3cfc9b355719494e8d1c17e00a2baf3aa07da0e48d1329025e5cb27ffc3e67"
+        "sha256": "adac77612bec4257e0ff672788124461b6eb9548e1f2751b79dff6b2d6f956d9"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/03.svg"
@@ -64,16 +64,16 @@
       "id": "04",
       "template": "diagram",
       "title": "Agent 看见的不是全局",
-      "subtitle": "世界如何、能观察到什么、据此如何判断，是三件事。",
-      "diagram": "真实状态：环境里实际发生的事，可能无法完全观察。；观察：传感器或工具返回可获取的局部信息。；当前判断：用历史观察与当前证据更新对状态的解释。；后续行动：选择能区分候选解释的观察，核对而不是猜测。",
-      "takeaway": "没有观察到，不等于没有发生。",
+      "subtitle": "",
+      "diagram": "真实状态：环境里实际发生的事。；观察：工具能返回的局部信息。；当前判断：根据已有信息形成的解释。",
+      "takeaway": "没看到，不等于没发生。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-edit-04-0386758a68.png",
+        "file": "cards/study-edit-04-97548f755e.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "0386758a68d35557d29037550a1d5952e6b83ba5fd15535e65a00963d80acb77"
+        "sha256": "97548f755e0841c407d77dc2ee15986c283ce1e7e583918826138020b465ff78"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/04.svg"
@@ -82,16 +82,16 @@
       "id": "05",
       "template": "diagram",
       "title": "规划是搜索未来",
-      "subtitle": "行动会改变状态，计划则是在比较尚未发生的路径。",
-      "diagram": "先问哪一步能减少不确定性：不必把所有未来都提前写完。；条件稳定：目标、依赖清楚，可以先规划再执行。；条件未知：先取得关键观察，再根据反馈滚动调整。；用分层缩小搜索：先定子目标与验收，再细化当前可执行步骤。",
-      "takeaway": "计划越细，不代表越适合一个信息不足的任务。",
+      "subtitle": "",
+      "diagram": "路径现在能不能定？；条件清楚：先排依赖，再执行。；情况会变：先取关键证据，边走边调。",
+      "takeaway": "先分清目标与子目标，再细化眼前一步。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-edit-05-6cea62e873.png",
+        "file": "cards/study-edit-05-bc0f3a7976.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "6cea62e87353b7f497f27a7b5d7422603b47e261cf5c9b4c9c335c9e64490f15"
+        "sha256": "bc0f3a79768066eaa28ae437e4f6c1b7370ee242d32906a8a3b8656f052b499a"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/05.svg"
@@ -100,16 +100,16 @@
       "id": "06",
       "template": "diagram",
       "title": "工作流与自主决策",
-      "subtitle": "关键在于谁、何时、依据什么决定下一步。",
-      "diagram": "工作流：主要遵循预设路径，也可以有条件分支。；自主决策：允许根据运行中的新证据改选下一步。；两者可以并存：已知依赖和验收用确定规则；未知路径留给临场判断。",
-      "takeaway": "把自主性放在确实需要临场判断的那一段。",
+      "subtitle": "",
+      "diagram": "工作流：按预设规则选路径；自主决策：按新证据改选路径",
+      "takeaway": "同一个系统，可以只在未知处保留自主判断。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-edit-06-cc66ca82e8.png",
+        "file": "cards/study-edit-06-a3e1c8e101.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "cc66ca82e8877e85b9da581c9ec4ea19f2ffe50b378837b8af503d314066c3a2"
+        "sha256": "a3e1c8e101c031dd6072332fcbeffc80302aa403af7c3c7c25b3e7415e2183d5"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/06.svg"
@@ -118,16 +118,16 @@
       "id": "07",
       "template": "diagram",
       "title": "让证据进入推理",
-      "subtitle": "ReAct 的要义，是让观察真正改变下一次行动。",
-      "diagram": "暂定解释：根据已知信息形成可验证的判断。；有目的地行动：获取能区分不同解释的外部证据。；按反馈修正：观察若支持另一解释，就调整原先判断和路径。",
-      "takeaway": "研究依据：Yao 等，ReAct，ICLR 2023。",
+      "subtitle": "ReAct：推理与行动交替。",
+      "diagram": "暂定解释：先形成可以验证的判断。；有目的地行动：找能区分不同解释的证据。；根据反馈修正：证据与假设冲突，就调整路径。",
+      "takeaway": "Yao 等，ReAct，ICLR 2023。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-edit-07-0c46ba0b2d.png",
+        "file": "cards/study-edit-07-19987cc064.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "0c46ba0b2d4a7c9f86dc37de363b24d4b417cefc86589b8c6733c5cf8c0f847e"
+        "sha256": "19987cc0648a99dad20978bb220d23cebb5ef43bc0ea8b779f074c0f6698aace"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/07.svg"
@@ -135,17 +135,17 @@
     {
       "id": "08",
       "template": "diagram",
-      "title": "依赖决定调度，证据决定停止",
-      "subtitle": "运行成功与任务成功，是两种不同的状态。",
-      "diagram": "依赖：无依赖的步骤才可并行；证据：达到验收才能交付；预算：时间与调用次数有限；区分不同的结束状态：证据齐则完成；等待条件就挂起；预算耗尽或失败则明确说明。",
-      "takeaway": "工具调用成功，只证明调用完成。",
+      "title": "依赖定调度，证据定完成",
+      "subtitle": "",
+      "diagram": "依赖：无依赖可并行；证据：可验收才交付；预算：到上限就停止；三种状态不要混淆：完成、等待、停止分别记录。",
+      "takeaway": "",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-edit-08-a432f80bd8.png",
+        "file": "cards/study-edit-08-8dafb2dd93.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "a432f80bd8a22c17e8b8533d7786dc3fcec261ab9a3a30bc033a59b5b8336661"
+        "sha256": "8dafb2dd9310a5a8cb56917700fd257c6c714f3cff3ce3d25bbf885e479db223"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/08.svg"
@@ -154,16 +154,16 @@
       "id": "09",
       "template": "principles",
       "title": "本章心法",
-      "subtitle": "回路服务于判断与交付，不为多跑几轮而存在。",
-      "diagram": "以目标定路：先写交付物与验收证据。；因信息而谋：未知先观察，不先写死全程。；以观测改判：反馈若推翻假设，下一步随之改变。；以依赖调度：独立可并，依赖必等。；行有止境：挂起、耗尽预算与完成须分别记。",
-      "takeaway": "以目标为始，以证据为终。",
+      "subtitle": "",
+      "diagram": "以目标定路：先说清交什么、怎么验。；因信息而谋：还不知道，就先获取观察。；以观测改判：反馈推翻假设，路径随之变。；行有止境：证据齐才算完成。",
+      "takeaway": "",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-edit-09-8fd49e6ae0.png",
+        "file": "cards/study-edit-09-aeb68ead02.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "8fd49e6ae0c14718c6b06aa1a2e47d61ba0c50e287b2f7dd970657bb9ce45978"
+        "sha256": "aeb68ead02f41c2b73f27dcfb3f77deef673554421e76aeb4f744aa2f559ca2a"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/09.svg"

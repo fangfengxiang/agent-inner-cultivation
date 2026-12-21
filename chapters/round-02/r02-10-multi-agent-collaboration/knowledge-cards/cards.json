@@ -10,16 +10,16 @@
       "id": "01",
       "template": "cover",
       "title": "多 Agent 与智能协作",
-      "subtitle": "协作扩大的是求解空间，不是主体数量。",
-      "diagram": "合而验证／共同目标／独立探索／独立复核／差异与冲突",
-      "takeaway": "分开探索，各得其证；回到整体，同一标准验收。",
+      "subtitle": "让不同主体独立判断，再对整体负责。",
+      "diagram": "分开探索／合并核验",
+      "takeaway": "协作的价值不在数量，而在互补。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-01-222ba54ee4.png",
+        "file": "cards/study-v4-01-03d6465a58.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "222ba54ee49bb4d2c70a3b8ba058266f47b2b9a3e8c51bf7796ef6f5b80e663b"
+        "sha256": "03d6465a58833f5101b90dfc2d40eb599f816b012b131414a98137e28db43ff9"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/01.svg"
@@ -27,17 +27,17 @@
     {
       "id": "02",
       "template": "diagram",
-      "title": "区别在谁做决定",
-      "subtitle": "并行是执行方式，Agent 是决策边界。",
-      "diagram": "Skill／并行工具／子 Agent／独立 Agent",
-      "takeaway": "先用最少的主体承担实际需要的决策。",
+      "title": "谁在决定下一步？",
+      "subtitle": "并行是执行方式，不是决策权的分配。",
+      "diagram": "同一主体／委托给子 Agent",
+      "takeaway": "要扩充能力，不一定要增加主体。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-02-0bb7cb0700.png",
+        "file": "cards/study-v4-02-1bb80340a8.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "0bb7cb07007f7537eb65d576fb7c07407723bf921755b402ebd25c516260bde1"
+        "sha256": "1bb80340a89650fb8c5d65cb08c9b7741d39241e95488277886cca7a11dae960"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/02.svg"
@@ -45,17 +45,17 @@
     {
       "id": "03",
       "template": "diagram",
-      "title": "可分，不等于可合",
-      "subtitle": "局部正确，不能推出整体正确。",
-      "diagram": "子问题 A／子问题 B／局部最优 ≠ 整体最优／组合契约",
-      "takeaway": "拆分时同时定义交接和整体验收。",
+      "title": "能拆，更要能合",
+      "subtitle": "各自做对，不代表合起来也对。",
+      "diagram": "可独立求解／可整合验收",
+      "takeaway": "拆分时就定义接口和整体验收。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-03-dc9c94c4bd.png",
+        "file": "cards/study-v4-03-0f883c813f.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "dc9c94c4bd390e2048891802a992ac9d89a2092e7a9468dc0a0de869e615bbd1"
+        "sha256": "0f883c813fd6e03b4dd77b498d9747a6154994aea60e2c13d9aecd0501a841ca"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/03.svg"
@@ -63,17 +63,17 @@
     {
       "id": "04",
       "template": "diagram",
-      "title": "十个主体如何通信",
-      "subtitle": "图上各示意 5 个节点；下方计算 10 个主体。",
+      "title": "通信成本怎么算",
+      "subtitle": "以图中 5 个主体计算潜在连接。",
       "diagram": "全连接／星型",
-      "takeaway": "连接数不是消息数；星型也可能让主控过载。",
+      "takeaway": "连接数不是实际消息数，主控也可能过载。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-04-862b41fc28.png",
+        "file": "cards/study-v4-04-2d1441c80c.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "862b41fc28a0462aaa700bc9de9ccc946637a705aec5ec0132202ba33175c201"
+        "sha256": "2d1441c80c613bcc8b48e252668530e5fde01daccac1cd81771a3280adb749cd"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/04.svg"
@@ -81,17 +81,17 @@
     {
       "id": "05",
       "template": "diagram",
-      "title": "隔离探索，共享事实",
-      "subtitle": "必要知识共享，局部搜索与上下文隔离。",
-      "diagram": "事实底座／探索 A／探索 B／主控整合",
-      "takeaway": "上交结论、证据位置、冲突和不确定性。",
+      "title": "共享事实，隔离探索",
+      "subtitle": "统一必要信息，不要求共用一个上下文。",
+      "diagram": "共同事实／分开探索",
+      "takeaway": "交回结论时，也带上来源与不确定性。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-05-fb9543d9b9.png",
+        "file": "cards/study-v4-05-137dbfe18a.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "fb9543d9b98dd58f2d41131e2206cc4850670bbf9c2cd86232ea935db999c792"
+        "sha256": "137dbfe18acbe1ec6eef5a0d67c97a4502f109f4ec58138595f4e5f7c4770af3"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/05.svg"
@@ -100,16 +100,16 @@
       "id": "06",
       "template": "diagram",
       "title": "委托要交付什么",
-      "subtitle": "给边界和验收标准，不指定每一步。",
-      "diagram": "目标／边界／交付／验收",
-      "takeaway": "交付可验证证据，不只交付一个结论。",
+      "subtitle": "规定边界和验收，不指定每一步。",
+      "diagram": "目标／边界／验收",
+      "takeaway": "交回可核验的证据，不只交回结论。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-06-dab18c38e6.png",
+        "file": "cards/study-v4-06-5516cf4ca8.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "dab18c38e6c8d29f31064932dbb38fc08b4def97bfd4e6cb5672a8390a542a47"
+        "sha256": "5516cf4ca83490d96e02727b2d2e20836e002f06cd3d6e76be56969b61b76128"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/06.svg"
@@ -117,17 +117,17 @@
     {
       "id": "07",
       "template": "diagram",
-      "title": "何时值得增加主体",
-      "subtitle": "独立决策带来的收益，必须大于协调开销。",
-      "diagram": "方法可复用／执行彼此独立／探索路径独立／职责或授权独立",
-      "takeaway": "模型更强可以少分工，但不能代替组织授权。",
+      "title": "何时值得分工",
+      "subtitle": "独立搜索、复核或授权才可能带来净收益。",
+      "diagram": "补偿性协作／结构性协作",
+      "takeaway": "先确保分工有用，再增加主体。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-07-9a3f279be2.png",
+        "file": "cards/study-v4-07-e111d7b150.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "9a3f279be21a8291df1caa0437afc825273837c293fe1c316ea5aeca76dc90c0"
+        "sha256": "e111d7b15079a6e9d027fcb4a0006996099ffd256ff4e26826e460e09a7ec1ff"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/07.svg"
@@ -136,16 +136,16 @@
       "id": "08",
       "template": "principles",
       "title": "本章心法",
-      "subtitle": "分工是手段，能否核验合成结果才是尺度。",
+      "subtitle": "分得有界，合得有据。",
       "diagram": "以事定分／同据异路／归一验终",
-      "takeaway": "先证明协作有用，再增加协作。",
+      "takeaway": "最终由主控对全局结果负责。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-08-98ec0cac0d.png",
+        "file": "cards/study-v4-08-afaf73129c.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "98ec0cac0da0bbcd66c2f4dc96ede0c35e98bd343adfb22133197eddc2168fa7"
+        "sha256": "afaf73129c3b4421980c557b670aab0b04d63be591a2a56a6333946220d98a46"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/08.svg"

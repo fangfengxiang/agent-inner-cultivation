@@ -10,16 +10,16 @@
       "id": "01",
       "template": "cover",
       "title": "可靠性与 Agent 工程原理",
-      "subtitle": "推理可以不确定，关键行动必须有边界。",
-      "diagram": "看懂目标／守住契约／读回状态／受控执行",
-      "takeaway": "可靠不是不失败，而是让失败可发现、可控制、可恢复。",
+      "subtitle": "让模型判断，让契约约束行动。",
+      "diagram": "理解目标／契约守界／读回状态／受控执行",
+      "takeaway": "失败不可尽免，失控可以预防。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-01-264583cddb.png",
+        "file": "cards/study-v3-01-f89c1ea16b.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "264583cddbb385abeffd56870e1f0c69d6e04e7792f0918872709f6ba4d0550d"
+        "sha256": "f89c1ea16b614e87c1255f20eaf3faba7d0d1083eefc3bd03b9b9d591eaae163"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/01.svg"
@@ -27,17 +27,17 @@
     {
       "id": "02",
       "template": "diagram",
-      "title": "未观察到，不等于未发生",
-      "subtitle": "超时说明结果未知，不能推出动作失败。",
-      "diagram": "有副作用的动作／回执缺失／确认已生效／仍未知",
-      "takeaway": "能核验就先核验；写入状态不明时不盲重试。",
+      "title": "超时不等于没执行",
+      "subtitle": "没有回执，说明结果未知。",
+      "diagram": "发起写入／未收到回执／已生效／仍未知",
+      "takeaway": "状态未查清，不盲目重试。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-02-aab0a446dc.png",
+        "file": "cards/study-v3-02-8d0bbb2fdb.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "aab0a446dce41fa566871e70b0e21e6e93c2500ac13980e4a2665d5f249959c2"
+        "sha256": "8d0bbb2fdbe960596b22da07b7bfad1987d536279942c5202d1112e3543dc13f"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/02.svg"
@@ -45,17 +45,17 @@
     {
       "id": "03",
       "template": "diagram",
-      "title": "从超时到重试风暴",
-      "subtitle": "每次重试都像补救，叠在一起却可能拖垮服务。",
-      "diagram": "下游开始变慢／上游加倍重试／故障被放大／恢复后验结果",
-      "takeaway": "预算、退避和隔离要在故障前就设好。",
+      "title": "重试为什么会放大故障？",
+      "subtitle": "重试会增加负载，负载又会制造超时。",
+      "diagram": "服务变慢／更多超时／更多重试",
+      "takeaway": "用重试预算、退避和隔离打断循环。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-03-a2fcc8a61e.png",
+        "file": "cards/study-v3-03-b93effe274.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "a2fcc8a61eeecb3286728c401f2409674ee64eba23d0f4356e94e639e81471ac"
+        "sha256": "b93effe2746dee8077181df29fd10c0ae4f4c3606ab7fe11c5aca5df7ee15bcc"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/03.svg"
@@ -64,16 +64,16 @@
       "id": "04",
       "template": "diagram",
       "title": "智能求解，契约守界",
-      "subtitle": "概率判断与确定性约束承担不同职责。",
-      "diagram": "理解与规划／规则与权限／执行与验证",
-      "takeaway": "不把系统不变量交给模型的置信度。",
+      "subtitle": "允许判断犯错，不允许错误直接改变世界。",
+      "diagram": "模型／契约／执行",
+      "takeaway": "置信度不是权限。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-04-99dcce28c3.png",
+        "file": "cards/study-v3-04-fd3e05a2f5.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "99dcce28c37d2e3191bc7c39b38a4331c2ffb863b158e649495a99061ff55bf5"
+        "sha256": "fd3e05a2f53a75cc23a1c10d9f5e0511f54d8b0724581b134f24a68779e4b550"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/04.svg"
@@ -82,16 +82,16 @@
       "id": "05",
       "template": "diagram",
       "title": "局部 98%，整体多少？",
-      "subtitle": "五个独立必要环节，每个成功率都是 98%。",
-      "diagram": "任一环节单独成功／五环节全部成功  0.98 × … × 0.98",
-      "takeaway": "真实故障可能相关；90.39% 是模型结果，不是实测 SLO。",
+      "subtitle": "五个环节相互独立，且缺一不可。",
+      "diagram": "单环节成功／五环节都成功",
+      "takeaway": "这是独立假设下的计算，不是实测。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-05-d9449af420.png",
+        "file": "cards/study-v3-05-b991377c99.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "d9449af420907e078284ba1a90d15ad463a995878f6c099db3643c8416de2824"
+        "sha256": "b991377c9985fb4886a0294d80591959dba756575ad5083ec714f1587ab48286"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/05.svg"
@@ -99,17 +99,17 @@
     {
       "id": "06",
       "template": "diagram",
-      "title": "区分预算和红线",
-      "subtitle": "轻微波动可以预算化，越权不能。",
+      "title": "什么能算进错误预算？",
+      "subtitle": "一般波动有容忍区间，风险红线没有。",
       "diagram": "服务指标 SLI／服务目标 SLO／风险红线",
-      "takeaway": "把不可放行的风险做成硬门禁，而不是平均分。",
+      "takeaway": "不能用整体高分抵消越权。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-06-359169cdf2.png",
+        "file": "cards/study-v3-06-c786f57f99.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "359169cdf2a5429679826364990812e8077f39bfb4820d87db97722139aa26ce"
+        "sha256": "c786f57f99a66f02221e4ab47a9e20141b13e3ef209c52e32e603277602c5a13"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/06.svg"
@@ -117,17 +117,17 @@
     {
       "id": "07",
       "template": "diagram",
-      "title": "故障恢复并不止于恢复",
-      "subtitle": "一次事件，留下下一次可复查的证据。",
-      "diagram": "识别与止损／恢复后核验／建立失败用例／纳入发布回归",
-      "takeaway": "恢复已经验证，才谈得上可重复的改进。",
+      "title": "恢复之后，还要留下些什么？",
+      "subtitle": "把事故变成下次能重跑的检验。",
+      "diagram": "止损／恢复／复现／回归",
+      "takeaway": "恢复以实测为准，改进以回归为证。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-07-2525028080.png",
+        "file": "cards/study-v3-07-4f2a750c9e.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "252502808056dac095a1d6f4a4fc7723a4e3f54167d0d570b39c77655ef3ab2f"
+        "sha256": "4f2a750c9e3b7e8823179f60eb2ec173133b9c10092843656f037f8c6f5d56a2"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/07.svg"
@@ -136,16 +136,16 @@
       "id": "08",
       "template": "principles",
       "title": "本章心法",
-      "subtitle": "用反馈管理不确定性，用契约约束真实改变。",
+      "subtitle": "让错误止于边界，让证据进入下一轮。",
       "diagram": "以界约行／以证验成／以事促演",
       "takeaway": "以智求变，以制守常。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-08-23bf46881b.png",
+        "file": "cards/study-v3-08-85e67167a7.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "23bf46881bd9609c5067210236bfed1363bf3d08d58f3fa705dadfb00818fc7c"
+        "sha256": "85e67167a7c3eb047aa68ca54408550fff204bbbedc013724eaf8e9cc61cc2af"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/08.svg"

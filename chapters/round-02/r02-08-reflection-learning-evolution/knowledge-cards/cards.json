@@ -28,17 +28,17 @@
     {
       "id": "02",
       "template": "diagram",
-      "title": "修好一次，不等于学会",
-      "subtitle": "看改变能否延伸到当前任务之外",
-      "diagram": "比较当下纠错与跨任务学习",
-      "takeaway": "把“未来怎样做”写成规则，再让事实裁决。",
+      "title": "纠错不等于学习",
+      "subtitle": "看改变能不能带到下一次。",
+      "diagram": "纠错修正当前结果；学习改变后续行为。",
+      "takeaway": "换一个任务，看看新做法是否仍然有效。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/review-02-69f959e9f3f8.png",
+        "file": "cards/review-02-17e8c87562d3.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "69f959e9f3f84e419fb00c0c58f056e149b3171f56ce4001a928866db7fbb615"
+        "sha256": "17e8c87562d3120d36bb8f01b5b862dc286e10e3bbed70628c75495d42d8c50b"
       },
       "preferredEdition": "editorial_archive",
       "artworkSource": "study-revision-artwork/02.svg",
@@ -47,17 +47,17 @@
     {
       "id": "03",
       "template": "diagram",
-      "title": "让证据打断自我解释",
-      "subtitle": "反思的价值在于找到新信息",
+      "title": "反思需要证据",
+      "subtitle": "自评只能提出待验证的判断。",
       "diagram": "自我评价、确定性校验与环境反馈各有边界",
-      "takeaway": "多问一遍，不等于多知道一件事。",
+      "takeaway": "没有新证据，就别把改口当纠错。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/review-03-e3e5fda61ee4.png",
+        "file": "cards/review-03-3ffe8e3bcfb5.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "e3e5fda61ee4c73d99eafc2e1d1c044ef539ce9637fa987a06380f8cdea80db3"
+        "sha256": "3ffe8e3bcfb538f34d1068d848722529f28ac38e858138e3529e279ec2b54dde"
       },
       "preferredEdition": "editorial_archive",
       "artworkSource": "study-revision-artwork/03.svg",
@@ -67,16 +67,16 @@
       "id": "04",
       "template": "diagram",
       "title": "经验怎样变成规则",
-      "subtitle": "先找机制，再确定做法能在哪里复用。",
+      "subtitle": "先找到原因，再决定能否复用。",
       "diagram": "经验蒸馏：触发、调查、反证和资产边界",
       "takeaway": "标注适用范围，才有值得复用的经验。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/review-04-fd1ada755785.png",
+        "file": "cards/review-04-370f51c711e7.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "fd1ada755785c73b504d9a15e5d62e265e6abe048876d0630c7abe9a2ac7ff42"
+        "sha256": "370f51c711e747a7de22dcdca25893e4c4b8364e21a97ce885bd5098e05bee13"
       },
       "preferredEdition": "editorial_archive",
       "artworkSource": "study-revision-artwork/04.svg",
@@ -88,14 +88,14 @@
       "title": "学习发生在哪一层",
       "subtitle": "能跨任务复用，不必改变模型参数",
       "diagram": "Self-Refine、Reflexion 与 Voyager 的边界",
-      "takeaway": "别用模型没变，否定系统行为已经改变。",
+      "takeaway": "不改模型参数，也可以改变系统行为。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/review-05-990ecff6e66a.png",
+        "file": "cards/review-05-a99f45dca257.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "990ecff6e66a0a392241ce87b51045359fa3636c57f223a6c1f6ac4801e29407"
+        "sha256": "a99f45dca257d54e750807ccc399b23ad45accf631de54b28d60f258049052fa"
       },
       "preferredEdition": "editorial_archive",
       "artworkSource": "study-revision-artwork/05.svg",
@@ -104,17 +104,17 @@
     {
       "id": "06",
       "template": "diagram",
-      "title": "一再犯错，就动规则",
+      "title": "偏差出在行动，还是规则？",
       "subtitle": "单循环改行为，双循环改支配行为的规则",
       "diagram": "单循环修正行动，双循环检查行动背后的规则",
-      "takeaway": "不要用再说一次，修复不在措辞里的问题。",
+      "takeaway": "重复纠偏无效，就检查规则本身。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/review-06-13e068869f64.png",
+        "file": "cards/review-06-15345efacc74.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "13e068869f643f1f8e735d2b6ff14704546d7befb0f3df96e6f016235c7504d0"
+        "sha256": "15345efacc741d2f053c4881084b065b3e622906b7e004a7aa13382adbc29268"
       },
       "preferredEdition": "editorial_archive",
       "artworkSource": "study-revision-artwork/06.svg",
@@ -124,16 +124,16 @@
       "id": "07",
       "template": "diagram",
       "title": "学习收益怎样验证",
-      "subtitle": "质量、成本、稳定性，不是同一件事",
+      "subtitle": "成功率提高后，再算成本。",
       "diagram": "每次成功期望成本算例：1/0.75 与 1.2/0.85",
       "takeaway": "成功率上升，仍须核对成本与失败边界。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/review-07-e857554bb40b.png",
+        "file": "cards/review-07-fdbaaf701f1b.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "e857554bb40bca4fd17b3002cba3782af0daa49f030ce21a8db6eac77b49948e"
+        "sha256": "fdbaaf701f1b02b3dfedfcc3adf6d166484085d3661b4025dc0431829ee74218"
       },
       "preferredEdition": "editorial_archive",
       "artworkSource": "study-revision-artwork/07.svg",
@@ -142,17 +142,17 @@
     {
       "id": "08",
       "template": "diagram",
-      "title": "从一条经验到可发布改动",
+      "title": "新做法先验证，再生效",
       "subtitle": "先做候选，验证之后再生效",
       "diagram": "暂存、归因、对照、发布；效果退化可回滚",
       "takeaway": "只有被验证的净收益，才值得成为默认。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/review-08-66be6e1e7daa.png",
+        "file": "cards/review-08-0fdc5d313b9e.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "66be6e1e7daa2f1421d1e1ec06e7691a2d6a4e8026f0c1ad594c12d915e7aa57"
+        "sha256": "0fdc5d313b9e8bd2800671502c9977a66a211c8e14cbb2975faaefc8063ab0b5"
       },
       "preferredEdition": "editorial_archive",
       "artworkSource": "study-revision-artwork/08.svg",
@@ -162,16 +162,16 @@
       "id": "09",
       "template": "principles",
       "title": "本章心法",
-      "subtitle": "让每一次复盘，都有机会被现实反驳。",
-      "diagram": "反思与学习的五条可迁移判断",
+      "subtitle": "让实际结果检验自己的判断。",
+      "diagram": "反思与学习的四条原则",
       "takeaway": "经验不是发生过的事，是被证据校准的规则。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/review-09-c880a4841fcb.png",
+        "file": "cards/review-09-ca5aabe17316.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "c880a4841fcb05f9f90ea3a0a1c0036af921a1c189cd1989c72fb6b581df3ff4"
+        "sha256": "ca5aabe1731644a074a9f2108169206b7217796c89aaf78d5d0ca29fc1169df4"
       },
       "preferredEdition": "editorial_archive",
       "artworkSource": "study-revision-artwork/09.svg",

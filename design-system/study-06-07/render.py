@@ -62,7 +62,7 @@ def renderer(fonts, ch, spec, cover=False):
         d.polygon([b,(b[0]-15*math.cos(q-.49),b[1]-15*math.sin(q-.49)),(b[0]-15*math.cos(q+.49),b[1]-15*math.sin(q+.49))],fill=col)
     def entry(x,y,label,detail,w=790,bold=True,z=39,align='mm',color=INK,subcol=TEXT):
         write(x,y,label,z,color,align,bold,maxw=w)
-        para(x,y+57,detail,29,w,subcol,align)
+        if detail: para(x,y+57,detail,29,w,subcol,align)
     def circle(x,y,r,p,strong=False):
         d.ellipse((x-r,y-r,x+r,y+r),fill=INK if strong else PALE,outline=EDGE,width=3)
         label,detail=p
@@ -78,7 +78,7 @@ def renderer(fonts, ch, spec, cover=False):
     write(990,99,'内',32,WHITE)
     write(990,143,'功',32,WHITE)
     write(78,286,title,78 if cover else 65,INK,'lm',True)
-    para(80,374,sub,34 if cover else 32,902,MIST,'lm')
+    if sub: para(80,374,sub,34 if cover else 32,902,MIST,'lm')
     if mode=='cycle':
         cx,cy,R=543,793,218
         angles=[-90,0,90,180]
@@ -90,14 +90,10 @@ def renderer(fonts, ch, spec, cover=False):
             circle(x,y,101,parts[i])
         circle(cx,cy,103,parts[4],True)
         write(543,1137,parts[5][0],33,MIST)
-    elif mode=='twins':
+    elif mode=='twins_compact':
         for i,(x,(name,desc)) in enumerate(zip([310,776],parts[:2])):
-            circle(x,702,171,(name,''),i==0)
-            para(x,741,desc,31,262,WHITE if i==0 else TEXT)
-        rule(483,702,601,702)
-        rule(543,704,543,917)
-        d.ellipse((536,909,550,923),fill=EDGE)
-        entry(543,988,*parts[2],w=816)
+            circle(x,760,171,(name,''),i==0)
+            para(x,799,desc,31,262,WHITE if i==0 else TEXT)
     elif mode=='steps':
         for i,(lab,det) in enumerate(parts):
             y=511+(610/len(parts))*i
@@ -108,12 +104,12 @@ def renderer(fonts, ch, spec, cover=False):
     elif mode=='split':
         head,*rest=parts
         entry(543,505,*head,w=770)
-        rule(543,611,543,651); rule(310,651,776,651)
+        rule(543,611 if head[1] else 549,543,651); rule(310,651,776,651)
         arrow((310,651),(310,690));arrow((776,651),(776,690))
         for i,(x,p) in enumerate(zip([310,776],rest[:2])):
             d.rounded_rectangle((x-207,707,x+207,930),radius=22,fill=PALE if i==0 else SOFT,outline=EDGE,width=2)
             entry(x,774,*p,w=360)
-        entry(543,1018,*rest[2],w=850)
+        if len(rest)>2: entry(543,1018,*rest[2],w=850)
     elif mode=='merge':
         for i,(x,p) in enumerate(zip([219,543,867],parts[:3])):
             circle(x,629,116,(p[0],''));para(x,671,p[1],28,183)
@@ -141,8 +137,9 @@ def renderer(fonts, ch, spec, cover=False):
             para(389,y,desc,29,597,TEXT,'lm')
             rule(116,y+58,972,y+58,'#adb8a8')
     else: raise ValueError(mode)
-    rule(78,1196,1006,1196,'#9bad98')
-    para(543,1252,conclusion,34,876,INK)
+    if conclusion:
+        rule(78,1196,1006,1196,'#9bad98')
+        para(543,1252,conclusion,34,876,INK)
     return bg
 
 def main():
@@ -170,7 +167,7 @@ def main():
             digest=sha256(draft.read_bytes()).hexdigest()
             final=repo/'cards'/('study-edit-'+card['id']+'-'+digest[:10]+'.png')
             draft.replace(final)
-            card.update(title=title, subtitle=sub, diagram='；'.join('：'.join(v) for v in parts if v[1]),takeaway=conclusion,image=None,status='png_rendered',pngEdition=dict(file='cards/'+final.name,width=W,height=H,sha256=digest),preferredEdition='editorial_archive' if ch=='07' else 'editorial_v2')
+            card.update(title=title, subtitle=sub, diagram='；'.join('：'.join(x for x in v if x) for v in parts),takeaway=conclusion,image=None,status='png_rendered',pngEdition=dict(file='cards/'+final.name,width=W,height=H,sha256=digest),preferredEdition='editorial_archive' if ch=='07' else 'editorial_v2')
         path.write_text(json.dumps(current,ensure_ascii=False,indent=2)+'\n')
 if __name__=='__main__':
     main()

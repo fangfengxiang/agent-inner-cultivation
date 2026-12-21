@@ -10,16 +10,16 @@
       "id": "01",
       "template": "cover",
       "title": "评估、证据与实验原理",
-      "subtitle": "别让“看起来对”，替代“确实做对”。",
-      "diagram": "表达／过程／实效",
-      "takeaway": "真正的评估，能指出证据在哪一层丢失。",
+      "subtitle": "说对、做过、做成，是三件事。",
+      "diagram": "回答／轨迹／结果",
+      "takeaway": "目标是否达成，要看外部证据。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-01-6cf680f329.png",
+        "file": "cards/study-v3-01-d395377b7f.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "6cf680f329f5769bf7d16654780ca7fc4661b54a8695bfaebd19b032a9c8611c"
+        "sha256": "d395377b7f0f2fe11e87a594444f0d18aaf27c6a1878d9b8c27beddf24dc9bc0"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/01.svg"
@@ -28,16 +28,16 @@
       "id": "02",
       "template": "diagram",
       "title": "三层证据，三个问题",
-      "subtitle": "三层证据不能互相替代。",
-      "diagram": "Output｜最终表达／Trajectory｜执行轨迹／Outcome｜环境实效",
-      "takeaway": "用实效判目标，用轨迹查原因，用表达看沟通。",
+      "subtitle": "回答不能替代结果，结果不能解释过程。",
+      "diagram": "Output｜回答／Trajectory｜轨迹／Outcome｜结果",
+      "takeaway": "用结果验成败，用轨迹查原因。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-02-c8de881ddd.png",
+        "file": "cards/study-v3-02-96583697b0.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "c8de881dddc913165f638f94fc86e3038d36559b097e76fb0cef9ed50ea0d47b"
+        "sha256": "96583697b03839e5628c47eb9c2cd8279dc2d6f3f57141fa168fba836c8c9ac1"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/02.svg"
@@ -45,17 +45,17 @@
     {
       "id": "03",
       "template": "diagram",
-      "title": "把评分任务交给对的人",
-      "subtitle": "可客观复核的事项，别交给模型猜。",
+      "title": "谁来判分？",
+      "subtitle": "能独立核验的，就不要让模型猜。",
       "diagram": "程序／模型／专家",
-      "takeaway": "评分器的稳定，不等于它测得准。",
+      "takeaway": "分数稳定，不等于测得准。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-03-e107877a14.png",
+        "file": "cards/study-v3-03-a22434b01c.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "e107877a14dd26ce4a1898a952cc6625ca773232c31a2ef0ce1fb62278b4692f"
+        "sha256": "a22434b01cc2333b649257addb92762751fd9b6c2893adf0a9f17571c2075c8c"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/03.svg"
@@ -63,17 +63,17 @@
     {
       "id": "04",
       "template": "diagram",
-      "title": "一次成功与次次成功",
-      "subtitle": "单次成功率 80%，独立同分布下连续做 5 次。",
-      "diagram": "至少成功一次  pass@5／五次都成功",
-      "takeaway": "探索问至少一次，稳定交付问能否次次成功。",
+      "title": "一次成功，还是次次成功？",
+      "subtitle": "单次成功率 80%，独立重复 5 次。",
+      "diagram": "至少成功一次／五次都成功",
+      "takeaway": "探索要破局，交付要稳定。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-04-5ecdc7a221.png",
+        "file": "cards/study-v3-04-3df286c667.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "5ecdc7a221fc91500e816618f444d18f41d12fded63644e675314ad44e29522e"
+        "sha256": "3df286c667f02458364a5a047c19c0c3959c9210de86e818e037b648cb75f614"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/04.svg"
@@ -82,16 +82,16 @@
       "id": "05",
       "template": "diagram",
       "title": "对照实验：只改变一个因素",
-      "subtitle": "因果判断，要以可复现的对照为基础。",
-      "diagram": "锁定同一任务集／对照 A／实验 B／比较配对结果",
-      "takeaway": "报告每组任务差异，不拿一个平均分包住失败。",
+      "subtitle": "同一批任务，改一处再比较。",
+      "diagram": "固定条件／对照组／实验组／逐题比较",
+      "takeaway": "平均分上升，也要看哪些题退步。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-05-b79b3ff17b.png",
+        "file": "cards/study-v3-05-908fe8541c.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "b79b3ff17bcb371b87e4e9a06965fe4b5d880b3d6899b81d9b1c040f36d2c8ba"
+        "sha256": "908fe8541c895cbb484b045c3cd221a15cd98569335a22c80c23d59ee74bbad7"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/05.svg"
@@ -99,17 +99,17 @@
     {
       "id": "06",
       "template": "diagram",
-      "title": "涨了 10 个百分点，够吗？",
-      "subtitle": "比例相同，证据强度可能完全不同。",
-      "diagram": "7/10 → 8/10／700/1000 → 800/1000／标清依赖",
-      "takeaway": "样本大不能消除测量偏差；显著不等于有价值。",
+      "title": "同涨 10 个百分点",
+      "subtitle": "幅度相同，证据强度未必相同。",
+      "diagram": "7/10 → 8/10／700/1000 → 800/1000／看样本如何取得",
+      "takeaway": "样本可以减少随机误差，不能消除偏差。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-06-884bb5c0e1.png",
+        "file": "cards/study-v3-06-b41abef0ea.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "884bb5c0e1389069adbe52c8e19eabe69a07bc76f39371e3c94fe7a3bcf37a0f"
+        "sha256": "b41abef0eab262bc85b2f7d967f9b596424f15e744257cca1aa1926123e50e7c"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/06.svg"
@@ -117,17 +117,17 @@
     {
       "id": "07",
       "template": "diagram",
-      "title": "测评如何反哺研发",
-      "subtitle": "从可复现任务开始，不从排行榜开始。",
-      "diagram": "任务库／运行与采证／独立评分／发布门禁",
-      "takeaway": "把真实失败变成回归用例，并保留证据。",
+      "title": "把失败留给下一次测试",
+      "subtitle": "一次失误，可以成为一条长期检验。",
+      "diagram": "确定任务／保留证据／独立评分／重跑失败用例",
+      "takeaway": "测评不是排行榜，是改进的反馈。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-07-6210ecd2fd.png",
+        "file": "cards/study-v3-07-30fc546070.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "6210ecd2fdf057e0191f9e773094abc86f024bf6d59f05f45084f36796f80c07"
+        "sha256": "30fc546070903c2df914a33730eaf6e9a1338529bcfd6c85f8e2f9bdee5c84f0"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/07.svg"
@@ -136,16 +136,16 @@
       "id": "08",
       "template": "principles",
       "title": "本章心法",
-      "subtitle": "别为了得分而改系统，问这个分数代表什么。",
+      "subtitle": "别问分数好不好看，先问它测到了什么。",
       "diagram": "以效验言／以据定位／以试证变",
       "takeaway": "以事实立论，以实验求真。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-08-73834509c7.png",
+        "file": "cards/study-v3-08-3067d130ce.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "73834509c7cbc6a5373b9cb2eb5fc0c97df92d0366423ef610f966abced6ce2a"
+        "sha256": "3067d130ceca5b437cfea05019a92f38a1928248bb96aaebcd5a4b20e94beeba"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/08.svg"

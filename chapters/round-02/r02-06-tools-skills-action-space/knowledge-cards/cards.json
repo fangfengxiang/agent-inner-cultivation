@@ -27,16 +27,16 @@
       "id": "02",
       "template": "diagram",
       "title": "能力不等于接口",
-      "subtitle": "先分清系统能做什么，再决定如何接入。",
-      "diagram": "能力：完成某类任务的实际本领。；工具：Agent 能够调用的能力入口。；接口：定义怎样传参、执行和返回结果。；行动空间：能力可用且获准后，当前可选的行动集合。",
-      "takeaway": "同一项能力可以通过不同入口提供。",
+      "subtitle": "先问做什么，再问怎么接。",
+      "diagram": "能力：系统能完成的事。；工具：Agent 可调用的入口。；接口：约定怎么传参、怎么返回。；行动空间：此刻实际可选的动作。",
+      "takeaway": "",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-edit-02-d961f15fe6.png",
+        "file": "cards/study-edit-02-e2d0f14c20.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "d961f15fe6fa62cdcc1377237e28646d362ef883c6da6b215f531812827de8a8"
+        "sha256": "e2d0f14c20e2e90a414d58b0bbf119218614d92936a527d679cb44960e1b2f4e"
       },
       "preferredEdition": "editorial_v2"
     },
@@ -44,50 +44,50 @@
       "id": "03",
       "template": "diagram",
       "title": "什么时候封装成工具？",
-      "subtitle": "抽象的粒度取决于规则是否稳定、路径是否已知。",
-      "diagram": "先区分两类问题：该固定的是规则，不一定是步骤。；规则稳定：将校验、顺序和约束写进专用工具。；路径未知：保留可组合的搜索、读取、运行等入口。；可以组合：专用工具提供可靠能力，通用工具探索未知路径。",
-      "takeaway": "封装确定的规则，不锁死未知的解法。",
+      "subtitle": "看规则是否稳定，路径是否已知。",
+      "diagram": "什么应该固定？；规则已知：把校验和约束封进工具。；路径未知：保留可以组合的操作。",
+      "takeaway": "封装规则，不锁死解法。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-edit-03-604b98b31a.png",
+        "file": "cards/study-edit-03-41f6789978.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "604b98b31a49d4a6061f7ac22c3106d2e28b79cf18ca28b5727437d3f6d110d0"
+        "sha256": "41f67899784fa94bc5e053e9b5d2a9355f5bf15f9efbb0891674445cc975e21b"
       },
       "preferredEdition": "editorial_v2"
     },
     {
       "id": "04",
       "template": "diagram",
-      "title": "让工具结果可用",
-      "subtitle": "工具调用返回了结果，不代表它足以支撑判断。",
-      "diagram": "只有结果：缺少对象、范围和状态，无法判断能否采用。；带上语义：说明结果是什么、覆盖哪些范围、是否完整。；给出纠错线索：错误要区别参数无效、权限不足和结果不完整，让下一步可判断。",
-      "takeaway": "好的返回值能指导下一步，而不只给出一个值。",
+      "title": "怎样让工具结果可用？",
+      "subtitle": "返回一个值，不等于给了可用证据。",
+      "diagram": "只有结果：不知道覆盖了什么；带上范围：知道缺了哪些信息",
+      "takeaway": "错误也要说清：参数不对、没有权限，还是结果不全。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-edit-04-3ac0859b7c.png",
+        "file": "cards/study-edit-04-5322080a74.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "3ac0859b7ca3d3b60ebd3bf2b02fe7b1690a7cf27e8f115ed8fa7599b816066f"
+        "sha256": "5322080a74086f98c6aa85a7748b6fa2fea920d168aae0071bb1ce21dae1f93d"
       },
       "preferredEdition": "editorial_v2"
     },
     {
       "id": "05",
       "template": "diagram",
-      "title": "Tool 与 Skill 各做什么",
-      "subtitle": "工具负责执行，Skill 提供可以复用的行动方法。",
-      "diagram": "Tool：提供调用入口，按契约执行并返回结果。；Skill：说明何时使用、如何组合和怎样验收。；方法不能授予权限：Skill 可以附脚本，其执行仍依赖宿主能力与授权。",
-      "takeaway": "方法可以共享，权限不能靠说明书发放。",
+      "title": "Tool 与 Skill 各做什么？",
+      "subtitle": "",
+      "diagram": "Tool：提供可执行的入口；Skill：说明用法和时机",
+      "takeaway": "Skill 可以带脚本，不能代替执行授权。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-edit-05-38a4742bb8.png",
+        "file": "cards/study-edit-05-3e6bf5b555.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "38a4742bb8e4aac8385f85baf12b998655c99986071de1741862a50bd0ca1cb5"
+        "sha256": "3e6bf5b555031ce384c67447b0bc79437b0135e7c339ff81e63d48d394c599b0"
       },
       "preferredEdition": "editorial_v2"
     },
@@ -95,16 +95,16 @@
       "id": "06",
       "template": "diagram",
       "title": "专用工具与通用执行",
-      "subtitle": "把稳定规则与开放求解放在不同的位置。",
-      "diagram": "专用工具：重复且明确的能力，用稳定的参数、校验与结果表示。；通用执行：未知路径允许工具组合，但始终在受控边界里。；对结果负责：检查输入范围、执行副作用和可验证证据。",
-      "takeaway": "通用执行器扩展手段，不扩张权限。",
+      "subtitle": "",
+      "diagram": "专用工具：把稳定规则落到调用契约里。；通用执行：为未知路径保留操作组合。；验收：检查实际输出与副作用。",
+      "takeaway": "两者可以配合，不必二选一。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-edit-06-88e0f02055.png",
+        "file": "cards/study-edit-06-0a198e48fa.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "88e0f02055e4c05b6115df3c3798e8de6abe9b17e178656abd762bbcec199ee9"
+        "sha256": "0a198e48fa77f1ae72d47abe41169261e8c98cd9c9dc9cc5e60ca025fbf94d9b"
       },
       "preferredEdition": "editorial_v2"
     },
@@ -112,16 +112,16 @@
       "id": "07",
       "template": "diagram",
       "title": "工具多了，怎样找对？",
-      "subtitle": "注册、发现、选择和授权是不同阶段。",
-      "diagram": "先给索引：先暴露名称、职责和适用条件，避免全量铺开。；再加载候选：按当前任务找少数相关工具，再读取参数与契约。；最后检查：命中候选不是授权；执行时还要验证权限和状态。",
-      "takeaway": "发现解决信息成本，授权解决行动边界。",
+      "subtitle": "",
+      "diagram": "先发现：根据名称与用途找候选。；再加载：读取相关工具的参数与结果约定。；后执行：在实际动作前检查权限与状态。",
+      "takeaway": "搜得到，不等于用得了。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-edit-07-7ac74733e1.png",
+        "file": "cards/study-edit-07-33176fd26c.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "7ac74733e1eb6e19fc4f6902828aea8aa16568cd8bc59f803af5cbf85d22fad2"
+        "sha256": "33176fd26c606647d5f298d17d900761aaaf9ac3d361087b66b3668f8f716265"
       },
       "preferredEdition": "editorial_v2"
     },
@@ -129,16 +129,16 @@
       "id": "08",
       "template": "diagram",
       "title": "Skill 的按需加载",
-      "subtitle": "先找到合适的方法，再展开完成任务所需的细节。",
-      "diagram": "发现：用名称和描述判断当前问题是否适用。；加载：读取步骤、限制、异常处理与完成条件。；取用：仅在需要时打开相关脚本、规范和样例。；复用：多个任务共享同一套专业方法。",
-      "takeaway": "是否能改善真实任务，比文件数量更重要。",
+      "subtitle": "",
+      "diagram": "发现：先看名称和适用范围。；加载：需要时再读方法和约束。；取用：只打开当前要用的脚本和资料。",
+      "takeaway": "让相关方法在该出现时出现。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-edit-08-ded267103e.png",
+        "file": "cards/study-edit-08-d089250566.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "ded267103e41bf9a3f36e7ff5ea8e90209d504d2006df3be61c6d7b0faf08025"
+        "sha256": "d0892505669b1f225c8101a60724978fb5b1aa42dc13b61ad3211ab49c3fafc2"
       },
       "preferredEdition": "editorial_v2"
     },
@@ -146,16 +146,16 @@
       "id": "09",
       "template": "diagram",
       "title": "程序化工具调用",
-      "subtitle": "依赖一旦明确，可以让程序接管确定性的重复步骤。",
-      "diagram": "先辨认两类步骤：确定依赖和边界后，再分配给模型或程序。；交给模型：根据新证据选择路径、处理未预知的分支。；交给程序：批量执行、筛选和汇总，保留必要结果。；仍需设边界：程序同样受沙盒、权限和预算约束，输出仍须检验。",
-      "takeaway": "把推理花在判断上，把重复计算交给程序。",
+      "subtitle": "",
+      "diagram": "哪些步骤能交给程序？；依赖已知：按规则批量执行、筛选和汇总。；路径未知：模型看完新证据再做选择。",
+      "takeaway": "程序也要受权限与预算约束。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-edit-09-4110ec0889.png",
+        "file": "cards/study-edit-09-634065e951.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "4110ec088990217bcf7b39bd39d168e80f310b39e8fa87583d75b45fcdc0e561"
+        "sha256": "634065e9510e91fd75029e8aa1dd85aac20990d9d83cb0985515e61f229750c0"
       },
       "preferredEdition": "editorial_v2"
     },
@@ -163,16 +163,16 @@
       "id": "10",
       "template": "diagram",
       "title": "行动必须同时过三关",
-      "subtitle": "工具存在，不代表此人此刻可以执行。",
-      "diagram": "可用：入口能调用；获准：身份有权限；可行：状态允许做；三项条件同时满足：可信执行层负责检查；缺一项就拒绝或等待条件满足。",
-      "takeaway": "方法提醒守界，执行层负责守界。",
+      "subtitle": "",
+      "diagram": "可用：入口能调用；获准：身份有权限；可行：状态允许做；执行层负责最后检查：不满足就拒绝或等待。",
+      "takeaway": "",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-edit-10-4a74fd865c.png",
+        "file": "cards/study-edit-10-9dd29b77b1.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "4a74fd865cae5451d3f23c7a0d262d40f941ce56a37f9ad422a45d044c9eed29"
+        "sha256": "9dd29b77b1f40eb0fa3bebc46d0541dc7706599473ea0c9931d517cabc3b8c28"
       },
       "preferredEdition": "editorial_v2"
     },
@@ -180,16 +180,16 @@
       "id": "11",
       "template": "diagram",
       "title": "MCP 统一什么？",
-      "subtitle": "标准化连接，不会自动标准化能力本身。",
-      "diagram": "MCP：标准接入：约定主机与外部工具如何发现、交互。；协议解决：统一工具声明、参数交换和结果返回等机制。；仍待设计：业务语义、交互质量、权限边界和验证证据。；换接口也要验证：结果能否理解，错误能否纠正，约束是否真正生效。",
-      "takeaway": "协议解决连接，能力工程解决能否把事做对。",
+      "subtitle": "",
+      "diagram": "统一的是接入方式；协议负责：发现、传参和返回结果。；仍需设计：业务含义、权限和验收。",
+      "takeaway": "接得上，不等于做得对。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-edit-11-a7df8e6078.png",
+        "file": "cards/study-edit-11-d046d1cdb5.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "a7df8e6078d604ba0fec505feb8f1e23c1ed1d8baa871fd4714cd46d116ced8f"
+        "sha256": "d046d1cdb57ea0664c541fe77a98e0323866298fa24f07a1d580132109dc00f2"
       },
       "preferredEdition": "editorial_v2"
     },
@@ -197,16 +197,16 @@
       "id": "12",
       "template": "principles",
       "title": "本章心法",
-      "subtitle": "先问怎样把事做成，再问需要几件工具。",
-      "diagram": "以事定能：从交付倒推最小行动空间。；器以载道：把稳定规则写进工具契约。；知行相济：Skill 给方法，Tool 做事情。；智工分治：把重复计算交给受控程序。；按需执器：先找相关能力，再验证调用资格。；行有所界：执行时重查权限与状态。；以果验能：拿可核实的结果检验能力。",
-      "takeaway": "知其所能，守其所界。",
+      "subtitle": "",
+      "diagram": "以事定能：从交付倒推需要哪些能力。；知行相济：方法引导行动，工具执行。；按需执器：先找相关的，不全量加载。；行有所界：执行前再验权限和状态。；以果验能：拿可核实的结果检验能力。",
+      "takeaway": "",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-edit-12-60e450dd31.png",
+        "file": "cards/study-edit-12-8f293e657e.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "60e450dd3141abc70a5cab5cb0065b17cf60e4f71c7568a9271cd350fb472a1f"
+        "sha256": "8f293e657e28911538c54b5a3a71e958a8dcafd3cad7c9c154ca0ebcbf6b261b"
       },
       "preferredEdition": "editorial_v2"
     }

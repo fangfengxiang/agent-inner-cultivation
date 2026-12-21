@@ -1,5 +1,5 @@
 """Render chapter 10–12 editorial PNGs. Requires Pillow 11.3.0 and Songti SC TTC.
-Usage: python render.py /System/Library/Fonts/Supplemental/Songti.ttc
+Usage: python render.py /System/Library/Fonts/Supplemental/Songti.ttc [10 11 12]
 """
 from pathlib import Path
 from PIL import Image,ImageDraw,ImageFont
@@ -80,8 +80,7 @@ def render(ch,i,c):
    d.ellipse((699,y-4,707,y+4),fill=LINE)
    txt(744,y-15,name,41,anchor='lm',bold=True,maxw=250)
    txt(744,y+35,guide,29,MUTE,'lm',maxw=250)
-  txt(395,779,'实效',56,WHITE,bold=True)
-  txt(395,841,'权威业务状态',29,'#e7eee3')
+  txt(395,785,'实效',56,WHITE,bold=True)
  elif kind=='steps':
   y=526 if len(layout)>3 else 565
   for j,(a,b) in enumerate(layout):
@@ -102,7 +101,9 @@ def render(ch,i,c):
  horizontal(84,1002,1161,'#aebfae');txt(543,1237,foot,34,bold=True,maxw=915)
  return im
 
-for ch in ('10','11','12'):
+chapters=sys.argv[2:] or ('10','11','12')
+assert all(ch in ('10','11','12') for ch in chapters)
+for ch in chapters:
  records=json.loads((HERE/f'{ch}.json').read_text())
  base=next((ROOT/'chapters/round-02').glob(f'r02-{ch}-*'))/'knowledge-cards'
  mf=base/'cards.json'; doc=json.loads(mf.read_text())
@@ -110,7 +111,8 @@ for ch in ('10','11','12'):
  for i,(record,c) in enumerate(zip(records,doc['cards']),1):
   buf=io.BytesIO(); render(ch,i,record).save(buf,format='PNG',optimize=True)
   data=buf.getvalue(); digest=hashlib.sha256(data).hexdigest()
-  name=f'study-v3-{i:02d}-{digest[:10]}.png'
+  edition=4 if ch=='10' else 3
+  name=f'study-v{edition}-{i:02d}-{digest[:10]}.png'
   path=base/'cards'/name; path.write_bytes(data)
   c.update(title=record[0],subtitle=record[1],takeaway=record[2],
     diagram='／'.join(x[6] for x in record[4][0]) if record[3]=='map' else '／'.join(str(x[1] if record[3] in ('topology','lens') else x[0]) for x in record[4]),

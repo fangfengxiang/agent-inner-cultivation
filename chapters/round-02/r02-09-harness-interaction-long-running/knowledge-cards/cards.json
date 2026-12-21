@@ -28,17 +28,17 @@
     {
       "id": "02",
       "template": "diagram",
-      "title": "从判断到行动，中间有哪些职责",
-      "subtitle": "统一运行基础设施，不统一领域求解策略",
+      "title": "谁判断，谁运行？",
+      "subtitle": "共用运行时，不必共用求解策略。",
       "diagram": "Model、Loop、Runtime 与 Harness 的职责对照",
       "takeaway": "模型能力增强，权限与业务事实仍需明确。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/review-02-7f55653ea5af.png",
+        "file": "cards/review-02-65a9397cc962.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "7f55653ea5afd263aa02459918cd9e1bd4664b4d14ff26870fd7faaad1b290fa"
+        "sha256": "65a9397cc962416b4e685893e4cc1e6cb95084593e3e56a2e72e416026d5f56c"
       },
       "preferredEdition": "editorial_archive",
       "artworkSource": "study-revision-artwork/02.svg",
@@ -47,17 +47,17 @@
     {
       "id": "03",
       "template": "diagram",
-      "title": "智能与环境，不是同一个世界",
-      "subtitle": "模型提出请求，环境负责鉴权、执行与返回证据。",
+      "title": "谁提出动作，谁确认结果？",
+      "subtitle": "提出动作，不等于执行成功。",
       "diagram": "智能侧与环境侧双向交互",
-      "takeaway": "模型提出动作，不等于动作已被执行。",
+      "takeaway": "从环境回执确认真正发生了什么。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/review-03-a95ac3dfab47.png",
+        "file": "cards/review-03-4803738888a0.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "a95ac3dfab478322607bca94c0b5815da9990b03b183f55448e3340db7df5ec2"
+        "sha256": "4803738888a00fa8566a31928fb595c87175a15628baed019b9238d35fb903b2"
       },
       "preferredEdition": "editorial_archive",
       "artworkSource": "study-revision-artwork/03.svg",
@@ -67,16 +67,16 @@
       "id": "04",
       "template": "diagram",
       "title": "断线以后，任务还在不在？",
-      "subtitle": "产品选择“断线继续”时，任务独立于 SSE 连接。",
+      "subtitle": "需要断线继续时，把任务状态独立保存。",
       "diagram": "连接轨道与任务轨道的双轨时间线",
       "takeaway": "SSE 传消息；持久状态让任务可恢复。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/review-04-afcdafc5aea5.png",
+        "file": "cards/review-04-748c5228a56e.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "afcdafc5aea5f475eb91a257211abb1c02f8c30ace9dea7b408c02f09b6bc3ef"
+        "sha256": "748c5228a56ee872ed2f0c7bc68c14d67822ef5c54b079eba9758b60da0d24b2"
       },
       "preferredEdition": "editorial_archive",
       "artworkSource": "study-revision-artwork/04.svg",
@@ -86,16 +86,16 @@
       "id": "05",
       "template": "diagram",
       "title": "回执缺失，不代表动作未执行",
-      "subtitle": "状态恢复、避免重复、查证结果，是三件事。",
+      "subtitle": "找回进度，与查明结果，是两回事。",
       "diagram": "任务连续性、重复副作用与权威结果三者不可互相替代",
       "takeaway": "查不到权威结果，就保留未知，不猜成功或失败。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/review-05-a8262b942348.png",
+        "file": "cards/review-05-8810090b7b46.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "a8262b9423488768cd4bce54e036c10c8a53764027ee8fb388aaf680d29a5be0"
+        "sha256": "8810090b7b464be5125c4eaa19119ebfb6fd0964b52bd897eb82d8b47333512a"
       },
       "preferredEdition": "editorial_archive",
       "artworkSource": "study-revision-artwork/05.svg",
@@ -104,17 +104,17 @@
     {
       "id": "06",
       "template": "diagram",
-      "title": "人回来时，知道自己在批什么",
-      "subtitle": "将行动的决定权交还给人，而不丢失任务进度。",
+      "title": "审批后怎么继续？",
+      "subtitle": "先保存动作、对象和待确认的范围。",
       "diagram": "等待状态的批准、修改、拒绝三条路径",
-      "takeaway": "恢复不是“收到同意就继续”，而是按获批范围执行。",
+      "takeaway": "批准的是具体动作，不是后续所有动作。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/review-06-8872966e2ff0.png",
+        "file": "cards/review-06-9d66cc4c0140.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "8872966e2ff08e2e4c05d1388f77c3038bfce401b6ee1d6a259d7e49b4ba5be7"
+        "sha256": "9d66cc4c0140e7ed7c916e7555dc6b3a180cc5d8e9c79b0820bff37f003b728a"
       },
       "preferredEdition": "editorial_archive",
       "artworkSource": "study-revision-artwork/06.svg",
@@ -124,16 +124,16 @@
       "id": "07",
       "template": "diagram",
       "title": "给下一次运行留什么",
-      "subtitle": "一个小步的验收证据，比一段笼统的对话总结可靠。",
+      "subtitle": "让新的运行接得住已有成果。",
       "diagram": "进度文件、Git 历史、测试与工作区交接",
       "takeaway": "恢复需要当前真实状态，不是记住全部历史。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/review-07-c8d335f977ce.png",
+        "file": "cards/review-07-cffd629b5778.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "c8d335f977ceed9aeacb51fdda2b2bb73cdd8f028ad9977edc5d27a3eea22b87"
+        "sha256": "cffd629b5778a410a5ab982cd83a6fa96f82a1c9c50cf78109f9288ebb99cbac"
       },
       "preferredEdition": "editorial_archive",
       "artworkSource": "study-revision-artwork/07.svg",
@@ -149,10 +149,10 @@
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/review-08-36515c9b9c92.png",
+        "file": "cards/review-08-881c6659c64f.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "36515c9b9c92a5665cafd2cff7fdd25046514c95e35becc0ca464879b56cd22e"
+        "sha256": "881c6659c64f222fdda840eb41fff3637780565bad4a079c54fcf1cb64b06785"
       },
       "preferredEdition": "editorial_archive",
       "artworkSource": "study-revision-artwork/08.svg",
