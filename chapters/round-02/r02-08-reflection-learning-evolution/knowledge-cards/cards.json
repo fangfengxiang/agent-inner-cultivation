@@ -35,10 +35,10 @@
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/review-02-012b12935f2f.png",
+        "file": "cards/review-02-69f959e9f3f8.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "012b12935f2f4e1f1c09d104bf30227213467199417123e85a572ff51407fcd5"
+        "sha256": "69f959e9f3f84e419fb00c0c58f056e149b3171f56ce4001a928866db7fbb615"
       },
       "preferredEdition": "editorial_archive",
       "artworkSource": "study-revision-artwork/02.svg",
@@ -49,15 +49,15 @@
       "template": "diagram",
       "title": "让证据打断自我解释",
       "subtitle": "反思的价值在于找到新信息",
-      "diagram": "利润下降案例：自我评价、确定性校验、环境反馈",
+      "diagram": "自我评价、确定性校验与环境反馈各有边界",
       "takeaway": "多问一遍，不等于多知道一件事。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/review-03-2598636421b9.png",
+        "file": "cards/review-03-e3e5fda61ee4.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "2598636421b97549ea7f2126a34ac3b790734eb05b0d379d274f89dc99356970"
+        "sha256": "e3e5fda61ee4c73d99eafc2e1d1c044ef539ce9637fa987a06380f8cdea80db3"
       },
       "preferredEdition": "editorial_archive",
       "artworkSource": "study-revision-artwork/03.svg",
@@ -66,17 +66,17 @@
     {
       "id": "04",
       "template": "diagram",
-      "title": "别把偶然写成规则",
-      "subtitle": "连接超时，只是症状，不是归因",
+      "title": "经验怎样变成规则",
+      "subtitle": "先找机制，再确定做法能在哪里复用。",
       "diagram": "经验蒸馏：触发、调查、反证和资产边界",
       "takeaway": "标注适用范围，才有值得复用的经验。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/review-04-ffe6a9eef78b.png",
+        "file": "cards/review-04-fd1ada755785.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "ffe6a9eef78bab519415dca5116fa4a774bc874becc1c374f5192b7c1f928c39"
+        "sha256": "fd1ada755785c73b504d9a15e5d62e265e6abe048876d0630c7abe9a2ac7ff42"
       },
       "preferredEdition": "editorial_archive",
       "artworkSource": "study-revision-artwork/04.svg",
@@ -106,15 +106,15 @@
       "template": "diagram",
       "title": "一再犯错，就动规则",
       "subtitle": "单循环改行为，双循环改支配行为的规则",
-      "diagram": "并行取数案例：检查依赖建模与调度权",
+      "diagram": "单循环修正行动，双循环检查行动背后的规则",
       "takeaway": "不要用再说一次，修复不在措辞里的问题。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/review-06-fc3464e9fb7a.png",
+        "file": "cards/review-06-13e068869f64.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "fc3464e9fb7a1c033b599c32e958aeb6702a39f52626e9f5b6096e9e9a8bc778"
+        "sha256": "13e068869f643f1f8e735d2b6ff14704546d7befb0f3df96e6f016235c7504d0"
       },
       "preferredEdition": "editorial_archive",
       "artworkSource": "study-revision-artwork/06.svg",
@@ -123,17 +123,17 @@
     {
       "id": "07",
       "template": "diagram",
-      "title": "让新规则先过评测",
+      "title": "学习收益怎样验证",
       "subtitle": "质量、成本、稳定性，不是同一件事",
       "diagram": "每次成功期望成本算例：1/0.75 与 1.2/0.85",
-      "takeaway": "成功率更高，也可能贵约 5.9%。",
+      "takeaway": "成功率上升，仍须核对成本与失败边界。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/review-07-ba8a5fb7ca79.png",
+        "file": "cards/review-07-e857554bb40b.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "ba8a5fb7ca79714eeb2cd5d860940fd4d30e27786c621b5840877cbb931802d1"
+        "sha256": "e857554bb40bca4fd17b3002cba3782af0daa49f030ce21a8db6eac77b49948e"
       },
       "preferredEdition": "editorial_archive",
       "artworkSource": "study-revision-artwork/07.svg",
@@ -168,10 +168,10 @@
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/review-09-dba5186a74a2.png",
+        "file": "cards/review-09-c880a4841fcb.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "dba5186a74a20e4f1fa5c4aa6970ed529045fa7e7348335eb7fcbc4f3d8c264c"
+        "sha256": "c880a4841fcb05f9f90ea3a0a1c0036af921a1c189cd1989c72fb6b581df3ff4"
       },
       "preferredEdition": "editorial_archive",
       "artworkSource": "study-revision-artwork/09.svg",

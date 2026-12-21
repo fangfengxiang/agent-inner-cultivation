@@ -16,10 +16,10 @@
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-01-40498aac7b.png",
+        "file": "cards/study-v3-01-6cf680f329.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "40498aac7bf946a7fde1e6571f26d5f477e27d67e0fa7558d35da124f211ddbf"
+        "sha256": "6cf680f329f5769bf7d16654780ca7fc4661b54a8695bfaebd19b032a9c8611c"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/01.svg"
@@ -28,16 +28,16 @@
       "id": "02",
       "template": "diagram",
       "title": "三层证据，三个问题",
-      "subtitle": "拿订单创建核验举例，不规定唯一合法路径。",
-      "diagram": "Output｜说了什么／Trajectory｜做了什么／Outcome｜改变了什么",
-      "takeaway": "以权威订单状态和数量判定结果，而非模型自报。",
+      "subtitle": "三层证据不能互相替代。",
+      "diagram": "Output｜最终表达／Trajectory｜执行轨迹／Outcome｜环境实效",
+      "takeaway": "用实效判目标，用轨迹查原因，用表达看沟通。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-02-2d2f8faaa3.png",
+        "file": "cards/study-v3-02-c8de881ddd.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "2d2f8faaa32fb44721c3a18f9c5a089628b74ee94967c755e405341b7a70142d"
+        "sha256": "c8de881dddc913165f638f94fc86e3038d36559b097e76fb0cef9ed50ea0d47b"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/02.svg"
@@ -47,15 +47,15 @@
       "template": "diagram",
       "title": "把评分任务交给对的人",
       "subtitle": "可客观复核的事项，别交给模型猜。",
-      "diagram": "程序先判硬条件／模型看开放表达／专家核难题",
+      "diagram": "程序／模型／专家",
       "takeaway": "评分器的稳定，不等于它测得准。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-03-820009db92.png",
+        "file": "cards/study-v3-03-e107877a14.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "820009db9265b521fa9f5948399d995e467959e550c94cfa207ae834cf551b6f"
+        "sha256": "e107877a14dd26ce4a1898a952cc6625ca773232c31a2ef0ce1fb62278b4692f"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/03.svg"
@@ -66,14 +66,14 @@
       "title": "一次成功与次次成功",
       "subtitle": "单次成功率 80%，独立同分布下连续做 5 次。",
       "diagram": "至少成功一次  pass@5／五次都成功",
-      "takeaway": "同样是 80%，不同业务需要问不同的问题。",
+      "takeaway": "探索问至少一次，稳定交付问能否次次成功。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-04-a845474e18.png",
+        "file": "cards/study-v3-04-5ecdc7a221.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "a845474e1888fdeb128fee1ebc794bd8c076fc1701cda5796dadf5d496e61835"
+        "sha256": "5ecdc7a221fc91500e816618f444d18f41d12fded63644e675314ad44e29522e"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/04.svg"
@@ -82,16 +82,16 @@
       "id": "05",
       "template": "diagram",
       "title": "对照实验：只改变一个因素",
-      "subtitle": "问：认知 Skill 是否让术语理解更准确？",
-      "diagram": "同一任务集／对照 A／实验 B／保留每题差值",
-      "takeaway": "同一批任务配对比较，同时观察正确率、耗时和越权。",
+      "subtitle": "因果判断，要以可复现的对照为基础。",
+      "diagram": "锁定同一任务集／对照 A／实验 B／比较配对结果",
+      "takeaway": "报告每组任务差异，不拿一个平均分包住失败。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-05-3d2de9e333.png",
+        "file": "cards/study-v3-05-b79b3ff17b.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "3d2de9e333517e6dc8860cc9813971801986c17c0654e1f12d017c11f4b67a92"
+        "sha256": "b79b3ff17bcb371b87e4e9a06965fe4b5d880b3d6899b81d9b1c040f36d2c8ba"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/05.svg"
@@ -101,15 +101,15 @@
       "template": "diagram",
       "title": "涨了 10 个百分点，够吗？",
       "subtitle": "比例相同，证据强度可能完全不同。",
-      "diagram": "7/10 → 8/10／700/1000 → 800/1000／必要时按任务分组",
-      "takeaway": "业务收益与数据有效性，不能靠样本量保证。",
+      "diagram": "7/10 → 8/10／700/1000 → 800/1000／标清依赖",
+      "takeaway": "样本大不能消除测量偏差；显著不等于有价值。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-06-0f74380e68.png",
+        "file": "cards/study-v3-06-884bb5c0e1.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "0f74380e6861738ef1dbe6931c01d8227a5b01c370609b560bf2bd781af2d2d5"
+        "sha256": "884bb5c0e1389069adbe52c8e19eabe69a07bc76f39371e3c94fe7a3bcf37a0f"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/06.svg"

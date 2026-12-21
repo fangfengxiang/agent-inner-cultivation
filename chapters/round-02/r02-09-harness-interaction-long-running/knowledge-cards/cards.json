@@ -73,10 +73,10 @@
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/review-04-182dd4ca02de.png",
+        "file": "cards/review-04-afcdafc5aea5.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "182dd4ca02de80e8174221616259ec323bf55f462ed0187549b87728ee6a80a7"
+        "sha256": "afcdafc5aea5f475eb91a257211abb1c02f8c30ace9dea7b408c02f09b6bc3ef"
       },
       "preferredEdition": "editorial_archive",
       "artworkSource": "study-revision-artwork/04.svg",
@@ -85,17 +85,17 @@
     {
       "id": "05",
       "template": "diagram",
-      "title": "响应丢了，订单可能已创建",
-      "subtitle": "“没有收到结果”与“业务没有发生”不可互换。",
+      "title": "回执缺失，不代表动作未执行",
+      "subtitle": "状态恢复、避免重复、查证结果，是三件事。",
       "diagram": "任务连续性、重复副作用与权威结果三者不可互相替代",
       "takeaway": "查不到权威结果，就保留未知，不猜成功或失败。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/review-05-329e6736bf20.png",
+        "file": "cards/review-05-a8262b942348.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "329e6736bf202efe9b801292ab95e3e6c6bcc664a3e2cf40e0de5c860af3ba14"
+        "sha256": "a8262b9423488768cd4bce54e036c10c8a53764027ee8fb388aaf680d29a5be0"
       },
       "preferredEdition": "editorial_archive",
       "artworkSource": "study-revision-artwork/05.svg",

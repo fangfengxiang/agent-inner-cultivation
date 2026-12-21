@@ -16,10 +16,10 @@
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-01-f8aa2b6aa0.png",
+        "file": "cards/study-v3-01-264583cddb.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "f8aa2b6aa0c35341b3204bb886cf52d741823daa9ada446d1461c74e3b75fe9a"
+        "sha256": "264583cddbb385abeffd56870e1f0c69d6e04e7792f0918872709f6ba4d0550d"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/01.svg"
@@ -27,17 +27,17 @@
     {
       "id": "02",
       "template": "diagram",
-      "title": "超时不是失败证明",
-      "subtitle": "系统可能已经提交，只是响应没回来。",
-      "diagram": "提交命令／客户端超时／已提交／未确认",
+      "title": "未观察到，不等于未发生",
+      "subtitle": "超时说明结果未知，不能推出动作失败。",
+      "diagram": "有副作用的动作／回执缺失／确认已生效／仍未知",
       "takeaway": "能核验就先核验；写入状态不明时不盲重试。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-02-499ec04f66.png",
+        "file": "cards/study-v3-02-aab0a446dc.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "499ec04f66a8c80a9cca05dcc37d6d7bb6a7ea3599ef068f896281b844195929"
+        "sha256": "aab0a446dce41fa566871e70b0e21e6e93c2500ac13980e4a2665d5f249959c2"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/02.svg"
@@ -63,17 +63,17 @@
     {
       "id": "04",
       "template": "diagram",
-      "title": "模型选指标，契约管执行",
-      "subtitle": "以财务 Agent 做教学例子。",
-      "diagram": "意图与假设／公式与权限／落地与验收",
-      "takeaway": "概率智能负责求解，业务规则负责守恒。",
+      "title": "智能求解，契约守界",
+      "subtitle": "概率判断与确定性约束承担不同职责。",
+      "diagram": "理解与规划／规则与权限／执行与验证",
+      "takeaway": "不把系统不变量交给模型的置信度。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-04-7786be31bc.png",
+        "file": "cards/study-v3-04-99dcce28c3.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "7786be31bc8cdfa9b09f6c6df06d77566388d9ee9aa5afba62293791915b124f"
+        "sha256": "99dcce28c37d2e3191bc7c39b38a4331c2ffb863b158e649495a99061ff55bf5"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/04.svg"
@@ -106,10 +106,10 @@
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-06-367fbdb957.png",
+        "file": "cards/study-v3-06-359169cdf2.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "367fbdb95760bf591628ebf06d6159e49e2e76c9d7f8b6be6cce6f2587b34fac"
+        "sha256": "359169cdf2a5429679826364990812e8077f39bfb4820d87db97722139aa26ce"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/06.svg"
@@ -124,10 +124,10 @@
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-07-689c9510c9.png",
+        "file": "cards/study-v3-07-2525028080.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "689c9510c9aa980e774be1bdb1a8c4212a0885e5110fe09643e467f28c9c9222"
+        "sha256": "252502808056dac095a1d6f4a4fc7723a4e3f54167d0d570b39c77655ef3ab2f"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/07.svg"
@@ -142,10 +142,10 @@
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-v3-08-313db533b7.png",
+        "file": "cards/study-v3-08-23bf46881b.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "313db533b7d33a38f32bce367a6d1e8e69af47ef8ce42da50d977573d6e077d8"
+        "sha256": "23bf46881bd9609c5067210236bfed1363bf3d08d58f3fa705dadfb00818fc7c"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/08.svg"

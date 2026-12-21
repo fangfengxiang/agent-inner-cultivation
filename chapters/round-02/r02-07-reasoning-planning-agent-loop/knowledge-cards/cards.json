@@ -28,16 +28,16 @@
       "id": "02",
       "template": "diagram",
       "title": "什么时候才需要循环？",
-      "subtitle": "事前无法确定的不是步骤数量，而是下一步需要什么证据。",
-      "diagram": "一次已够：知道期间和口径，查一次上月净收入即可交付。；需要再看：追查利润下降，查到成本缺失之后才知道要补查。；循环的判断标准：还有证据缺口，并且下一步有机会补上它；否则交付、等待或停止。",
+      "subtitle": "关键不是步骤有几步，而是下一步何时能确定。",
+      "diagram": "一次已够：目标、输入和执行结果已明确，无须反复判断。；需要再看：下一步依赖尚未获得的观察，先行动以取得证据。；每一轮都应有理由：只有行动能缩小证据缺口，才值得再循环。",
       "takeaway": "步骤多不等于需要自主循环。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-edit-02-4aed0bfeab.png",
+        "file": "cards/study-edit-02-3737035674.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "4aed0bfeab61244c98adef1d6730bba9eb579ec253d1efe19e4522f30aff136f"
+        "sha256": "3737035674ffbb37debf1c3e2b7857974d659ae04aa9d682bd7be031f120e1a6"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/02.svg"
@@ -46,16 +46,16 @@
       "id": "03",
       "template": "diagram",
       "title": "推理不是规划",
-      "subtitle": "用一次利润异常调查区分五种工作。",
-      "diagram": "推理：发现收入稳定，利润下降未必来自收入端。；规划：决定分别核对成本和费用，再按同一口径归因。；决策：发现成本接口超时，先读取可用的费用快照。；行动与反馈：取数后发现费用只覆盖九成；更新结论或补数。",
-      "takeaway": "规划是候选路径，决策才选定当前一步。",
+      "subtitle": "从理解现在，到选择并检验下一步。",
+      "diagram": "推理：依据已有观察解释当前情况，识别未知。；规划：构造可行路径，比较依赖、成本和风险。；决策：结合目标、约束和当前证据，选定下一步。；行动与反馈：读取或改变环境，再用反馈修正判断。",
+      "takeaway": "规划给出候选路径，决策选定此刻的一步。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-edit-03-18e3208c97.png",
+        "file": "cards/study-edit-03-0e3cfc9b35.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "18e3208c97f8e89a312c91fff4ed99114b0cb714667f5f67265687ed7bc86328"
+        "sha256": "0e3cfc9b355719494e8d1c17e00a2baf3aa07da0e48d1329025e5cb27ffc3e67"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/03.svg"
@@ -64,16 +64,16 @@
       "id": "04",
       "template": "diagram",
       "title": "Agent 看见的不是全局",
-      "subtitle": "真实状态、可观测信息和基于证据的判断，是三层不同的东西。",
-      "diagram": "真实状态：财务系统里发生了什么，不一定都能观测。；观察：接口只返回账期内已入账成本，另有两天待入账。；当前判断：现有证据仅支持部分覆盖，不能断言成本未涨。；行动：补查缺失交易或等待入账，再更新判断。",
+      "subtitle": "世界如何、能观察到什么、据此如何判断，是三件事。",
+      "diagram": "真实状态：环境里实际发生的事，可能无法完全观察。；观察：传感器或工具返回可获取的局部信息。；当前判断：用历史观察与当前证据更新对状态的解释。；后续行动：选择能区分候选解释的观察，核对而不是猜测。",
       "takeaway": "没有观察到，不等于没有发生。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-edit-04-1fecf35285.png",
+        "file": "cards/study-edit-04-0386758a68.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "1fecf352853604b97129e189cc73c861ca3f92b35a0cd55964652c923b095727"
+        "sha256": "0386758a68d35557d29037550a1d5952e6b83ba5fd15535e65a00963d80acb77"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/04.svg"
@@ -82,16 +82,16 @@
       "id": "05",
       "template": "diagram",
       "title": "规划是搜索未来",
-      "subtitle": "若十步各有五种选择，完整序列有 9,765,625 种。",
-      "diagram": "先判断哪一步能减少不确定性：不必把所有可能的未来都先写完。；条件稳定：验收与依赖清楚时，可以先列步骤再执行。；条件未知：先查关键日志，下一步根据真正的报错决定。；分层缩小搜索：把复杂任务拆成若干子目标；遇到反证重新规划。",
+      "subtitle": "行动会改变状态，计划则是在比较尚未发生的路径。",
+      "diagram": "先问哪一步能减少不确定性：不必把所有未来都提前写完。；条件稳定：目标、依赖清楚，可以先规划再执行。；条件未知：先取得关键观察，再根据反馈滚动调整。；用分层缩小搜索：先定子目标与验收，再细化当前可执行步骤。",
       "takeaway": "计划越细，不代表越适合一个信息不足的任务。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-edit-05-0959aeccdf.png",
+        "file": "cards/study-edit-05-6cea62e873.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "0959aeccdff461f3c334fef735e3596496c37d3b08dfe6c7eba396b6b6a91ec5"
+        "sha256": "6cea62e87353b7f497f27a7b5d7422603b47e261cf5c9b4c9c335c9e64490f15"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/05.svg"
@@ -100,16 +100,16 @@
       "id": "06",
       "template": "diagram",
       "title": "工作流与自主决策",
-      "subtitle": "差别在于谁根据什么证据决定路径，而不是用不用模型。",
-      "diagram": "工作流：月报路径固定；缺数按预定规则告警。；自主决策：异常排查根据日志变化决定查配置、数据还是依赖。；可以在同一系统里并存：月报正常处理走工作流；异常过门槛才交给 Agent；验收与权限始终是确定规则。",
+      "subtitle": "关键在于谁、何时、依据什么决定下一步。",
+      "diagram": "工作流：主要遵循预设路径，也可以有条件分支。；自主决策：允许根据运行中的新证据改选下一步。；两者可以并存：已知依赖和验收用确定规则；未知路径留给临场判断。",
       "takeaway": "把自主性放在确实需要临场判断的那一段。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-edit-06-a8386016a7.png",
+        "file": "cards/study-edit-06-cc66ca82e8.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "a8386016a75277fee7a939ada17ca97b7e8a7b850d43cf12e1f750e51b609b14"
+        "sha256": "cc66ca82e8877e85b9da581c9ec4ea19f2ffe50b378837b8af503d314066c3a2"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/06.svg"
@@ -118,16 +118,16 @@
       "id": "07",
       "template": "diagram",
       "title": "让证据进入推理",
-      "subtitle": "ReAct 的要义不是照着写三段文字，而是让外部观察改变决策。",
-      "diagram": "暂定解释：初步怀疑利润下降来自成本增长。；有目的地查询：拉同口径成本曲线，不查与判断无关的旁支。；按返回修正：成本持平，费用上升。改查费用明细与一次性项目。",
-      "takeaway": "研究依据：Yao 等，ReAct，ICLR 2023。图中为教学示例。",
+      "subtitle": "ReAct 的要义，是让观察真正改变下一次行动。",
+      "diagram": "暂定解释：根据已知信息形成可验证的判断。；有目的地行动：获取能区分不同解释的外部证据。；按反馈修正：观察若支持另一解释，就调整原先判断和路径。",
+      "takeaway": "研究依据：Yao 等，ReAct，ICLR 2023。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-edit-07-0c945af2d7.png",
+        "file": "cards/study-edit-07-0c46ba0b2d.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "0c945af2d707484e1d99fa8e3632b7798f22f1dea8a68f876b50f2c9079f8720"
+        "sha256": "0c46ba0b2d4a7c9f86dc37de363b24d4b417cefc86589b8c6733c5cf8c0f847e"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/07.svg"
@@ -135,17 +135,17 @@
     {
       "id": "08",
       "template": "diagram",
-      "title": "靠依赖调度，靠证据停机",
-      "subtitle": "利润归因教学例：同口径取数之后，才能合成结论。",
-      "diagram": "收入：同一期间、同一组织；成本：核对覆盖、延迟与漏项；费用：区分一次性与经常性；依赖满足，才开始归因：独立取数可以并行。缺关键成本先补数或挂起；预算用完报告证据缺口，不假装交付。",
+      "title": "依赖决定调度，证据决定停止",
+      "subtitle": "运行成功与任务成功，是两种不同的状态。",
+      "diagram": "依赖：无依赖的步骤才可并行；证据：达到验收才能交付；预算：时间与调用次数有限；区分不同的结束状态：证据齐则完成；等待条件就挂起；预算耗尽或失败则明确说明。",
       "takeaway": "工具调用成功，只证明调用完成。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-edit-08-2e54fcc703.png",
+        "file": "cards/study-edit-08-a432f80bd8.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "2e54fcc7039f3585c347e2094f77c5a5adb755e055f5cf08a09dc66e38746e63"
+        "sha256": "a432f80bd8a22c17e8b8533d7786dc3fcec261ab9a3a30bc033a59b5b8336661"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/08.svg"
@@ -155,15 +155,15 @@
       "template": "principles",
       "title": "本章心法",
       "subtitle": "回路服务于判断与交付，不为多跑几轮而存在。",
-      "diagram": "以目标定路：先写交付物与验收证据。；因信息而谋：局部未知先观察，不先写死全程。；以观测改判：反馈若推翻假设，下一步随之改变。；以依赖调度：独立可并，依赖必等。；行有止境：证据齐则收；缺证据、待外部与用尽预算分开。",
+      "diagram": "以目标定路：先写交付物与验收证据。；因信息而谋：未知先观察，不先写死全程。；以观测改判：反馈若推翻假设，下一步随之改变。；以依赖调度：独立可并，依赖必等。；行有止境：挂起、耗尽预算与完成须分别记。",
       "takeaway": "以目标为始，以证据为终。",
       "image": null,
       "status": "png_rendered",
       "pngEdition": {
-        "file": "cards/study-edit-09-3cb8f14f86.png",
+        "file": "cards/study-edit-09-8fd49e6ae0.png",
         "width": 1086,
         "height": 1448,
-        "sha256": "3cb8f14f86981e6e22f01191aaa5acd88a241944daf6f62f6d79f3b5e06a8893"
+        "sha256": "8fd49e6ae0c14718c6b06aa1a2e47d61ba0c50e287b2f7dd970657bb9ce45978"
       },
       "preferredEdition": "editorial_archive",
       "legacyVectorArtwork": "artwork/09.svg"
