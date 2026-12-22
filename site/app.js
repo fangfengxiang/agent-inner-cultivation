@@ -317,7 +317,13 @@ function dataRuntimeStudyView(){
  parts.forEach((part,i)=>{if(i%2){const pre=el('pre',null,'study-code');pre.append(el('code',part));body.append(pre)}else{const rendered=markdown(part,item);body.append(...rendered.childNodes)}});
  const first=body.firstElementChild;if(first?.matches('h2')&&first.textContent===item.title)first.remove();
  const article=append(el('article',null,'panel study-lesson'),body);
- root.append(hero(item.title,'观澜阁 · AI 原生取数能力工程 · 第 '+item.id+' 章'),bar(pdfButton(item,body),link('返回观澜阁','#engineering-studies'),link('专题研读计划','engineering-studies/data-runtime/README.md'),link('Markdown 原文',item.path+'/lesson.md')),article);
+ root.append(hero(item.title,'观澜阁 · AI 原生取数能力工程 · 第 '+item.id+' 章'),bar(pdfButton(item,body),link('返回观澜阁','#engineering-studies'),link('专题目录与实验','engineering-studies/data-runtime/README.md'),link('Markdown 原文',item.path+'/lesson.md')),article);
+ const pos=list.indexOf(item),nav=bar();
+ for(const [index,label] of [[pos-1,'上一章'],[pos+1,'下一章']]){
+   const to=list[index];if(to)nav.append(link(label+' · '+to.id,'#engineering-studies/data-runtime/'+to.id));
+ }
+ nav.append(link('查看自测答案',item.path+'/quiz.json'));
+ root.append(nav);
 }
 function piRoamStudyView(){
  const item=data.piRoamStudy;if(!item){root.append(notice('研读档案尚未载入。'),link('返回观澜阁','#engineering-studies'));return}
