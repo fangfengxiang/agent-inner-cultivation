@@ -238,3 +238,9 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [04 Agent 记忆](engineering-studies/openworker/04/lesson.md)
 - [05 跟随吴恩达动手构建](engineering-studies/openworker/05/lesson.md)
 - [独立实验验证记录](engineering-studies/openworker/verification.md)
+
+## 观澜阁 · Pi Roam
+
+- [工程拆解](engineering-studies/pi-roam/lesson.md)
+- [证据索引](engineering-studies/pi-roam/sources.md)
+- [实验与后续验证](engineering-studies/pi-roam/verification.md)

@@ -1,0 +1,17 @@
+{
+  "id": "01",
+  "title": "Pi Roam：从个人 Agent Harness 到多人智能应用平台",
+  "path": "engineering-studies/pi-roam",
+  "date": "2026-12-23",
+  "status": "静态源码研读 · Alpha · 未运行 Roam",
+  "lessonDiagrams": [
+    "diagrams/01-evolution.svg",
+    "diagrams/02-architecture.svg",
+    "diagrams/03-object-model.svg",
+    "diagrams/04-facets.svg",
+    "diagrams/05-durable.svg",
+    "diagrams/06-evolution.svg",
+    "diagrams/07-transfer.svg"
+  ],
+  "official": "https://pi.dev/roam"
+}
