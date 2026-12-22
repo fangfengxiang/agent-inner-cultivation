@@ -228,3 +228,13 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [会通篇第13章 · 工程哲学与知行之道](chapters/round-03/r03-13-engineering-philosophy/lesson.md)
 - [核心认知 · 第13章](chapters/round-03/r03-13-engineering-philosophy/summary.md)
 - [参考资料 · 第13章](chapters/round-03/r03-13-engineering-philosophy/references.md)
+
+## 观澜阁 · Agent Harness Engineering 五讲伴读
+
+- [原课伴读总览](engineering-studies/openworker/README.md)
+- [01 用 Harness 封装 LLM 构建 Agent](engineering-studies/openworker/01/lesson.md)
+- [02 为什么需要 Agent Harness 工程](engineering-studies/openworker/02/lesson.md)
+- [03 Agent 安全：实现 Guardrails](engineering-studies/openworker/03/lesson.md)
+- [04 Agent 记忆](engineering-studies/openworker/04/lesson.md)
+- [05 跟随吴恩达动手构建](engineering-studies/openworker/05/lesson.md)
+- [独立实验验证记录](engineering-studies/openworker/verification.md)

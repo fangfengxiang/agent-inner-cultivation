@@ -1,4 +1,3 @@
-import {openworkerCourse} from './openworker-study.js';
 import {composeChapterLesson} from './chapter-references.js';
 import {preparePdfDocument} from './pdf-export.js';
 import {mountKnowledgeGraph} from './knowledge-graph.js';
@@ -297,7 +296,7 @@ function principlesView(initial='all'){
  search.oninput=update;update();
 }
 function pdfButton(item,body){const a=link('下载为 PDF','pdf/'+item.path+'.pdf','btn secondary');a.download=item.title+'.pdf';return a}
-window.prepareTopicPdf=async()=>{const title=root.querySelector('.hero h1')?.textContent,body=root.querySelector('.panel .md');if(!title||!body)throw Error('Document not loaded');const [view,id]=location.hash.slice(1).split('/');if(view==='chapter'){const c=data.chapters.find(x=>x.id===id);if(!c?.lesson)throw Error('Chapter not loaded');const content=markdown(composeChapterLesson(c.lesson,c.references),c);await preparePdfDocument(c.title,content);return c.title}await preparePdfDocument(title,body);return title};
+window.prepareTopicPdf=async()=>{const title=root.querySelector('.hero h1')?.textContent,body=root.querySelector('.panel .md');if(!title||!body)throw Error('Document not loaded');const [view,id]=location.hash.slice(1).split('/');if(view==='chapter'){const c=data.chapters.find(x=>x.id===id);if(!c?.lesson)throw Error('Chapter not loaded');const content=markdown(composeChapterLesson(c.lesson,c.references),c);await preparePdfDocument(c.title,content);return c.title}if(view==='engineering-studies'&&id==='openworker'){const m=data.openworkerCourse.lessons.find(x=>x.id===(location.hash.slice(1).split('/')[2]||'01'));if(!m)throw Error('Study not loaded');await preparePdfDocument(m.title,body);return m.title}await preparePdfDocument(title,body);return title};
 function practiceView(id){
  const items=data.practices||[],item=items.find(x=>x.id===id);
  if(id&&!item){root.append(notice('实践档案不存在。'),link('返回实践','#practice','btn'));return}
@@ -310,18 +309,6 @@ function inquiryView(id){
  const body=markdown(item.body,item);root.append(hero(item.title,item.date+' · '+item.stage),bar(pdfButton(item,body),link('返回问道','#principles/inquiries'),link('阅读 Markdown 原文',item.path+'/discussion.md'),...item.chapters.map(id=>link(chapter(id).title,'#chapter/'+id))),append(panel('问题与完整讨论'),body));
 }
 
-const studySource='https://github.com/andrewyng/openworker/blob/5cc16c23c8dd9f196f26d341b825fac956fc9e7a/';
-function studyArchitecture(){
- const figure=el('figure',null,'study-architecture'),layers=[
- ['业务应用','UI · 认证 · 会话归属 · 模型及工具策略'],
- ['接入契约','TypeScript SDK（子进程） / Rust SDK（进程内）'],
- ['Rust Harness','模型调用 · Agent Loop · 审批 · 持久化会话'],
- ['执行边界','云端 / 本地模型 · 应用回调工具 · 可配置 OpenShell 隔离']
- ];
- layers.forEach((x,i)=>{if(i)figure.append(el('div','↓','study-arrow'));figure.append(append(el('div',null,'study-layer'+(i===2?' study-core':'')),el('strong',x[0]),el('span',x[1])))});figure.append(el('figcaption','依据固定版本官方 README 绘制的逻辑架构；不是 crate 依赖图。应用回调保有应用自身权限。'));return figure;
-}
-
-function studyIllustration(d){const f=el('figure',null,'study-illustration');f.append(el('h4',d.title));if(d.nodes){const flow=el('div',null,'study-visual-flow');d.nodes.forEach((x,i)=>{if(i)flow.append(el('span','↓','study-arrow'));flow.append(append(el('div',null,'study-layer'),el('strong',x[0]),el('span',x[1])))});f.append(flow)}else{const t=el('table');[d.headers,...d.rows].forEach((x,i)=>{const tr=el('tr');x.forEach(y=>tr.append(el(i?'td':'th',y)));t.append(tr)});f.append(append(el('div',null,'table-wrap'),t))}f.append(el('figcaption','本站原创教学图解 · 非原课截图或真实执行日志'));return f}
 function studyApproval(){const f=el('figure',null,'study-illustration'),result=el('p','尚未执行，等待用户决定。','study-detail');result.setAttribute('aria-live','polite');const yes=button('允许一次',()=>{result.textContent='模拟：本次动作获准，仍需通过硬权限检查后才能执行。';yes.disabled=no.disabled=true},'secondary'),no=button('拒绝',()=>{result.textContent='模拟：本次操作未执行，Agent 应接收拒绝并调整任务。';yes.disabled=no.disabled=true},'secondary');f.append(el('h4','审批拟移动文件'),el('p','note-1.txt → meetings/note-1.txt','study-proposal'),bar(yes,no,button('重置',()=>{yes.disabled=no.disabled=false;result.textContent='尚未执行，等待用户决定。'},'secondary')),result,el('figcaption','教学模拟；不调用真实文件系统。'));return f}
 function dataRuntimeStudyView(){
  const list=data.dataRuntimeStudies||[],route=location.hash.split('/')[2]||'01',item=list.find(x=>x.id===route);
@@ -334,21 +321,24 @@ function dataRuntimeStudyView(){
 }
 function engineeringStudyView(id){
  if(id==='data-runtime'){dataRuntimeStudyView();return}
- const c=openworkerCourse;
+ const c=data.openworkerCourse;
  if(!id){root.append(hero('观澜阁','先理解作者，再以工程印证。'));const card=el('article',null,'panel study-cover'),intro=append(el('div'),el('small','研读 001 · 跟随原课'),el('h2',c.title),el('h3','OpenWorker Harness'),el('p','Andrew Ng · Rohit Prsad'),el('p','以文件整理 Agent 贯穿五讲，沿原课顺序学习。'),bar(link('进入研读','#engineering-studies/openworker','btn'),link('原课程',c.official)));const contents=el('div');c.lessons.forEach(m=>contents.append(link(m.id+' · '+m.title,'#engineering-studies/openworker/'+m.id,'study-chapter')));card.append(intro,contents);root.append(card,el('p',c.notice,'meta'));const d=el('article',null,'panel study-cover'),intro2=append(el('div'),el('small','研读 002 · 开源工程'),el('h2','AI 原生取数能力工程'),el('p','语义查询、结构化查询、多源执行与数据能力运行时。'),bar(link('进入研读','#engineering-studies/data-runtime/01','btn'),link('研读计划','engineering-studies/data-runtime/README.md'))),contents2=el('div');for(const m of data.dataRuntimeStudies||[])contents2.append(link(m.id+' · '+m.title,'#engineering-studies/data-runtime/'+m.id,'study-chapter'));d.append(intro2,contents2);root.append(d);return}
  if(id!=='openworker'){root.append(notice('研读专题不存在。'),link('返回观澜阁','#engineering-studies'));return}
  root.append(hero(c.title,'Andrew Ng · Rohit Prsad · OpenWorker Harness'),bar(link('返回观澜阁','#engineering-studies'),link('原课程',c.official),link('发布公告',c.announcement)));
- const material=el('details',null,'study-source');material.append(el('summary','原课视频与研读档案'),el('p','B 站已定位中英字幕与国语版索引，目标独立分集链接及字幕待核实。优先从官方平台学习。','meta'),bar(link('B站查找原课视频',"https://search.bilibili.com/all?keyword=%E5%90%B4%E6%81%A9%E8%BE%BE%20%E6%99%BA%E8%83%BD%E4%BD%93%E6%A1%86%E6%9E%B6%E5%B7%A5%E7%A8%8B%20Agent%20Harness%20Engineering"),link('原始资料索引','./engineering-studies/openworker/sources.md'),link('原课研习设计','./engineering-studies/openworker/course-design.md'),link('字幕研究记录','./engineering-studies/openworker/transcript-research.md'),link('观澜阁研读方法','./engineering-studies/methodology.md')));root.append(material);
+ const material=el('details',null,'study-source');material.append(el('summary','原课视频与研读档案'),el('p','B 站已定位中英字幕与国语版索引，目标独立分集链接及字幕待核实。优先从官方平台学习。','meta'),bar(link('B站查找原课视频',"https://search.bilibili.com/all?keyword=%E5%90%B4%E6%81%A9%E8%BE%BE%20%E6%99%BA%E8%83%BD%E4%BD%93%E6%A1%86%E6%9E%B6%E5%B7%A5%E7%A8%8B%20Agent%20Harness%20Engineering"),link('完整课程档案','./engineering-studies/openworker/README.md'),link('独立验证记录','./engineering-studies/openworker/verification.md'),link('原始资料索引','./engineering-studies/openworker/sources.md'),link('原课研习设计','./engineering-studies/openworker/course-design.md'),link('字幕研究记录','./engineering-studies/openworker/transcript-research.md'),link('观澜阁研读方法','./engineering-studies/methodology.md')));root.append(material);
 
  const layout=el('div',null,'study-workspace'),side=el('aside',null,'panel study-sidebar'),body=el('article',null,'study-body');side.append(el('h2','原课目录'));c.lessons.forEach(m=>{const a=link(m.id+' · '+m.title,'#engineering-studies/openworker/'+m.id,'study-chapter');a.dataset.lesson=m.id;side.append(a)});side.append(el('p','第五讲包含动手实验；原课另有复习测验与可选术语表。','meta'),link('在原平台完成',c.official,'study-chapter'));layout.append(side,body);root.append(layout);
  const selected=location.hash.split('/')[2]||'01',m=c.lessons.find(x=>x.id===selected);if(!m){body.append(notice('旧版源码导览已撤下；专题现按原课五讲组织。'),link('从第一讲开始','#engineering-studies/openworker/01'));return}
  [...side.querySelectorAll('[data-lesson]')].forEach(a=>a.setAttribute('aria-current',String(a.dataset.lesson===m.id)));
- const article=el('section',null,'panel study-lesson');article.append(el('small','原课第 '+m.id+' 讲 · '+m.time),el('h2',m.title),el('p',m.en,'meta'),el('p',c.notice,'study-evidence'),el('p',m.scope,'meta'));
- const prose=el('div',null,'md study-prose');m.sections.forEach((x,i)=>{prose.append(el('h3',x[0]),el('p',x[1]));if(m.diagram?.at===i)prose.append(studyIllustration(m.diagram));if(m.table?.at===i)prose.append(studyIllustration(m.table));if(m.architecture&&i===2)prose.append(studyArchitecture());if(m.approval&&i===2)prose.append(studyApproval())});
- if(m.checklist){const f=el('figure',null,'study-illustration'),list=el('div',null,'study-checklist');f.append(el('h4','独立跟练记录'));m.checklist.forEach(x=>{const box=el('input');box.type='checkbox';list.append(append(el('label'),box,el('span',x)))});f.append(list,el('figcaption','临时学习记录；本站未实际运行模型，勾选不代表自动验证或官方评分。'));prose.append(f)}
- if(m.code){const d=el('details',null,'study-source');d.append(el('summary','展开关键源码 / 命令'),append(el('pre',null,'study-code'),el('code',m.code)));prose.append(d)}
- const sources=el('div',null,'study-inline-sources');sources.append(el('span','原始工程资料（固定版本）：','meta'));m.sources.forEach(([label,path])=>{const a=link(label,studySource+path,'');a.target='_blank';a.rel='noopener noreferrer';sources.append(a)});prose.append(sources);
- const evidence=el('details',null,'study-source');evidence.append(el('summary','课程来源与证据边界'),el('p',c.notice),bar(link('原课',c.official),link('官方公告',c.announcement),link('公开目录（第三方）',c.outline),link('公开梗概（第三方）',c.outline2)));prose.append(evidence);article.append(prose);body.append(article);
+ const article=el('section',null,'panel study-lesson');article.append(el('small','原课第 '+m.id+' 讲 · '+m.time),el('h2',m.title),el('p',m.en,'meta'),bar(pdfButton(m),link('Markdown 原文',m.path+'/lesson.md'),link('验证记录','engineering-studies/openworker/verification.md')));
+ const prose=el('div',null,'md study-prose');
+ const source=m.body.replace(/^# [^\n]+\n\n[^\n]+\n\n/,'');
+ const parts=source.split(/^\x60\x60\x60[^\n]*\n([\s\S]*?)^\x60\x60\x60\s*$/m);
+ parts.forEach((part,i)=>{if(i%2){const pre=el('pre',null,'study-code');pre.append(el('code',part));prose.append(pre)}else{const content=markdown(part,m);prose.append(...content.childNodes)}});
+ article.append(prose);
+ if(m.id==='03')article.append(studyApproval());
+ if(m.checklist){const f=el('figure',null,'study-illustration'),list=el('div',null,'study-checklist');f.append(el('h4','独立跟练记录'));m.checklist.forEach(x=>{const box=el('input');box.type='checkbox';list.append(append(el('label'),box,el('span',x)))});f.append(list,el('figcaption','临时学习记录；勾选不代表自动验证或官方评分。'));article.append(f)}
+ body.append(article);
  const i=c.lessons.indexOf(m),nav=bar();if(i)nav.append(link('← 上一讲','#engineering-studies/openworker/'+c.lessons[i-1].id));nav.append(i<4?link('下一讲 →','#engineering-studies/openworker/'+c.lessons[i+1].id,'btn'):link('前往原课实验与复习',c.official,'btn'));body.append(nav,el('p','源码基线：5cc16c23c8dd9f196f26d341b825fac956fc9e7a','meta'));
 }
 

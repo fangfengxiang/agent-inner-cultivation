@@ -1,3 +1,4 @@
+import {openworkerCourse as openworkerMetadata} from '../site/openworker-study.js';
 import {composeChapterLesson} from '../site/chapter-references.js';
 import {validateGraph} from './knowledge-graph.mjs';
 import {readFileSync,writeFileSync,existsSync,mkdirSync,copyFileSync,rmSync} from 'node:fs';
@@ -116,8 +117,19 @@ const principles=loadPrinciples(chapters),inquiries=loadInquiries(chapters),prac
 validateGraph(graph,chapters,inquiries);
 writeFileSync(join(dist,'inquiries.json'),JSON.stringify(inquiries,null,2));
 writeFileSync(join(dist,'principles.json'),JSON.stringify(principles,null,2));
+const openworkerCourse={...openworkerMetadata,lessons:openworkerMetadata.lessons.map(m=>{
+ assert.match(m.id,/^0[1-5]$/);assert.equal(m.path,'engineering-studies/openworker/'+m.id);
+ const body=read(m.path+'/lesson.md');
+ assert.ok(body.startsWith('# '+m.title+'\n')&&body.includes(m.en)&&body.includes('## 参考资料')&&body.length>3500,'incomplete OpenWorker lesson '+m.id);
+ const images=[...body.matchAll(/!\[[^\]]*\]\((diagrams\/[A-Za-z0-9._-]+\.svg)\)/g)].map(x=>x[1]);
+ assert.deepEqual(images,m.lessonDiagrams,'study image list mismatch '+m.id);
+ assert.ok(images.length>=3);
+ for(const d of images){assert.ok(read(m.path+'/'+d).startsWith('<svg'),'invalid study diagram '+d)}
+ return {...m,body};
+})};
+assert.deepEqual(openworkerCourse.lessons.map(m=>m.id),['01','02','03','04','05']);
 const dataRuntimeStudies=JSON.parse(read('engineering-studies/data-runtime/catalog.json')).map(m=>({...m,body:read(m.path+'/lesson.md')}));
-writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters,principles,inquiries,practices,roundDocuments,readingLibrary,extendedReading,courseDesign,courseDesignDiagrams,dataRuntimeStudies}));writeFileSync(join(dist,'.nojekyll'),'');console.log('Validated '+chapters.length+' chapters, '+chapters.reduce((n,c)=>n+c.cards.cards.length,0)+' card contracts; built dist/');
+writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters,principles,inquiries,practices,roundDocuments,readingLibrary,extendedReading,courseDesign,courseDesignDiagrams,dataRuntimeStudies,openworkerCourse}));writeFileSync(join(dist,'.nojekyll'),'');console.log('Validated '+chapters.length+' chapters, '+chapters.reduce((n,c)=>n+c.cards.cards.length,0)+' card contracts; built dist/');
 
  // AI-readable publication: explicit allowlist; no local user state or secrets.
  const publish=p=>{const target=join(dist,p);mkdirSync(resolve(target,'..'),{recursive:true});copyFileSync(p,target)};
@@ -125,6 +137,8 @@ writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters,princip
  for(const name of ['README.md','01-harness-cover.svg','02-layered-architecture.svg','03-two-perspectives.svg','04-controlled-autonomy.svg','05-async-timeline.svg'])publish('design-system/classroom-visual/'+name);
  publish('resources/reading-library.md');publish('resources/extended-reading.md');
  for(const p of ["engineering-studies/methodology.md","engineering-studies/openworker/course-design.md","engineering-studies/openworker/sources.md","engineering-studies/openworker/transcript-research.md"])publish(p);
+ for(const p of ['README.md','verification.md','labs/verify-file-tools.mjs'])publish('engineering-studies/openworker/'+p);
+ for(const m of openworkerCourse.lessons){publish(m.path+'/lesson.md');for(const d of m.lessonDiagrams)publish(m.path+'/'+d)}
  publish('engineering-studies/data-runtime/README.md');publish('engineering-studies/data-runtime/catalog.json');for(const m of dataRuntimeStudies){publish(m.path+'/lesson.md');publish(m.path+'/quiz.json');for(const d of m.lessonDiagrams)publish(m.path+'/'+d)}
  publish('resources/course-design.md');for(const d of courseDesignDiagrams)publish('resources/'+d);
  for(const doc of Object.values(roundDocuments))publish(doc.path);
