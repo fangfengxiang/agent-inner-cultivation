@@ -10,5 +10,18 @@
       "diagrams/04-result.svg",
       "diagrams/05-runtime.svg"
     ]
+  },
+  {
+    "id": "02",
+    "title": "法度之器：Cube Core 的语义运行时架构",
+    "path": "engineering-studies/data-runtime/02",
+    "lessonDiagrams": [
+      "diagrams/01-rate.svg",
+      "diagrams/02-runtime.svg",
+      "diagrams/03-plan.svg",
+      "diagrams/04-rollup.svg",
+      "diagrams/05-join.svg",
+      "diagrams/06-sources.svg"
+    ]
   }
 ]
