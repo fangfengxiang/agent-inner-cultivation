@@ -88,6 +88,8 @@ KG/Ontology：显式身份、语义和关系，适合精确关系，不能单独
 
 ## 关联实践
 
+延伸研读：[问道017 · 检索增强生成](#inquiry/017-rag-evidence)。
+
 [实践003 · 企业业务认知工程：LLM Wiki、业务词典与认知 Skill](#practice/003-business-cognition-wiki)：研究知识组织、认知导航、按需供给与渐进式交付；具体实现及验收单独维护。[GitHub 实践原文](https://github.com/fangfengxiang/agent-inner-cultivation/blob/main/practices/003-business-cognition-wiki/practice.md)。
 
 ## 参考资料

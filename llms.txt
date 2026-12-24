@@ -176,6 +176,8 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 
 - [问道015 · 记忆工程——长期智能的生成与演化](inquiries/015-memory-engineering/discussion.md)：认知资本、领域契约、三种冥想模式、协同与制衡、元认知策略及长期测评。
 - [问道016 · 超级智能体：从个体智能到组织智能](inquiries/016-super-agent-organizational-intelligence/discussion.md)：委派机制与系统角色、控制拓扑、全局责任、分工成本、证据验证与演进边界。
+- [问道017 · 检索增强生成](inquiries/017-rag-evidence/discussion.md) · 证据、版本与效果评估。
+- [实践004 · 业务词典的增量同步](practices/004-dictionary-sync/practice.md) · 最小更新与乱序实验。
 
 ## 会通篇
 - [课程设计（试学）](rounds/round-03-plan.md)

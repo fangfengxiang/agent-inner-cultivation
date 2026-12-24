@@ -38,6 +38,8 @@
 
 - [016 · 超级智能体：从个体智能到组织智能](016-super-agent-organizational-intelligence/discussion.md)：Super Agent 概念、委派与交接、控制权、认知和责任边界、四类拓扑、分工经济性、验证与未来模型演进；开放研究稿。
 
+- [问道017 · 检索增强生成](017-rag-evidence/discussion.md) · 证据、版本与效果评估。
+
 具体平台、产品配置、业务实现、存储表结构与实施计划归入独立[实践模块](../practices/README.md)，问道仅保留论证必要的抽象案例与关联入口。
 
 每个问题独立目录，discussion.md 为唯一正文，diagrams/ 保存对应图解。构建自动发现目录并生成机器可读数据。网站「心法 → 问道」展示索引及完整讨论，不新增一级导航。
