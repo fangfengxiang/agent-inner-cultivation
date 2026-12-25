@@ -247,3 +247,7 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 - [工程拆解](engineering-studies/pi-roam/lesson.md)
 - [证据索引](engineering-studies/pi-roam/sources.md)
 - [实验与后续验证](engineering-studies/pi-roam/verification.md)
+
+## 观澜阁 · RAG 工程研读（规划中）
+
+- [十三章研读与造物轩六项实践计划](engineering-studies/rag/README.md)

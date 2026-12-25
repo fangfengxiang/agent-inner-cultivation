@@ -303,6 +303,7 @@ function practiceView(id){
  if(item){const body=markdown(item.body,item);root.append(hero(item.title,item.date+' · '+item.status),bar(pdfButton(item,body),link('返回实践','#practice'),link('Markdown 原文',item.path+'/practice.md'),...item.inquiries.map(q=>link('关联问道 '+q.slice(0,3),'#inquiry/'+q))),append(panel('工程实践'),body));return}
  root.append(hero('实践','知其理，验其事。独立选读的工程案例与实施方案。'));
  const list=panel('实践索引');for(const x of items)list.append(append(el('article',null,'principle-entry'),el('small',x.date+' · '+x.status),el('h3',x.title),el('p',x.summary),bar(link('阅读实践','#practice/'+x.id,'btn'),...x.inquiries.map(q=>link('关联问道 '+q.slice(0,3),'#inquiry/'+q)))));root.append(list);
+ if(data.ragPlan)root.append(ragPlanEntry(true));
 }
 function inquiryView(id){
  const item=(data.inquiries||[]).find(x=>x.id===id);if(!item){root.append(notice('问题档案不存在。'),link('返回问道','#principles/inquiries','btn'));return}
@@ -330,11 +331,25 @@ function piRoamStudyView(){
  const body=markdown(item.body,item);body.classList.add('study-prose');const first=body.firstElementChild;if(first?.matches('h2')&&first.textContent===item.title)first.remove();
  root.append(hero(item.title,'观澜阁 · '+item.status),bar(pdfButton(item,body),link('返回观澜阁','#engineering-studies'),link('原项目',item.official),link('Markdown 原文',item.path+'/lesson.md'),link('证据索引',item.path+'/sources.md'),link('实验记录',item.path+'/verification.md')),append(el('article',null,'panel study-lesson'),body));
 }
+function ragPlanEntry(practice=false){
+ return append(el('article',null,'panel'),
+  el('small',practice?'造物轩 · 规划中':'研读 004 · 规划中'),
+  el('h2',practice?'RAG 工程实践':'RAG 工程研读'),
+  el('p',practice?'从最小实现到业务词典增量更新，共六项实践。':'检索增强生成的原理、架构与工程实践，共十三章。'),
+  bar(link('查看规划','#engineering-studies/rag','btn')));
+}
 function engineeringStudyView(id){
+ if(id==='rag'&&data.ragPlan){
+  root.append(hero('RAG 工程研读','观澜阁 · 研读 004 · 规划中'),
+   bar(link('返回观澜阁','#engineering-studies'),link('造物轩','#practice'),link('Markdown 规划','engineering-studies/rag/README.md')),
+   append(el('article',null,'panel'),markdown(data.ragPlan.slice(data.ragPlan.indexOf('## ')))));
+  return
+ }
  if(id==='pi-roam'){piRoamStudyView();return}
  if(id==='data-runtime'){dataRuntimeStudyView();return}
  const c=data.openworkerCourse;
- if(!id){root.append(hero('观澜阁','先理解作者，再以工程印证。'));const card=el('article',null,'panel study-cover'),intro=append(el('div'),el('small','研读 001 · 跟随原课'),el('h2',c.title),el('h3','OpenWorker Harness'),el('p','Andrew Ng · Rohit Prsad'),el('p','以文件整理 Agent 贯穿五讲，沿原课顺序学习。'),bar(link('进入研读','#engineering-studies/openworker','btn'),link('原课程',c.official)));const contents=el('div');c.lessons.forEach(m=>contents.append(link(m.id+' · '+m.title,'#engineering-studies/openworker/'+m.id,'study-chapter')));card.append(intro,contents);root.append(card,el('p',c.notice,'meta'));const d=el('article',null,'panel study-cover'),intro2=append(el('div'),el('small','研读 002 · 开源工程'),el('h2','AI 原生取数能力工程'),el('p','语义查询、结构化查询、多源执行与数据能力运行时。'),bar(link('进入研读','#engineering-studies/data-runtime/01','btn'),link('研读计划','engineering-studies/data-runtime/README.md'))),contents2=el('div');for(const m of data.dataRuntimeStudies||[])contents2.append(link(m.id+' · '+m.title,'#engineering-studies/data-runtime/'+m.id,'study-chapter'));d.append(intro2,contents2);root.append(d);const roam=data.piRoamStudy;if(roam){const r=el('article',null,'panel study-cover');r.append(append(el('div'),el('small','研读 003 · 开源工程'),el('h2',roam.title),el('p','持久化 Harness、协作对象、插件与权限边界。'),bar(link('进入研读','#engineering-studies/pi-roam/01','btn'),link('原项目',roam.official))),el('p',roam.status,'meta'));root.append(r)}return}
+ if(!id){root.append(hero('观澜阁','先理解作者，再以工程印证。'));const card=el('article',null,'panel study-cover'),intro=append(el('div'),el('small','研读 001 · 跟随原课'),el('h2',c.title),el('h3','OpenWorker Harness'),el('p','Andrew Ng · Rohit Prsad'),el('p','以文件整理 Agent 贯穿五讲，沿原课顺序学习。'),bar(link('进入研读','#engineering-studies/openworker','btn'),link('原课程',c.official)));const contents=el('div');c.lessons.forEach(m=>contents.append(link(m.id+' · '+m.title,'#engineering-studies/openworker/'+m.id,'study-chapter')));card.append(intro,contents);root.append(card,el('p',c.notice,'meta'));const d=el('article',null,'panel study-cover'),intro2=append(el('div'),el('small','研读 002 · 开源工程'),el('h2','AI 原生取数能力工程'),el('p','语义查询、结构化查询、多源执行与数据能力运行时。'),bar(link('进入研读','#engineering-studies/data-runtime/01','btn'),link('研读计划','engineering-studies/data-runtime/README.md'))),contents2=el('div');for(const m of data.dataRuntimeStudies||[])contents2.append(link(m.id+' · '+m.title,'#engineering-studies/data-runtime/'+m.id,'study-chapter'));d.append(intro2,contents2);root.append(d);const roam=data.piRoamStudy;if(roam){const r=el('article',null,'panel study-cover');r.append(append(el('div'),el('small','研读 003 · 开源工程'),el('h2',roam.title),el('p','持久化 Harness、协作对象、插件与权限边界。'),bar(link('进入研读','#engineering-studies/pi-roam/01','btn'),link('原项目',roam.official))),el('p',roam.status,'meta'));root.append(r)}
+ if(data.ragPlan)root.append(ragPlanEntry());return}
  if(id!=='openworker'){root.append(notice('研读专题不存在。'),link('返回观澜阁','#engineering-studies'));return}
  root.append(hero(c.title,'Andrew Ng · Rohit Prsad · OpenWorker Harness'),bar(link('返回观澜阁','#engineering-studies'),link('原课程',c.official),link('发布公告',c.announcement)));
  const material=el('details',null,'study-source');material.append(el('summary','原课视频与研读档案'),el('p','B 站已定位中英字幕与国语版索引，目标独立分集链接及字幕待核实。优先从官方平台学习。','meta'),bar(link('B站查找原课视频',"https://search.bilibili.com/all?keyword=%E5%90%B4%E6%81%A9%E8%BE%BE%20%E6%99%BA%E8%83%BD%E4%BD%93%E6%A1%86%E6%9E%B6%E5%B7%A5%E7%A8%8B%20Agent%20Harness%20Engineering"),link('完整课程档案','./engineering-studies/openworker/README.md'),link('独立验证记录','./engineering-studies/openworker/verification.md'),link('原始资料索引','./engineering-studies/openworker/sources.md'),link('原课研习设计','./engineering-studies/openworker/course-design.md'),link('字幕研究记录','./engineering-studies/openworker/transcript-research.md'),link('观澜阁研读方法','./engineering-studies/methodology.md')));root.append(material);
