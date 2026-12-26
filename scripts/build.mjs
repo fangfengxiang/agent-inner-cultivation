@@ -128,6 +128,11 @@ const openworkerCourse={...openworkerMetadata,lessons:openworkerMetadata.lessons
  return {...m,body};
 })};
 assert.deepEqual(openworkerCourse.lessons.map(m=>m.id),['01','02','03','04','05']);
+const autoOntologyStudy=JSON.parse(read('engineering-studies/auto-ontology/metadata.json'));
+autoOntologyStudy.body=read(autoOntologyStudy.path+'/lesson.md');
+assert.ok(autoOntologyStudy.body.startsWith('# '+autoOntologyStudy.title+'\n'));
+assert.deepEqual([...autoOntologyStudy.body.matchAll(/!\[[^\]]*\]\((diagrams\/[A-Za-z0-9._-]+\.svg)\)/g)].map(x=>x[1]),autoOntologyStudy.lessonDiagrams);
+for(const d of autoOntologyStudy.lessonDiagrams)assert.ok(read(autoOntologyStudy.path+'/'+d).startsWith('<svg'));
 const ragPlan=read('engineering-studies/rag/README.md');
 assert.equal(ragPlan.match(/^\| \d{2} \|/gm)?.length,13,'RAG study plan');
 const dataRuntimeStudies=JSON.parse(read('engineering-studies/data-runtime/catalog.json')).map(m=>({...m,body:read(m.path+'/lesson.md')}));
@@ -136,7 +141,7 @@ piRoamStudy.body=read(piRoamStudy.path+'/lesson.md');
 assert.ok(piRoamStudy.body.startsWith('# '+piRoamStudy.title+'\n')&&piRoamStudy.body.includes('## 参考资料')&&piRoamStudy.body.length>8000,'incomplete Pi Roam study');
 assert.deepEqual([...piRoamStudy.body.matchAll(/!\[[^\]]*\]\((diagrams\/[A-Za-z0-9._-]+\.svg)\)/g)].map(x=>x[1]),piRoamStudy.lessonDiagrams);
 for(const d of piRoamStudy.lessonDiagrams)assert.ok(read(piRoamStudy.path+'/'+d).startsWith('<svg'),'missing Pi Roam diagram '+d);
-writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters,principles,inquiries,practices,roundDocuments,readingLibrary,extendedReading,courseDesign,courseDesignDiagrams,ragPlan,dataRuntimeStudies,piRoamStudy,openworkerCourse}));writeFileSync(join(dist,'.nojekyll'),'');console.log('Validated '+chapters.length+' chapters, '+chapters.reduce((n,c)=>n+c.cards.cards.length,0)+' card contracts; built dist/');
+writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters,principles,inquiries,practices,roundDocuments,readingLibrary,extendedReading,courseDesign,courseDesignDiagrams,ragPlan,autoOntologyStudy,dataRuntimeStudies,piRoamStudy,openworkerCourse}));writeFileSync(join(dist,'.nojekyll'),'');console.log('Validated '+chapters.length+' chapters, '+chapters.reduce((n,c)=>n+c.cards.cards.length,0)+' card contracts; built dist/');
 
  // AI-readable publication: explicit allowlist; no local user state or secrets.
  const publish=p=>{const target=join(dist,p);mkdirSync(resolve(target,'..'),{recursive:true});copyFileSync(p,target)};
@@ -146,6 +151,7 @@ writeFileSync(join(dist,'data.json'),JSON.stringify({...catalog,chapters,princip
  for(const p of ["engineering-studies/methodology.md","engineering-studies/openworker/course-design.md","engineering-studies/openworker/sources.md","engineering-studies/openworker/transcript-research.md"])publish(p);
  for(const p of ['README.md','verification.md','labs/verify-file-tools.mjs'])publish('engineering-studies/openworker/'+p);
  for(const m of openworkerCourse.lessons){publish(m.path+'/lesson.md');for(const d of m.lessonDiagrams)publish(m.path+'/'+d)}
+ for(const p of ['metadata.json','lesson.md','design.md','sources.md','verification.md','labs/verify.py',...autoOntologyStudy.lessonDiagrams])publish(autoOntologyStudy.path+'/'+p);
  publish('engineering-studies/rag/README.md');
  publish('engineering-studies/data-runtime/README.md');publish('engineering-studies/data-runtime/catalog.json');for(const m of dataRuntimeStudies){publish(m.path+'/lesson.md');publish(m.path+'/quiz.json');for(const d of m.lessonDiagrams)publish(m.path+'/'+d)}
  for(const p of ['metadata.json','lesson.md','sources.md','verification.md','labs/verify-mechanisms.mjs',...piRoamStudy.lessonDiagrams])publish(piRoamStudy.path+'/'+p);

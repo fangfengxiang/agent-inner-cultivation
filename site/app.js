@@ -338,7 +338,39 @@ function ragPlanEntry(practice=false){
   el('p',practice?'从最小实现到业务词典增量更新，共六项实践。':'检索增强生成的原理、架构与工程实践，共十三章。'),
   bar(link('查看规划','#engineering-studies/rag','btn')));
 }
+function autoOntologyView(){
+ const item=data.autoOntologyStudy;
+ if(!item){root.append(notice('专题尚未载入。'),link('返回观澜阁','#engineering-studies'));return}
+ const body=markdown(item.body,item);
+ body.classList.add('study-prose');
+ body.style.overflowWrap='anywhere';
+ if(body.firstElementChild?.textContent===item.title)body.firstElementChild.remove();
+ const nav=el('details',null,'panel'),sections=el('div');
+ nav.append(el('summary','章节导航 · 八个 MCP 工具与系统架构'),sections);
+ for(const h of body.querySelectorAll('h3')){
+  const jump=el('button',h.textContent,'study-chapter');
+  jump.type='button';jump.style.textAlign='left';jump.style.whiteSpace='normal';
+  jump.onclick=()=>{nav.open=false;h.scrollIntoView({block:'start'})};
+  h.style.scrollMarginTop='95px';sections.append(jump);
+ }
+ const experiment=el('section',null,'panel'),range=el('input'),out=el('p');
+ range.type='range';range.min='1';range.max='5';range.value='2';range.id='ao-count';
+ range.style.width='100%';range.style.accentColor='#456a40';
+ const label=el('label','甲院参加活动的次数（1 至 5）');label.htmlFor=range.id;label.style.display='block';
+ out.id='ao-result';out.setAttribute('aria-live','polite');
+ const redraw=()=>{
+  const n=Number(range.value),profit=20*n+45,revenue=100*n+900;
+  out.textContent='甲院参加 '+n+' 次，乙院参加 1 次。直接联接得到 '+(n+1)+' 行，利润率为 '+profit+' ÷ '+revenue+' = '+(profit*100/revenue).toFixed(4)+'%。按分院筛选始终是 6.5%。';
+ };
+ range.oninput=redraw;redraw();
+ experiment.append(el('small','课堂实验 · 只有活动次数改变'),label,range,out);
+ body.querySelector('img[src$="04-fanout.svg"]').closest('figure').after(experiment);
+ root.append(hero(item.title,'观澜阁 · '+item.status),
+  bar(pdfButton(item,body),link('返回观澜阁','#engineering-studies'),link('固定源码',item.official),link('Markdown 原文',item.path+'/lesson.md'),link('证据索引',item.path+'/sources.md'),link('实验记录',item.path+'/verification.md')),
+  nav,append(el('article',null,'panel study-lesson'),body));
+}
 function engineeringStudyView(id){
+ if(id==='auto-ontology'){autoOntologyView();return}
  if(id==='rag'&&data.ragPlan){
   root.append(hero('RAG 工程研读','观澜阁 · 研读 004 · 规划中'),
    bar(link('返回观澜阁','#engineering-studies'),link('造物轩','#practice'),link('Markdown 规划','engineering-studies/rag/README.md')),
@@ -349,7 +381,14 @@ function engineeringStudyView(id){
  if(id==='data-runtime'){dataRuntimeStudyView();return}
  const c=data.openworkerCourse;
  if(!id){root.append(hero('观澜阁','先理解作者，再以工程印证。'));const card=el('article',null,'panel study-cover'),intro=append(el('div'),el('small','研读 001 · 跟随原课'),el('h2',c.title),el('h3','OpenWorker Harness'),el('p','Andrew Ng · Rohit Prsad'),el('p','以文件整理 Agent 贯穿五讲，沿原课顺序学习。'),bar(link('进入研读','#engineering-studies/openworker','btn'),link('原课程',c.official)));const contents=el('div');c.lessons.forEach(m=>contents.append(link(m.id+' · '+m.title,'#engineering-studies/openworker/'+m.id,'study-chapter')));card.append(intro,contents);root.append(card,el('p',c.notice,'meta'));const d=el('article',null,'panel study-cover'),intro2=append(el('div'),el('small','研读 002 · 开源工程'),el('h2','AI 原生取数能力工程'),el('p','语义查询、结构化查询、多源执行与数据能力运行时。'),bar(link('进入研读','#engineering-studies/data-runtime/01','btn'),link('研读计划','engineering-studies/data-runtime/README.md'))),contents2=el('div');for(const m of data.dataRuntimeStudies||[])contents2.append(link(m.id+' · '+m.title,'#engineering-studies/data-runtime/'+m.id,'study-chapter'));d.append(intro2,contents2);root.append(d);const roam=data.piRoamStudy;if(roam){const r=el('article',null,'panel study-cover');r.append(append(el('div'),el('small','研读 003 · 开源工程'),el('h2',roam.title),el('p','持久化 Harness、协作对象、插件与权限边界。'),bar(link('进入研读','#engineering-studies/pi-roam/01','btn'),link('原项目',roam.official))),el('p',roam.status,'meta'));root.append(r)}
- if(data.ragPlan)root.append(ragPlanEntry());return}
+ if(data.ragPlan)root.append(ragPlanEntry());
+ const ao=data.autoOntologyStudy;
+ if(ao)root.append(append(el('article',null,'panel study-cover'),
+  append(el('div'),el('small','研读 005 · 开源工程'),el('h2',ao.title),
+   el('p','从调用工具到追踪一次联表中的重复计数。'),
+   bar(link('进入研读','#engineering-studies/auto-ontology/01','btn'),link('原项目',ao.official))),
+  append(el('div'),el('h3','从接口读到实现'),el('p','工具契约与返回值 · 语义编译 · ReAct 求解'),el('p','附可调节的联表实验与源码验证脚本。','meta'))));
+ return}
  if(id!=='openworker'){root.append(notice('研读专题不存在。'),link('返回观澜阁','#engineering-studies'));return}
  root.append(hero(c.title,'Andrew Ng · Rohit Prsad · OpenWorker Harness'),bar(link('返回观澜阁','#engineering-studies'),link('原课程',c.official),link('发布公告',c.announcement)));
  const material=el('details',null,'study-source');material.append(el('summary','原课视频与研读档案'),el('p','B 站已定位中英字幕与国语版索引，目标独立分集链接及字幕待核实。优先从官方平台学习。','meta'),bar(link('B站查找原课视频',"https://search.bilibili.com/all?keyword=%E5%90%B4%E6%81%A9%E8%BE%BE%20%E6%99%BA%E8%83%BD%E4%BD%93%E6%A1%86%E6%9E%B6%E5%B7%A5%E7%A8%8B%20Agent%20Harness%20Engineering"),link('完整课程档案','./engineering-studies/openworker/README.md'),link('独立验证记录','./engineering-studies/openworker/verification.md'),link('原始资料索引','./engineering-studies/openworker/sources.md'),link('原课研习设计','./engineering-studies/openworker/course-design.md'),link('字幕研究记录','./engineering-studies/openworker/transcript-research.md'),link('观澜阁研读方法','./engineering-studies/methodology.md')));root.append(material);

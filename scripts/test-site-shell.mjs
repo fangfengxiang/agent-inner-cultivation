@@ -47,6 +47,15 @@ try{
     assert.ok((await page.locator('.study-prose').innerText()).includes('费曼研读题'));
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'runtime '+m.id+' overflow '+width);
   }
+  await page.goto(base+'#engineering-studies/auto-ontology/01');
+  await page.locator('#ao-count').waitFor();
+  assert.equal(await page.locator('.lesson-diagram').count(),8);
+  assert.equal(await page.locator('a[download]').count(),1);
+  assert.equal(await page.locator('#app details.panel button').count(),13);
+  assert.match(await page.locator('#ao-result').innerText(),/7\.7273%/);
+  await page.locator('#ao-count').evaluate(e=>{e.value='1';e.dispatchEvent(new Event('input'))});
+  assert.match(await page.locator('#ao-result').innerText(),/6\.5000%/);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Auto Ontology overflow '+width);
   await page.goto(base+'#engineering-studies/pi-roam/01');await page.locator('.study-lesson .md').waitFor();assert.ok((await page.locator('#app').innerText()).includes('Pi Durable'));assert.equal(await page.locator('a[download]').count(),1);assert.equal(await page.locator('.lesson-diagram').count(),7);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Roam study overflow '+width);for(const path of ['lesson.md','sources.md','verification.md','metadata.json','labs/verify-mechanisms.mjs'])assert.ok((await page.request.get(base+'engineering-studies/pi-roam/'+path)).ok(),'missing Roam asset '+path);
   await page.goto(base+'#engineering-studies/openworker');await page.locator('.study-workspace').waitFor();
   for(const path of ["engineering-studies/methodology.md","engineering-studies/openworker/course-design.md","engineering-studies/openworker/sources.md","engineering-studies/openworker/transcript-research.md"]){const response=await page.request.get(base+path);assert.ok(response.ok(),'missing study archive '+path);assert.ok((await response.text()).startsWith('# '),'invalid markdown '+path);assert.equal(await page.locator('a[href="./'+path+'"]').count(),1);}

@@ -1,0 +1,18 @@
+{
+  "id": "01",
+  "title": "NVIDIA Auto Ontology：从八个 MCP 工具读懂语义层",
+  "path": "engineering-studies/auto-ontology",
+  "date": "2026-12-26",
+  "status": "研读 005 · MCP 1.5.0 · 固定源码与局部实验",
+  "lessonDiagrams": [
+    "diagrams/01-map.svg",
+    "diagrams/02-ready.svg",
+    "diagrams/03-ids.svg",
+    "diagrams/04-fanout.svg",
+    "diagrams/05-stream.svg",
+    "diagrams/06-system.svg",
+    "diagrams/07-fk.svg",
+    "diagrams/08-loop.svg"
+  ],
+  "official": "https://github.com/NVIDIA/auto-ontology/tree/70e75e5b3ea1ee206a9c6e32518574e14f301016"
+}
