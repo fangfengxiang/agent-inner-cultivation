@@ -255,4 +255,5 @@ Base URL: https://fangfengxiang.github.io/agent-inner-cultivation/
 ## 观澜阁 · NVIDIA Auto Ontology
 
 - [八个 MCP 工具与语义层架构](engineering-studies/auto-ontology/lesson.md)
+- [番外 · 藏于行间，立于业务](engineering-studies/auto-ontology/between-rows/lesson.md)
 - [固定源码索引](engineering-studies/auto-ontology/sources.md) · [局部验证](engineering-studies/auto-ontology/verification.md)

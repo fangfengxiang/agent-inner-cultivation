@@ -1,0 +1,18 @@
+{
+  "id": "between-rows",
+  "title": "藏于行间，立于业务",
+  "path": "engineering-studies/auto-ontology/between-rows",
+  "status": "研读 005 · NVIDIA Auto Ontology 番外 · 一篇三卷",
+  "lessonDiagrams": [
+    "diagrams/01-ledger.svg",
+    "diagrams/02-pair.svg",
+    "diagrams/03-identity.svg",
+    "diagrams/04-fold.svg",
+    "diagrams/05-domain.svg",
+    "diagrams/06-source.svg",
+    "diagrams/07-weight.svg",
+    "diagrams/08-time.svg",
+    "diagrams/09-bridge.svg"
+  ],
+  "official": "https://github.com/NVIDIA/auto-ontology/tree/70e75e5b3ea1ee206a9c6e32518574e14f301016"
+}
