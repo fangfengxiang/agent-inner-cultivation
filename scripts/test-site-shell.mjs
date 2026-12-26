@@ -57,13 +57,17 @@ try{
   assert.match(await page.locator('#ao-result').innerText(),/6\.5000%/);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Auto Ontology overflow '+width);
   await page.goto(base+'#engineering-studies/auto-ontology/between-rows');
-  await page.locator('#ao-pair').waitFor();
-  assert.equal(await page.locator('.lesson-diagram').count(),9);
-  await page.locator('#ao-pair button').last().click();
-  assert.match(await page.locator('#ao-pair p').innerText(),/45 ÷ 900 = 5%/);
-  await page.locator('#ao-layout button').last().click();
-  assert.match(await page.locator('#ao-layout p').innerText(),/M02.*65 ÷ 1000 = 6.5%/);
-  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'between rows overflow '+width);
+  for(const [i,id] of ['ao-goal','ao-pair','ao-layout','ao-period','ao-target','ao-date'].entries()){
+   const lab=page.locator('#'+id);await lab.waitFor();
+   assert.equal(await page.locator('.lesson-diagram').count(),2);
+   await lab.locator('button').last().click();
+   const result=await lab.locator('p').innerText();
+   assert.ok(result.length>8);
+   if(i===1)assert.match(result,/45 ÷ 900 = 5%/);
+   if(i===2)assert.match(result,/M02.*65 ÷ 1000 = 6.5%/);
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'between rows overflow '+width+' chapter '+i);
+   if(i<5)await page.locator('.study-lesson a').filter({hasText:'下一章'}).click();
+  }
   await page.goto(base+'#engineering-studies/pi-roam/01');await page.locator('.study-lesson .md').waitFor();assert.ok((await page.locator('#app').innerText()).includes('Pi Durable'));assert.equal(await page.locator('a[download]').count(),1);assert.equal(await page.locator('.lesson-diagram').count(),7);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Roam study overflow '+width);for(const path of ['lesson.md','sources.md','verification.md','metadata.json','labs/verify-mechanisms.mjs'])assert.ok((await page.request.get(base+'engineering-studies/pi-roam/'+path)).ok(),'missing Roam asset '+path);
   await page.goto(base+'#engineering-studies/openworker');await page.locator('.study-workspace').waitFor();
   for(const path of ["engineering-studies/methodology.md","engineering-studies/openworker/course-design.md","engineering-studies/openworker/sources.md","engineering-studies/openworker/transcript-research.md"]){const response=await page.request.get(base+path);assert.ok(response.ok(),'missing study archive '+path);assert.ok((await response.text()).startsWith('# '),'invalid markdown '+path);assert.equal(await page.locator('a[href="./'+path+'"]').count(),1);}

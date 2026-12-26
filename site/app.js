@@ -296,7 +296,7 @@ function principlesView(initial='all'){
  search.oninput=update;update();
 }
 function pdfButton(item,body){const a=link('下载为 PDF','pdf/'+item.path+'.pdf','btn secondary');a.download=item.title+'.pdf';return a}
-window.prepareTopicPdf=async()=>{const title=root.querySelector('.hero h1')?.textContent,body=root.querySelector('.panel .md');if(!title||!body)throw Error('Document not loaded');const [view,id]=location.hash.slice(1).split('/');if(view==='chapter'){const c=data.chapters.find(x=>x.id===id);if(!c?.lesson)throw Error('Chapter not loaded');const content=markdown(composeChapterLesson(c.lesson,c.references),c);await preparePdfDocument(c.title,content);return c.title}if(view==='engineering-studies'&&id==='openworker'){const m=data.openworkerCourse.lessons.find(x=>x.id===(location.hash.slice(1).split('/')[2]||'01'));if(!m)throw Error('Study not loaded');await preparePdfDocument(m.title,body);return m.title}const printable=body.querySelector("[data-row-example]")?body.cloneNode(true):body;printable.querySelectorAll("[data-row-example]").forEach(e=>e.remove());await preparePdfDocument(title,printable);return title};
+window.prepareTopicPdf=async()=>{const title=root.querySelector('.hero h1')?.textContent,body=root.querySelector('.panel .md');if(!title||!body)throw Error('Document not loaded');const [view,id]=location.hash.slice(1).split('/');if(view==='chapter'){const c=data.chapters.find(x=>x.id===id);if(!c?.lesson)throw Error('Chapter not loaded');const content=markdown(composeChapterLesson(c.lesson,c.references),c);await preparePdfDocument(c.title,content);return c.title}if(view==='engineering-studies'&&id==='openworker'){const m=data.openworkerCourse.lessons.find(x=>x.id===(location.hash.slice(1).split('/')[2]||'01'));if(!m)throw Error('Study not loaded');await preparePdfDocument(m.title,body);return m.title}if(view==='engineering-studies'&&id==='auto-ontology'&&location.hash.split('/')[2]==='between-rows'){const item=data.autoOntologyExtra,content=markdown(item.body,item);content.firstElementChild.remove();await preparePdfDocument(item.title,content);return item.title}await preparePdfDocument(title,body);return title};
 function practiceView(id){
  const items=data.practices||[],item=items.find(x=>x.id===id);
  if(id&&!item){root.append(notice('实践档案不存在。'),link('返回实践','#practice','btn'));return}
@@ -338,52 +338,69 @@ function ragPlanEntry(practice=false){
   el('p',practice?'从最小实现到业务词典增量更新，共六项实践。':'检索增强生成的原理、架构与工程实践，共十三章。'),
   bar(link('查看规划','#engineering-studies/rag','btn')));
 }
-function mountRowExamples(body){
- const example=(image,id,title,options,describe)=>{
-  const control=el('section',null,'panel'),result=el('p'),row=el('div',null,'bar');
-  control.dataset.rowExample='true';control.id=id;result.setAttribute('aria-live','polite');
-  const choose=i=>{
-   Array.from(row.children).forEach((b,j)=>{b.className=i===j?'btn':'btn secondary';b.setAttribute('aria-pressed',String(i===j))});
-   result.textContent=describe(i);
-  };
-  options.forEach((v,i)=>row.append(button(v,()=>choose(i))));
-  control.append(el('small',title),row,result);choose(0);
-  body.querySelector('img[src$="'+image+'"]').closest('figure').after(control);
- };
+function rowLessonView(item){
+ const chapters=item.body.split(/^## /m).slice(1).map(part=>({title:part.slice(0,part.indexOf('\n')),text:part.slice(part.indexOf('\n')+1)}));
+ const requested=Number(location.hash.split('/')[3]);
+ const i=Number.isInteger(requested)&&requested>0&&requested<=chapters.length?requested-1:0;
+ const route=n=>'#engineering-studies/auto-ontology/between-rows/'+(n+1);
+ const body=markdown(chapters[i].text,item);
+ body.classList.add('study-prose');body.style.overflowWrap='anywhere';
+ for(const h of body.querySelectorAll('h4'))h.style.cssText='font-size:1.18em;line-height:1.55;color:#345338;margin:1.8em 0 .6em';
+ for(const fig of body.querySelectorAll('figure'))fig.style.cssText='max-width:480px;margin:1.8em auto';
+ const [image,id,prompt,options,answers]=item.checks[i];
+ const control=el('section',null,'panel'),out=el('p'),row=el('div',null,'bar');
+ control.id=id;out.setAttribute('aria-live','polite');
  const rows=[[100,20],[900,45]];
- example('02-pair.svg','ao-pair','动手试一试 · 只交换名称',['甲册','乙册'],i=>{
-  const [income,profit]=rows[i];
-  return '青岚对应 ID '+(i+1)+'，利润率 '+profit+' ÷ '+income+' = '+(100*profit/income)+'%。两家合计仍为 6.5%。';
- });
- example('07-weight.svg','ao-layout','动手试一试 · 只换存储布局',['宽表','长表'],i=>{
+ const explain=k=>{
+  if(answers)return answers[k];
+  if(id==='ao-pair'){
+   const [income,profit]=rows[k];
+   return '青岚对应 ID '+(k+1)+'，利润率 '+profit+' ÷ '+income+' = '+(100*profit/income)+'%。两家合计仍为 6.5%。';
+  }
   const tall=rows.flatMap(([a,b])=>[['M01',a],['M02',b]]);
-  const total=k=>i?tall.filter(([m])=>m===['M01','M02'][k]).reduce((v,r)=>v+r[1],0):rows.reduce((v,r)=>v+r[k],0);
-  return (i?'四行数据，分别汇总 M02 和 M01':'两行数据，分别汇总利润列和收入列')+'。'+total(1)+' ÷ '+total(0)+' = '+(100*total(1)/total(0))+'%。';
- });
+  const total=n=>k?tall.filter(([m])=>m===['M01','M02'][n]).reduce((v,r)=>v+r[1],0):rows.reduce((v,r)=>v+r[n],0);
+  return (k?'四行数据，分别汇总 M02 和 M01':'两行数据，分别汇总利润列和收入列')+'。'+total(1)+' ÷ '+total(0)+' = '+(100*total(1)/total(0))+'%。';
+ };
+ options.forEach((label,k)=>row.append(button(label,()=>{
+  Array.from(row.children).forEach((b,j)=>{b.className=k===j?'btn':'btn secondary';b.setAttribute('aria-pressed',String(k===j))});
+  out.textContent=explain(k);
+ },'btn secondary')));
+ control.append(el('strong',prompt),row,out);
+ body.querySelector('img[src$="'+image+'.svg"]').closest('figure').after(control);
+ const nav=el('details',null,'panel');nav.append(el('summary','六章目录 · '+item.title));
+ for(const [j,c] of chapters.entries()){
+  const entry=link(c.title,route(j),'study-chapter');entry.style.cssText='display:block;white-space:normal;line-height:1.6;padding:10px 0';
+  if(i===j){entry.setAttribute('aria-current','page');entry.style.fontWeight='bold'}
+  nav.append(entry);
+ }
+ const footer=bar();
+ if(i)footer.append(link('上一章',route(i-1)));
+ if(i+1<chapters.length)footer.append(link('下一章 · '+chapters[i+1].title.split('　').pop(),route(i+1),'btn'));
+ else footer.append(link('回到第一章',route(0)),link('回到 NVIDIA 主篇','#engineering-studies/auto-ontology/01'));
+ for(const a of footer.children)a.style.cssText='white-space:normal;max-width:100%;line-height:1.55';
+ const cover=hero(chapters[i].title,'观澜阁 · '+item.title+' · '+(i+1)+' / '+chapters.length);
+ cover.querySelector('h1').style.cssText='font-size:clamp(1.55rem,4vw,2.3rem);line-height:1.45;text-wrap:balance';
+ const pdf=pdfButton(item,body);pdf.textContent='下载为 PDF · 全六章';
+ root.append(cover,nav,append(el('article',null,'panel study-lesson'),body,footer),
+  bar(pdf,link('研读主篇','#engineering-studies/auto-ontology/01'),link('合订原文',item.path+'/lesson.md'),link('证据索引',item.path+'/sources.md'),link('实验记录',item.path+'/verification.md')));
 }
 function autoOntologyView(){
  const extra=location.hash.split('/')[2]==='between-rows';
- const item=extra?data.autoOntologyExtra:data.autoOntologyStudy;
+ if(extra)return rowLessonView(data.autoOntologyExtra);
+ const item=data.autoOntologyStudy;
  if(!item){root.append(notice('专题尚未载入。'),link('返回观澜阁','#engineering-studies'));return}
  const body=markdown(item.body,item);
  body.classList.add('study-prose');
  body.style.overflowWrap='anywhere';
  if(body.firstElementChild?.textContent===item.title)body.firstElementChild.remove();
  const nav=el('details',null,'panel'),sections=el('div');
- nav.append(el('summary',extra?'卷目 · 读数据、追源码、复原旧账':'章节导航 · 八个 MCP 工具与系统架构'),sections);
+ nav.append(el('summary','章节导航 · 八个 MCP 工具与系统架构'),sections);
  for(const h of body.querySelectorAll('h3')){
   const jump=el('button',h.textContent,'study-chapter');
   jump.type='button';jump.style.textAlign='left';jump.style.whiteSpace='normal';
   jump.onclick=()=>{nav.open=false;h.scrollIntoView({block:'start'})};
   h.style.scrollMarginTop='95px';sections.append(jump);
  }
- if(extra){
-  mountRowExamples(body);
-  for(const h of body.querySelectorAll('h4')){
-   h.style.cssText='font-size:1.18em;line-height:1.55;color:#345338;margin:2.1em 0 .6em';
-  }
-  for(const fig of body.querySelectorAll('figure'))fig.style.cssText='max-width:480px;margin:2em auto';
- }else{
  const experiment=el('section',null,'panel'),range=el('input'),out=el('p');
  range.type='range';range.min='1';range.max='5';range.value='2';range.id='ao-count';
  range.style.width='100%';range.style.accentColor='#456a40';
@@ -396,9 +413,8 @@ function autoOntologyView(){
  range.oninput=redraw;redraw();
  experiment.append(el('small','课堂实验 · 只有活动次数改变'),label,range,out);
  body.querySelector('img[src$="04-fanout.svg"]').closest('figure').after(experiment);
- }
  root.append(hero(item.title,'观澜阁 · '+item.status),
-  bar(extra?link('回到主篇','#engineering-studies/auto-ontology/01'):link('番外 · 藏于行间，立于业务','#engineering-studies/auto-ontology/between-rows','btn'),pdfButton(item,body),link('返回观澜阁','#engineering-studies'),link('固定源码',item.official),link('Markdown 原文',item.path+'/lesson.md'),link('证据索引',item.path+'/sources.md'),link('实验记录',item.path+'/verification.md')),
+  bar(link('番外 · 藏于行间，立于业务','#engineering-studies/auto-ontology/between-rows','btn'),pdfButton(item,body),link('返回观澜阁','#engineering-studies'),link('固定源码',item.official),link('Markdown 原文',item.path+'/lesson.md'),link('证据索引',item.path+'/sources.md'),link('实验记录',item.path+'/verification.md')),
   nav,append(el('article',null,'panel study-lesson'),body));
 }
 function engineeringStudyView(id){

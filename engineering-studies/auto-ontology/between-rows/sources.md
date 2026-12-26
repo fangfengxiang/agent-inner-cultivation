@@ -9,6 +9,8 @@
 - [运行时提示词](https://github.com/NVIDIA/auto-ontology/blob/70e75e5b3ea1ee206a9c6e32518574e14f301016/auto_ontology/retrieval/text_to_sql/react/prompts.py#L34-L46)  真实值与目录解释的分流。
 - [SQL 属性生成](https://github.com/NVIDIA/auto-ontology/blob/70e75e5b3ea1ee206a9c6e32518574e14f301016/auto_ontology/semantic/sql_attribute_extractor.py#L47-L89)  该生成步骤的行级限制。
 
+- [术语名称过滤](https://github.com/NVIDIA/auto-ontology/blob/70e75e5b3ea1ee206a9c6e32518574e14f301016/auto_ontology/dal/terms.py#L159-L166)  按术语名匹配与检索实例的区别。
+
 ## 概念及工程比较
 
 - [W3C · OWL 2 Primer](https://www.w3.org/TR/owl-primer/)  类、个体、属性与数据值。文中时态方案为案例设计。

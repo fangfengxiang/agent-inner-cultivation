@@ -2,17 +2,96 @@
   "id": "between-rows",
   "title": "藏于行间，立于业务",
   "path": "engineering-studies/auto-ontology/between-rows",
-  "status": "研读 005 · NVIDIA Auto Ontology 番外 · 一篇三卷",
+  "status": "研读 005 · NVIDIA Auto Ontology 番外 · 六章",
   "lessonDiagrams": [
-    "diagrams/01-ledger.svg",
+    "diagrams/11-key.svg",
+    "diagrams/12-rank.svg",
     "diagrams/02-pair.svg",
-    "diagrams/03-identity.svg",
-    "diagrams/04-fold.svg",
-    "diagrams/05-domain.svg",
-    "diagrams/06-source.svg",
+    "diagrams/13-id.svg",
+    "diagrams/14-fold.svg",
     "diagrams/07-weight.svg",
+    "diagrams/05-domain.svg",
+    "diagrams/15-window.svg",
+    "diagrams/16-index.svg",
+    "diagrams/17-query.svg",
     "diagrams/08-time.svg",
-    "diagrams/09-bridge.svg"
+    "diagrams/18-delta.svg"
   ],
-  "official": "https://github.com/NVIDIA/auto-ontology/tree/70e75e5b3ea1ee206a9c6e32518574e14f301016"
+  "official": "https://github.com/NVIDIA/auto-ontology/tree/70e75e5b3ea1ee206a9c6e32518574e14f301016",
+  "checks": [
+    [
+      "11-key",
+      "ao-goal",
+      "先判断 · 哪家经营得更好？",
+      [
+        "青岚",
+        "云溪",
+        "还缺条件"
+      ],
+      [
+        "如果比较每百元收入的利润，青岚领先。换成利润总额，结论还成立吗？",
+        "如果比较利润总额，云溪领先。换成每百元收入的利润呢？",
+        "对。请试着给两家各找一条能让它胜出的评选标准。"
+      ]
+    ],
+    [
+      "02-pair",
+      "ao-pair",
+      "动手试一试 · 只交换名称",
+      [
+        "甲册",
+        "乙册"
+      ]
+    ],
+    [
+      "07-weight",
+      "ao-layout",
+      "动手试一试 · 只换存储布局",
+      [
+        "宽表",
+        "长表"
+      ]
+    ],
+    [
+      "15-window",
+      "ao-period",
+      "只改变在营条件 · 白露是否纳入？",
+      [
+        "月末在营",
+        "月内曾营业",
+        "只算营业日"
+      ],
+      [
+        "不纳入。65 ÷ 1000 = 6.5%。",
+        "纳入整月账。77 ÷ 1300 ≈ 5.92%。",
+        "整月金额不能分辨暂停后的调整。需要按日明细或额外依据。"
+      ]
+    ],
+    [
+      "16-index",
+      "ao-target",
+      "如果返回键是列属性 ID，已经证明了什么？",
+      [
+        "找到候选列",
+        "找到唯一分院"
+      ],
+      [
+        "可以继续沿这列回查源表，核实名字与编号的对应。",
+        "还差一步。同一列可能含有数百个名字，属性键无法区分这些行。"
+      ]
+    ],
+    [
+      "08-time",
+      "ao-date",
+      "仍用十一月金额 · 只更换名册",
+      [
+        "11 月 30 日",
+        "12 月 1 日"
+      ],
+      [
+        "青岚与云溪均在北京。65 ÷ 1000 = 6.5%。",
+        "只剩云溪。45 ÷ 900 = 5%。改变的是成员集合。"
+      ]
+    ]
+  ]
 }

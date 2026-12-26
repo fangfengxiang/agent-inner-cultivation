@@ -135,6 +135,9 @@ assert.deepEqual([...autoOntologyStudy.body.matchAll(/!\[[^\]]*\]\((diagrams\/[A
 for(const d of autoOntologyStudy.lessonDiagrams)assert.ok(read(autoOntologyStudy.path+'/'+d).startsWith('<svg'));
 const autoOntologyExtra=JSON.parse(read('engineering-studies/auto-ontology/between-rows/metadata.json'));
 autoOntologyExtra.body=read(autoOntologyExtra.path+'/lesson.md');
+const rowLessons=autoOntologyExtra.body.split(/^## /m).slice(1);
+assert.equal(rowLessons.length,6);
+for(const section of rowLessons)assert.equal((section.match(/^!\[/gm)||[]).length,2);
 assert.ok(autoOntologyExtra.body.startsWith('# '+autoOntologyExtra.title+'\n'));
 assert.deepEqual([...autoOntologyExtra.body.matchAll(/!\[[^\]]*\]\((diagrams\/[A-Za-z0-9._-]+\.svg)\)/g)].map(x=>x[1]),autoOntologyExtra.lessonDiagrams);
 for(const d of autoOntologyExtra.lessonDiagrams)assert.ok(read(autoOntologyExtra.path+'/'+d).startsWith('<svg'));
